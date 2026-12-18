@@ -81,7 +81,7 @@ Ratings: HIGH, MODERATE, LOW, INSUFFICIENT EVIDENCE.
 | FY24 brought the first multi-firm headcount decline at the top Indian IT firms in ~20 years (TCS+Infosys+Wipro -63,759) | HIGH | Several B-grade outlets consistent with company figures |
 | Indian startup funding fell ~75% from 2021 to 2023 and stayed flat at ~$10-12bn in 2024-2026 | HIGH | Inc42 and Tracxn agree on the direction and rough level |
 | US software-development postings fell ~65% from the 2022 peak and have recovered only slowly since 2025 | HIGH | Indeed Hiring Lab (B), 83 monthly points (US, not India) |
-| Industry revenue now grows ~2.5x faster than headcount (elasticity ~0.3-0.4, down from ~0.65-0.75 in FY22-23) | MODERATE | NASSCOM growth pairs (B); only 4 years; restatement break in FY25 |
+| Industry revenue now grows ~2.5-3x faster than headcount (elasticity ~0.3-0.4, down from ~0.65-0.75 in FY22-23) | MODERATE | NASSCOM growth pairs (B); only 4 years; restatement break in FY25 |
 | IT-services fresher intake fell roughly 60-80% from the FY22 peak and has been flat since FY25 | MODERATE | Xpheno (B, method undisclosed) is consistent in direction with company data; the level is uncertain to +/-50% |
 | Mass-recruiter fresher CTC has been ~flat in nominal terms since ~2010, a ~55-60% real decline | MODERATE | Direction HIGH; magnitude rests on sparse C/B anchors |
 | GCCs are the main growth channel (1.9M -> 2.36M, FY24-FY26), but their demand is skewed to experienced hires | MODERATE | Zinnov-NASSCOM (A/B); Quess mix data (C) |

@@ -82,7 +82,7 @@ FINDINGS = [
      "Inc42 and Tracxn agree on the direction and rough level"),
     ("US software-development postings fell ~65% from the 2022 peak and have recovered only slowly since 2025", "HIGH",
      "Indeed Hiring Lab (B), 83 monthly points (US, not India)"),
-    ("Industry revenue now grows ~2.5x faster than headcount (elasticity ~0.3-0.4, down from ~0.65-0.75 in FY22-23)", "MODERATE",
+    ("Industry revenue now grows ~2.5-3x faster than headcount (elasticity ~0.3-0.4, down from ~0.65-0.75 in FY22-23)", "MODERATE",
      "NASSCOM growth pairs (B); only 4 years; restatement break in FY25"),
     ("IT-services fresher intake fell roughly 60-80% from the FY22 peak and has been flat since FY25", "MODERATE",
      "Xpheno (B, method undisclosed) is consistent in direction with company data; the level is uncertain to +/-50%"),

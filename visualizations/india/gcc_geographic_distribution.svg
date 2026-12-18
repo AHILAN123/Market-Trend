@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="612pt" height="244.8pt" viewBox="0 0 612 244.8" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T21:42:18.047651</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 244.8 
+L 612 244.8 
+L 612 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 167.56 182.957891 
+L 597.24 182.957891 
+L 597.24 31.682813 
+L 167.56 31.682813 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 167.56 182.957891 
+L 167.56 31.682813 
+" clip-path="url(#pd16e1e12ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="md702d191ba" d="M 0 0 
+L 0 3.5 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#md702d191ba" x="167.56" y="182.957891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="167.56" y="196.036016" transform="rotate(-0 167.56 196.036016)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 253.496 182.957891 
+L 253.496 31.682813 
+" clip-path="url(#pd16e1e12ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#md702d191ba" x="253.496" y="182.957891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="253.496" y="196.036016" transform="rotate(-0 253.496 196.036016)">10</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 339.432 182.957891 
+L 339.432 31.682813 
+" clip-path="url(#pd16e1e12ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#md702d191ba" x="339.432" y="182.957891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="339.432" y="196.036016" transform="rotate(-0 339.432 196.036016)">20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 425.368 182.957891 
+L 425.368 31.682813 
+" clip-path="url(#pd16e1e12ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#md702d191ba" x="425.368" y="182.957891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="425.368" y="196.036016" transform="rotate(-0 425.368 196.036016)">30</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 511.304 182.957891 
+L 511.304 31.682813 
+" clip-path="url(#pd16e1e12ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#md702d191ba" x="511.304" y="182.957891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="511.304" y="196.036016" transform="rotate(-0 511.304 196.036016)">40</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 597.24 182.957891 
+L 597.24 31.682813 
+" clip-path="url(#pd16e1e12ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#md702d191ba" x="597.24" y="182.957891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="597.24" y="196.036016" transform="rotate(-0 597.24 196.036016)">50</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="382.4" y="208.796484" transform="rotate(-0 382.4 208.796484)">% (light segment = upper end of a reported range)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_13">
+      <path d="M 167.56 52.311232 
+L 597.24 52.311232 
+" clip-path="url(#pd16e1e12ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <defs>
+       <path id="ma3b46c659b" d="M 0 0 
+L -3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#ma3b46c659b" x="167.56" y="52.311232" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="160.56" y="55.350607" transform="rotate(-0 160.56 55.350607)">Bengaluru (share of GCCs)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_15">
+      <path d="M 167.56 107.320352 
+L 597.24 107.320352 
+" clip-path="url(#pd16e1e12ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#ma3b46c659b" x="167.56" y="107.320352" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="160.56" y="110.359727" transform="rotate(-0 160.56 110.359727)">Hyderabad (share of GCC workforce)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_17">
+      <path d="M 167.56 162.329471 
+L 597.24 162.329471 
+" clip-path="url(#pd16e1e12ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#ma3b46c659b" x="167.56" y="162.329471" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="160.56" y="165.368846" transform="rotate(-0 160.56 165.368846)">Pune (share of GCC leasing)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 167.56 38.558952 
+L 502.7104 38.558952 
+L 502.7104 66.063512 
+L 167.56 66.063512 
+z
+" clip-path="url(#pd16e1e12ff)" style="fill: #257de0; opacity: 0.35"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 167.56 38.558952 
+L 459.7424 38.558952 
+L 459.7424 66.063512 
+L 167.56 66.063512 
+z
+" clip-path="url(#pd16e1e12ff)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 167.56 93.568072 
+L 339.432 93.568072 
+L 339.432 121.072631 
+L 167.56 121.072631 
+z
+" clip-path="url(#pd16e1e12ff)" style="fill: #257de0; opacity: 0.35"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 167.56 93.568072 
+L 339.432 93.568072 
+L 339.432 121.072631 
+L 167.56 121.072631 
+z
+" clip-path="url(#pd16e1e12ff)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 167.56 148.577191 
+L 339.432 148.577191 
+L 339.432 176.081751 
+L 167.56 176.081751 
+z
+" clip-path="url(#pd16e1e12ff)" style="fill: #257de0; opacity: 0.35"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 167.56 148.577191 
+L 296.464 148.577191 
+L 296.464 176.081751 
+L 167.56 176.081751 
+z
+" clip-path="url(#pd16e1e12ff)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 167.56 182.957891 
+L 167.56 31.682812 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 167.56 182.957891 
+L 597.24 182.957891 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="507.86656" y="54.389357" transform="rotate(-0 507.86656 54.389357)">34-39%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="344.58816" y="109.398477" transform="rotate(-0 344.58816 109.398477)">20%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="344.58816" y="164.407596" transform="rotate(-0 344.58816 164.407596)">15-20%</text>
+   </g>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">Where India's GCCs are: city shares as reported</text>
+  </g>
+  <g id="text_15">
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 233.099883)">Source: JLL India, Telangana Socio-Economic Outlook 2026, Govt of Karnataka, all via Flexiple (C).</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 241.261742)">Note: The three shares use different bases (count, workforce, leasing) and are not additive. Grade-C aggregator; indicative only.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd16e1e12ff">
+   <rect x="167.56" y="31.682812" width="429.68" height="151.275078"/>
+  </clipPath>
+ </defs>
+</svg>

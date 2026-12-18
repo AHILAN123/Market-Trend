@@ -1,0 +1,476 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="720pt" height="475.2pt" viewBox="0 0 720 475.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T21:42:20.867174</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 475.2 
+L 720 475.2 
+L 720 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 284.12125 427.038125 
+L 710.28 427.038125 
+L 710.28 31.682813 
+L 284.12125 31.682813 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 360.221027 427.038125 
+L 360.221027 31.682813 
+" clip-path="url(#pd19286ee42)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m5221fd3dfe" d="M 0 0 
+L 0 3.5 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m5221fd3dfe" x="360.221027" y="427.038125" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="360.221027" y="440.116875" transform="rotate(-0 360.221027 440.116875)">insufficient</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 436.320804 427.038125 
+L 436.320804 31.682813 
+" clip-path="url(#pd19286ee42)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m5221fd3dfe" x="436.320804" y="427.038125" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="436.320804" y="440.116875" transform="rotate(-0 436.320804 440.116875)">low</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 512.42058 427.038125 
+L 512.42058 31.682813 
+" clip-path="url(#pd19286ee42)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m5221fd3dfe" x="512.42058" y="427.038125" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="512.42058" y="440.116875" transform="rotate(-0 512.42058 440.116875)">moderate</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 588.520357 427.038125 
+L 588.520357 31.682813 
+" clip-path="url(#pd19286ee42)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m5221fd3dfe" x="588.520357" y="427.038125" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="588.520357" y="440.116875" transform="rotate(-0 588.520357 440.116875)">high</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="m54a3b092e2" d="M 0 0 
+L -3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="57.581757" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(31.122 56.356561)">India ICT services exports kept growing in 2010-2025 (~9% nominal</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(188.4825 64.99853)">CAGR, faster after 2020)</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="84.009251" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(29.651625 82.784056)">FY24 brought the first multi-firm headcount decline at the top Indian</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(91.985625 91.426024)">IT firms in ~20 years (TCS+Infosys+Wipro -63,759)</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="110.436745" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(23.729625 109.21155)">Indian startup funding fell ~75% from 2021 to 2023 and stayed flat at</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(186.066 117.853519)">~$10-12bn in 2024-2026</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="136.864239" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(4.255875 135.639044)">US software-development postings fell ~65% from the 2022 peak and have</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(157.314375 144.281013)">recovered only slowly since 2025</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="163.291733" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(23.693625 162.066538)">Industry revenue now grows ~2.5-3x faster than headcount (elasticity</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(116.15175 170.708507)">~0.3-0.4, down from ~0.65-0.75 in FY22-23)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="189.719228" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(25.33275 188.494032)">IT-services fresher intake fell roughly 60-80% from the FY22 peak and</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(189.07425 197.136001)">has been flat since FY25</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="216.146722" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(41.778 214.921526)">Mass-recruiter fresher CTC has been ~flat in nominal terms since</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(163.5165 223.563495)">~2010, a ~55-60% real decline</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="242.574216" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(12.11175 241.349021)">GCCs are the main growth channel (1.9M -&gt; 2.36M, FY24-FY26), but their</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(134.1315 249.990989)">demand is skewed to experienced hires</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="269.00171" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(35.044875 267.776515)">AI/ML postings are rising (+29% in 2026) while IT-services postings</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(251.4195 276.418483)">are flat</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="295.429204" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(11.02275 294.204009)">Young engineering graduates face high unemployment (~29-36% at ages</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(182.7 302.845978)">22-24 in PLFS tabulations)</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="321.856698" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(37.704375 320.631503)">2027 base case: IT fresher hiring about flat to -10% (Xpheno basis</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(205.185375 329.273472)">~107-121k in FY27)</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="348.284192" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(11.716875 347.059278)">2027 base case: NASSCOM net additions of ~70-115k in FY27 (vs 135k in</text>
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(256.611375 355.700685)">FY26)</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="374.711687" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="277.12125" y="377.447124" transform="rotate(-0 277.12125 377.447124)">US rate hikes caused the Indian startup funding collapse</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m54a3b092e2" x="284.12125" y="401.139181" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 7.2px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="277.12125" y="403.874618" transform="rotate(-0 277.12125 403.874618)">GenAI is the main cause of the Indian entry-level hiring decline</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 284.12125 49.653509 
+L 588.520357 49.653509 
+L 588.520357 65.510005 
+L 284.12125 65.510005 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #1757ac; stroke: #1757ac; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 284.12125 76.081003 
+L 588.520357 76.081003 
+L 588.520357 91.937499 
+L 284.12125 91.937499 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #1757ac; stroke: #1757ac; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 284.12125 102.508497 
+L 588.520357 102.508497 
+L 588.520357 118.364993 
+L 284.12125 118.364993 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #1757ac; stroke: #1757ac; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 284.12125 128.935991 
+L 588.520357 128.935991 
+L 588.520357 144.792487 
+L 284.12125 144.792487 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #1757ac; stroke: #1757ac; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 284.12125 155.363485 
+L 512.42058 155.363485 
+L 512.42058 171.219982 
+L 284.12125 171.219982 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #338ced; stroke: #338ced; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 284.12125 181.790979 
+L 512.42058 181.790979 
+L 512.42058 197.647476 
+L 284.12125 197.647476 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #338ced; stroke: #338ced; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 284.12125 208.218473 
+L 512.42058 208.218473 
+L 512.42058 224.07497 
+L 284.12125 224.07497 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #338ced; stroke: #338ced; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 284.12125 234.645968 
+L 512.42058 234.645968 
+L 512.42058 250.502464 
+L 284.12125 250.502464 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #338ced; stroke: #338ced; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 284.12125 261.073462 
+L 512.42058 261.073462 
+L 512.42058 276.929958 
+L 284.12125 276.929958 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #338ced; stroke: #338ced; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 284.12125 287.500956 
+L 512.42058 287.500956 
+L 512.42058 303.357452 
+L 284.12125 303.357452 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #338ced; stroke: #338ced; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 284.12125 313.92845 
+L 436.320804 313.92845 
+L 436.320804 329.784947 
+L 284.12125 329.784947 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #84b9f3; stroke: #84b9f3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 284.12125 340.355944 
+L 436.320804 340.355944 
+L 436.320804 356.212441 
+L 284.12125 356.212441 
+z
+" clip-path="url(#pd19286ee42)" style="fill: #84b9f3; stroke: #84b9f3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 284.12125 366.783438 
+L 360.221027 366.783438 
+L 360.221027 382.639935 
+L 284.12125 382.639935 
+z
+" clip-path="url(#pd19286ee42)" style="fill: url(#h5dff7d5c70); stroke: #666666; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 284.12125 393.210932 
+L 360.221027 393.210932 
+L 360.221027 409.067429 
+L 284.12125 409.067429 
+z
+" clip-path="url(#pd19286ee42)" style="fill: url(#h5dff7d5c70); stroke: #666666; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 284.12125 427.038125 
+L 284.12125 31.682813 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 284.12125 427.038125 
+L 710.28 427.038125 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="592.325346" y="59.529999" transform="rotate(-0 592.325346 59.529999)">HIGH</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="592.325346" y="85.957493" transform="rotate(-0 592.325346 85.957493)">HIGH</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="592.325346" y="112.384987" transform="rotate(-0 592.325346 112.384987)">HIGH</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="592.325346" y="138.812481" transform="rotate(-0 592.325346 138.812481)">HIGH</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="516.225569" y="165.239976" transform="rotate(-0 516.225569 165.239976)">MODERATE</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="516.225569" y="191.66747" transform="rotate(-0 516.225569 191.66747)">MODERATE</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="516.225569" y="218.094964" transform="rotate(-0 516.225569 218.094964)">MODERATE</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="516.225569" y="244.522458" transform="rotate(-0 516.225569 244.522458)">MODERATE</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="516.225569" y="270.949952" transform="rotate(-0 516.225569 270.949952)">MODERATE</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="516.225569" y="297.377446" transform="rotate(-0 516.225569 297.377446)">MODERATE</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="440.125792" y="323.80494" transform="rotate(-0 440.125792 323.80494)">LOW</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="440.125792" y="350.232435" transform="rotate(-0 440.125792 350.232435)">LOW</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="364.026016" y="376.659929" transform="rotate(-0 364.026016 376.659929)">INSUFFICIENT EVIDENCE</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="364.026016" y="403.087423" transform="rotate(-0 364.026016 403.087423)">INSUFFICIENT EVIDENCE</text>
+   </g>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="7.2" y="13.438125" transform="rotate(-0 7.2 13.438125)">How confident are we? Key findings and their evidence ratings</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 462.347883)">Source: evaluations/research_quality/key_findings_confidence.csv (bases for each rating listed there).</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 470.509742)">Note: Ratings describe the strength of evidence for each statement (brief section 52), not its importance.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd19286ee42">
+   <rect x="284.12125" y="31.682813" width="426.15875" height="395.355312"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h5dff7d5c70" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#d0d0d0"/>
+   <path d="M -36 36 
+L 36 -36 
+M -30 42 
+L 42 -30 
+M -24 48 
+L 48 -24 
+M -18 54 
+L 54 -18 
+M -12 60 
+L 60 -12 
+M -6 66 
+L 66 -6 
+M 0 72 
+L 72 0 
+M 6 78 
+L 78 6 
+M 12 84 
+L 84 12 
+M 18 90 
+L 90 18 
+M 24 96 
+L 96 24 
+M 30 102 
+L 102 30 
+M 36 108 
+L 108 36 
+" style="fill: #666666; stroke: #666666; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>
