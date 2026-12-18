@@ -114,3 +114,13 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
   - The share of cuts citing AI is rising (Challenger: 21% of US cuts in Jan–Nov 2026), but AI-washing is flagged.
   - Fresher harm events logged: onboarding deferrals in 2022 and 2024, the Wipro 452 terminations (2023), the Infosys Mysuru trainees (2025), the Wipro offer downgrade (2023).
 - Gap: no December 2026 layoffs.fyi total (its page renders numbers by script).
+
+## 2026-12-19: student impact stream done
+- 92 rows covering internships and PPOs, national tests and AI interviews, skills, alternative paths (GATE, going abroad, UPSC), waiting and underemployment, debt, equity and student surveys.
+- Key findings:
+  - IIT PPOs up 10–20%.
+  - In Sep 2026 the IITs gave 22 firms, including Oracle, a two-year non-cooperation penalty for 150+ revoked offers.
+  - Indian graduate students in the US down 34%; F-1 visas down 53%.
+  - About 2,000 Infosys recruits waited 2+ years (union complaint).
+  - Education loans outstanding up from Rs 0.99 to Rs 1.37 lakh crore.
+- Caveat: the Unstop "83–85% no offer" figures are self-selected mid-year snapshots. Do not use them as headline numbers.
