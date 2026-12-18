@@ -1,0 +1,51 @@
+# Media, gaming and entertainment
+
+## Executive overview
+Real-money gaming (RMG) was a well-paying product-engineering employer of CS graduates until the **August 2025 online gaming law banned it**. Dream Sports lost ~95% of revenue and MPL cut ~300 of 500 India staff. The hoped-for shift of talent into casual and core game studios "has not materialized".
+
+## 1. What the scenario used to be (around 2010/2015/2020)
+- Game development in India has long been volatile: Gameloft shut its Hyderabad studio around 2013, leaving ~200 jobless ([MCV UK](https://mcvuk.com/business-news/media-pr/gameloft-shuts-down-hyderabad-studio-around-200-left-jobless/); date inferred).
+- RMG firms (Dream11, MPL, Games24x7, Gameskraft) grew into significant CS employers by 2020–24 (no headcount series retrieved).
+
+## 2. Current scenario (to Dec 2026)
+| Indicator | Value |
+|---|---|
+| MPL | ~300 of ~500 India staff let go, incl. engineering ([Entrepreneur India/Reuters](https://india.entrepreneur.com/en-in/news-and-trends/mpl-to-cut-60-of-india-workforce-after-online-paid-gaming/496574)) |
+| Dream Sports | ~95% of revenue lost; 100+ of ~700 reassigned staff left ([Outlook Respawn](https://respawn.outlookindia.com/amp/story/gaming/gaming-news/dream-sports-records-100-exits-after-rmg-ban-in-india)) |
+| Games24x7, Baazi | >50% cuts reported by unnamed sources (unconfirmed) ([Business Standard](https://www.business-standard.com/industry/news/rmg-employees-face-layoffs-after-online-gaming-law-ban-125090101066_1.html)) |
+| Gameskraft | 400+ laid off |
+| Jobs "at risk" | 2 lakh+ across 400+ entities (pre-ban industry estimate, not a loss count) |
+| Non-RMG games market | $1.5bn (+17%, Lumikai) vs $1.04bn (GDAI): conflict ([Outlook Respawn](https://respawn.outlookindia.com/gaming/gaming-news/lumikai-india-gaming-market-1-5-billion-rmg-ban-2025)) |
+
+## 3. Positives
+- Casual/non-RMG gaming growing ~17%, projected (Lumikai) at $9bn by 2030.
+- Possible new ventures from Dream Sports; AVGC policy incentives.
+
+## 4. Negatives
+- Regulatory shock removed the best-paying gaming employers.
+- Talent shift into studios has not happened (Bitkraft).
+- Global studio retrenchment continues (Ubisoft 2026).
+- Core game dev wants specialised C++/Unity/Unreal portfolios.
+
+## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
+*Forecast, analyst judgement.*
+- **Conservative:** further RMG wind-downs; studios stay small.
+- **Base:** casual gaming grows slowly; engineering hiring small and portfolio-based.
+- **Optimistic:** litigation softens the Act or new ventures scale; AVGC incentives attract studios.
+
+## Fresher accessibility
+**Low**, and lower than in 2020–24.
+
+## Confidence
+**MODERATE** for the RMG shock (multiple B-grade reports); **low** for media/OTT, which was not researched.
+
+## Data gaps
+- No official count of RMG jobs lost.
+- No Krafton India or Nazara headcount.
+- Media/OTT tech employment (e.g. JioHotstar) not researched; no AVGC-XR series.
+
+## Sources
+- [Entrepreneur India/Reuters, MPL](https://india.entrepreneur.com/en-in/news-and-trends/mpl-to-cut-60-of-india-workforce-after-online-paid-gaming/496574)
+- [Outlook Respawn, Dream Sports](https://respawn.outlookindia.com/amp/story/gaming/gaming-news/dream-sports-records-100-exits-after-rmg-ban-in-india)
+- [GamesBeat](https://gamesbeat.com/?p=313295)
+- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §7.

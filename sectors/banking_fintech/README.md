@@ -1,0 +1,59 @@
+# Banking, financial services, fintech and quant/HFT
+
+## Executive overview
+BFSI is probably the **most important non-IT-services employer of CS freshers by volume**, mainly through BFSI GCCs (the largest GCC segment). Fintech startups shrank after 2021. Quant/HFT pays the most of any campus recruiter but hires tens per firm, almost all at IITs.
+
+## 1. What the scenario used to be (around 2010/2015/2020)
+- No sourced 2010/2015 headcount for bank tech teams or BFSI GCCs.
+- Fintech funding peaked at **$8.3bn (2021)** across 665 rounds ([Business Standard/Tracxn](https://www.business-standard.com/companies/start-ups/at-1-9-billion-fintech-funding-declines-for-third-year-in-a-row-125011300646_1.html)).
+- UPI launched 2016; no historical quant campus-offer series retrieved.
+
+## 2. Current scenario (to Dec 2026)
+| Indicator | Value |
+|---|---|
+| BFSI GCC staff | ~755,000, largest GCC segment (Quess 2026) ([CXOToday](https://cxotoday.com/others/india-gccs-hit-2500-centers-3-025m-staff-with-1341-forbes-2000-firms-untapped-quess-corp-2026/)); ~540,000 in Quess 2025 (methods may differ) |
+| Fintech funding | $8.3bn (2021) → $1.9bn (2024) → $2.4bn (2025) ([Entrepreneur/Tracxn](https://india.entrepreneur.com/news-and-trends/indias-fintech-funding-touches-usd-24-bn-in-2025-ranks/502011)) |
+| Paytm on-roll | 43,960 (FY24) → 39,368 (FY25), ~83% sales ([Business Today](https://www.businesstoday.in/india/story/paytm-cuts-4600-jobs-slashes-rs-650-crore-in-costs-amid-shift-to-leaner-operations-488350-2025-08-07)) |
+| UPI | 24.72bn transactions in Nov 2026, +21% YoY ([Inc42](https://inc42.com/buzz/upi-transactions-fall-2-9-mom-to-24-72-bn-in-november/)) |
+| SBI tech hiring | small, experience-gated batches (e.g. 12 Deputy Manager IT posts, 4+ yrs) |
+| Bank pay, fresh IIT hires | ₹10–25 lakh |
+| Quant, Dec 2026 | Quadeye up to **₹2.4 crore to ~40 IIT students**; others ₹1–1.5 crore ([Business Today](https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07)); base pay within crore-plus CTCs ~₹50–70 lakh |
+| Crore-plus share | <3% of IIT Kharagpur offers ([Business Today](https://www.businesstoday.in/latest/trends/photo/iit-placements-2026-a-rs9-crore-offer-but-crore-plus-packages-are-under-3-of-kharagpurs-offers-572006-2026-12-09)) |
+
+SEBI's F&O curbs and the July 2025 Jane Street order cut derivatives volumes (F&O turnover −35% from Sept 2024 peak) but did not visibly cut 2026 quant campus pay.
+
+## 3. Positives
+- BFSI GCCs still expanding; JPMorgan plans ~1,000 India GCC tech hires ([Business Standard](https://www.business-standard.com/world-news/jpmorgan-plans-1-000-india-gcc-hires-despite-ai-driven-workforce-cuts-126072300511_1.html)).
+- 362 Forbes 2000 BFSI firms have no India GCC yet.
+- UPI growth sustains payments/platform engineering at banks and vendors.
+- Naukri BFSI hiring +4% (Oct–Nov 2026).
+
+## 4. Negatives
+- Fintech funding ~70% below 2021; Paytm headcount down and sales-heavy.
+- Payments scale with compute, not staff.
+- "AI-driven workforce cuts" framing at global banks.
+- Quant cohorts are tiny (likely low hundreds nationally; inference) and IIT-only.
+
+## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
+*Forecast, analyst judgement consistent with the main report.*
+- **Conservative:** rising US rates squeeze BFSI client budgets; BFSI GCC growth slows toward the ~5% GCC floor; fintech funding stays near $2bn.
+- **Base:** BFSI GCCs keep growing within the 8–12% GCC band; fintech flat; quant offers stay high but cohorts tiny.
+- **Optimistic:** new BFSI GCC entries accelerate; DPDP (May 2027) adds compliance engineering demand.
+
+## Fresher accessibility
+**Medium-high** for BFSI GCCs (tier-1/2 campuses); **low** for PSU banks; **very low** for quant/HFT (IIT-centric).
+
+## Confidence
+**MODERATE.** GCC and funding figures are B-grade and conflict on levels (400k vs 540k vs 755k BFSI GCC staff).
+
+## Data gaps
+- No in-house tech headcount for HDFC, ICICI, PhonePe, Razorpay.
+- No aggregate quant fresh-hire count; final SEBI Jane Street order not found.
+- No 2010/2015 baselines.
+
+## Sources
+- [CXOToday/Quess 2026](https://cxotoday.com/others/india-gccs-hit-2500-centers-3-025m-staff-with-1341-forbes-2000-firms-untapped-quess-corp-2026/)
+- [YourStory/Quess BFSI 2025](https://yourstory.com/enterprise-story/2025/08/bfsi-gccs-in-india-to-touch-125-billion-in-value)
+- [Business Today, quant 2026](https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07)
+- [Business Standard, F&O turnover](https://www.business-standard.com/markets/news/fo-turnover-dips-21-expiry-day-jane-street-ban-125071001169_1.html)
+- Repo: `research_notes/Indian CS graduate employment market/sectors_industrial_deeptech.md` §1.

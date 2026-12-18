@@ -1,0 +1,57 @@
+# Startups and product companies
+
+## Executive overview
+The most volatile entry route. Indian startup funding fell from **$42bn (2021) to ~$10bn (2023)** and has stayed at $10–12bn since, even when rates fell. In 2026 dollar value rose but deal counts fell 38% and seed fell 37%: fewer young companies hiring at scale.
+
+## 1. What the scenario used to be (around 2010/2015/2020)
+- **2015:** Flipkart had 33,000 staff (incl. logistics) and said hiring would be "aggressive, with a prime focus on technology" ([Business Standard](https://www.business-standard.com/article/companies/flipkart-to-create-2-million-jobs-in-2015-115032500839_1.html)); it was poaching from Google ([Quartz](https://qz.com/india/380597/flipkart-is-flush-with-cash-and-is-poaching-hires-from-google-and-beyond)).
+- **2016–17:** Flipkart's two-year hiring freeze; ~700 hires planned in 2018 ([Business Insider India](https://www.businessinsider.in/after-a-two-year-freeze-flipkart-is-set-to-hire-close-to-700-employees-this-year/amp_articleshow/63431135.cms)).
+- Annual Indian funding for 2014–2020 was **not retrieved**.
+
+## 2. Current scenario (to Dec 2026)
+| Indicator | Value |
+|---|---|
+| Funding (Inc42) | $42bn (2021) → $25bn (2022) → $10bn (2023) → $12bn (2024) → $11bn (2025) ([Inc42](https://inc42.com/features/indian-startup-funding-decline-8-yoy-to-11-bn-in-2025/)) |
+| 2026 to 21 Sep (Tracxn) | $10.3bn (+7%), rounds −38% ([MediaBrief](https://mediabrief.com/india-tech-funding-rises-7-to-10-3b-as-deal-volume-falls-38-tracxn/)) |
+| Seed, 2026 | $698mn, −37% ([AIM](https://analyticsindiamag.com/ai-news/indias-seed-funding-falls-37-to-698-mn-as-investors-favour-proven-bets-tracxn-report)) |
+| Layoffs at funded tech startups | ~18k (2022), ~17k (2023), ~9k (2024) ([Inc42](https://inc42.com/features/indian-startups-sacked-more-than-9000-employees-in-2024)) |
+| DPIIT recognitions, FY26 | 55,200; 4.99 lakh self-reported jobs ([Inc42](https://inc42.com/?p=555314)) |
+
+DPIIT job counts are declarations at recognition, not tech payroll, and do not net out closures.
+
+## 3. Positives
+- 2026 value up modestly; 18 startups listed in 2025 (Inc42); IPO pipeline (Flipkart, Zepto) pushes engineering professionalisation.
+- DPIIT recognitions at a record.
+- Global VC hit a record $679bn in Q1–Q3 2026 ([Crunchbase](https://news.crunchbase.com/venture/q3-2026-global-startup-funding-ai-billion-dollar-rounds-exits-data/)).
+
+## 4. Negatives
+- India did **not** share the global AI-led VC rebound; 2024–25 easing did not restore funding.
+- Capital concentrating in fewer, later-stage firms; early-stage firms are the more fresher-intensive employers (inference).
+- EdTech and real-money gaming routes have largely closed (see those sectors).
+- RBI hiking (repo 6.00%) raises domestic cost of capital into 2027.
+
+## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
+*Forecast, from the main report.*
+| | Conservative | Base | Optimistic |
+|---|---|---|---|
+| Indian startup funding, 2027 | $7–9bn | $10–13bn, deal counts still falling | $14bn+ |
+| Fresher hiring via startups | falls; AI-startup hiring hit first if AI valuations reprice | flat, selective | modest rise in product/AI firms |
+
+## Fresher accessibility
+**Medium-low.** Small cohorts, mostly from tier-1 campuses; the large EdTech and gaming entry routes are gone.
+
+## Confidence
+**MODERATE.** Funding and layoff data are consistent across trackers in direction; no payroll-based measure of startup tech employment exists.
+
+## Data gaps
+- No independent startup tech-employment series (e.g. EPFO by sector).
+- Layoff tracker stops in March 2024; 2025–26 India layoff totals not found.
+- Inc42 and Tracxn scopes differ; do not splice.
+- 2014–2020 funding series and unicorn counts not retrieved.
+
+## Sources
+- [Inc42 funding](https://inc42.com/features/indian-startup-funding-decline-8-yoy-to-11-bn-in-2025/)
+- [MediaBrief/Tracxn](https://mediabrief.com/india-tech-funding-rises-7-to-10-3b-as-deal-volume-falls-38-tracxn/)
+- [Inc42 layoffs](https://inc42.com/features/indian-startups-sacked-more-than-9000-employees-in-2024)
+- [TechCrunch/Tracxn 2025](https://techcrunch.com/2025/12/27/india-startup-funding-hits-11b-in-2025-as-investors-grow-more-selective)
+- Repo: `research_notes/Indian CS graduate employment market/global_macro_finance_transmission.md` Q3; `india_it_gcc_startups.md` §6.

@@ -1,0 +1,54 @@
+# Manufacturing and industrial automation (PLI electronics, Apple supply chain, Industry 4.0)
+
+## Executive overview
+PLI-driven electronics manufacturing created **large blue-collar job growth**, but computing roles (MES, IIoT, automation, data) are a small, unmeasured share. CS graduates mostly reach factory digitalisation **indirectly**, through IT services, ER&D firms and industrial-software vendors.
+
+## 1. What the scenario used to be (around 2010/2015/2020)
+- Manufacturing share of GDP fell from **17.0% (FY11) to 13.5% (FY20)** ([World Bank WDI](https://api.worldbank.org/v2/country/IND/indicator/NV.IND.MANF.ZS?format=json)).
+- Make in India (2014) targeted 25% of GDP.
+- No sourced figures for computing jobs inside Indian manufacturers in 2010 or 2015.
+
+## 2. Current scenario (to Dec 2026)
+| Indicator | Value |
+|---|---|
+| Large-scale electronics PLI | >1.85 lakh direct jobs vs 2 lakh target ([PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2247771)) |
+| Mobile PLI | 1.3 lakh direct jobs by June 2025 ([Business Standard](https://www.business-standard.com/industry/news/mobile-pli-created-130-000-direct-jobs-till-jun-2025-mos-it-prasada-125072501265_1.html)) |
+| Electronics sector (ICEA) | 1.33M jobs over 5 years, ~400k direct ([Angel One/ICEA](https://www.angelone.in/news/government-schemes/india-s-electronics-sector-adds-1-33-million-jobs-as-pli-drives-manufacturing-and-exports)) |
+| Tata Electronics iPhone ops | 19,000 (2023) → 31,000 (2024) ([Business Standard](https://www.business-standard.com/companies/news/tata-electronics-captures-26-share-of-india-s-iphone-production-125011401070_1.html)) |
+| Component PLI, 2026 | 22 projects worth ₹41,863 crore cleared ([Business Today](https://www.businesstoday.in/latest/policy/story/meity-clears-22-electronics-pli-projects-worth-rs41863-crore-eyes-supply-chain-self-reliance-509135-2026-01-02)) |
+| Manufacturing share of GDP, FY26 | ~13.5% (WDI) |
+| Q2 FY27 manufacturing growth | 9.3% ([MoSPI](https://www.mospi.gov.in/uploads/release_calendar/1796035887893_Press_Note_on_GDP_Estimates_for_Q2_2026-27.pdf)) |
+
+## 3. Positives
+- Real build-out of electronics, components and semiconductors creates demand for MES, PLM, SAP, IIoT and quality analytics.
+- Component-PLI wave adds supply-chain depth.
+- TeamLease names manufacturing among recruiters of AI, cloud, cyber and full-stack talent (vendor survey).
+
+## 4. Negatives
+- Job creation overwhelmingly assembly and shop-floor.
+- Manufacturing GDP share has stagnated at ~13–14% since FY20.
+- Industry 4.0 work is often outsourced to TCS, Infosys, LTTS, Siemens rather than hired in-house.
+- "Questions linger" over PLI's future ([Business Standard](https://orgecsnew.business-standard.com/industry/news/pli-scheme-shines-for-electronics-but-questions-linger-over-its-future-126031801430_1.html)).
+
+## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
+*Forecast, analyst judgement; no sourced CS-specific numbers exist.*
+- **Conservative:** PLI not extended; tariff uncertainty hits exporters' IT budgets; CS demand flat.
+- **Base:** component PLI ramps; CS demand grows slowly, mostly via vendors and ER&D firms.
+- **Optimistic:** US–India trade deal in force and PLI extended; more in-house digital/automation teams at large manufacturers.
+
+## Fresher accessibility
+**Low.** Direct openings are few; the realistic route is an IT-services or industrial-software vendor serving manufacturers.
+
+## Confidence
+**LOW.** Job totals are official, but no source splits computing from assembly roles. The computing share of PLI jobs is likely low single-digit percent (inference, not measured).
+
+## Data gaps
+- No split of computing vs assembly roles in PLI or Apple-chain employment.
+- No Industry 4.0 adoption survey (CII, FICCI, SAMARTH Udyog).
+- No 2010/2015 baseline for IT roles inside manufacturers.
+
+## Sources
+- [PIB, electronics PLI](https://pib.gov.in/PressReleasePage.aspx?PRID=2247771)
+- [Business Standard, mobile PLI](https://www.business-standard.com/industry/news/mobile-pli-created-130-000-direct-jobs-till-jun-2025-mos-it-prasada-125072501265_1.html)
+- [World Bank WDI, manufacturing share](https://api.worldbank.org/v2/country/IND/indicator/NV.IND.MANF.ZS?format=json)
+- Repo: `research_notes/Indian CS graduate employment market/sectors_industrial_deeptech.md` §5.
