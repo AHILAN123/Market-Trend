@@ -1,0 +1,63 @@
+name: "📊 Add a data point"
+description: Submit a sourced figure (hiring, headcount, salary, funding, unemployment …)
+title: "[data] <what> – <period>"
+labels: ["data", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: "Every figure must link to its source. See CONTRIBUTING.md for the grading rules."
+  - type: input
+    id: series
+    attributes:
+      label: What is measured
+      placeholder: "e.g. Infosys fresher hires (onboarded), BTech all branches"
+    validations: { required: true }
+  - type: input
+    id: value
+    attributes:
+      label: Value and unit
+      placeholder: "e.g. 20,000 persons"
+    validations: { required: true }
+  - type: input
+    id: period
+    attributes:
+      label: Period
+      placeholder: "e.g. FY2027 (Apr 2026–Mar 2027) or Q2 FY27 or CY2026"
+    validations: { required: true }
+  - type: input
+    id: geography
+    attributes:
+      label: Geography
+      placeholder: "India / US / Global …"
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes:
+      label: Source URL (original, not a re-post if possible)
+    validations: { required: true }
+  - type: input
+    id: source_org
+    attributes:
+      label: Source title and organisation
+    validations: { required: true }
+  - type: dropdown
+    id: grade
+    attributes:
+      label: Source grade
+      options:
+        - "A – primary/official (govt data, audited filing, regulator)"
+        - "B – transparent institutional / peer-reviewed"
+        - "C – credible press / industry estimate"
+        - "D – blog / social / anecdote (discovery only)"
+    validations: { required: true }
+  - type: dropdown
+    id: status
+    attributes:
+      label: Status
+      options: ["observed", "estimated", "projected"]
+    validations: { required: true }
+  - type: textarea
+    id: notes
+    attributes:
+      label: Definition notes / caveats
+      description: "Offers vs onboarded vs net? FY or CY? All degrees or CS only? Does it conflict with a figure already in the repo?"

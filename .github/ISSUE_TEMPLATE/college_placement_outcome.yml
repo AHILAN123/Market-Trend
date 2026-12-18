@@ -1,0 +1,82 @@
+name: "🎓 College placement outcome"
+description: Aggregate placement outcomes for one college, branch and batch (no personal data)
+title: "[placement] <college> – <branch> – <batch year>"
+labels: ["placement-data", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Aggregates only.** Do not include student names, roll numbers, emails or offer letters.
+        Official placement reports, NIRF submissions or RTI replies are preferred (grade A/B).
+  - type: input
+    id: college
+    attributes:
+      label: College name and city
+    validations: { required: true }
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Tier (your best judgement)
+      options:
+        - "IIT / top NIT"
+        - "Other NIT / IIIT / top private"
+        - "Tier-2 private or state university"
+        - "Tier-3"
+    validations: { required: true }
+  - type: dropdown
+    id: branch
+    attributes:
+      label: Branch
+      options: ["CSE / IT", "AI/ML / Data Science", "ECE", "Other engineering", "BCA / BSc", "All branches combined"]
+    validations: { required: true }
+  - type: input
+    id: batch
+    attributes:
+      label: Graduating batch (year) and season
+      placeholder: "e.g. 2026 batch, 2025-26 season"
+    validations: { required: true }
+  - type: input
+    id: registered
+    attributes:
+      label: Students registered for placement
+  - type: input
+    id: placed
+    attributes:
+      label: Students placed (unique students, not offers)
+  - type: input
+    id: offers
+    attributes:
+      label: Total offers (incl. PPOs)
+  - type: input
+    id: ctc
+    attributes:
+      label: Median CTC / lowest CTC (₹ LPA)
+      placeholder: "e.g. median 4.5, lowest 3.0"
+  - type: input
+    id: top_recruiters
+    attributes:
+      label: Main recruiter types
+      placeholder: "e.g. IT services 60%, GCCs 20%, startups 10%, other 10%"
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: Where does this come from?
+      options:
+        - "Official placement report (public link)"
+        - "NIRF submission"
+        - "RTI reply"
+        - "Placement cell (unpublished)"
+        - "Alumni / student survey"
+        - "Personal knowledge"
+    validations: { required: true }
+  - type: input
+    id: url
+    attributes:
+      label: Link (if public)
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Confirmation
+      options:
+        - label: "This contains aggregate numbers only and no personal data."
+          required: true
