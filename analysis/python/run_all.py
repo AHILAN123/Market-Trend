@@ -28,6 +28,7 @@ STEPS = [
     ("forecast_2027.py", "Backtests, statistical forecasts, 2027 scenarios"),
     ("build_evaluations.py", "Scorecard, data/model quality reports, contradictions register"),
     ("make_charts.py", "PNG + SVG charts"),
+    ("build_dataset_release.py", "Open-dataset release package (dataset_release/)"),
 ]
 
 

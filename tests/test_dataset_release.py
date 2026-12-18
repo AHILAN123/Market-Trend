@@ -1,0 +1,144 @@
+"""Tests for the open-dataset release package (dataset_release/).
+
+Built by analysis/python/build_dataset_release.py (last step of run_all.py).
+"""
+from __future__ import annotations
+
+import hashlib
+import re
+from pathlib import Path
+
+import pandas as pd
+import pytest
+
+ROOT = Path(__file__).resolve().parents[1]
+REL = ROOT / "dataset_release"
+CUTOFF = pd.Timestamp("2026-12-18")
+
+EXPECTED = [
+    "observations", "india_it_employment_annual", "fresher_hiring_estimates", "graduate_supply_annual",
+    "fresher_salary_real", "macro_global_annual", "macro_india_annual", "event_impact_matrix",
+    "global_india_transmission_matrix", "scenarios_2027", "forecast_backtesting", "source_registry",
+    "data_dictionary", "contradictory_evidence_register", "excluded_series",
+]
+DATA_TABLES = ["observations", "india_it_employment_annual", "fresher_hiring_estimates", "graduate_supply_annual",
+               "fresher_salary_real", "macro_global_annual", "macro_india_annual"]
+VALUE_COLS = ["value", "value_num", "value_low", "value_high", "nominal_lpa", "p50"]
+EXCLUDED_URL = re.compile(r"github\.com/hiring-lab|stockanalysis\.com/(?:stocks|quote)/.*/employees|NASDAQCOM", re.I)
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\U00002600-\U000027BF\U0001F900-\U0001F9FF\U00002B50\U00002705\uFE0F]")
+
+
+@pytest.fixture(scope="module")
+def tables():
+    return {n: pd.read_csv(REL / f"{n}.csv") for n in EXPECTED}
+
+
+def test_expected_files_and_nothing_else():
+    names = {p.name for p in REL.iterdir() if p.is_file()}
+    expected = {f"{n}.csv" for n in EXPECTED} | {"README.md", "CHECKSUMS.sha256", "USING_THIS_DATA.md"}
+    assert expected <= names, f"missing: {expected - names}"
+    # no raw API caches, JSON dumps or stray files
+    assert names <= expected | {".gitattributes"}, f"unexpected files: {names - expected}"
+    assert not any(p.is_dir() for p in REL.iterdir()), "release must be flat (no raw/cache folders)"
+
+
+@pytest.mark.parametrize("name", EXPECTED)
+def test_provenance_columns(tables, name):
+    df = tables[name]
+    assert len(df) > 0
+    for col in ("source_url", "source_grade", "status"):
+        assert col in df.columns, f"{name}: missing {col}"
+    assert df["source_grade"].isin(list("ABCD")).all(), f"{name}: grade outside A-D"
+    assert df["status"].isin(["observed", "estimated", "projected"]).all(), f"{name}: invalid status"
+    vc = [c for c in VALUE_COLS if c in df.columns]
+    has_value = df[vc].notna().any(axis=1) if vc else pd.Series(True, index=df.index)
+    empty = df["source_url"].isna() | (df["source_url"].astype(str).str.strip() == "")
+    assert not (empty & has_value).any(), f"{name}: {(empty & has_value).sum()} rows with a value but no source_url"
+
+
+def test_no_observed_after_cutoff(tables):
+    obs = tables["observations"]
+    start = pd.to_datetime(obs["period_start"], errors="coerce")
+    assert not ((obs["status"] == "observed") & (start > CUTOFF)).any()
+    starts = dict(zip(obs["obs_id"].astype(str), start))
+    for name in DATA_TABLES[1:]:
+        df = tables[name]
+        if "obs_id" not in df:
+            continue
+        st = df["obs_id"].astype(str).map(starts)
+        assert not ((df["status"] == "observed") & (st > CUTOFF)).any(), name
+    fh = tables["fresher_hiring_estimates"]
+    fy_start = pd.to_datetime((fh["fiscal_year"].astype(int) - 1).astype(str) + "-04-01")
+    assert not ((fh["status"] == "observed") & (fy_start > CUTOFF)).any()
+    assert (tables["scenarios_2027"]["status"] == "projected").all()
+
+
+def test_excluded_series_not_in_data_tables(tables):
+    for name in DATA_TABLES:
+        url = tables[name]["source_url"].fillna("").astype(str)
+        assert not url.str.contains(EXCLUDED_URL).any(), f"{name} still contains an excluded bulk series"
+    assert "NVDA_CEO" not in set(tables["observations"]["series_id"])
+    for sid in ("US_INDEED_SWDEV_IDX", "FRED_NASDAQCOM_AVG", "headcount_infosys"):
+        assert sid in set(tables["excluded_series"]["series_id"]), sid
+
+
+def test_excluded_series_pointer_rows(tables):
+    ex = tables["excluded_series"]
+    for col in ("series_id", "source_url", "reason", "exclusion_rule", "n_points_excluded", "how_to_obtain"):
+        assert col in ex.columns
+        assert ex[col].notna().all(), col
+    assert ex["source_url"].str.startswith("http").all()
+
+
+def test_no_bulk_restricted_platform_series(tables):
+    for name in DATA_TABLES:
+        df = tables[name]
+        if "platform" not in df:
+            continue
+        r = df[df["platform"].astype("string").fillna("") != ""]
+        assert (r.groupby("source_url").size() <= 20).all(), f"{name}: a restricted platform table exceeds 20 rows"
+    assert (tables["observations"]["access_class"].isin(
+        ["open_statistics", "cited_public_source", "restricted_platform_summary", "project_derived"])).all()
+
+
+def test_reconciliation_rows_present(tables):
+    fh = tables["fresher_hiring_estimates"]
+    assert ((fh["value"] == 600000) & (fh["fiscal_year"] == 2022)).any()
+    bu = fh[fh["estimator"].str.contains("Bottom-up") & (fh["fiscal_year"] == 2025)]
+    assert len(bu) == 1 and bu["value_low"].iloc[0] == 83000 and bu["value_high"].iloc[0] == 88000
+    gcc = tables["india_it_employment_annual"]
+    gcc = gcc[gcc["indicator"] == "gcc_employees"]
+    assert gcc["basis"].str.contains("do not add").all()
+    assert len(tables["contradictory_evidence_register"]) >= 17
+
+
+def test_checksums_match():
+    lines = (REL / "CHECKSUMS.sha256").read_text().strip().splitlines()
+    listed = {}
+    for line in lines:
+        digest, fname = line.split("  ", 1)
+        listed[fname] = digest
+    files = {p.name for p in REL.iterdir() if p.is_file() and p.name != "CHECKSUMS.sha256"}
+    assert set(listed) == files
+    for fname, digest in listed.items():
+        assert hashlib.sha256((REL / fname).read_bytes()).hexdigest() == digest, fname
+
+
+def test_dataset_card():
+    text = (REL / "README.md").read_text(encoding="utf-8")
+    assert text.startswith("---\n")
+    front = text.split("---", 2)[1]
+    assert "license: cc-by-4.0" in front and "- en" in front and "pretty_name:" in front
+    assert "size_categories:" in front and "tags:" in front
+    for n in EXPECTED:
+        assert f"config_name: {n}\n" in front and f"path: {n}.csv" in front, n
+    for heading in ("## Summary", "## What is unique", "## Files", "## Grading scheme", "## Status labels",
+                    "## Forecast caveats", "## Known limitations", "## Third-party terms", "## Citation",
+                    "## How to load"):
+        assert heading in text, heading
+    assert "@misc{" in text and "Ahilan Bhattacharya" in text and "https://github.com/AHILAN123/Market-Trend" in text
+
+
+@pytest.mark.parametrize("fname", ["README.md", "USING_THIS_DATA.md"])
+def test_no_emojis(fname):
+    assert not EMOJI.search((REL / fname).read_text(encoding="utf-8")), f"emoji found in {fname}"
