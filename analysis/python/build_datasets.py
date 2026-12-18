@@ -2,8 +2,8 @@
 """Build the processed data layer from the raw collected observations.
 
 Steps
-1. Sync raw: copy every CSV in research_notes/.../data into data/raw/{global,india}
-   (the research_notes copies are never modified). New files, such as
+1. Sync raw: copy every CSV in data/raw/collection into data/raw/{global,india}
+   (the collection copies are never modified). New files, such as
    international_comparisons.csv, are picked up automatically on every run.
 2. Load all observation-schema CSVs from data/raw, validate the schema, normalise
    periods into sortable keys, convert values strictly (ranges are kept as
@@ -90,7 +90,7 @@ def sync_raw() -> pd.DataFrame:
     write_csv(man, RAW / "MANIFEST.csv")
     log("## 1. Raw data sync")
     log("")
-    log("Source folder (read-only): `research_notes/Indian CS graduate employment market/data/`. "
+    log("Source folder (read-only): `data/raw/collection/`. "
         "Every CSV there is copied byte-for-byte into `data/raw/global/` or `data/raw/india/`; "
         "API caches go to `data/raw/*/api_cache/`. A SHA-256 manifest is written to `data/raw/MANIFEST.csv`. "
         "Files are re-copied only when their hash changes, so a re-run picks up new or edited files "

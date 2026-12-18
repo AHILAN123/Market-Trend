@@ -50,4 +50,4 @@ The clearest boom-and-bust. EdTech funding went from **$4.7bn (2021) to ~$283M (
 - [Inc42, 2024 funding](https://inc42.com/features/at-568-mn-edtech-funding-continues-to-sulk-in-2024-revival-anticipations-timid/amp)
 - [TechCrunch, Byju's](https://techcrunch.com/2022/10/12/indian-edtech-giant-byjus-cuts-2500-jobs)
 - [Inc42, PhysicsWallah DRHP](https://inc42.com/?p=530697)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §6.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §6.

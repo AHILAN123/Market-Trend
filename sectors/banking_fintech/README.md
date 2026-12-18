@@ -56,4 +56,4 @@ SEBI's F&O curbs and the July 2025 Jane Street order cut derivatives volumes (F&
 - [YourStory/Quess BFSI 2025](https://yourstory.com/enterprise-story/2025/08/bfsi-gccs-in-india-to-touch-125-billion-in-value)
 - [Business Today, quant 2026](https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07)
 - [Business Standard, F&O turnover](https://www.business-standard.com/markets/news/fo-turnover-dips-21-expiry-day-jane-street-ban-125071001169_1.html)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_industrial_deeptech.md` §1.
+- Repo: `research/notes/sectors_industrial_deeptech.md` §1.

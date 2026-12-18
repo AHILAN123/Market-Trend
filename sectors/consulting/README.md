@@ -48,4 +48,4 @@ Among the largest absorbers of CS graduates outside the Indian IT majors, and st
 - [Deccan Herald, Accenture cuts](https://www.deccanherald.com/amp/story/business%2Fcompanies%2Faccenture-cuts-over-11k-jobs-in-3-months-amid-ai-push-3744531)
 - [Business Standard, Amrop](https://www.business-standard.com/industry/news/ey-deloitte-step-up-hiring-tech-biz-consulting-amrop-study-125061200917_1.html)
 - [AIM, Deloitte](https://analyticsindiamag.com/ai-features/deloittes-plans-to-hire-50000-in-india-may-be-part-of-ai-workforce-reset/)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §8.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §8.

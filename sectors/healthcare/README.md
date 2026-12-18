@@ -52,4 +52,4 @@ Computing demand has moved from venture-funded health-tech startups to **multina
 - [PIB, ABDM](https://pib.gov.in/PressReleasePage.aspx?PRID=2288848)
 - [Business Standard, health-tech funding](https://business-standard.com/companies/start-ups/funding-for-healthtech-companies-falls-55-to-1-4-bn-in-2022-tracxn-123032900863_1.html)
 - [Inc42, VCs rethinking health-tech](https://inc42.com/buzz/why-vcs-are-rethinking-their-healthtech-bets/)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §1.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §1.

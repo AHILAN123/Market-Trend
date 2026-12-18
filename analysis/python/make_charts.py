@@ -633,7 +633,7 @@ def ch_sector_matrix():
     ax.tick_params(length=0)
     ax.xaxis.tick_top()
     finish(fig, "sectoral", "sector_accessibility_matrix", "Sector accessibility for fresh BTech CS graduates (ANALYST JUDGEMENT)",
-           "Qualitative ratings in research_notes sectors_industrial_deeptech.md (section 8) and sectors_consumer_public_ai.md (section 12).",
+           "Qualitative ratings in research/notes/ sectors_industrial_deeptech.md (section 8) and sectors_consumer_public_ai.md (section 12).",
            "These are judgements synthesised from cited evidence, NOT measured values. Sectors appearing in only one note's table were placed on the "
            "same 5-point scale by this project. Read rows, not exact cell values.", "9")
 

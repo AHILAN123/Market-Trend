@@ -52,4 +52,4 @@ Telecom hiring is cyclical and mostly blue-collar or field work. The 5G build-ou
 - [DSIJ](https://insights.dsij.in/dsijarticledetail/ai-and-automation-reshape-indias-telecom-workforce-as-5g-hiring-boom-cools-58956)
 - [PIB, telecom PLI](https://pib.gov.in/PressReleasePage.aspx?PRID=2113858)
 - [Business Today 2018](https://www.businesstoday.in/amp/magazine/the-hub/story/telecom-sector-docomo-tata-teleservices-telenor-unitech-jio-idea-148959-2018-06-11)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_industrial_deeptech.md` §4.
+- Repo: `research/notes/sectors_industrial_deeptech.md` §4.

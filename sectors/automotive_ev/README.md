@@ -51,4 +51,4 @@ The **most CS-friendly industrial sector**: software-defined vehicles turn autom
 - [Business Standard, ER&D $56bn](https://www.business-standard.com/industry/news/india-erand-sector-100-billion-5-years-kishor-patil-125091601404_1.html)
 - [AIM, auto GCCs](https://analyticsindiamag.com/gcc/the-forces-pushing-automobile-gccs-in-india-towards-digital-reinvention)
 - [NASSCOM-BCG ER&D FY30](https://nasscom.in/sites/default/files/media_pdf/india-to-contribute-22-to-the-global-erd-sourcing-market-by-fy30-nasscom-bcg-report.pdf)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_industrial_deeptech.md` §3.
+- Repo: `research/notes/sectors_industrial_deeptech.md` §3.

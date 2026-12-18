@@ -1,6 +1,6 @@
 # Blog series (proposed)
 
-**Status: titles and abstracts only. Full posts are DEFERRED.** "Main report" = `reports/Indian CS graduate employment market.md`. Each post will draw only on the cited reports below; any 2027 content will be labelled forecast.
+**Status: titles and abstracts only. Full posts are DEFERRED.** "Main report" = `reports/full_report_2010_2027.md`. Each post will draw only on the cited reports below; any 2027 content will be labelled forecast.
 
 | # | Proposed title | Abstract (2 lines) | Draws on |
 |---|---|---|---|

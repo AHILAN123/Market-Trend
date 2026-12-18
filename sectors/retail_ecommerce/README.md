@@ -50,4 +50,4 @@ E-commerce was the biggest non-IT-services employer of CS graduates in the 2014�
 - [Swiggy BRSR FY25](https://nsearchives.nseindia.com/corporate/SWIGGY_29072025171229_SE_Intimation_BRSR.pdf)
 - [Business Standard, Flipkart 2026](https://www.business-standard.com/companies/news/flipkart-cuts-300-jobs-after-performance-reviews-126030601049_1.html)
 - [Inc42, quick commerce](https://inc42.com/buzz/quick-commerce-in-2026-layoffs-at-yellow-ai-more)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §3.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §3.

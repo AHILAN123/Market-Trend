@@ -14,8 +14,8 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[2]
-NOTES_DIR = ROOT / "research_notes" / "Indian CS graduate employment market"
-NOTES_DATA = NOTES_DIR / "data"
+NOTES_DIR = ROOT / "research" / "notes"
+NOTES_DATA = ROOT / "data" / "raw" / "collection"
 RAW = ROOT / "data" / "raw"
 RAW_GLOBAL = RAW / "global"
 RAW_INDIA = RAW / "india"

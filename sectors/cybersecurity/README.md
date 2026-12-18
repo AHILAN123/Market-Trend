@@ -52,4 +52,4 @@ Workforce size estimates (60k to 3.8 lakh) are not comparable and not used here.
 - [ISC2 India 2025](https://www.isc2.org/insights/2026/09/research-india-cybersecurity-workforce-reaches-a-turning-point-skills-ai)
 - [DSCI](https://www.dsci.in/content/indian-cyber-security-skilling-landscape-2025-2026)
 - [PIB, DPDP Rules](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §9.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §9.

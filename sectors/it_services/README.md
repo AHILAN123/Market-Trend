@@ -58,4 +58,4 @@ The Xpheno "600k → 120k" fresher claim is **disputed** (no method published); 
 - [Business Today, Xpheno claim](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21)
 - [Outsource Accelerator, FY25 plans](https://news.outsourceaccelerator.com/indian-it-giants-fresh-grads-fy25/)
 - [StockAnalysis TCS](https://stockanalysis.com/quote/nse/TCS/employees/)
-- Repo: `research_notes/Indian CS graduate employment market/india_it_gcc_startups.md`; main report `reports/Indian CS graduate employment market.md`.
+- Repo: `research/notes/india_it_gcc_startups.md`; main report `reports/full_report_2010_2027.md`.

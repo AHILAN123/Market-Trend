@@ -54,4 +54,4 @@ DPIIT job counts are declarations at recognition, not tech payroll, and do not n
 - [MediaBrief/Tracxn](https://mediabrief.com/india-tech-funding-rises-7-to-10-3b-as-deal-volume-falls-38-tracxn/)
 - [Inc42 layoffs](https://inc42.com/features/indian-startups-sacked-more-than-9000-employees-in-2024)
 - [TechCrunch/Tracxn 2025](https://techcrunch.com/2025/12/27/india-startup-funding-hits-11b-in-2025-as-investors-grow-more-selective)
-- Repo: `research_notes/Indian CS graduate employment market/global_macro_finance_transmission.md` Q3; `india_it_gcc_startups.md` §6.
+- Repo: `research/notes/global_macro_finance_transmission.md` Q3; `india_it_gcc_startups.md` §6.

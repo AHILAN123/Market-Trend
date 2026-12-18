@@ -53,4 +53,4 @@ Political job claims (e.g. Andhra Pradesh's 1.8 lakh for Vizag) are not used.
 - [AIM, DC jobs paradox](https://analyticsindiamag.com/ai-features/indias-data-centre-boom-is-creating-a-jobs-paradox/)
 - [Down To Earth, climate tech](https://www.downtoearth.org.in/energy/indias-climate-tech-funding-reaches-128-bn-as-energy-security-concerns-drive-investment-surge)
 - [DST, NQM](https://dst.gov.in/national-quantum-mission-nqm)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §10–11.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §10–11.

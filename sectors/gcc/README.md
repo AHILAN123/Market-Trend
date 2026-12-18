@@ -56,4 +56,4 @@ Quess counts 2,500 GCCs and 3.025M staff on a different method ([CXOToday](https
 - [Business Today FY26](https://www.businesstoday.in/technology/news/story/the-big-boom-how-indias-gcc-story-hits-2030-target-4-years-early-530265-2026-05-07)
 - [CXOToday/Quess](https://cxotoday.com/media-coverage/india-gccs-shift-from-hiring-to-role-adjacent-reskilling-to-build-ai-talent-quess-corp/)
 - [Flexiple](https://flexiple.com/gcc/statistics)
-- Repo: `research_notes/Indian CS graduate employment market/india_it_gcc_startups.md` §5.
+- Repo: `research/notes/india_it_gcc_startups.md` §5.

@@ -51,4 +51,4 @@ India's DPI runs at enormous scale (UPI ~228bn transactions in 2025), yet **dire
 - [PIB, UPI FY26](https://pib.gov.in/PressReleasePage.aspx?PRID=2257087)
 - [Adda247, NIC](https://www.adda247.com/engineering-jobs/nic-scientist-c-and-d-recruitment-2026/)
 - [NIC cancellation order](https://cdnbbsr.s3waas.gov.in/s3dcf6070a4ab7f3afbfd2809173e0824b/uploads/2025/08/202508301109178766.pdf)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §5.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §5.

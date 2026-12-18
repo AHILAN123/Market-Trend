@@ -50,4 +50,4 @@ Grid digitalisation is large in physical terms (about **5.4 crore smart meters**
 - [Energetica India](https://www.energetica-india.net/news/indias-smart-meter-deployment-touches-528-crore-under-rdss)
 - [CEEW-NRDC](https://www.ceew.in/publications/driving-energy-transition)
 - [Prayas Energy Group](https://energy.prayaspune.org/images/pdf/Smart_Metering_in_India-A_work_in_progress.pdf)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_industrial_deeptech.md` §6.
+- Repo: `research/notes/sectors_industrial_deeptech.md` §6.

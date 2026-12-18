@@ -47,4 +47,4 @@ Computing demand comes from two places: domestic logistics-tech firms (large tot
 - [YourStory, Maersk](https://yourstory.com/enterprise-story/2025/09/maersk-aims-to-strengthen-technology-depth-in-india)
 - [DHL press release](https://www.dhl.com/hk-en/home/press/press-archive/2025/dhl-group-looks-to-india-for-tech-talent-pipeline-with-its-fifth-it-services-center-in-india.html)
 - [FedEx Newsroom](https://newsroom.fedex.com/newsroom/amea/fedex-invests-usd-100-million-to-foster-job-growth-and-innovation-in-hyderabads-tech-hub)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §4.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §4.

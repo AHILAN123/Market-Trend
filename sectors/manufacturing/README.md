@@ -51,4 +51,4 @@ PLI-driven electronics manufacturing created **large blue-collar job growth**, b
 - [PIB, electronics PLI](https://pib.gov.in/PressReleasePage.aspx?PRID=2247771)
 - [Business Standard, mobile PLI](https://www.business-standard.com/industry/news/mobile-pli-created-130-000-direct-jobs-till-jun-2025-mos-it-prasada-125072501265_1.html)
 - [World Bank WDI, manufacturing share](https://api.worldbank.org/v2/country/IND/indicator/NV.IND.MANF.ZS?format=json)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_industrial_deeptech.md` §5.
+- Repo: `research/notes/sectors_industrial_deeptech.md` §5.

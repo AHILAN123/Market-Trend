@@ -54,4 +54,4 @@ AI/ML is the fastest-growing job family in India (**Naukri AI/ML hiring +29% in 
 - [NewKerala/ANI, Naukri year-end](https://www.newkerala.com/news/a/ai-hiring-india-rises-29-2026-despite-flat-705.htm)
 - [AI Weekly/Nikkei, NASSCOM president](https://aiweekly.co/alerts/nasscom-chief-warns-ai-is-squeezing-indias-it-freshers-out)
 - [ThePrint, IndiaAI compute](https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §10; `ai_automation_entry_level.md`.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §10; `ai_automation_entry_level.md`.

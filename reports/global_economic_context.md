@@ -1,6 +1,6 @@
 # Global economic context, 2010–2026 (with 2027 projections)
 
-*2027 figures and IMF 2026 figures are **projections**. Sources are linked inline; the full panel is in `research_notes/Indian CS graduate employment market/data/global_macro_finance.csv`.*
+*2027 figures and IMF 2026 figures are **projections**. Sources are linked inline; the full panel is in `data/raw/collection/global_macro_finance.csv`.*
 
 ## Bottom line
 - Global finance swung far more than India's real economy. Indian tech hiring followed the **finance**, not Indian GDP.

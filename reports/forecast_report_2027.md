@@ -1,6 +1,6 @@
 # Forecast report: Indian CS fresher market to 31 December 2027
 
-> **Everything in this report is a FORECAST made on 18 December 2026.** Scenario bands are this project's own construction from cited inputs; probability weights are analyst judgement, not model outputs. Numbers match the main report (`reports/Indian CS graduate employment market.md`).
+> **Everything in this report is a FORECAST made on 18 December 2026.** Scenario bands are this project's own construction from cited inputs; probability weights are analyst judgement, not model outputs. Numbers match the main report (`reports/full_report_2010_2027.md`).
 
 ## Bottom line (forecast)
 - **Base case (~55%):** fresher volumes stay roughly where FY26 left them. There is no repeat of the FY24 collapse and no return to FY22 levels.

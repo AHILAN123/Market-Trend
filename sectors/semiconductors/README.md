@@ -52,4 +52,4 @@ Huge policy capital and the first "made in India" chips, but **design-GCC hiring
 - [AIM, electronics hiring realities](https://analyticsindiamag.com/ai-hirings/indias-electronics-engineers-face-new-hiring-realities)
 - [Entrepreneur India, design-GCC decline](https://india.entrepreneur.com/news-and-trends/indian-semiconductor-design-gccs-see-15-decline-in-job/492260)
 - [Business Today, 12 projects](https://www.businesstoday.in/technology/news/story/cabinet-clears-two-new-semiconductor-units-in-dholera-surat-investment-tops-rs-3900-crore-529918-2026-05-05)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_industrial_deeptech.md` §2.
+- Repo: `research/notes/sectors_industrial_deeptech.md` §2.

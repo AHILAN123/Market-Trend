@@ -50,4 +50,4 @@ Fast growth from a small base: space startups went from ~1 (2014) to ~440 (Aug 2
 - [ISRO 2026 notice](https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/Bilingual_Advertisement_27082026.pdf)
 - [AIR News, 440 startups](https://newsonair.gov.in/440-space-technology-startups-registered-in-india-dr-jitendra-singh-to-ls/)
 - [Business Today, defence production](https://www.businesstoday.in/amp/india/story/indias-defence-production-surges-to-all-time-high-to-rs-1-78-lakh-crore-537399-2026-06-17)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_industrial_deeptech.md` §7.
+- Repo: `research/notes/sectors_industrial_deeptech.md` §7.

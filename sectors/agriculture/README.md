@@ -48,4 +48,4 @@ A **small and shrinking** source of computing jobs. Agritech funding fell from a
 - [Entrepreneur India](https://india.entrepreneur.com/news-and-trends/from-boom-to-slowdown-agritech-faces-harsh-reset-as/501268)
 - [Inc42](https://inc42.com/features/funding-winter-continues-for-indian-agritech-startups/)
 - [Entrackr](https://entrackr.com/report/indias-agritech-at-inflection-point-funding-revival-profitable-models-and-consolidation-11036024)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §2.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §2.

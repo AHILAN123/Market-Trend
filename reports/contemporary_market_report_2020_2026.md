@@ -1,6 +1,6 @@
 # Contemporary market report: 2020 to 18 December 2026
 
-*Companion to the main report, `reports/Indian CS graduate employment market.md`. FY = April–March (FY27 = Apr 2026–Mar 2027). "Our estimate" = arithmetic on cited figures.*
+*Companion to the main report, `reports/full_report_2010_2027.md`. FY = April–March (FY27 = Apr 2026–Mar 2027). "Our estimate" = arithmetic on cited figures.*
 
 ## Bottom line
 - Indian tech kept growing (revenue **$227bn FY22 → $315bn FY26**) but stopped converting growth into entry-level jobs.

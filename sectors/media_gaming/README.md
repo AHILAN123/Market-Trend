@@ -48,4 +48,4 @@ Real-money gaming (RMG) was a well-paying product-engineering employer of CS gra
 - [Entrepreneur India/Reuters, MPL](https://india.entrepreneur.com/en-in/news-and-trends/mpl-to-cut-60-of-india-workforce-after-online-paid-gaming/496574)
 - [Outlook Respawn, Dream Sports](https://respawn.outlookindia.com/amp/story/gaming/gaming-news/dream-sports-records-100-exits-after-rmg-ban-in-india)
 - [GamesBeat](https://gamesbeat.com/?p=313295)
-- Repo: `research_notes/Indian CS graduate employment market/sectors_consumer_public_ai.md` §7.
+- Repo: `research/notes/sectors_consumer_public_ai.md` §7.
