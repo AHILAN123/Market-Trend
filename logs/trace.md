@@ -106,3 +106,11 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
   - exhaustive media sweep for Jul–Dec 2026 (national, startup and international press, PIB and Parliament answers, the 2026-27 placement season across IITs/NITs/IIITs/private/tier-2/3, and community sentiment as grade D)
 - Forecast plan: after the merge, add a bottom-up firm-level fresher forecast (FY27/FY28 guidance by firm) and reconcile it with the top-down scenarios.
 - Streams running in parallel: VC and funding, layoffs, GoI vs world panel, student impact, the 3 firm panels, the media sweep, and packaging.
+
+## 2026-12-19: layoff patterns stream done
+- 55 aggregate rows and 99 event rows (Big Tech 26, Indian IT 13, Indian startups 45, GCC 8, other 7).
+- Findings:
+  - Indian IT cuts quietly: unreplaced attrition, deferred onboarding, assessment exits. So net headcount and fresher intake are better measures than layoff trackers.
+  - The share of cuts citing AI is rising (Challenger: 21% of US cuts in Jan–Nov 2026), but AI-washing is flagged.
+  - Fresher harm events logged: onboarding deferrals in 2022 and 2024, the Wipro 452 terminations (2023), the Infosys Mysuru trainees (2025), the Wipro offer downgrade (2023).
+- Gap: no December 2026 layoffs.fyi total (its page renders numbers by script).
