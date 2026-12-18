@@ -97,3 +97,12 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - The prior-art search found no CS-specific open dataset or graded timeline. Closest work: Avanti Fellows (open PLFS/AICTE/NIRF pipelines, all disciplines, no licence file), SWI 2023/2026, ILO–IHD 2024, ICRIER 2026 (AI and IT entry-level hiring), Stanford Canaries (US). Recommendation: cite them and contact Avanti; do not claim to be first.
 - Wrote `blog.md` in the owner's voice, modelled on PersonalLog and their messages: first person, casual, direct, short bullets. It follows the owner's framework (data used, motivation, past, present, positives, negatives, conclusion, why believe it, biases, how it works) with 3 charts and a numbered reference table. About 1,100 words of prose. Counts (3,100+ points, 530+ sources) will be refreshed after the gap-fill merge.
 - Owner asked for a properly packaged, versioned project. A packaging agent is building pyproject, the `market_trend` module and CLI, CI and release workflows, a version bump script and RELEASING.md.
+
+## 2026-12-19: owner asked for up-to-date, every-firm, every-channel coverage, with forecasting
+- Launched 4 more streams:
+  - IT services and ER&D firm panel (about 30 firms; headcount re-sourced from filings to replace the excluded aggregator series)
+  - Big Tech, product and GCC firm panel (about 45 firms, plus GCC fresher-share estimates)
+  - startups, unicorns, quant/HFT and consulting firm panel (about 50 firms)
+  - exhaustive media sweep for Jul–Dec 2026 (national, startup and international press, PIB and Parliament answers, the 2026-27 placement season across IITs/NITs/IIITs/private/tier-2/3, and community sentiment as grade D)
+- Forecast plan: after the merge, add a bottom-up firm-level fresher forecast (FY27/FY28 guidance by firm) and reconcile it with the top-down scenarios.
+- Streams running in parallel: VC and funding, layoffs, GoI vs world panel, student impact, the 3 firm panels, the media sweep, and packaging.
