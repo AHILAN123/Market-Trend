@@ -1,0 +1,84 @@
+# What is happening to CS jobs in India, explained simply
+
+*A 5-minute read. Every number links back to the data in this repo. Facts are current to 18 Dec 2026; anything about 2027 is a forecast.*
+
+## 1. The short version
+
+For twenty years, a CS degree in India worked like a conveyor belt. You graduated, a big IT services company hired you in bulk from campus, trained you, and paid about ₹3–3.5 lakh a year. That belt has slowed sharply. The industry is still growing, but it has learned to grow **without hiring many freshers**.
+
+- Indian tech revenue rose from **$227bn to $315bn** between FY22 and FY26.
+- Yearly net hiring fell from **~450,000 to ~135,000** over the same years.
+- Fresher intake at IT services firms is down **roughly 60–80%** from its 2022 peak.
+- Starting pay at the big recruiters has barely moved since 2010. After inflation, that's a **~55% pay cut** in real terms.
+- Meanwhile India produces **2.5–3.2 lakh** CS-family graduates a year, and the number is rising.
+
+## 2. How we got here: four phases
+
+| Phase | What happened | What it did to freshers |
+|---|---|---|
+| **2010–2019: the steady belt** | Global companies outsourced to India; TCS, Infosys and Wipro hired tens of thousands of freshers a year | Mass hiring, flat pay. Getting a job was easy, but the pay was low |
+| **2020–2022: the boom** | Near-zero interest rates, the shift to digital during COVID, a startup funding bubble ($42bn in 2021) | Record hiring (~450k net in FY22), high attrition, bidding wars |
+| **2022–2024: the bust** | US rate hikes, client budget cuts, startup funding −75% | FY24 saw the first headcount fall at the top IT firms in ~20 years; offers deferred for months |
+| **2025–2026: grow without hiring** | Firms push "non-linear" growth; AI handles routine coding and testing; GCCs expand but want experience | Revenue grows 2.5–3× faster than headcount; fresher hiring stays low |
+
+2026 added another shock. A Middle East war closed the Strait of Hormuz, oil and inflation jumped, and the US Fed, the ECB and India's RBI all **raised interest rates again**. That makes 2027 harder.
+
+## 3. Is AI the reason?
+
+**Partly. And not first.**
+
+- India's fresher collapse began in **2022–23**, before companies were using AI at scale. The first causes were interest rates, over-hiring and weak client demand.
+- In the US, firms that adopted AI cut **junior** hiring by about **9%** relative to similar firms. They did it by hiring fewer people, not by layoffs, and senior jobs were unaffected.
+- India has no comparable study yet. What we can see is that IT services job postings are flat while **AI/ML postings grew +29% in 2026**, and those AI/ML roles mostly want experience.
+
+**Bottom line:** AI isn't eliminating computing work. It's eliminating the *routine junior tasks* freshers used to learn on.
+
+## 4. Where the jobs are now
+
+- **Still hiring freshers:** IT services (fewer, but still the largest volume), banking and finance tech centres (GCCs), consulting firms, entry-level cybersecurity (SOC analyst) and automotive software.
+- **Growing, but for experienced people:** GCCs in general, AI/ML roles, healthcare and pharma tech centres.
+- **Big headline growth but few CS jobs:** semiconductors, electronics manufacturing, renewable energy, data centres, space. These mostly hire ECE, mechanical or blue-collar workers.
+- **Shrunk:** EdTech, real-money gaming (banned in Aug 2025) and fintech startups.
+- **The top tier is booming:** quant and HFT firms pay ₹1–2.6 crore to a few dozen IIT students. That's under 3% of offers even at the top IITs.
+
+The market has **split in two**. A small, globally priced top tier keeps getting richer. The large middle faces flat pay, longer job searches and more competition.
+
+## 5. What 2027 probably looks like (forecast)
+
+| | Bad case | **Most likely** | Good case |
+|---|---|---|---|
+| Fresher hiring vs 2026 | falls ~20% | **about flat (~−5%)** | up ~10% |
+| Industry net hiring (FY27) | ~30k | **~90k** | ~180k |
+| Real starting pay | −5% | **−3%** | +2% |
+
+**What decides which case happens:**
+- whether AI investment keeps flowing;
+- whether interest rates keep rising;
+- when the Strait of Hormuz reopens;
+- whether the US–India trade deal takes effect.
+
+**Dates to watch:**
+- January 2027: TCS results open the reporting season.
+- February 2027: NASSCOM's annual review gives the first full-year FY27 hiring number.
+- 13 May 2027: India's data protection law takes full effect, which helps security and compliance hiring.
+
+## 6. What this means if you're a student
+
+Based on the evidence, not opinion:
+
+1. **The degree alone no longer sorts you; proof of skill does.** Projects, internships and pre-placement offers are now the main signals.
+2. **Learn to work *with* AI, not just to code.** Debugging and reviewing AI-written code, systems and security work, and domain knowledge are the tasks AI isn't absorbing.
+3. **Look beyond IT services.** Banking and finance GCCs, cybersecurity, consulting and automotive software are the most realistic alternatives for freshers.
+4. **Be realistic about pay.** The typical first job pays ₹3–4 LPA; the headline crore offers are rare outliers.
+5. **Going abroad is harder in 2026:** US H-1B fees, Canada and Australia student caps, and a shorter UK post-study visa.
+
+## 7. How sure are we?
+
+- **Sure (HIGH):** revenue kept growing, headcount fell in FY24, startup funding collapsed, and US junior postings fell.
+- **Fairly sure (MODERATE):** the size of the fresher fall, the real pay decline, and GCC growth skewing to experienced hires.
+- **Not sure (LOW):** the exact 2027 numbers.
+- **Unknown (INSUFFICIENT EVIDENCE):** whether AI or interest rates *caused* the Indian decline.
+
+The project's own quality score is **3.0 / 5**: honest reporting on a patchy evidence base. Details are in [evaluations/](evaluations/).
+
+*Want to help close the gaps? Submit your college's placement numbers → [CONTRIBUTING.md](CONTRIBUTING.md)*

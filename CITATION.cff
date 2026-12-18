@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this dataset or analysis, please cite it as below."
+title: "Market-Trend: the Indian CS graduate job market, 2010–2027"
+type: dataset
+authors:
+  - family-names: Bhattacharya
+    given-names: Ahilan
+  - name: "Market-Trend contributors"
+version: 1.0.0
+date-released: 2026-12-18
+license: CC-BY-4.0
+repository-code: "https://github.com/AHILAN123/Market-Trend"
+keywords:
+  - India
+  - labour market
+  - computer science graduates
+  - IT services
+  - GCC
+  - AI and employment
+  - forecasting

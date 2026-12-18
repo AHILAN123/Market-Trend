@@ -36,3 +36,14 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 - New raw observations go in `data/raw/collection/*.csv` using the 13-column schema (`series_id,series_name,geography,period,value,unit,status,source_title,source_org,source_url,source_grade,access_date,notes`). The pipeline does the rest.
 - Keep pull requests focused: one dataset or one fix each.
 - If you change a headline finding, update `evaluations/contradictory_evidence_register.csv` or `evaluations/research_limitations.md` too.
+
+## Releases and versioning
+
+- Versions follow `MAJOR.MINOR.PATCH` (see [CHANGELOG.md](CHANGELOG.md)). The current version is in `VERSION` and `CITATION.cff`.
+- **The quarterly refresh is a MINOR release.** After each Indian IT results season (Jan, Apr, Jul, Oct), merge the new data points, rerun the pipeline, and **score the frozen forecasts against the actuals** in `evaluations/`.
+- To release: update `VERSION`, `CITATION.cff` and `CHANGELOG.md`, make sure `run_all.py --test` passes, then tag (`git tag -a vX.Y.Z -m "..." && git push origin vX.Y.Z`) and publish a GitHub Release from the tag. Attach `dataset_release/` as a zip.
+- Never edit a released forecast after the fact. Add a new forecast in the next release instead.
+
+## Code of conduct
+
+Be respectful, cite your sources, and argue with evidence. Harassment or personal attacks lead to removal. Never post personal data about students.
