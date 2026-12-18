@@ -124,3 +124,11 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
   - About 2,000 Infosys recruits waited 2+ years (union complaint).
   - Education loans outstanding up from Rs 0.99 to Rs 1.37 lakh crore.
 - Caveat: the Unstop "83–85% no offer" figures are self-selected mid-year snapshots. Do not use them as headline numbers.
+
+## 2026-12-19: VC and startup funding stream done
+- 650 rows across 117 series. Each tracker keeps its own prefix: Bain-IVCA 2014–25, EY-IVCA, KPMG/PitchBook quarterly 2020–Q3 2026 by region, NVCA 2015–25, CB Insights, Crunchbase, Inc42, Tracxn, unicorns 2011–25, IPOs, SIDBI FFS, DPIIT, Xpheno startup headcount.
+- Key findings:
+  - Trackers disagree on the *direction* of India funding in 2025 because their definitions differ.
+  - Deal counts are the better hiring signal: rounds −38% and seed −37% in Jan–Sep 2026 point to weaker early-stage hiring in 2027.
+  - India's share of global VC fell from about 5% to 1.4%.
+- Build scripts were copied from the scratchpad to data/raw/collection/vc_build/. The downloaded PDFs are not kept, for licensing reasons.
