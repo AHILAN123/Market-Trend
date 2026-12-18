@@ -1,0 +1,82 @@
+# Project trace
+
+A running, append-only record of everything done on this project: what was asked, what was decided, which research and build tasks ran, what they found or failed on, and what was committed. Newest entries are at the bottom. Times are IST.
+
+Related logs: `logs/execution_log.md` (pipeline runs), `logs/data_collection_log.md` (data transformations), `CHANGELOG.md` (releases).
+
+---
+
+## 2026-12-17 to 2026-12-18 (before this trace)
+- The repo started with a README, `summary.md` and a draft PDF ("Indian CS undergrad career funnel"). These are now in `archive/`.
+- The owner wrote the research brief (`prompt.md`, now `docs/research_brief.md`): a multidisciplinary investigation of the Indian CS undergraduate job market, 2010–2027.
+
+## 2026-12-18: phase 1, repository audit
+- Inspected the repo, branches and remote. `gh` CLI not authenticated; git credential helper available, so pushes work over HTTPS.
+- Environment: Python 3 without pandas (a venv was created later); R not installed, so the R deliverables are deferred.
+- Decision: run the brief as a coordinated deep-research project. Parallel research streams write notes and sourced CSVs; a writer synthesises; build agents produce data, models, charts and evals.
+
+## 2026-12-18: phase 2, research round 1 (9 parallel streams)
+Every stream wrote a notes file in `research/notes/` and a graded CSV in `data/raw/collection/`.
+
+| Stream | Result |
+|---|---|
+| Global macro, finance and transmission | Done. 687 rows, 25 events. Found the 2026 Hormuz oil shock and the Fed/ECB/RBI re-tightening. |
+| International labour markets | First attempt crashed (network error, nothing saved). The rerun finished: 891 rows. |
+| India macro, policy and labour | Done. 430 rows plus a 21-policy timeline. |
+| Indian IT, GCCs and startups | Done. 283 rows. Traced "600k→120k freshers" to a single source (Xpheno) with no published method; conflicts with company filings. |
+| Graduate supply and outcomes | Done. 255 rows. CS-family graduates estimated at 2.5–3.2 lakh a year; real starting pay down about 55% since 2010. |
+| AI and entry-level employment | Done. 155 rows. US junior hiring −9% at AI-adopting firms; no causal study for India. |
+| Industrial and deep-tech sectors | Done. 114 rows. |
+| Consumer, public and AI sectors | Done. 173 rows. |
+| 2026 status and 2027 outlook | Done. 147 rows. |
+
+- Problem: the shared web-search budget (about 200 calls) ran out partway through. Later streams fell back to direct fetches and APIs, and the 2010–2015 baselines are thin.
+- Verification: the claim that Nvidia's CEO resigned appeared in only one stream. It is logged as single-source and kept out of the conclusions. The RBI hike and the Hormuz shock were confirmed independently by two streams.
+
+## 2026-12-18: phase 3, synthesis and build
+- The report writer produced `reports/full_report_2010_2027.md`. It reconciles the fresher-hiring range, avoids double counting GCC and NASSCOM headcount, and labels everything after the cutoff as a forecast.
+- The build agent produced:
+  - a venv pipeline (`analysis/python/run_all.py`): 3,135 observations and 532 graded sources
+  - event and transmission matrices
+  - structural-break tests and exploratory econometrics
+  - 2027 scenarios with rolling-origin backtests
+  - 33 charts (PNG and SVG), evaluation files and 23 tests (all pass)
+- The writer agent produced 21 sector one-pagers (five-part structure), 7 companion reports and a blog plan.
+
+## 2026-12-18: owner instructions (in order)
+1. Push to GitHub after each chunk. Commits go to `main` and to the `ultraresearch-2010-2027` branch. The owner had already merged PR #1, and main was fast-forwarded to match the branch.
+2. Make the README visual, with charts and eval images. Nobody reads the long report, so add a short README and `explanation.md`.
+3. Restructure the repo into the proper layout. Done: notes to `research/notes/`, raw data to `data/raw/collection/`, brief to `docs/`, drafts to `archive/`. The pipeline was rerun after the move and the tests pass.
+4. Make the project usable by others: an open dataset, a student explainer tool, and contributions (CONTRIBUTING plus issue templates).
+5. Open source with versioned releases: MIT for code, CC BY 4.0 for data, CITATION.cff, CHANGELOG and VERSION 1.0.0.
+6. No emojis anywhere. Removed and committed.
+
+## 2026-12-18 to 19: phase 4 (in progress)
+- The student tool and dataset release agents hit the 5-hour usage limit. Both were resumed after the reset.
+- Owner asked for an audit: does the data cover all VC/startup funding, layoff patterns, and GoI statistics combined with world data? Audit result: no, all three were thin.
+  - VC: about 5 annual India points and 4 global.
+  - Layoffs: about 20 scattered events, no panel.
+  - GoI statistics: not joined to world data.
+- Launched gap-fill research:
+  - VC and startup funding panel, 2010–2026
+  - layoff patterns: an event panel plus annual aggregates
+  - GoI official statistics joined with ILO and World Bank data into a country-year panel
+  - prior art (does similar data or research exist?)
+  - the student-side impact
+- Owner asked for an ultrareview at the end. It must be started by the owner (`/code-review ultra`). Claude does its own review and verification pass first.
+- Planned next: rerun the pipeline with the new data; add charts; write `blog.md` in a human voice with images; expand the README into a full guide; add a plain-language guide to the eval metrics; check every one of the brief's 50 questions for coverage; review; tag v1.0.0.
+
+## Commit history (this project)
+```
+7a86375 Add research notes and sourced datasets from 8 research streams
+0dc8f9e Add international labour market notes and comparison dataset
+065bf66 Add main research report (2010-2027) with 2027 scenarios
+eda0a41 Add sector reports and companion period reports
+66796cb Add data pipeline, processed datasets and evaluation scaffolding
+92915a5 Add evaluation artifacts
+f5ae4e4 Add full quantitative layer: pipeline, forecasts, backtests, breaks, 33 charts, evals
+7d02df8 Restructure repo layout and update all path references
+b818720 Open the repo to contributions: CONTRIBUTING rules and issue templates
+b9617d4 Add visual README, plain-language explanation, licences and release scaffolding
+cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
+```
