@@ -132,3 +132,10 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
   - Deal counts are the better hiring signal: rounds −38% and seed −37% in Jan–Sep 2026 point to weaker early-stage hiring in 2027.
   - India's share of global VC fell from about 5% to 1.4%.
 - Build scripts were copied from the scratchpad to data/raw/collection/vc_build/. The downloaded PDFs are not kept, for licensing reasons.
+
+## 2026-12-19: packaging done
+- Package `market-trend-india` (import `market_trend`). The CLI covers info/list/show/build/release, and the wheel bundles the dataset. Versions are bumped with scripts/bump_version.py.
+- CI runs on push and PR (Python 3.11 and latest 3.x). The release workflow runs on v*.*.* tags; it checks the tag matches VERSION, rebuilds, zips the dataset and creates the GitHub Release.
+- Changed CI from 3.11 alone to a matrix because local development is on Python 3.15.
+- Known: CI on main may fail until the next full pipeline run syncs the new raw CSVs (layoffs, VC, student impact). That run happens after the remaining streams finish.
+- To decide before v1.0.0: the CHANGELOG says 3,135 observations but the release has 2,875 (the excluded series). This is reconciled in the final pass.
