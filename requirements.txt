@@ -1,7 +1,9 @@
-# Python dependencies for the Market-Trend quantitative layer (analysis/python).
-# Built and tested with Python 3.15 in a local venv:
-#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+# Exact versions used to build and test a release (Python 3.15, local venv).
+# pyproject.toml holds the looser ranges the package installs with; keep both in step.
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install -e .
 #   .venv/bin/python analysis/python/run_all.py --test
+# Loader and CLI need only pandas and numpy. The rest is the analysis stack (pip extra "analysis"),
+# and pytest is the "dev" extra.
 pandas==3.1.2
 numpy==2.5.5
 scipy==1.18.1
