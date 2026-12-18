@@ -86,3 +86,9 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Open item: the base-case real pay change differs between the report (about −5%) and the scenario CSV (−1 to −4%). It will be reconciled in the review pass.
 - Commit: tool + build_tool_data.py
 - Created a private claude.ai artifact of the tool (owner-only until the owner shares it): https://claude.ai/artifact/C7FFFLbMJnaE5uAnT5ZQQT
+
+## 2026-12-19: open dataset release package
+- Built `dataset_release/`: 15 CSVs, 5,699 rows, 3.0 MB, a Hugging Face dataset card and USING_THIS_DATA.md (5 tested pandas examples).
+- Licensing filter: excluded the Indeed bulk index (158 points), the StockAnalysis headcount histories (128) and the Nasdaq series (34); pointer rows are in excluded_series.csv. Side effect: company headcount history should be re-sourced from 20-F/annual-report filings.
+- Not published to Hugging Face yet; that waits until the gap-fill data is merged, for v1.0.0.
+- Note: one raw-sync test fails temporarily while the student-impact stream is still writing its CSV. Expected to clear on the next pipeline run.
