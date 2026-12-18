@@ -1,0 +1,433 @@
+#!/usr/bin/env python3
+"""Evaluation artifacts (brief §51-53). Honest and not inflated.
+
+Writes
+  evaluations/research_quality/research_quality_scorecard.md   (+ scorecard_scores.csv)
+  evaluations/research_quality/key_findings_confidence.csv
+  evaluations/source_quality/source_coverage_matrix.csv        (built by build_registry.py)
+  evaluations/data_quality/data_quality_report.md
+  evaluations/model_quality/model_evaluation_report.md
+  evaluations/model_quality/forecast_backtesting.csv           (copy of data/forecasts/)
+  evaluations/research_limitations.md
+  evaluations/unresolved_questions.md
+  evaluations/contradictory_evidence_register.csv
+
+The scorecard scores and finding ratings are defined ONCE here. The markdown
+and the evaluation charts (make_charts.py) both read the CSVs written here.
+"""
+from __future__ import annotations
+
+import shutil
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import EVALS, FORECASTS, OUTPUTS, PROCESSED, REGISTRY, TODAY_STR, load_long, md_table, write_csv
+
+# ------------------------------------------------------------------------------------------------
+# Scorecard: 1 = absent/poor, 2 = weak, 3 = adequate with clear gaps, 4 = good, 5 = meets the brief fully.
+# ------------------------------------------------------------------------------------------------
+SCORES = [
+    # dimension, criterion, score, basis
+    ("Source quality", "Primary-source coverage", 3, "19% of 532 distinct URLs are official/government/central-bank; 64% of sources graded A or B; much company data reaches us through C-grade aggregators."),
+    ("Source quality", "Global source coverage", 3, "IMF, FRED, World Bank, Crunchbase, Eurostat, NY Fed and Indeed are present; China, Japan and Korea are thin."),
+    ("Source quality", "Indian source coverage", 3, "RBI, MoSPI/PLFS, AICTE, AISHE, NASSCOM and DPIIT are present, but many primary pages were 403 and read via snippets."),
+    ("Source quality", "Academic coverage", 2, "20 academic/independent sources, mostly US AI-labour papers; little Indian labour-economics literature."),
+    ("Source quality", "Industry coverage", 4, "NASSCOM, Zinnov, Naukri, Xpheno, TeamLease, Quess, Gartner, Crunchbase and Tracxn are all represented."),
+    ("Source quality", "Independent research coverage", 2, "Few independent Indian studies (Avanti Fellows PLFS tabulation, ILO-IHD); most numbers come from vendors or industry bodies."),
+    ("Source quality", "Niche/community sources", 2, "Used sparingly and flagged grade D; no systematic Reddit, Glassdoor or Blind evidence."),
+    ("Source quality", "Historical (2010-2015) sources", 2, "The 2010-2015 baselines are thin for every sector except macro and a few company series."),
+    ("Source quality", "Source diversity", 3, "Many source types, but concentrated in Business Today, Business Standard and a few relays."),
+    ("Source quality", "Independent corroboration", 2, "Most key labour figures rest on one relay of one primary (e.g. Xpheno 600k->120k, Q2 FY27 company headcounts)."),
+    ("Data quality", "Completeness", 2, "Core Indian labour series have gaps (TCS FY13-16, FY19; NASSCOM FY17-18, FY20; no annual fresher series)."),
+    ("Data quality", "Missingness handling", 4, "Gaps are kept as gaps, gap rows are retained and no interpolation is done anywhere."),
+    ("Data quality", "Reliability", 3, "1,882 grade-A observations (mostly macro), but the employment series are largely B/C; 50 grade-D rows are flagged."),
+    ("Data quality", "Consistency", 3, "Units and status vocabularies are clean; cross-file restatements exist under different series IDs."),
+    ("Data quality", "Comparability", 2, "Multiple breaks: NASSCOM GCC restatement, EUS->PLFS, PLFS CWS revamp, GDP/CPI rebasing, AICTE definitional families, Wipro rounding."),
+    ("Data quality", "Definitions documented", 4, "Basis/definition notes are carried per row and per panel; definition families are never spliced."),
+    ("Data quality", "Duplicates", 4, "98 exact duplicates removed with a log; 0 same-key value conflicts; stable obs_id."),
+    ("Data quality", "Units", 4, "Units recorded per row; ranges stored as bounds rather than averaged."),
+    ("Data quality", "Outliers", 3, "Suspect values flagged (Cognizant CY2012, AICTE placed > graduates), but there is no systematic outlier screen beyond the YoY z-scores in the data-quality report."),
+    ("Data quality", "Temporal coverage", 2, "Macro 2010-2027 is good; labour-market series mostly start in FY21 or later."),
+    ("Analytical quality", "Statistical assumptions", 3, "Assumptions are stated; small-N and autocorrelation caveats are attached to every test, but most are violated rather than satisfied."),
+    ("Analytical quality", "Model suitability", 3, "Simple baselines dominate, as they should at this N; complex models are reported only where backtested."),
+    ("Analytical quality", "Causal reasoning", 3, "No causal claims are made from regressions; alternative explanations are listed per event. No identification strategy exists."),
+    ("Analytical quality", "Structural-break testing", 3, "Chow, growth-mean Chow, LS segmentation, CUSUM and before/after tests were run on 8 annual series and 1 monthly series, with power caveats."),
+    ("Analytical quality", "Forecast backtesting", 3, "Rolling-origin backtests against naive were run for 7 series; the scenario indicators themselves cannot be backtested."),
+    ("Analytical quality", "Uncertainty quantification", 2, "Scenario intervals reflect only the assumption ranges and are narrower than the statistical intervals; the nominal 80% intervals under-cover in backtests."),
+    ("Analytical quality", "Inflation adjustment", 2, "Real salary rests on 5-7 sparse nominal anchors of mixed grade; the 2026-27 CPI is IMF-projected."),
+    ("Analytical quality", "Robustness checks", 2, "Some checks exist (growth-rate Chow, excluding 2020-21 in E2); there is no systematic sensitivity analysis of the scenario inputs."),
+    ("Analytical quality", "Interpretation", 3, "Interpretation is cautious and tied to evidence grades; some judgement-based scenario bounds remain."),
+    ("Reporting quality", "Sector coverage", 3, "18 sectors appear in the notes, but the quantitative layer covers IT services, GCCs, startups and macro; sector series are mostly single points."),
+    ("Reporting quality", "International coverage", 2, "There is a comparative dataset (EU ICT specialists, US NY Fed, Indeed), but no country-year panel analysis."),
+    ("Reporting quality", "Temporal separation", 4, "Observed, estimated and projected statuses are enforced; future-dated 'observed' rows are reclassified; a test guards the cut-off."),
+    ("Reporting quality", "Positive and negative evidence", 4, "The event matrix carries both effects and alternative explanations for each event."),
+    ("Reporting quality", "Forecast labelling", 5, "Every forecast row is status=projected (tested); charts use dashed lines and shading for projections."),
+    ("Reporting quality", "Citation completeness", 4, "Every observation carries a URL and grade; the registry has one row per URL. Author and publication date are mostly not recorded."),
+    ("Reporting quality", "Visualisation quality", 3, "Charts have titles, units, sources and status encoding; they have not been reviewed by a human."),
+    ("Reporting quality", "Reproducibility", 4, "One command (run_all.py) rebuilds everything from raw; versions are pinned in requirements.txt; no R ports."),
+    ("Reporting quality", "Limitations stated", 4, "There is a dedicated limitations file plus caveats in every output."),
+]
+
+FINDINGS = [
+    # finding, confidence, basis
+    ("India ICT services exports kept growing in 2010-2025 (~9% nominal CAGR, faster after 2020)", "HIGH",
+     "World Bank WDI (A), 16 contiguous years"),
+    ("FY24 brought the first multi-firm headcount decline at the top Indian IT firms in ~20 years (TCS+Infosys+Wipro -63,759)", "HIGH",
+     "Several B-grade outlets consistent with company figures"),
+    ("Indian startup funding fell ~75% from 2021 to 2023 and stayed flat at ~$10-12bn in 2024-2026", "HIGH",
+     "Inc42 and Tracxn agree on the direction and rough level"),
+    ("US software-development postings fell ~65% from the 2022 peak and have recovered only slowly since 2025", "HIGH",
+     "Indeed Hiring Lab (B), 83 monthly points (US, not India)"),
+    ("Industry revenue now grows ~2.5x faster than headcount (elasticity ~0.3-0.4, down from ~0.65-0.75 in FY22-23)", "MODERATE",
+     "NASSCOM growth pairs (B); only 4 years; restatement break in FY25"),
+    ("IT-services fresher intake fell roughly 60-80% from the FY22 peak and has been flat since FY25", "MODERATE",
+     "Xpheno (B, method undisclosed) is consistent in direction with company data; the level is uncertain to +/-50%"),
+    ("Mass-recruiter fresher CTC has been ~flat in nominal terms since ~2010, a ~55-60% real decline", "MODERATE",
+     "Direction HIGH; magnitude rests on sparse C/B anchors"),
+    ("GCCs are the main growth channel (1.9M -> 2.36M, FY24-FY26), but their demand is skewed to experienced hires", "MODERATE",
+     "Zinnov-NASSCOM (A/B); Quess mix data (C)"),
+    ("AI/ML postings are rising (+29% in 2026) while IT-services postings are flat", "MODERATE",
+     "Naukri JobSpeak (A/B); postings, not hires"),
+    ("Young engineering graduates face high unemployment (~29-36% at ages 22-24 in PLFS tabulations)", "MODERATE",
+     "PLFS unit-data tabulations (B) with small cells"),
+    ("2027 base case: IT fresher hiring about flat to -10% (Xpheno basis ~107-121k in FY27)", "LOW",
+     "Scenario arithmetic on C/D-grade anchors and company plans"),
+    ("2027 base case: NASSCOM net additions of ~70-115k in FY27 (vs 135k in FY26)", "LOW",
+     "Elasticity x revenue scenarios; 4 elasticity points"),
+    ("US rate hikes caused the Indian startup funding collapse", "INSUFFICIENT EVIDENCE",
+     "n=5; confounded by the 2021 bubble and AI concentration of VC; easing in 2024-25 did not revive funding"),
+    ("GenAI is the main cause of the Indian entry-level hiring decline", "INSUFFICIENT EVIDENCE",
+     "The decline started in 2022-23, before enterprise GenAI adoption; no Indian causal study exists"),
+]
+
+CONTRADICTIONS = [
+    dict(id="C01", topic="IT fresher hiring level and trend",
+         claim_a="IT-sector fresher hiring fell from ~600,000 (FY22) to ~120,000 (FY25), -80%", source_a="Xpheno via Business Today, 21 Mar 2026", grade_a="B",
+         claim_b="Bottom-up: top-5 firms alone ~83-88k in FY25; TeamLease 2.3 lakh (FY23) -> 1.6 lakh engineering freshers; NASSCOM FY22 net hiring 450k (all roles); a podcast cites 'net IT hiring ~230k' for FY22",
+         source_b="Company disclosures via BT/Outsource Accelerator; TeamLease via AIM; NASSCOM via Business Standard", grade_b="B/C",
+         nature="definition (gross intake vs net additions vs engineering jobs); undisclosed method; scope ('IT sector')",
+         explanation="A gross intake of 600k alongside 450k net additions is internally plausible at FY22 attrition (>22%). A sector total of 120k in FY25 leaves only ~30-40k for all non-top-5 employers, which looks low. The FY22 level is not corroborated bottom-up because FY22 company fresher counts were not retrieved.",
+         status="unresolved", treatment="Both kept side by side in fresher_hiring_estimates.csv; forecasts run separately on the Xpheno and HAN definitions; no single series chosen",
+         confidence="MODERATE for direction (large fall); LOW for levels"),
+    dict(id="C02", topic="NASSCOM FY25 revision and GCC restatement",
+         claim_a="FY25 revenue $282.6bn; FY24 headcount 5.43M; FY25 exports $224.4bn (first published)", source_a="NASSCOM SR2025 via Wikipedia / Business Insider", grade_a="C/B",
+         claim_b="FY25 revenue revised to $297bn; headcount 5.8M on a base restated to include GCCs; exports ~$233bn on the revised basis; FY25 net additions 133k only from a grade-D reader guide",
+         source_b="NASSCOM SR2026 via YourStory / Kotak Neo; MediaVault (D)", grade_b="B (D for net additions)",
+         nature="methodology/base change (restatement), not new activity",
+         explanation="The ~370k jump in FY25 employment is mostly restatement. Revenue and exports were revised upward in SR2026. Pre- and post-revision values are not comparable.",
+         status="explained (method change); FY25 net additions unverified",
+         treatment="Panels carry a basis column; CAGR/YoY never cross the break; FY25 net additions flagged grade D; GCCs never added to NASSCOM",
+         confidence="HIGH that a break exists"),
+    dict(id="C03", topic="BFSI GCC headcount",
+         claim_a="~190 BFSI GCCs employ ~540,000 (a quarter of GCC staff)", source_a="Quess BFSI GCC Talent Report 2025 via YourStory", grade_a="B",
+         claim_b="BFSI is the largest GCC segment with 755,000 staff within 3.025M total across 2,500 GCCs", source_b="Quess India GCC Landscape 2026 via CXOToday", grade_b="B",
+         nature="different editions, coverage and counting (Quess 2,500 GCCs / 3.025M vs Zinnov-NASSCOM 2,117 / 2.36M)",
+         explanation="A +40% jump in a year is implausible as hiring; the coverage of the GCC universe changed between editions, and Quess's total exceeds Zinnov-NASSCOM's by ~0.66M.",
+         status="unresolved", treatment="Not used quantitatively; Zinnov-NASSCOM totals used for the GCC forecast with a counting-convention caveat",
+         confidence="LOW for any BFSI GCC level"),
+    dict(id="C04", topic="Semiconductor workforce size",
+         claim_a="India has ~20% of the world's semiconductor design workforce; ~85,000 design engineers being trained (target framed first as 'by 2025', later as 10-year)", source_a="MeitY Secretary via AIR News; PIB (45,000+ enrolled)", grade_a="A",
+         claim_b="~2.2 lakh design professionals by FY26 (AIM); 100-125k IC design professionals (Entrepreneur); >35,000 'engaged in chip design' (AIM); ~150,000 Indian engineers in the global industry (HCLTech)",
+         source_b="AIM; Entrepreneur India; HCLTech", grade_b="C",
+         nature="definition (design vs whole industry; India-based vs global diaspora); training targets vs employment",
+         explanation="The figures measure different populations and span a ~6x range; the 85,000 figure is a training (supply) target, not employment.",
+         status="unresolved", treatment="No semiconductor workforce series built; qualitative only",
+         confidence="INSUFFICIENT EVIDENCE for a level"),
+    dict(id="C05", topic="H-1B $100,000 fee legal status",
+         claim_a="Fee upheld by a court (Dec 2025)", source_a="Fortune", grade_a="B",
+         claim_b="Vacated by D. Mass. 8 Jun 2026, stayed 12 Jun, First Circuit action 24 Jul 2026 kept it blocked (accounts differ); separate snippets: re-proposed via rulemaking, 'extended till Sept 2027'",
+         source_b="Foley & Lardner (B); Jurist via snippet (B, 403); global-macro stream snippets (unverified)", grade_b="B/unverified",
+         nature="separate cases, fast-moving litigation, and snippets not read in full",
+         explanation="Different cases and dates; the research streams disagree on the current state.",
+         status="unresolved", treatment="Treated as a scenario wildcard (optimistic: permanently struck down); top-6 H-1B registration fall (-92%) used as the observed effect",
+         confidence="LOW"),
+    dict(id="C06", topic="IMF India growth: fiscal vs calendar basis",
+         claim_a="India 7.0% in FY26-27 and FY27-28 (fiscal-year basis), WEO Oct 2026", source_a="IMF WEO via The Policy Edge; IMF DataMapper", grade_a="A/B",
+         claim_b="7.4% (2026) and 7.0% (2027) calendar basis; July vintage 6.4% (2026) / 6.7% (2027)", source_b="Times of Oman, Moneylife (C); Business Today (B)", grade_b="B/C",
+         nature="period basis (FY vs CY) and vintage", explanation="IMF reports India on a fiscal-year basis; press converts or quotes earlier vintages.",
+         status="explained", treatment="IMF India rows flagged FY-basis in macro_india_annual.csv; the deflator extension notes the FY/CY mismatch",
+         confidence="HIGH that it is a basis issue"),
+    dict(id="C07", topic="'Rs 1.25 lakh crore Google' figure",
+         claim_a="Google's India AI/data-centre investment quoted as Rs 1.25 lakh crore", source_a="Secondary coverage (not primary)", grade_a="C",
+         claim_b="Google states only USD 15bn; at the 2026 average of ~94 INR/USD that is ~Rs 1.4 lakh crore (Rs 1.25 lakh crore implies ~83/USD). Rs 1.25 lakh crore is ALSO the Finance Ministry panel figure for ISM 2.0 (approved outlay Rs 1,27,500 crore)",
+         source_b="Google statement (per notes); News on AIR / Business Today (ISM 2.0)", grade_b="A/B",
+         nature="currency conversion at an unstated rate; possible conflation with the ISM 2.0 figure",
+         explanation="The INR figure could not be confirmed from a primary source and coincides with an unrelated semiconductor outlay.",
+         status="unresolved", treatment="Not used; only USD 15bn cited", confidence="INSUFFICIENT EVIDENCE"),
+    dict(id="C08", topic="Quess figures",
+         claim_a="FY27 IT fresher hiring 115-135k; 'record low ~110,000' the year before", source_a="Attributed to Quess (primary not located)", grade_a="D",
+         claim_b="Quess: overall FY27 hiring +12-15% vs early-FY27 demand ~-8%; GCC universe 2,500 / 3.025M vs Zinnov-NASSCOM 2,117 / 2.36M",
+         source_b="Deccan Herald snippet (B, 403); CXOToday (B)", grade_b="B",
+         nature="unverified attribution; internally inconsistent projections; different GCC universe",
+         explanation="The fresher range cannot be traced to a Quess publication. It coincides with this project's base-case range, which is NOT evidence for it.",
+         status="unresolved", treatment="Kept in the estimates file flagged UNVERIFIED; excluded from all model inputs", confidence="INSUFFICIENT EVIDENCE"),
+    dict(id="C09", topic="Wheebox employability comparability",
+         claim_a="BE/BTech 'employability' rose from ~47% (2021) to 70-72% (2025-26); CS 80% (2026)", source_a="Wheebox India Skills Report", grade_a="B",
+         claim_b="IT fresher hiring fell 60-80% and PLFS shows ~29-36% unemployment for engineering graduates aged 22-24; AMCAT says 80% 'unemployable' (2019)",
+         source_b="Xpheno (B); PLFS tabulations (B); Aspiring Minds (C)", grade_b="B/C",
+         nature="test score vs employment outcome; self-selected and changing samples (300k -> 650k); test changes between editions",
+         explanation="Wheebox measures performance on a voluntary online test, not employment; the series is not comparable across editions.",
+         status="explained (not comparable)", treatment="Not used as a labour-market indicator; shown only with a caveat",
+         confidence="HIGH that it is not an employment measure"),
+    dict(id="C10", topic="Nvidia CEO resignation (Nov 2026)",
+         claim_a="Jensen Huang resigned as CEO on 12 Nov 2026; CFO named interim CEO; shares -12% intraday", source_a="current-2026 research stream citing an SEC 8-K URL and TechCrunch", grade_a="A/B as cited, unverified",
+         claim_b="No other research stream (global macro, AI automation, sectors) mentions it; a 'Nvidia -48%' report (Decrypt) conflicts with the -12% figure",
+         source_b="Absence of corroboration across streams; Decrypt", grade_b="-",
+         nature="single-source claim", explanation="Found by only one research stream; this project did not open the filing itself.",
+         status="unresolved - SINGLE-SOURCE, UNVERIFIED", treatment="Used only as a named conservative-scenario risk, never as an input; event IE12 rated INSUFFICIENT EVIDENCE",
+         confidence="INSUFFICIENT EVIDENCE"),
+    dict(id="C11", topic="TCS fresher numbers",
+         claim_a="TCS FY27 ~25,000 campus offers (B, Business Today); 'more than 40,000 a year' over FY24-FY26", source_a="Business Today citing Xpheno", grade_a="B",
+         claim_b="Same 25k offers graded D in the outlook stream, alongside '~44,000 freshers in FY26'", source_b="Glorytecks blog", grade_b="D",
+         nature="grading disagreement between streams; offers vs joiners", explanation="The two streams relay different secondary sources for the same figure.",
+         status="partially resolved", treatment="Business Today (B) used; the 44k figure kept as a D-grade alternative", confidence="MODERATE"),
+    dict(id="C12", topic="Top-5 H1 FY27 net additions",
+         claim_a="H1 FY27 top-5 net additions 24,398 (article headline)", source_a="Lapaas Voice", grade_a="C",
+         claim_b="Q1 +5,480 + Q2 +13,918 = 19,398; UnearthInsight 12-13k for all five combined; Masai: TCS alone ~24k freshers in H1", source_b="same article; AIM; Masai", grade_b="C",
+         nature="arithmetic error; gross onboarding vs net additions", explanation="Gross fresher onboarding is being mixed with net headcount change.",
+         status="partially resolved", treatment="Quarter sum 19,398 used as the H1 observation", confidence="MODERATE"),
+    dict(id="C13", topic="Naukri fresher signals",
+         claim_a="Freshers (0-3 yrs, all sectors) +8% in 2026; Aug 2026 Naukri fresher index ~+15%", source_a="NewKerala/ANI (B); Glorytecks (D)", grade_a="B/D",
+         claim_b="Oct-Nov 2026 freshers 'largely unchanged' or -0.5%; foundit fresher index ~-9% (Aug 2026); IT share of foundit fresher hiring 32% -> 24%",
+         source_b="The Morning Voice (C); CareerIndia; Glorytecks (D)", grade_b="C/D", nature="different months, platforms and base periods",
+         explanation="Postings indices from different platforms and windows; none measures hires.", status="unresolved",
+         treatment="Base-case fresher growth centred slightly below zero for IT", confidence="LOW"),
+    dict(id="C14", topic="Startup funding trackers",
+         claim_a="Inc42: $12bn (2024), $11bn (2025)", source_a="Inc42", grade_a="C",
+         claim_b="Tracxn: $12.7bn (2024), $10.5bn (2025); FY26 $11.7bn vs $10.9bn in another outlet", source_b="TechCrunch/Tracxn; Analytics Insight", grade_b="B/C",
+         nature="tracker methodology and fiscal vs calendar year", explanation="Different deal inclusion rules.",
+         status="explained", treatment="Trackers kept as separate indicators; the forecast uses the Tracxn basis", confidence="HIGH that the difference is methodological"),
+    dict(id="C15", topic="AICTE placement data",
+         claim_a="AICTE placements of 6.2 lakh BTech students (2021-22)", source_a="AICTE dashboard via Careers360", grade_a="C",
+         claim_b="Placed exceeds graduates in Kerala, Telangana and Delhi (2021-22); placements jump 63% in one year; vacancy 16.36% vs fill rate 75.07%",
+         source_b="Same dashboard; EducationPost", grade_b="C", nature="institution self-reporting; definitions",
+         explanation="Self-reported placements are unreliable.", status="explained (data unreliable)",
+         treatment="Only the 2012-13..2018-19 AICTE degree+diploma family used, as a descriptive ratio", confidence="LOW"),
+    dict(id="C16", topic="PM-VBRY beneficiaries",
+         claim_a=">60 lakh first-time employees registered", source_a="Angel One (EPFO data)", grade_a="C",
+         claim_b="~70 lakh registered, ~10 lakh paid (Cleartax); >15 lakh paid (PIB backgrounder)", source_b="Cleartax; PIB", grade_b="C/A",
+         nature="registered vs paid; dates unclear", explanation="Different stages of the scheme and dates.", status="unresolved",
+         treatment="Not used quantitatively", confidence="LOW"),
+    dict(id="C17", topic="Cognizant CY2012 headcount",
+         claim_a="124,100 (below 2011's 137,700 and 2013's 171,400)", source_a="StockAnalysis", grade_a="C",
+         claim_b="The 10-K was not consulted", source_b="-", grade_b="-", nature="probable aggregator error",
+         explanation="A non-monotonic dip that is inconsistent with company growth at the time.", status="unresolved",
+         treatment="Kept and flagged; it affects the Cognizant backtests and break tests", confidence="LOW"),
+]
+
+LIMITATIONS = """# Research limitations
+
+Generated by `analysis/python/build_evaluations.py` on {today}.
+
+## Data
+1. **No official fresher-hiring series exists for India.** Every fresher figure is a vendor estimate (Xpheno, TeamLease, HAN Digital), a company disclosure or plan, or a job-board postings index. Levels are uncertain to roughly +/-50%.
+2. **Short and broken labour series.** NASSCOM employment has gaps (FY17-18, FY20) and a restatement in FY25 that folds GCCs into the base. Net additions exist for only 9 years, one of them (FY25) from a grade-D source.
+3. **Company headcounts are global and come through aggregators.** TCS, Infosys, Wipro and the others report company-wide headcount, not India-only. Most values come through StockAnalysis or press relays (grade C). Wipro is rounded to ~10,000 before FY25; the TechM series has a definition problem.
+4. **Comparability breaks in official statistics.** EUS (to 2015-16) and PLFS (2017-18 on) are not comparable; the PLFS monthly CWS series from 2025 is not comparable with the annual usual-status series; GDP moved to base 2022-23 and CPI to 2024=100 during 2026.
+5. **Salaries.** There are only 5-7 nominal fresher-CTC anchors (2007-2026), several from C/D sources (one traces to a Reddit post). The real-salary decline is clear in direction, but its magnitude is approximate. The 2026-27 CPI levels are IMF projections.
+6. **Snippet-level evidence.** Many primary pages (PIB, MoSPI, Gartner, Naukri, YourStory, Jurist) returned HTTP 403. Their figures come from search snippets or secondary relays and are graded down.
+7. **Historical baselines (2010-2015) are thin** for every sector except macro, so the 2010-13 and 2014-16 candidate breaks cannot be tested on labour data.
+8. **The international comparison file was still being written** by another research stream during this build. The pipeline picks it up on re-run, but no country-year panel analysis was done.
+
+## Methods
+1. **Small N.** Annual series have 4-17 points. Regression p-values with n=5 are meaningless; HAC standard errors are unreliable below ~30 observations; Chow tests have low power and over-reject when residuals are autocorrelated or the trend is curved.
+2. **No causal identification.** No instrument, natural experiment or credible control group exists for any Indian outcome here. All regressions are associations, and the event matrix lists alternative explanations.
+3. **Scenarios are assumption-driven.** The 2027 scenario ranges come from cited 2026 forecasts and company plans, combined with judgement. Their P10-P90 bands show the spread of assumptions *within* a scenario. They are narrower than statistical forecast intervals and are not probability statements. No scenario weights are given.
+4. **Backtesting covers the statistical models only.** The scenario indicators (fresher hiring, GCC headcount, NASSCOM net additions) lack the history needed for a backtest.
+5. **Interval calibration is poor.** In the backtests the nominal 80% intervals covered 11-100% of outcomes depending on model and series; for the better models they usually came in below 80%.
+
+## Engineering
+1. **R deliverables are deferred.** R is not installed in the build environment, so no tidyverse, forecast, urca or fixest ports exist. The Python pipeline is the reference implementation, and `analysis/R/README.md` records the deferral.
+2. Package versions are pinned in `requirements.txt` to those used for this build. The charts have not been reviewed by a human designer.
+"""
+
+UNRESOLVED = """# Unresolved questions
+
+Generated by `analysis/python/build_evaluations.py` on {today}. Each item lists what would resolve it.
+
+1. **What is the true level of Indian IT fresher hiring, FY22-FY26?** Xpheno says 600k -> 120k; bottom-up company data and TeamLease imply different scales (contradiction C01). *Resolve:* FY22-FY26 fresher counts from TCS, Infosys, Wipro, HCLTech and TechM annual reports, plus Xpheno's methodology.
+2. **Is the revenue-headcount decoupling (elasticity ~0.3-0.4) permanent or cyclical?** Only FY24 and FY26 show the low ratio. *Resolve:* FY27 NASSCOM data (Feb 2027) and company H2 FY27 results.
+3. **How much of the entry-level decline is AI and how much is demand?** No Indian study separates them. *Resolve:* firm-level task data, or a difference-in-differences design across AI-exposed and less-exposed roles using Naukri or Indeed India microdata.
+4. **What happened to fresher salaries between 2010 and 2022?** There is no anchor between the Infosys 2010 and 2022 values. *Resolve:* company offer letters, NIRF historical medians or Careers360 tables.
+5. **What is the GCC universe?** Zinnov-NASSCOM counts 2,117 GCCs / 2.36M people; Quess counts 2,500 / 3.025M (contradiction C03). *Resolve:* a reconciliation of definitions (parent vs unit; India-only vs global roles).
+6. **What was the effect of the H-1B fee and the weighted lottery on offshore hiring in India?** Its legal status is contested (C05). *Resolve:* the court record, plus FY2027/28 cap-season data by employer.
+7. **Did the November 2026 AI repricing (and the reported Nvidia CEO resignation) happen as described, and will it cut 2027 capex?** It is single-source (C10). *Resolve:* the SEC filing and Q4 2026 hyperscaler capex guidance.
+8. **How many CS-family BTech graduates enter the market each year?** The estimates span 2.5-3.2 lakh (D) and rest on AISHE 2021-22 alone. *Resolve:* AICTE branch-wise pass-out data and later AISHE editions.
+9. **Do 2027 campus-season outcomes for tier-2/3 colleges differ from the record IIT Day-1 results?** No tier-2/3 placement data exists. *Resolve:* state technical-university placement reports.
+10. **What do the Q3 FY27 results (January 2027) show?** These are the first observations of the forecast period, and the H2 FY27 net-additions scenario should be re-run against them.
+"""
+
+
+def data_quality_report(df: pd.DataFrame) -> str:
+    n = len(df)
+    st = df["status"].value_counts()
+    gr = df["source_grade"].value_counts()
+    flags = df["qa_flags"].str.split(";").explode()
+    flags = flags[flags != ""].value_counts()
+    # completeness of key annual series over their natural window
+    windows = [("nasscom_employment", "FY", 2011, 2026), ("nasscom_net_additions", "FY", 2011, 2026),
+               ("headcount_tcs", "FY", 2010, 2026), ("headcount_infosys", "FY", 2010, 2026), ("headcount_wipro", "FY", 2010, 2026),
+               ("headcount_hcltech", "FY", 2010, 2026), ("headcount_cognizant", "CY", 2010, 2025),
+               ("ict_services_exports_usd_wb", "CY", 2010, 2025), ("INC42_IN_FUNDING", "CY", 2010, 2025),
+               ("fresher_sector_xpheno", "FY", 2010, 2026), ("gcc_employees", "FY", 2010, 2026),
+               ("AICTE_ENGG_DD_PASSED", "AY", 2013, 2026), ("plfs_ur_youth_us_urban_total", "AY", 2018, 2026),
+               ("youth_ur_15_24_ilo_model", "CY", 2010, 2025)]
+    comp = []
+    for sid, kind, a, b in windows:
+        s = df[(df["series_id"] == sid) & df["value_num"].notna()]
+        if kind == "AY":
+            yrs = set(pd.to_datetime(s["period_end"]).dt.year)
+        else:
+            yrs = set(s.loc[s["annual_label"].str.startswith(kind), "annual_label"].str[2:6].astype(int))
+        have = sorted(y for y in yrs if a <= y <= b)
+        exp = b - a + 1
+        miss = [y for y in range(a, b + 1) if y not in yrs]
+        comp.append(dict(series=sid, window=f"{kind}{a}-{kind}{b}", expected=exp, present=len(have),
+                         completeness_pct=round(len(have) / exp * 100), missing_years=", ".join(map(str, miss))[:90]))
+    comp = pd.DataFrame(comp)
+    # outlier screen on YoY changes
+    yoy = pd.read_csv(OUTPUTS / "yoy_growth.csv")
+    out = []
+    for sid, g in yoy.groupby("series_id"):
+        if len(g) < 6:
+            continue
+        z = (g["yoy"] - g["yoy"].median()) / (1.4826 * (g["yoy"] - g["yoy"].median()).abs().median() + 1e-9)
+        for _, r in g[z.abs() > 3.5].iterrows():
+            out.append(dict(series=sid, year=int(r["year"]), yoy=round(r["yoy"], 2), robust_z=round(float(z[r.name]), 1)))
+    out = pd.DataFrame(out)
+    breaks = pd.DataFrame([
+        ("Labour surveys", "NSSO/Labour Bureau EUS (to 2015-16) vs PLFS (2017-18 on)", "Not comparable (Labour Ministry note); series kept separate"),
+        ("PLFS revamp", "Monthly CWS estimates from Jan 2025 vs annual usual-status series", "Different reference periods; charts plot them as separate series"),
+        ("GDP base", "New base 2022-23 (FY26 PE, FY27 quarters) vs base 2011-12", "WDI and IMF series used for history; NSO new-base points kept separate"),
+        ("CPI base", "CPI 2024=100 from late 2026 vs 2012=100", "Deflator uses the World Bank 2010=100 index to 2025, then IMF projections"),
+        ("NASSCOM restatement", "FY25 base includes GCCs (5.43M FY24 original -> 5.8M FY25 restated); FY25 revenue revised $282.6bn -> $297bn", "Basis column; no CAGR/YoY across the break"),
+        ("GCC double counting", "GCCs (~2.36M) are inside NASSCOM's FY26 5.95M (~40%)", "Never added together; flagged in panels and scenarios"),
+        ("Fiscal vs calendar year", "WDI/BoP exports are CY; NASSCOM/RBI are FY (Apr-Mar); IMF India is FY; Accenture FY is Sep-Aug; HCLTech FY ended in June until FY2021", "period_type and annual_label carried per row; Accenture parsed from its parenthetical range"),
+        ("Company definitions", "Wipro rounded pre-FY25; TechM FY22-26 likely excludes BPO; LTIMindtree FY22 = LTI only; Cognizant CY2012 suspect", "Flagged; excluded from derived net additions where relevant"),
+        ("AICTE families", "Degree+diploma (2012-13..2018-19) vs UG BTech vs Careers360-labelled 'BTech' (likely broader)", "definition_family column; never spliced"),
+        ("Startup trackers", "Inc42 vs Tracxn (different inclusion rules)", "Separate indicators"),
+        ("Gartner vintages", "IT-spending forecasts revised several times in 2026", "Each vintage kept as its own row"),
+    ], columns=["break", "description", "handling"])
+    gap_rows = df[df["qa_flags"].str.contains("gap_row")][["series_id", "period", "notes"]]
+    lines = [
+        "# Data quality report", "",
+        f"Generated by `analysis/python/build_evaluations.py` on {TODAY_STR} from `data/processed/observations_long.csv`.", "",
+        "## Overview", "",
+        f"- Observations: **{n:,}** across {df['series_id'].nunique():,} series and {df['source_url'].nunique()} source URLs.",
+        f"- Status: " + ", ".join(f"{k} {v:,}" for k, v in st.items()) + ".",
+        f"- Grades: " + ", ".join(f"{k} {v:,} ({v / n * 100:.0f}%)" for k, v in gr.sort_index().items()) + ". Most grade-A rows are machine-pulled macro series (IMF, FRED, WDI, Eurostat); the Indian employment series are predominantly B/C.",
+        f"- Numeric values: {df['value_num'].notna().sum():,} ({df['value_num'].notna().mean() * 100:.0f}%); ranges stored as bounds: {df['value_low'].notna().sum()}; non-numeric/gap rows: {(df['value_num'].isna() & df['value_low'].isna()).sum()}.",
+        "- Duplicates: 98 exact duplicates removed (the hand-entered macro subset); 0 same-key value conflicts. Cross-file restatements of the same fact under different series IDs remain in the long table by design.",
+        "- Series length: " + f"{(df.groupby('series_id').size() == 1).sum():,} of {df['series_id'].nunique():,} series are single observations; "
+        + f"{(df.groupby('series_id').size() >= 10).sum()} series have 10 or more observations.", "",
+        "## QA flags", "", md_table(flags.rename_axis("flag").reset_index(name="rows")), "",
+        "## Completeness of key annual series", "", md_table(comp), "",
+        "Fresher hiring (the brief's central outcome) has **4 sector-level estimates in 17 years**, from one vendor with an undisclosed method.", "",
+        "## Missingness kept as explicit gap rows", "", md_table(gap_rows), "",
+        "## Comparability breaks", "", md_table(breaks), "",
+        "## Outlier screen (robust z > 3.5 on YoY changes)", "",
+        md_table(out) if len(out) else "No YoY change exceeded the threshold.", "",
+        "Flagged changes are kept. Most are real shocks (2020-22) rather than errors; Cognizant CY2012 is the one probable data error.", "",
+        "## Verdict", "",
+        "The macro layer is reliable (grade A, contiguous, machine-pulled). The labour-market layer, which is what the research question needs, is **thin, broken and mostly secondary**. "
+        "It supports statements about direction and rough magnitude, not precise levels. See `research_quality_scorecard.md` (Data quality, mean score in the table there).", ""]
+    return "\n".join(lines)
+
+
+def model_report(summ: pd.DataFrame) -> str:
+    sb = pd.read_csv(OUTPUTS / "structural_breaks.csv")
+    sc = pd.read_csv(FORECASTS / "scenarios_2027.csv")
+    sf = pd.read_csv(FORECASTS / "statistical_forecasts.csv")
+    h1 = summ[summ["horizon"] == 1]
+    best = h1.sort_values("MAE").groupby("label").head(1)[["label", "model", "MAE", "MAPE_pct", "coverage_80", "MAE_skill_vs_naive"]]
+    naive = h1[h1["model"] == "naive"][["label", "MAE", "MAPE_pct", "coverage_80"]].rename(
+        columns={"MAE": "naive_MAE", "MAPE_pct": "naive_MAPE_pct", "coverage_80": "naive_cov80"})
+    comp = best.merge(naive, on="label")
+    cov = h1.groupby("model")["coverage_80"].mean().round(2)
+    chow = sb[sb["test"] == "Chow (growth mean shift)"].pivot_table(index="label", columns="candidate_break", values="p_value").round(3)
+    seg = sb[sb["test"].str.startswith("Bai-Perron")][["label", "detected_break"]]
+    base = sc[sc["scenario"] == "base"][["indicator", "period", "p10", "p50", "p90", "unit", "confidence"]]
+    stat_ict = sf[(sf["series"] == "ict_exports_wdi")][["model", "period", "central", "lo80", "hi80"]]
+    lines = [
+        "# Model evaluation report", "",
+        f"Generated by `analysis/python/build_evaluations.py` on {TODAY_STR}. Inputs: `data/forecasts/forecast_backtesting.csv`, "
+        "`analysis/outputs/structural_breaks.csv`, `econometrics_results.csv` and `scenarios_2027.csv`.", "",
+        "## 1. Backtests: do the models beat naive?", "",
+        "Rolling-origin evaluation: each model is refitted at every origin with at least 6 annual training points (3 for tiny series) and "
+        "forecasts 1 and 2 years ahead. MAE is in the series unit (USD bn or persons).", "",
+        md_table(comp, floatfmt="{:,.3g}"), "",
+        "Findings:",
+        "- **Random walk with drift is the best one-step model for exports, Infosys and Wipro**, cutting MAE by 13-53% against naive. "
+        "Damped ETS and ARIMA(1,1,0) do **not** beat drift on any series; the linear trend does worst on Cognizant. More complex models are not justified at this N.",
+        "- **On Cognizant and the tiny series, nothing beats naive.**",
+        "- **Bias:** every model under-forecast the post-2020 acceleration in exports (negative bias).",
+        "- **Interval calibration is poor.** Mean 80%-interval coverage at h=1 by model: " + ", ".join(f"{k} {v:.0%}" for k, v in cov.items()) +
+        ". The intervals are too narrow for most models; treat them as optimistic.", "",
+        "## 2. Statistical forecasts versus the scenario ranges (ICT services exports, USD bn)", "",
+        md_table(stat_ict, floatfmt="{:,.1f}"), "",
+        "The base-scenario P10-P90 band is narrower than the drift model's 80% interval, because scenario bands describe only the assumption spread. "
+        "The conservative-to-optimistic envelope is the better guide to uncertainty.", "",
+        "## 3. Structural breaks", "",
+        "Growth-rate Chow tests (shift in mean YoY growth) at the candidate dates, p-values:", "", md_table(chow.reset_index(), floatfmt="{:.3f}"), "",
+        "Least-squares segmentation (BIC-selected):", "", md_table(seg), "",
+        "Verdicts (statistical regime description only; causes are not established):",
+        "- **2020 (COVID and the boom):** ICT exports growth accelerated (growth-mean Chow p=0.026, which fails Bonferroni; before/after mean growth 5.3% -> 13.6%). LOW-MODERATE.",
+        "- **2022-2023 (correction):** company headcount growth slowed sharply (Infosys growth-mean p=0.043 at 2023; mean growth 10.8% -> 1.1%; segmentation picks 2022 for Infosys and Wipro; Cognizant's recursive CUSUM leaves its band in 2023). "
+        "Consistent with the FY24 multi-firm decline. MODERATE that a break occurred; none survives a Bonferroni correction.",
+        "- **US software postings (monthly):** BIC selects regimes starting 2020-08, 2021-11, 2022-11, 2023-12 and 2025-03. The decline regime begins in Nov 2022, "
+        "which coincides with both the Fed's hiking cycle and ChatGPT's release, so the two cannot be separated. HIGH that a break occurred; INSUFFICIENT EVIDENCE on its cause.",
+        "- **Not testable:** 2010-13, 2014-16 and 2017-19 on Indian labour data (no long series), and NASSCOM net additions or startup funding (too few points; before/after levels only).", "",
+        "## 4. Econometrics", "",
+        "See `analysis/outputs/econometrics_summary.md`. Only E8 (US postings vs the Fed rate, n=71) has a usable sample, and it is confounded. "
+        "The India models have n=4-17. The revenue-headcount elasticity ratios (0.65 FY22, 0.73 FY23, 0.31 FY24, 0.38 FY26) are the most decision-relevant output and feed the scenario elasticity ranges.", "",
+        "## 5. Scenario models: base case", "", md_table(base, floatfmt="{:,.3g}"), "",
+        "Scenario arithmetic is transparent but **not validated**: none of these indicators has the history needed for an out-of-sample test. "
+        "Each row in `scenarios_2027.csv` states its assumptions, sources and confidence.", "",
+        "## 6. Overall model-quality verdict", "",
+        "Fit for purpose as an **honest, assumption-explicit outlook**, not as a precise forecast. The strongest component is the export forecast "
+        "(long A-grade series; drift beats naive). The weakest are fresher hiring and NASSCOM net additions, whose anchors are C/D-grade and whose definitions conflict.", ""]
+    return "\n".join(lines)
+
+
+def main():
+    df = load_long()
+    rq = EVALS / "research_quality"
+    sc = pd.DataFrame(SCORES, columns=["dimension", "criterion", "score_1_to_5", "basis"])
+    write_csv(sc, rq / "scorecard_scores.csv")
+    dim = sc.groupby("dimension", sort=False)["score_1_to_5"].agg(["mean", "min", "max", "count"]).round(2).reset_index()
+    write_csv(dim, rq / "scorecard_dimension_means.csv")
+    fd = pd.DataFrame(FINDINGS, columns=["finding", "confidence", "basis"])
+    write_csv(fd, rq / "key_findings_confidence.csv")
+    md = ["# Research quality scorecard", "",
+          f"Generated by `analysis/python/build_evaluations.py` on {TODAY_STR}. Scale: 1 = absent/poor, 2 = weak, 3 = adequate with clear gaps, "
+          "4 = good, 5 = meets the brief fully. The scores are self-assessed by the team that built the pipeline and are deliberately conservative. "
+          "An independent reviewer should re-score them.", "",
+          "## Dimension means", "", md_table(dim, floatfmt="{:.2f}"), "",
+          f"**Overall mean: {sc['score_1_to_5'].mean():.2f} / 5.** Reporting discipline (labelling, provenance, reproducibility) is stronger than the "
+          "underlying evidence base (source independence, data completeness, comparability).", ""]
+    for d, g in sc.groupby("dimension", sort=False):
+        md += [f"## {d}", "", md_table(g[["criterion", "score_1_to_5", "basis"]]), ""]
+    md += ["## Confidence in key findings", "", "Ratings: HIGH, MODERATE, LOW, INSUFFICIENT EVIDENCE.", "", md_table(fd), ""]
+    (rq / "research_quality_scorecard.md").write_text("\n".join(md), encoding="utf-8")
+
+    cr = pd.DataFrame(CONTRADICTIONS)
+    write_csv(cr, EVALS / "contradictory_evidence_register.csv")
+    (EVALS / "data_quality").mkdir(parents=True, exist_ok=True)
+    (EVALS / "data_quality" / "data_quality_report.md").write_text(data_quality_report(df), encoding="utf-8")
+    summ = pd.read_csv(FORECASTS / "forecast_backtesting.csv")
+    mq = EVALS / "model_quality"
+    mq.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(FORECASTS / "forecast_backtesting.csv", mq / "forecast_backtesting.csv")
+    (mq / "model_evaluation_report.md").write_text(model_report(summ), encoding="utf-8")
+    (EVALS / "research_limitations.md").write_text(LIMITATIONS.format(today=TODAY_STR), encoding="utf-8")
+    (EVALS / "unresolved_questions.md").write_text(UNRESOLVED.format(today=TODAY_STR), encoding="utf-8")
+    print(dim.to_string())
+    print(f"overall {sc['score_1_to_5'].mean():.2f}; contradictions {len(cr)}; findings {len(fd)}")
+
+
+if __name__ == "__main__":
+    main()
