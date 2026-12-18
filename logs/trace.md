@@ -92,3 +92,8 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Licensing filter: excluded the Indeed bulk index (158 points), the StockAnalysis headcount histories (128) and the Nasdaq series (34); pointer rows are in excluded_series.csv. Side effect: company headcount history should be re-sourced from 20-F/annual-report filings.
 - Not published to Hugging Face yet; that waits until the gap-fill data is merged, for v1.0.0.
 - Note: one raw-sync test fails temporarily while the student-impact stream is still writing its CSV. Expected to clear on the next pipeline run.
+
+## 2026-12-19: blog and prior art
+- The prior-art search found no CS-specific open dataset or graded timeline. Closest work: Avanti Fellows (open PLFS/AICTE/NIRF pipelines, all disciplines, no licence file), SWI 2023/2026, ILO–IHD 2024, ICRIER 2026 (AI and IT entry-level hiring), Stanford Canaries (US). Recommendation: cite them and contact Avanti; do not claim to be first.
+- Wrote `blog.md` in the owner's voice, modelled on PersonalLog and their messages: first person, casual, direct, short bullets. It follows the owner's framework (data used, motivation, past, present, positives, negatives, conclusion, why believe it, biases, how it works) with 3 charts and a numbered reference table. About 1,100 words of prose. Counts (3,100+ points, 530+ sources) will be refreshed after the gap-fill merge.
+- Owner asked for a properly packaged, versioned project. A packaging agent is building pyproject, the `market_trend` module and CLI, CI and release workflows, a version bump script and RELEASING.md.

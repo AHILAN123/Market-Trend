@@ -74,6 +74,7 @@ The fastest-growing sectors (semiconductors, manufacturing under PLI, energy, da
 
 | If you are… | Go to |
 |---|---|
+| Anyone who wants the short human version | [blog.md](blog.md): the whole story in about two pages |
 | A student deciding what to do | [explanation.md](explanation.md): the plain-language story and what it means for you · [student explainer tool](tool/) |
 | A researcher or journalist | [Open dataset](dataset_release/) (CSV, CC-BY-4.0) · [full report](reports/full_report_2010_2027.md) |
 | Someone who wants to add data | [CONTRIBUTING.md](CONTRIBUTING.md): submit a data point or your college's placement numbers |
