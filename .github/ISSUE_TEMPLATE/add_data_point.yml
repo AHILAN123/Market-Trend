@@ -1,4 +1,4 @@
-name: "📊 Add a data point"
+name: "Add a data point"
 description: Submit a sourced figure (hiring, headcount, salary, funding, unemployment …)
 title: "[data] <what> – <period>"
 labels: ["data", "needs-review"]

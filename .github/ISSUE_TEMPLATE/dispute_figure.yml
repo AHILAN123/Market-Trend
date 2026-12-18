@@ -1,4 +1,4 @@
-name: "⚠️ Dispute a figure"
+name: "Dispute a figure"
 description: Report a number in the repo that you think is wrong, mis-defined or out of date
 title: "[dispute] <figure>"
 labels: ["dispute", "needs-review"]

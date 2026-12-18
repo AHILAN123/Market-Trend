@@ -6,9 +6,9 @@ This project tracks the job market for Indian CS undergraduates. Its value depen
 
 | You have… | Do this |
 |---|---|
-| A new data point (a report, a filing, a government release) | Open a **📊 Add a data point** issue |
-| Your college's placement outcomes (from a placement cell or an alumni survey) | Open an **🎓 College placement outcome** issue. This is the biggest gap in the data. |
-| A number in the repo you think is wrong | Open a **⚠️ Dispute a figure** issue |
+| A new data point (a report, a filing, a government release) | Open an **Add a data point** issue |
+| Your college's placement outcomes (from a placement cell or an alumni survey) | Open a **College placement outcome** issue. This is the biggest gap in the data. |
+| A number in the repo you think is wrong | Open a **Dispute a figure** issue |
 | Code or chart fixes | Open a pull request (see below) |
 
 ## Rules for any number

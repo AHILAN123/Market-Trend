@@ -8,7 +8,7 @@
 
 ---
 
-## 📊 The story at a glance
+## The story at a glance
 
 ![Dashboard](visualizations/summary/readme_dashboard.png)
 
@@ -30,7 +30,7 @@
 
 ---
 
-## 🔮 2027 prediction (forecast, not data)
+## 2027 prediction (forecast, not data)
 
 ![Scenarios](visualizations/forecasts/scenarios_2027_overview.png)
 
@@ -48,7 +48,7 @@
 
 ---
 
-## 🏭 Which sectors actually hire freshers?
+## Which sectors actually hire freshers?
 
 ![Sector accessibility](visualizations/sectoral/sector_accessibility_matrix.png)
 
@@ -56,7 +56,7 @@ The fastest-growing sectors (semiconductors, manufacturing under PLI, energy, da
 
 ---
 
-## ✅ How much should you trust this? (evals)
+## How much should you trust this? (evals)
 
 | | |
 |---|---|
@@ -70,7 +70,7 @@ The fastest-growing sectors (semiconductors, manufacturing under PLI, energy, da
 
 ---
 
-## 🧭 Use it
+## Use it
 
 | If you are… | Go to |
 |---|---|
@@ -78,7 +78,7 @@ The fastest-growing sectors (semiconductors, manufacturing under PLI, energy, da
 | A researcher or journalist | [Open dataset](dataset_release/) (CSV, CC-BY-4.0) · [full report](reports/full_report_2010_2027.md) |
 | Someone who wants to add data | [CONTRIBUTING.md](CONTRIBUTING.md): submit a data point or your college's placement numbers |
 
-## 📁 What's where
+## What's where
 
 ```
 explanation.md     plain-language story          reports/        full report + history / present / 2027 / global

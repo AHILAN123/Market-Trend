@@ -1,4 +1,4 @@
-name: "🎓 College placement outcome"
+name: "College placement outcome"
 description: Aggregate placement outcomes for one college, branch and batch (no personal data)
 title: "[placement] <college> – <branch> – <batch year>"
 labels: ["placement-data", "needs-review"]
