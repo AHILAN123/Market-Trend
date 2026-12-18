@@ -80,3 +80,9 @@ b818720 Open the repo to contributions: CONTRIBUTING rules and issue templates
 b9617d4 Add visual README, plain-language explanation, licences and release scaffolding
 cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 ```
+
+## 2026-12-19: student explainer tool
+- Finished `tool/index.html`: self-contained, no network calls, no emojis. The build script checks every figure against a verbatim repo snippet. Checked at 360px and desktop widths, in dark and light themes.
+- Open item: the base-case real pay change differs between the report (about −5%) and the scenario CSV (−1 to −4%). It will be reconciled in the review pass.
+- Commit: tool + build_tool_data.py
+- Created a private claude.ai artifact of the tool (owner-only until the owner shares it): https://claude.ai/artifact/C7FFFLbMJnaE5uAnT5ZQQT
