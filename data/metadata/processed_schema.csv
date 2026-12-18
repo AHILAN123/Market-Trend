@@ -1,0 +1,22 @@
+file,column,definition
+observations_long.csv,obs_id,"Stable 12-char hash of file, series, name, geography, period, value, unit, URL"
+observations_long.csv,status,Working status (observed/estimated/projected); future-dated 'observed' rows reclassified to projected
+observations_long.csv,status_source,Status exactly as recorded by the research stream
+observations_long.csv,value_num,Strict numeric value; NaN for ranges and words
+observations_long.csv,value_low / value_high,Bounds for range values such as '15000-20000'; never averaged
+observations_long.csv,period_type,"calendar_year, fiscal_year (Indian Apr-Mar), academic_year, survey_year, quarter_fy, month, date, range, ..."
+observations_long.csv,period_start / period_end,ISO dates bounding the period
+observations_long.csv,year_key,Decimal year of period_end; a sort key only
+observations_long.csv,annual_label,"CYyyyy / FYyyyy / AYyyyy-yy for clean annual periods, else blank"
+observations_long.csv,parse_flag,range / approximate / unparsed / forecast_vintage etc.
+observations_long.csv,conflict_group,Shared id for rows with the same series/name/geography/period but different values
+observations_long.csv,qa_flags,"Semicolon list: grade_D_not_for_major_conclusions, range_value, verification_caveat_in_notes, ..."
+india_it_employment_annual.csv,basis,Definition/basis of the value (e.g. restated incl. GCCs; global company headcount)
+india_it_employment_annual.csv,derived,"True when computed by this project (differences, sums)"
+fresher_hiring_estimates.csv,estimator / scope / measure,"Who estimated it, for what population, and whether joiners, offers, plans or estimates"
+fresher_hiring_estimates.csv,in_bottom_up,True for company components used in the partial bottom-up sum
+graduate_supply_annual.csv,definition_family,Families are never spliced together
+fresher_salary_real.csv,real_lpa_2010_prices,Nominal / CPI(2010=100) x 100; CPI 2026-27 extended with IMF projections (cpi_status)
+macro_*_annual.csv,indicator / geography / derived,Tidy annual macro panel; derived rows are step-function policy levels or same-source ratios
+data/forecasts/scenarios_2027.csv,status,Always 'projected'
+data/forecasts/forecast_backtesting.csv,coverage_80,Share of backtest actuals inside the model's nominal 80% interval

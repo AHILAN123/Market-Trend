@@ -1,0 +1,61 @@
+series,label,model,period,central,lo80,hi80,unit,last_observed_period,last_observed,status,best_model,is_backtest_best_h1
+ict_exports_wdi,"India ICT services exports (WDI, CY)",naive,CY2026,200.3437882829999,186.34363906097175,215.39578010736625,USD bn,CY2025,200.343788283,projected,drift,False
+ict_exports_wdi,"India ICT services exports (WDI, CY)",naive,CY2027,200.3437882829999,180.83515866974682,221.9570231742683,USD bn,CY2025,200.343788283,projected,drift,False
+ict_exports_wdi,"India ICT services exports (WDI, CY)",drift,CY2026,218.57678366913285,202.84974026939426,235.52315273213716,USD bn,CY2025,200.343788283,projected,drift,True
+ict_exports_wdi,"India ICT services exports (WDI, CY)",drift,CY2027,238.46913731937704,213.9144966328598,265.842335835001,USD bn,CY2025,200.343788283,projected,drift,True
+ict_exports_wdi,"India ICT services exports (WDI, CY)",linear_trend_log,CY2026,188.07102762518565,160.13600070682347,220.87919815575972,USD bn,CY2025,200.343788283,projected,drift,False
+ict_exports_wdi,"India ICT services exports (WDI, CY)",linear_trend_log,CY2027,203.78204085192743,172.94097969916766,240.12307693649825,USD bn,CY2025,200.343788283,projected,drift,False
+ict_exports_wdi,"India ICT services exports (WDI, CY)",ets_damped_log,CY2026,215.2265610239048,200.27461510593287,231.29477765155053,USD bn,CY2025,200.343788283,projected,drift,False
+ict_exports_wdi,"India ICT services exports (WDI, CY)",ets_damped_log,CY2027,230.88484825539123,208.53217617926427,255.63351483988293,USD bn,CY2025,200.343788283,projected,drift,False
+ict_exports_wdi,"India ICT services exports (WDI, CY)",arima110_drift_log,CY2026,223.13193686245737,210.648070943314,236.35564771627892,USD bn,CY2025,200.343788283,projected,drift,False
+ict_exports_wdi,"India ICT services exports (WDI, CY)",arima110_drift_log,CY2027,246.86950740954362,221.94458837795105,274.59355568898934,USD bn,CY2025,200.343788283,projected,drift,False
+services_exports_wdi,"India services exports (WDI, CY)",naive,CY2026,412.2528283250003,373.52770841473176,454.99273717403116,USD bn,CY2025,412.252828325,projected,drift,False
+services_exports_wdi,"India services exports (WDI, CY)",naive,CY2027,412.2528283250003,358.57299164360853,473.9687551004416,USD bn,CY2025,412.252828325,projected,drift,False
+services_exports_wdi,"India services exports (WDI, CY)",drift,CY2026,448.344585999126,404.9977615795545,496.3308118315177,USD bn,CY2025,412.252828325,projected,drift,True
+services_exports_wdi,"India services exports (WDI, CY)",drift,CY2027,487.5960914845655,420.5319384675472,565.3552719382149,USD bn,CY2025,412.252828325,projected,drift,True
+services_exports_wdi,"India services exports (WDI, CY)",linear_trend_log,CY2026,395.1549612090734,342.3362128205126,456.12306709139364,USD bn,CY2025,412.252828325,projected,drift,False
+services_exports_wdi,"India services exports (WDI, CY)",linear_trend_log,CY2027,427.1154739278298,368.93523808066874,494.47059873610203,USD bn,CY2025,412.252828325,projected,drift,False
+services_exports_wdi,"India services exports (WDI, CY)",ets_damped_log,CY2026,377.8950172435653,330.5672148434989,431.99881187589284,USD bn,CY2025,412.252828325,projected,drift,False
+services_exports_wdi,"India services exports (WDI, CY)",ets_damped_log,CY2027,402.8887172548195,352.43068838834466,460.5708975955398,USD bn,CY2025,412.252828325,projected,drift,False
+services_exports_wdi,"India services exports (WDI, CY)",arima110_drift_log,CY2026,449.7220438454447,409.49065159583046,493.9060658218539,USD bn,CY2025,412.252828325,projected,drift,False
+services_exports_wdi,"India services exports (WDI, CY)",arima110_drift_log,CY2027,489.8970970396372,423.85973957933214,566.2230763555309,USD bn,CY2025,412.252828325,projected,drift,False
+infosys_headcount,Infosys headcount (FY),naive,FY2027,328594.00000000006,302702.3005822399,356700.350900257,persons,FY2026,328594.0,projected,drift,False
+infosys_headcount,Infosys headcount (FY),naive,FY2028,328594.00000000006,292584.64595059515,369035.1436084318,persons,FY2026,328594.0,projected,drift,False
+infosys_headcount,Infosys headcount (FY),drift,FY2027,351109.0021470777,322674.5301772164,382049.1543631015,persons,FY2026,328594.0,projected,drift,True
+infosys_headcount,Infosys headcount (FY),drift,FY2028,375166.71451309696,331843.6031555157,424145.77933747397,persons,FY2026,328594.0,projected,drift,True
+infosys_headcount,Infosys headcount (FY),linear_trend_log,FY2027,393671.3150401978,358629.55398470676,432137.0131477995,persons,FY2026,328594.0,projected,drift,False
+infosys_headcount,Infosys headcount (FY),linear_trend_log,FY2028,421287.20140892064,383131.2841452515,463243.0537926882,persons,FY2026,328594.0,projected,drift,False
+infosys_headcount,Infosys headcount (FY),ets_damped_log,FY2027,369846.89295651077,344556.84376264486,396993.20070337394,persons,FY2026,328594.0,projected,drift,False
+infosys_headcount,Infosys headcount (FY),ets_damped_log,FY2028,388165.58551973646,361622.90801033826,416656.46297377907,persons,FY2026,328594.0,projected,drift,False
+infosys_headcount,Infosys headcount (FY),arima110_drift_log,FY2027,347699.32055995014,321637.1761592262,375873.27112336695,persons,FY2026,328594.0,projected,drift,False
+infosys_headcount,Infosys headcount (FY),arima110_drift_log,FY2028,370908.14070610923,328465.2787419511,418835.2856319493,persons,FY2026,328594.0,projected,drift,False
+wipro_headcount,Wipro headcount (FY; rounded pre-FY25),naive,FY2027,242156.0000000001,223086.15162530018,262855.9769792082,persons,FY2026,242156.0,projected,drift,False
+wipro_headcount,Wipro headcount (FY; rounded pre-FY25),naive,FY2028,242156.0000000001,215633.99961262403,271940.08570699935,persons,FY2026,242156.0,projected,drift,False
+wipro_headcount,Wipro headcount (FY; rounded pre-FY25),drift,FY2027,254690.1807535575,234075.9666147282,277119.81332558685,persons,FY2026,242156.0,projected,drift,True
+wipro_headcount,Wipro headcount (FY; rounded pre-FY25),drift,FY2028,267873.14034044073,236957.32706094137,302822.5385805227,persons,FY2026,242156.0,projected,drift,True
+wipro_headcount,Wipro headcount (FY; rounded pre-FY25),linear_trend_log,FY2027,274165.59047611296,250476.54745836792,300095.0458789331,persons,FY2026,242156.0,projected,drift,False
+wipro_headcount,Wipro headcount (FY; rounded pre-FY25),linear_trend_log,FY2028,289520.8579259265,264066.80467301427,317428.49040779326,persons,FY2026,242156.0,projected,drift,False
+wipro_headcount,Wipro headcount (FY; rounded pre-FY25),ets_damped_log,FY2027,265850.71687888214,246276.87053933906,286980.27350370295,persons,FY2026,242156.0,projected,drift,False
+wipro_headcount,Wipro headcount (FY; rounded pre-FY25),ets_damped_log,FY2028,278026.70222495997,257556.37195608285,300123.9944600056,persons,FY2026,242156.0,projected,drift,False
+wipro_headcount,Wipro headcount (FY; rounded pre-FY25),arima110_drift_log,FY2027,254124.40523108674,234951.20688821567,274862.2328413017,persons,FY2026,242156.0,projected,drift,False
+wipro_headcount,Wipro headcount (FY; rounded pre-FY25),arima110_drift_log,FY2028,267123.410731892,237064.32863579306,300993.8988782372,persons,FY2026,242156.0,projected,drift,False
+cognizant_headcount,Cognizant headcount (CY),naive,CY2026,351599.9999999998,301542.2038632078,409967.6874951815,persons,CY2025,351600.0,projected,naive,True
+cognizant_headcount,Cognizant headcount (CY),naive,CY2027,351599.9999999998,282956.5453293033,436895.9193226247,persons,CY2025,351600.0,projected,naive,True
+cognizant_headcount,Cognizant headcount (CY),drift,CY2026,381343.69315063255,325508.9968395831,446755.7386053786,persons,CY2025,351600.0,projected,naive,False
+cognizant_headcount,Cognizant headcount (CY),drift,CY2027,413603.5617342545,328498.3007015915,520757.3552554224,persons,CY2025,351600.0,projected,naive,False
+cognizant_headcount,Cognizant headcount (CY),linear_trend_log,CY2026,461259.3401473686,372607.7322253408,571003.1233182129,persons,CY2025,351600.0,projected,naive,False
+cognizant_headcount,Cognizant headcount (CY),linear_trend_log,CY2027,498417.0153474313,400861.8197630708,619713.5994010849,persons,CY2025,351600.0,projected,naive,False
+cognizant_headcount,Cognizant headcount (CY),ets_damped_log,CY2026,364859.9210223121,335910.34790706163,396304.4389607184,persons,CY2025,351600.0,projected,naive,False
+cognizant_headcount,Cognizant headcount (CY),ets_damped_log,CY2027,370249.2859967644,340872.0970677322,402158.27273733926,persons,CY2025,351600.0,projected,naive,False
+cognizant_headcount,Cognizant headcount (CY),arima110_drift_log,CY2026,384262.9273215242,333106.4322513785,443275.73117014143,persons,CY2025,351600.0,projected,naive,False
+cognizant_headcount,Cognizant headcount (CY),arima110_drift_log,CY2027,414579.77535404544,347698.733825455,494325.61413609533,persons,CY2025,351600.0,projected,naive,False
+nasscom_net_additions,NASSCOM net additions FY21-FY26 (TINY; FY25 grade D),naive,FY2027,135000.0,-137744.16269631276,407744.16269631276,persons,FY2026,135000.0,projected,naive,True
+nasscom_net_additions,NASSCOM net additions FY21-FY26 (TINY; FY25 grade D),naive,FY2028,135000.0,-250718.49394321954,520718.49394321954,persons,FY2026,135000.0,projected,naive,True
+nasscom_net_additions,NASSCOM net additions FY21-FY26 (TINY; FY25 grade D),mean,FY2027,201000.0,2564.385644585971,399435.61435541406,persons,FY2026,135000.0,projected,naive,False
+nasscom_net_additions,NASSCOM net additions FY21-FY26 (TINY; FY25 grade D),mean,FY2028,201000.0,2564.385644585971,399435.61435541406,persons,FY2026,135000.0,projected,naive,False
+nasscom_net_additions,NASSCOM net additions FY21-FY26 (TINY; FY25 grade D),drift,FY2027,134400.0,-160197.3659065282,428997.3659065282,persons,FY2026,135000.0,projected,naive,False
+nasscom_net_additions,NASSCOM net additions FY21-FY26 (TINY; FY25 grade D),drift,FY2028,133800.0,-311589.3526190696,579189.3526190696,persons,FY2026,135000.0,projected,naive,False
+startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",naive,CY2026,11.000000000000002,5.920931890853785,20.435972281139026,USD bn,CY2025,11.0,projected,naive,True
+startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",naive,CY2027,11.000000000000002,4.581055274362255,26.413128144768972,USD bn,CY2025,11.0,projected,naive,True
+startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",drift,CY2026,7.869162865389066,3.9925551888542556,15.50979792962825,USD bn,CY2025,11.0,projected,naive,False
+startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",drift,CY2027,5.62942947291075,1.9968107428877027,15.870545720645904,USD bn,CY2025,11.0,projected,naive,False

@@ -1,0 +1,21 @@
+year,cpi_2010_100,cpi_status
+2007,74.32,"observed (World Bank CPI, 2010=100)"
+2008,80.53,"observed (World Bank CPI, 2010=100)"
+2010,100.0,"observed (World Bank CPI, 2010=100)"
+2011,108.91,"observed (World Bank CPI, 2010=100)"
+2012,119.24,"observed (World Bank CPI, 2010=100)"
+2013,131.18,"observed (World Bank CPI, 2010=100)"
+2014,139.92,"observed (World Bank CPI, 2010=100)"
+2015,146.79,"observed (World Bank CPI, 2010=100)"
+2016,154.05,"observed (World Bank CPI, 2010=100)"
+2017,159.18,"observed (World Bank CPI, 2010=100)"
+2018,165.45,"observed (World Bank CPI, 2010=100)"
+2019,171.62,"observed (World Bank CPI, 2010=100)"
+2020,182.99,"observed (World Bank CPI, 2010=100)"
+2021,192.38,"observed (World Bank CPI, 2010=100)"
+2022,205.27,"observed (World Bank CPI, 2010=100)"
+2023,216.86,"observed (World Bank CPI, 2010=100)"
+2024,227.6,"observed (World Bank CPI, 2010=100)"
+2025,233.06,"observed (World Bank CPI, 2010=100)"
+2026,244.71300000000002,projected (WB 2025 index x IMF WEO Oct-2026 India inflation 5.0% for 2026; IMF India data are FY-basis)
+2027,255.48037200000005,projected (WB 2026 index x IMF WEO Oct-2026 India inflation 4.4% for 2027; IMF India data are FY-basis)

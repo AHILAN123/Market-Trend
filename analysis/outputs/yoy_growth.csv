@@ -1,0 +1,258 @@
+series_id,label,year,value,prior,yoy,yoy_unit,status,rolling3_yoy_mean
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2011,62087226109.0,54244241223.0,14.458649820092816,% change,observed,
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2012,67181997240.0,62087226109.0,8.205828235997604,% change,observed,
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2013,72256928539.0,67181997240.0,7.554004804100112,% change,observed,10.072827620063512
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2014,74792869587.0,72256928539.0,3.509616446859143,% change,observed,6.423149828985619
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2015,76368457308.0,74792869587.0,2.1066015112139125,% change,observed,4.390074254057723
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2016,76541497884.0,76368457308.0,0.22658644956270457,% change,observed,1.94760146921192
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2017,78518527935.0,76541497884.0,2.5829518701034893,% change,observed,1.6387132769600354
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2018,84655434763.0,78518527935.0,7.8158709662518255,% change,observed,3.5418030953060065
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2019,94405195914.0,84655434763.0,11.516993773991334,% change,observed,7.305272203448883
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2020,99471420011.0,94405195914.0,5.366467436405897,% change,observed,8.233110725549686
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2021,119524198144.0,99471420011.0,20.159336350865885,% change,observed,12.347599187087704
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2022,144798242742.0,119524198144.0,21.145546249597437,% change,observed,15.557116678956406
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2023,162588882964.0,144798242742.0,12.286502850520908,% change,observed,17.863795150328077
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2024,177745449131.0,162588882964.0,9.322018757183992,% change,observed,14.251355952434112
+ict_services_exports_usd_wb,"India ICT services exports (WDI, CY, USD)",2025,200343788283.0,177745449131.0,12.71387777435855,% change,observed,11.440799794021151
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2011,138527915665.0,117068311674.0,18.330839220401952,% change,observed,
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2012,145524596558.0,138527915665.0,5.050737145226369,% change,observed,
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2013,149163631866.0,145524596558.0,2.5006324663127577,% change,observed,8.627402943980359
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2014,157196138164.0,149163631866.0,5.385029981849687,% change,observed,4.312133197796271
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2015,156278173576.0,157196138164.0,-0.5839612847500786,% change,observed,2.433900387804122
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2016,161818782928.0,156278173576.0,3.545350719949081,% change,observed,2.7821398056828968
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2017,185294014277.0,161818782928.0,14.507111550483675,% change,observed,5.822833661894226
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2018,204955578854.0,185294014277.0,10.611009024612915,% change,observed,9.55449043168189
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2019,214761539671.0,204955578854.0,4.784432252017523,% change,observed,9.967517609038039
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2020,203145151682.0,214761539671.0,-5.408970343011843,% change,observed,3.3288236445395314
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2021,240655457528.0,203145151682.0,18.464780249699487,% change,observed,5.946747386235056
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2022,309371095953.0,240655457528.0,28.553534223093614,% change,observed,13.869781376593751
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2023,337539689383.0,309371095953.0,9.10511479530054,% change,observed,18.707809756031214
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2024,374883177956.0,337539689383.0,11.063436315077912,% change,observed,16.240695111157354
+services_exports_usd_wb,"India services exports (WDI, CY, USD)",2025,412252828325.0,374883177956.0,9.96834549172172,% change,observed,10.045632200700057
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2011,1823051829895.0,1675615519485.0,8.798934403240333,% change,observed,
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2012,1827637590410.0,1823051829895.0,0.2515430685952724,% change,observed,
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2013,1856721507622.0,1827637590410.0,1.5913394080210086,% change,observed,3.5472722932855376
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2014,2039126479155.0,1856721507622.0,9.824035041561817,% change,observed,3.888972506059366
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2015,2103588360045.0,2039126479155.0,3.1612497581176235,% change,observed,4.858874735900149
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2016,2294796885663.0,2103588360045.0,9.089636035726567,% change,observed,7.358306945135336
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2017,2651474262755.0,2294796885663.0,15.542873503114008,% change,observed,9.2645864323194
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2018,2702929641649.0,2651474262755.0,1.9406327874567308,% change,observed,8.857714108765768
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2019,2835606256558.0,2702929641649.0,4.908622587307043,% change,observed,7.464042959292594
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2020,2674851578587.0,2835606256558.0,-5.669146680686621,% change,observed,0.39336956469238427
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2021,3167270623260.0,2674851578587.0,18.409210014303756,% change,observed,5.882895306974727
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2022,3257326738089.0,3167270623260.0,2.8433350206212404,% change,observed,5.194466118079458
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2023,3511701744072.0,3257326738089.0,7.8093180830927755,% change,observed,9.687287706005923
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2024,3759774813082.0,3511701744072.0,7.0641838939985435,% change,observed,5.905612332570853
+gdp_nominal_usd_wb,"India nominal GDP (WDI, USD)",2025,3908963178796.0,3759774813082.0,3.968013328747899,% change,observed,6.280505101946407
+gdp_real_growth_wb,India real GDP growth (WDI),2011,5.24,8.5,-3.26,pp change,observed,
+gdp_real_growth_wb,India real GDP growth (WDI),2012,5.46,5.24,0.21999999999999975,pp change,observed,
+gdp_real_growth_wb,India real GDP growth (WDI),2013,6.39,5.46,0.9299999999999997,pp change,observed,-0.7033333333333335
+gdp_real_growth_wb,India real GDP growth (WDI),2014,7.41,6.39,1.0200000000000005,pp change,observed,0.7233333333333333
+gdp_real_growth_wb,India real GDP growth (WDI),2015,8.0,7.41,0.5899999999999999,pp change,observed,0.8466666666666667
+gdp_real_growth_wb,India real GDP growth (WDI),2016,8.26,8.0,0.2599999999999998,pp change,observed,0.6233333333333334
+gdp_real_growth_wb,India real GDP growth (WDI),2017,6.8,8.26,-1.46,pp change,observed,-0.20333333333333345
+gdp_real_growth_wb,India real GDP growth (WDI),2018,6.45,6.8,-0.34999999999999964,pp change,observed,-0.5166666666666666
+gdp_real_growth_wb,India real GDP growth (WDI),2019,3.87,6.45,-2.58,pp change,observed,-1.4633333333333332
+gdp_real_growth_wb,India real GDP growth (WDI),2020,-5.78,3.87,-9.65,pp change,observed,-4.193333333333333
+gdp_real_growth_wb,India real GDP growth (WDI),2021,9.69,-5.78,15.469999999999999,pp change,observed,1.0799999999999994
+gdp_real_growth_wb,India real GDP growth (WDI),2022,7.85,9.69,-1.8399999999999999,pp change,observed,1.3266666666666662
+gdp_real_growth_wb,India real GDP growth (WDI),2023,7.32,7.85,-0.5299999999999994,pp change,observed,4.366666666666666
+gdp_real_growth_wb,India real GDP growth (WDI),2024,7.19,7.32,-0.1299999999999999,pp change,observed,-0.833333333333333
+gdp_real_growth_wb,India real GDP growth (WDI),2025,7.82,7.19,0.6299999999999999,pp change,observed,-0.009999999999999787
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2011,23.64,23.3,0.33999999999999986,pp change,observed,
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2012,24.14,23.64,0.5,pp change,observed,
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2013,24.47,24.14,0.3299999999999983,pp change,observed,0.3899999999999994
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2014,24.71,24.47,0.240000000000002,pp change,observed,0.35666666666666674
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2015,24.96,24.71,0.25,pp change,observed,0.27333333333333343
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2016,25.23,24.96,0.2699999999999996,pp change,observed,0.25333333333333385
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2017,25.59,25.23,0.35999999999999943,pp change,observed,0.293333333333333
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2018,26.0,25.59,0.41000000000000014,pp change,observed,0.3466666666666664
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2019,22.95,26.0,-3.0500000000000007,pp change,observed,-0.7600000000000003
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2020,24.67,22.95,1.7200000000000024,pp change,observed,-0.30666666666666603
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2021,20.82,24.67,-3.8500000000000014,pp change,observed,-1.7266666666666666
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2022,17.73,20.82,-3.09,pp change,observed,-1.7399999999999995
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2023,15.6,17.73,-2.130000000000001,pp change,observed,-3.023333333333334
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2024,15.75,15.6,0.15000000000000036,pp change,observed,-1.6900000000000002
+youth_ur_15_24_ilo_model,India youth unemployment 15-24 (ILO modelled),2025,16.02,15.75,0.2699999999999996,pp change,observed,-0.5700000000000003
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2008,80.53,74.32,8.355758880516696,% change,observed,
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2011,108.91,100.0,8.909999999999997,% change,observed,
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2012,119.24,108.91,9.484895785510972,% change,observed,8.916884888675888
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2013,131.18,119.24,10.013418316001355,% change,observed,9.469438033837442
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2014,139.92,131.18,6.662601006250934,% change,observed,8.720305035921086
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2015,146.79,139.92,4.909948542024023,% change,observed,7.195322621425437
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2016,154.05,146.79,4.945840997343165,% change,observed,5.506130181872707
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2017,159.18,154.05,3.3300876338850927,% change,observed,4.3952923910840935
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2018,165.45,159.18,3.9389370523934986,% change,observed,4.071621894540585
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2019,171.62,165.45,3.729223330311293,% change,observed,3.666082672196628
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2020,182.99,171.62,6.62510196946744,% change,observed,4.76442078405741
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2021,192.38,182.99,5.131427946882328,% change,observed,5.16191774888702
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2022,205.27,192.38,6.700280694458893,% change,observed,6.152270203602886
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2023,216.86,205.27,5.64622204900862,% change,observed,5.82597689678328
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2024,227.6,216.86,4.952503919579443,% change,observed,5.766335554348985
+CPI_INDIA_WB,"India CPI index (WB, 2010=100)",2025,233.06,227.6,2.3989455184534325,% change,observed,4.3325571623471655
+headcount_infosys,"Infosys headcount (FY, global)",2011,130820.0,113800.0,14.956063268892805,% change,observed,
+headcount_infosys,"Infosys headcount (FY, global)",2012,150000.0,130820.0,14.661366763491813,% change,observed,
+headcount_infosys,"Infosys headcount (FY, global)",2013,156688.0,150000.0,4.458666666666677,% change,observed,11.358698899683766
+headcount_infosys,"Infosys headcount (FY, global)",2014,160405.0,156688.0,2.372230164403155,% change,observed,7.164087864853882
+headcount_infosys,"Infosys headcount (FY, global)",2015,176187.0,160405.0,9.838845422524244,% change,observed,5.556580751198026
+headcount_infosys,"Infosys headcount (FY, global)",2016,194044.0,176187.0,10.135254019876605,% change,observed,7.448776535601335
+headcount_infosys,"Infosys headcount (FY, global)",2017,200364.0,194044.0,3.2569932592607875,% change,observed,7.743697567220546
+headcount_infosys,"Infosys headcount (FY, global)",2018,204107.0,200364.0,1.8681000578946394,% change,observed,5.086782445677344
+headcount_infosys,"Infosys headcount (FY, global)",2019,228123.0,204107.0,11.766377439284303,% change,observed,5.6304902521465765
+headcount_infosys,"Infosys headcount (FY, global)",2020,242371.0,228123.0,6.245753387426967,% change,observed,6.626743628201969
+headcount_infosys,"Infosys headcount (FY, global)",2021,259619.0,242371.0,7.116362931208764,% change,observed,8.376164585973346
+headcount_infosys,"Infosys headcount (FY, global)",2022,314015.0,259619.0,20.952241553969465,% change,observed,11.4381192908684
+headcount_infosys,"Infosys headcount (FY, global)",2023,343234.0,314015.0,9.304969507826065,% change,observed,12.4578579976681
+headcount_infosys,"Infosys headcount (FY, global)",2024,317240.0,343234.0,-7.573259059417192,% change,observed,7.561317334126112
+headcount_infosys,"Infosys headcount (FY, global)",2025,323578.0,317240.0,1.9978565124196157,% change,observed,1.2431889869428296
+headcount_infosys,"Infosys headcount (FY, global)",2026,328594.0,323578.0,1.5501671930724603,% change,observed,-1.3417451179750388
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2011,112000.0,108000.0,3.703703703703698,% change,observed,
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2012,130000.0,112000.0,16.07142857142858,% change,observed,
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2013,130000.0,130000.0,0.0,% change,observed,6.591710758377427
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2014,130000.0,130000.0,0.0,% change,observed,5.35714285714286
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2015,140000.0,130000.0,7.692307692307687,% change,observed,2.5641025641025625
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2016,150000.0,140000.0,7.14285714285714,% change,observed,4.945054945054943
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2017,160000.0,150000.0,6.666666666666665,% change,observed,7.167277167277164
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2018,160000.0,160000.0,0.0,% change,observed,4.603174603174602
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2019,170000.0,160000.0,6.25,% change,observed,4.3055555555555545
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2020,175000.0,170000.0,2.941176470588225,% change,observed,3.063725490196075
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2021,200000.0,175000.0,14.28571428571428,% change,observed,7.825630252100834
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2022,240000.0,200000.0,19.999999999999996,% change,observed,12.408963585434167
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2023,250000.0,240000.0,4.166666666666674,% change,observed,12.817460317460316
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2024,232000.0,250000.0,-7.199999999999996,% change,observed,5.655555555555559
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2025,233346.0,232000.0,0.5801724137931119,% change,observed,-0.8177203065134032
+headcount_wipro,"Wipro headcount (FY, global; rounded pre-FY25)",2026,242156.0,233346.0,3.7755093294935316,% change,observed,-0.9481060855711174
+headcount_tcs,"TCS headcount (FY, global; gaps)",2012,238583.0,198614.0,20.12395903612032,% change,observed,
+headcount_tcs,"TCS headcount (FY, global; gaps)",2018,394998.0,387223.0,2.0078869282041722,% change,observed,
+headcount_tcs,"TCS headcount (FY, global; gaps)",2021,488649.0,448464.0,8.960585465054049,% change,observed,10.364143809792846
+headcount_tcs,"TCS headcount (FY, global; gaps)",2022,592195.0,488649.0,21.19026131231212,% change,observed,10.71957790185678
+headcount_tcs,"TCS headcount (FY, global; gaps)",2023,614795.0,592195.0,3.8163105058300006,% change,observed,11.32238576106539
+headcount_tcs,"TCS headcount (FY, global; gaps)",2024,601546.0,614795.0,-2.155027285517941,% change,observed,7.617181510874727
+headcount_tcs,"TCS headcount (FY, global; gaps)",2025,607979.0,601546.0,1.069411150601951,% change,observed,0.9102314569713369
+headcount_tcs,"TCS headcount (FY, global; gaps)",2026,584519.0,607979.0,-3.858685908559345,% change,observed,-1.6481006811584449
+headcount_cognizant,"Cognizant headcount (CY, global)",2011,137700.0,104000.0,32.403846153846146,% change,observed,
+headcount_cognizant,"Cognizant headcount (CY, global)",2012,124100.0,137700.0,-9.876543209876543,% change,observed,
+headcount_cognizant,"Cognizant headcount (CY, global)",2013,171400.0,124100.0,38.11442385173247,% change,observed,20.21390893190069
+headcount_cognizant,"Cognizant headcount (CY, global)",2014,211500.0,171400.0,23.395565927654616,% change,observed,17.211148856503513
+headcount_cognizant,"Cognizant headcount (CY, global)",2015,221700.0,211500.0,4.822695035461,% change,observed,22.110894938282694
+headcount_cognizant,"Cognizant headcount (CY, global)",2016,260200.0,221700.0,17.365809652683815,% change,observed,15.194690205266477
+headcount_cognizant,"Cognizant headcount (CY, global)",2017,260000.0,260200.0,-0.0768639508070712,% change,observed,7.370546912445914
+headcount_cognizant,"Cognizant headcount (CY, global)",2018,281600.0,260000.0,8.307692307692305,% change,observed,8.53221266985635
+headcount_cognizant,"Cognizant headcount (CY, global)",2019,292500.0,281600.0,3.8707386363636465,% change,observed,4.0338556644162935
+headcount_cognizant,"Cognizant headcount (CY, global)",2020,289500.0,292500.0,-1.025641025641022,% change,observed,3.7175966394716426
+headcount_cognizant,"Cognizant headcount (CY, global)",2021,330600.0,289500.0,14.196891191709838,% change,observed,5.680662934144155
+headcount_cognizant,"Cognizant headcount (CY, global)",2022,355300.0,330600.0,7.471264367816088,% change,observed,6.8808381779616345
+headcount_cognizant,"Cognizant headcount (CY, global)",2023,347700.0,355300.0,-2.1390374331550777,% change,observed,6.509706042123615
+headcount_cognizant,"Cognizant headcount (CY, global)",2024,336800.0,347700.0,-3.13488639631867,% change,observed,0.7324468461141129
+headcount_cognizant,"Cognizant headcount (CY, global)",2025,351600.0,336800.0,4.39429928741093,% change,observed,-0.29320818068760673
+nasscom_employment,NASSCOM direct employment,2012,2.78,2.54,9.448818897637778,% change,observed,
+nasscom_employment,NASSCOM direct employment,2013,2.97,2.78,6.8345323741007435,% change,observed,
+nasscom_employment,NASSCOM direct employment,2014,3.1,2.97,4.377104377104368,% change,estimated,6.886818549614297
+nasscom_employment,NASSCOM direct employment,2015,3.5,3.1,12.903225806451601,% change,estimated,8.038287519218905
+nasscom_employment,NASSCOM direct employment,2016,3.7,3.5,5.714285714285716,% change,observed,7.664871965947229
+nasscom_employment,NASSCOM direct employment,2022,5.0,4.5,11.111111111111116,% change,observed,9.909540877282812
+nasscom_employment,NASSCOM direct employment,2023,5.4,5.0,8.000000000000007,% change,estimated,8.27513227513228
+nasscom_employment,NASSCOM direct employment,2024,5.43,5.4,0.5555555555555536,% change,estimated,6.55555555555556
+nasscom_employment,NASSCOM direct employment,2026,5.95,5.8,2.586206896551735,% change,estimated,3.7139208173690985
+nasscom_revenue,NASSCOM industry revenue (first published),2023,245.0,227.0,7.929515418502198,% change,estimated,
+nasscom_revenue,NASSCOM industry revenue (first published),2024,253.9,245.0,3.632653061224489,% change,estimated,
+nasscom_revenue,NASSCOM industry revenue (first published),2025,282.6,253.9,11.303662859393459,% change,estimated,7.621943779706715
+nasscom_exports,NASSCOM export revenue,2019,136.0,126.0,7.9365079365079305,% change,estimated,
+nasscom_exports,NASSCOM export revenue,2020,147.0,136.0,8.088235294117641,% change,estimated,
+nasscom_exports,NASSCOM export revenue,2021,150.0,147.0,2.0408163265306145,% change,estimated,6.0218531857187285
+nasscom_exports,NASSCOM export revenue,2022,170.0,150.0,13.33333333333333,% change,estimated,7.820794984660529
+nasscom_exports,NASSCOM export revenue,2023,194.0,170.0,14.117647058823524,% change,estimated,9.830598906229156
+INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2022,25.0,42.0,-40.476190476190474,% change,observed,
+INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2023,10.0,25.0,-60.0,% change,observed,
+INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2024,12.0,10.0,19.999999999999996,% change,observed,-26.825396825396826
+INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2025,11.0,12.0,-8.333333333333337,% change,observed,-16.111111111111114
+CB_GLOBAL_VC,Global VC (Crunchbase),2023,285.0,462.0,-38.31168831168831,% change,observed,
+CB_GLOBAL_VC,Global VC (Crunchbase),2024,328.0,285.0,15.087719298245617,% change,observed,
+CB_GLOBAL_VC,Global VC (Crunchbase),2025,425.0,328.0,29.57317073170731,% change,observed,2.1164005727548734
+CB_GLOBAL_AI_VC,Global AI VC (Crunchbase),2023,50.0,45.8,9.170305676855905,% change,observed,
+CB_GLOBAL_AI_VC,Global AI VC (Crunchbase),2024,114.0,50.0,127.99999999999999,% change,observed,
+CB_GLOBAL_AI_VC,Global AI VC (Crunchbase),2025,211.0,114.0,85.08771929824562,% change,observed,74.08600832503383
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2011,0.102,0.175,-0.073,pp change,observed,
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2012,0.14,0.102,0.03800000000000002,pp change,observed,
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2013,0.107,0.14,-0.033000000000000015,pp change,observed,-0.022666666666666665
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2014,0.089,0.107,-0.018000000000000002,pp change,observed,-0.004333333333333332
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2015,0.133,0.089,0.04400000000000001,pp change,observed,-0.0023333333333333353
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2016,0.395,0.133,0.262,pp change,observed,0.09600000000000002
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2017,1.002,0.395,0.607,pp change,observed,0.30433333333333334
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2018,1.832,1.002,0.8300000000000001,pp change,observed,0.5663333333333334
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2019,2.158,1.832,0.32599999999999985,pp change,observed,0.5876666666666667
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2020,0.376,2.158,-1.782,pp change,observed,-0.2086666666666667
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2021,0.08,0.376,-0.296,pp change,observed,-0.5840000000000001
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2022,1.683,0.08,1.603,pp change,observed,-0.15833333333333344
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2023,5.024,1.683,3.341,pp change,observed,1.5493333333333332
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2024,5.143,5.024,0.11899999999999977,pp change,observed,1.6876666666666669
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2025,4.213,5.143,-0.9299999999999997,pp change,observed,0.8433333333333334
+FRED_FEDFUNDS_AVG,US effective fed funds (annual avg),2026,3.69,4.213,-0.5230000000000001,pp change,estimated,-0.4446666666666667
+FRED_DEXINUS_AVG,INR per USD (annual avg),2011,46.578,45.651,2.0306236446079984,% change,observed,
+FRED_DEXINUS_AVG,INR per USD (annual avg),2012,53.374,46.578,14.590579243419644,% change,observed,
+FRED_DEXINUS_AVG,INR per USD (annual avg),2013,58.515,53.374,9.632030576685269,% change,observed,8.751077821570972
+FRED_DEXINUS_AVG,INR per USD (annual avg),2014,60.995,58.515,4.238229513799885,% change,observed,9.486946444634933
+FRED_DEXINUS_AVG,INR per USD (annual avg),2015,64.107,60.995,5.102057545700478,% change,observed,6.3241058787285445
+FRED_DEXINUS_AVG,INR per USD (annual avg),2016,67.157,64.107,4.757670769182765,% change,observed,4.699319276227709
+FRED_DEXINUS_AVG,INR per USD (annual avg),2017,65.066,67.157,-3.113599475855078,% change,observed,2.2487096130093884
+FRED_DEXINUS_AVG,INR per USD (annual avg),2018,68.373,65.066,5.082531583315397,% change,observed,2.242200958881028
+FRED_DEXINUS_AVG,INR per USD (annual avg),2019,70.378,68.373,2.9324440934286766,% change,observed,1.6337920669629986
+FRED_DEXINUS_AVG,INR per USD (annual avg),2020,74.143,70.378,5.3496831396175,% change,observed,4.4548862721205245
+FRED_DEXINUS_AVG,INR per USD (annual avg),2021,73.935,74.143,-0.28053895849911026,% change,observed,2.6671960915156894
+FRED_DEXINUS_AVG,INR per USD (annual avg),2022,78.579,73.935,6.281192939744362,% change,observed,3.7834457069542506
+FRED_DEXINUS_AVG,INR per USD (annual avg),2023,82.571,78.579,5.080237722546732,% change,observed,3.6936305679306614
+FRED_DEXINUS_AVG,INR per USD (annual avg),2024,83.657,82.571,1.3152317399571345,% change,observed,4.225554134082743
+FRED_DEXINUS_AVG,INR per USD (annual avg),2025,87.147,83.657,4.171796741456202,% change,observed,3.5224220679866893
+FRED_DEXINUS_AVG,INR per USD (annual avg),2026,94.023,87.147,7.890116699370009,% change,estimated,4.459048393594448
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2011,2677.441,2349.894,13.938798941569285,% change,observed,
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2012,2965.559,2677.441,10.760946739816134,% change,observed,
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2013,3541.292,2965.559,19.413978949668497,% change,observed,14.70457487701797
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2014,4375.103,3541.292,23.54538964874966,% change,observed,17.90677177941143
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2015,4945.553,4375.103,13.038550178132935,% change,observed,18.66597292551703
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2016,4987.793,4945.553,0.8541006435478504,% change,observed,12.479346823476815
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2017,6235.299,4987.793,25.01118230046837,% change,observed,12.967944374049717
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2018,7425.958,6235.299,19.09545957619674,% change,observed,14.98691417340432
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2019,7940.21,7425.958,6.925059366077746,% change,observed,17.01056708091428
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2020,10201.521,7940.21,28.479234176426083,% change,observed,18.16658437290019
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2021,14371.662,10201.521,40.87763971666578,% change,observed,25.427311086389874
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2022,12231.349,14371.662,-14.892592102430468,% change,observed,18.154760596887133
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2023,12970.276,12231.349,6.041255138742252,% change,observed,10.675434250992522
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2024,17247.449,12970.276,32.9767307958597,% change,observed,8.04179794405716
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2025,20501.586,17247.449,18.867352499491364,% change,observed,19.295112811364437
+FRED_NASDAQCOM_AVG,NASDAQ Composite (annual avg),2026,24899.951,20501.586,21.45377923444558,% change,estimated,24.43262084326555
+WHEEBOX_BTECH_EMPLOYABILITY,Wheebox BTech 'employability' (test score share),2015,54.0,51.74,2.259999999999998,pp change,observed,
+WHEEBOX_BTECH_EMPLOYABILITY,Wheebox BTech 'employability' (test score share),2016,52.58,54.0,-1.4200000000000017,pp change,observed,
+WHEEBOX_BTECH_EMPLOYABILITY,Wheebox BTech 'employability' (test score share),2017,50.69,52.58,-1.8900000000000006,pp change,observed,-0.3500000000000014
+WHEEBOX_BTECH_EMPLOYABILITY,Wheebox BTech 'employability' (test score share),2018,51.52,50.69,0.8300000000000054,pp change,observed,-0.8266666666666657
+WHEEBOX_BTECH_EMPLOYABILITY,Wheebox BTech 'employability' (test score share),2019,57.09,51.52,5.57,pp change,observed,1.503333333333335
+WHEEBOX_BTECH_EMPLOYABILITY,Wheebox BTech 'employability' (test score share),2020,49.0,57.09,-8.090000000000003,pp change,observed,-0.5633333333333326
+WHEEBOX_BTECH_EMPLOYABILITY,Wheebox BTech 'employability' (test score share),2021,46.82,49.0,-2.1799999999999997,pp change,observed,-1.5666666666666675
+WHEEBOX_BTECH_EMPLOYABILITY,Wheebox BTech 'employability' (test score share),2022,55.15,46.82,8.329999999999998,pp change,observed,-0.6466666666666683
+WHEEBOX_BTECH_EMPLOYABILITY,Wheebox BTech 'employability' (test score share),2025,71.5,64.67,6.829999999999998,pp change,observed,4.326666666666665
+WHEEBOX_BTECH_EMPLOYABILITY,Wheebox BTech 'employability' (test score share),2026,70.15,71.5,-1.3499999999999943,pp change,observed,4.603333333333334
+AICTE_ENGG_DD_PASSED,AICTE engineering passed (degree+diploma),2013,1190038.0,1073553.0,10.85041912229765,% change,observed,
+AICTE_ENGG_DD_PASSED,AICTE engineering passed (degree+diploma),2014,1268737.0,1190038.0,6.613150168313964,% change,observed,
+AICTE_ENGG_DD_PASSED,AICTE engineering passed (degree+diploma),2015,1325039.0,1268737.0,4.437641528543734,% change,observed,7.3004036063851165
+AICTE_ENGG_DD_PASSED,AICTE engineering passed (degree+diploma),2016,1400258.0,1325039.0,5.676738571468465,% change,observed,5.575843422775388
+AICTE_ENGG_DD_PASSED,AICTE engineering passed (degree+diploma),2017,1219609.0,1400258.0,-12.901122507423635,% change,observed,-0.9289141358038121
+AICTE_ENGG_DD_PLACED,AICTE engineering placed (degree+diploma),2013,455399.0,412845.0,10.30750039361019,% change,observed,
+AICTE_ENGG_DD_PLACED,AICTE engineering placed (degree+diploma),2014,513427.0,455399.0,12.74223263555696,% change,observed,
+AICTE_ENGG_DD_PLACED,AICTE engineering placed (degree+diploma),2015,546462.0,513427.0,6.434215574950275,% change,observed,9.827982868039141
+AICTE_ENGG_DD_PLACED,AICTE engineering placed (degree+diploma),2016,561232.0,546462.0,2.7028411856634182,% change,observed,7.293096465390217
+AICTE_ENGG_DD_PLACED,AICTE engineering placed (degree+diploma),2017,552328.0,561232.0,-1.586509678706849,% change,observed,2.5168490273022814
+AICTE_ENGG_DD_PLACED,AICTE engineering placed (degree+diploma),2018,591856.0,552328.0,7.1566170826030895,% change,observed,2.7576495298532193
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2011,5.2,8.5,-3.3,pp change,observed,
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2012,5.5,5.2,0.2999999999999998,pp change,observed,
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2013,6.4,5.5,0.9000000000000004,pp change,observed,-0.6999999999999998
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2014,7.4,6.4,1.0,pp change,observed,0.7333333333333334
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2015,8.0,7.4,0.5999999999999996,pp change,observed,0.8333333333333334
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2016,8.3,8.0,0.3000000000000007,pp change,observed,0.6333333333333334
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2017,6.8,8.3,-1.5000000000000009,pp change,observed,-0.20000000000000018
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2018,6.5,6.8,-0.2999999999999998,pp change,observed,-0.5
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2019,3.9,6.5,-2.6,pp change,observed,-1.4666666666666668
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2020,-5.8,3.9,-9.7,pp change,observed,-4.199999999999999
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2021,9.7,-5.8,15.5,pp change,observed,1.0666666666666675
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2022,7.6,9.7,-2.0999999999999996,pp change,observed,1.2333333333333343
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2023,7.3,7.6,-0.2999999999999998,pp change,observed,4.366666666666667
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2024,7.2,7.3,-0.09999999999999964,pp change,observed,-0.8333333333333325
+IMF_NGDP_RPCH_IND,"India real GDP growth (IMF, FY basis)",2025,7.8,7.2,0.5999999999999996,pp change,estimated,0.06666666666666732

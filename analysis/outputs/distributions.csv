@@ -1,0 +1,24 @@
+distribution,category,value,source_grade,status
+NIRF engineering median salary by rank band (INR lakh),"NIRF engineering UG median salary (median of institute medians), rank band 1-10 | India",19.5,B,observed
+NIRF engineering median salary by rank band (INR lakh),"NIRF engineering UG median salary (median of institute medians), rank band 11-25 | India",13.8,B,observed
+NIRF engineering median salary by rank band (INR lakh),"NIRF engineering UG median salary (median of institute medians), rank band 26-50 | India",9.0,B,observed
+NIRF engineering median salary by rank band (INR lakh),"NIRF engineering UG median salary (median of institute medians), rank band 51-100 | India",8.1,B,observed
+NIRF engineering median salary by rank band (INR lakh),"NIRF engineering UG median salary (median of institute medians), rank band 101-150 | India",4.5,B,observed
+NIRF engineering median salary by rank band (INR lakh),"NIRF engineering UG median salary (median of institute medians), rank band 151-200 | India",4.0,B,observed
+NIRF placed share by rank band (%),"NIRF engineering UG placed share, rank band 1-10 | India",76.0,B,observed
+NIRF placed share by rank band (%),"NIRF engineering UG placed share, rank band 11-25 | India",80.8,B,observed
+NIRF placed share by rank band (%),"NIRF engineering UG placed share, rank band 26-50 | India",67.1,B,observed
+NIRF placed share by rank band (%),"NIRF engineering UG placed share, rank band 51-100 | India",70.1,B,observed
+NIRF placed share by rank band (%),"NIRF engineering UG placed share, rank band 101-150 | India",73.1,B,observed
+NIRF placed share by rank band (%),"NIRF engineering UG placed share, rank band 151-200 | India",67.6,B,observed
+"Flexiple SWE median salary by city (INR lakh, all experience)",Software engineer median salary - Bangalore (Flexiple platform data) | India - Bangalore,15.7,C,observed
+"Flexiple SWE median salary by city (INR lakh, all experience)",Software engineer median salary - Hyderabad (Flexiple platform data) | India - Hyderabad,10.4,C,observed
+"Flexiple SWE median salary by city (INR lakh, all experience)",Software engineer median salary - Chennai (Flexiple platform data) | India - Chennai,7.6,C,observed
+"Flexiple SWE median salary by city (INR lakh, all experience)",Software engineer median salary - Mumbai (Flexiple platform data) | India - Mumbai,9.7,C,observed
+"Flexiple SWE median salary by city (INR lakh, all experience)",Software engineer median salary - Pune (Flexiple platform data) | India - Pune,9.5,C,observed
+"Flexiple SWE median salary by city (INR lakh, all experience)",Software engineer median salary - Delhi (Flexiple platform data) | India - Delhi,14.1,C,observed
+IT services LTM attrition Q2 FY27 (%),hcltech,12.8,C,observed
+IT services LTM attrition Q2 FY27 (%),infosys,12.7,C,observed
+IT services LTM attrition Q2 FY27 (%),tcs,13.3,B,observed
+IT services LTM attrition Q2 FY27 (%),techm,11.7,C,observed
+IT services LTM attrition Q2 FY27 (%),wipro,13.8,C,observed
