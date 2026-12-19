@@ -205,3 +205,4 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - The headline forecasts did not change.
 - Wording: the 34% fall is in US master's programmes; the four-firm fresher counts include hiring abroad and all degrees.
 - Note for the owner: a personal email address is visible in the history of commits. Not changed, because removing it means rewriting history.
+- The new release check failed on GitHub at first. Cause: two forecasting models are fitted by a search that stops at slightly different points on Linux and macOS, so their test scores differ by less than 0.04%. The check now allows 0.1% for that one file and stays strict for everything else. The forecasts themselves are identical.

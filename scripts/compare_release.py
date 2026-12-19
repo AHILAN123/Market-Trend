@@ -3,7 +3,8 @@
 
     python scripts/compare_release.py <committed folder> <rebuilt folder>
 
-Different machines round the last digits of a calculation differently, so numbers may differ by one part in a million.
+Different machines round the last digits of a calculation differently, so numbers may differ by one part in a million
+(by one in a thousand for the model test scores, see FITTED).
 Anything else (a missing file, column or row, a changed value or text) is an error.
 """
 from __future__ import annotations
@@ -15,7 +16,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-TOLERANCE = 1e-6
+TOLERANCE = (1e-6, 1e-12)  # relative, absolute
+# ETS and ARIMA are fitted by a numerical search that stops at slightly different points on Linux and macOS,
+# which moves their test scores by less than 0.1%.
+FITTED = {"forecast_backtesting.csv": (1e-3, 1e-3)}
 
 
 def differences(a: Path, b: Path) -> list[str]:
@@ -29,11 +33,12 @@ def differences(a: Path, b: Path) -> list[str]:
         if list(x.columns) != list(y.columns) or len(x) != len(y):
             out.append(f"{name}: {len(x)} rows x {len(x.columns)} columns against {len(y)} x {len(y.columns)}")
             continue
+        rtol, atol = FITTED.get(name, TOLERANCE)
         for c in x.columns:
             diff = x[c] != y[c]
             if diff.any():
                 p, q = (pd.to_numeric(d.loc[diff, c], errors="coerce").to_numpy(float) for d in (x, y))
-                real = ~np.isclose(p, q, rtol=TOLERANCE, atol=1e-12)  # text becomes NaN, which never counts as close
+                real = ~np.isclose(p, q, rtol=rtol, atol=atol)  # text becomes NaN, which never counts as close
                 if real.any():
                     i = np.flatnonzero(diff)[np.flatnonzero(real)[0]]
                     with np.errstate(all="ignore"):

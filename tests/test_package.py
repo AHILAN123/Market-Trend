@@ -222,3 +222,9 @@ def test_release_comparison(tmp_path):
     assert cmp.differences(a, b)
     (b / "t.csv").write_text("x,y\n1.0,other\n")
     assert cmp.differences(a, b)
+    for name, same in (("t.csv", False), ("forecast_backtesting.csv", True)):  # only the model scores get the wider margin
+        for d, v in ((a, "1.0002"), (b, "1.0")):
+            for old in d.iterdir():
+                old.unlink()
+            (d / name).write_text(f"x\n{v}\n")
+        assert (cmp.differences(a, b) == []) is same, name
