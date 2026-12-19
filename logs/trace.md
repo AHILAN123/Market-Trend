@@ -214,3 +214,9 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - The page is built from `Questions/questions.csv`. The build stops if an answer uses a number its source file does not have. About 40 of the riskier answers were also compared with the source text by Claude.
 - Found while checking: one job site lists higher starting pay (Rs 4.2-4.9 lakh) than the press reports we use (Rs 3.0-3.4 lakh). The difference is now explained in the notes.
 - Dataset page: added a plain-words section at the top saying what one row is, what is inside by subject, what is not inside, and which file to open. It also says openly that 11,053 of the 14,958 rows are official statistics comparing countries. The counts are calculated from the data.
+
+## 2026-12-19: blog rewritten for the website
+- Owner asked for a stronger blog in their own style, with links to the repo inside the text, room for their photos, and a page for their website.
+- Their website has no posts yet, so the style comes from their notes, earlier blog draft and messages.
+- Added facts that a careful reader would raise: FY22 was a record year and FY21 was about 82,000; NASSCOM changed its counting around FY25; the hiring counts include all degrees and hiring abroad.
+- Owner suggested saying the questions came from X and Reddit. They did not (neither could be read), so the blog says "mostly on Quora".
