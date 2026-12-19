@@ -1,7 +1,7 @@
 file,raw_path,source_path,route,rows,bytes,sha256,action,synced_on
 ai_automation.csv,data/raw/global/ai_automation.csv,data/raw/collection/ai_automation.csv,global,155.0,54938,01eb4af182fa474d10f42b8aff9df17b027e345e60f03d7d4f8803cbfd6db59b,unchanged,2026-12-18
 current_2026_outlook_2027.csv,data/raw/india/current_2026_outlook_2027.csv,data/raw/collection/current_2026_outlook_2027.csv,india,147.0,46798,f247ce32a8991a815071d09ff0e93b4521c47365fa44d5989d0a1f08b1bcd92f,unchanged,2026-12-18
-global_events.csv,data/raw/global/global_events.csv,data/raw/collection/global_events.csv,global,25.0,16889,cd4471295a4056e1bea7bb04f20d2cc54d8a974b517c0a5081375287352595c9,unchanged,2026-12-18
+global_events.csv,data/raw/global/global_events.csv,data/raw/collection/global_events.csv,global,25.0,17004,04e2af1b33768bd8e2c8628aa08a66658e753368abb6a8610eb70e0054ace249,updated,2026-12-18
 global_macro_finance.csv,data/raw/global/global_macro_finance.csv,data/raw/collection/global_macro_finance.csv,global,687.0,217878,5403d5858246f46ca225d2b4128326e367c99ece8d5f8e30d790e6cfbade4d9d,unchanged,2026-12-18
 global_macro_finance_manual.csv,data/raw/global/global_macro_finance_manual.csv,data/raw/collection/global_macro_finance_manual.csv,global,98.0,32005,96f850ddce35e75f40517a4c3e9a3e6985a8d969cce9a811804d502eb1a91588,unchanged,2026-12-18
 graduate_supply_outcomes.csv,data/raw/india/graduate_supply_outcomes.csv,data/raw/collection/graduate_supply_outcomes.csv,india,255.0,102322,856591aa3970be617221f571588eef225251dab40e36d23c02eb2091f7411495,unchanged,2026-12-18

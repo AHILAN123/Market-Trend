@@ -10,7 +10,7 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 |---|---|---|---|
 | ai_automation.csv | global | 155 | unchanged |
 | current_2026_outlook_2027.csv | india | 147 | unchanged |
-| global_events.csv | global | 25 | unchanged |
+| global_events.csv | global | 25 | updated |
 | global_macro_finance.csv | global | 687 | unchanged |
 | global_macro_finance_manual.csv | global | 98 | unchanged |
 | graduate_supply_outcomes.csv | india | 255 | unchanged |
