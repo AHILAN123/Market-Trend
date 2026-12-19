@@ -92,7 +92,7 @@ Source repository (code, research notes, charts): https://github.com/AHILAN123/M
 
 An evidence-graded, reconciled dataset on how the global and Indian economy changed the job market for Indian
 computer-science undergraduates between 2010 and 2026, with scenario projections for 2027. It brings together
-3,277 sourced data points (IT industry revenue and headcount, fresher hiring, graduate supply, starting
+3,393 sourced data points (IT industry revenue and headcount, fresher hiring, graduate supply, starting
 salaries, macro and finance indicators, AI-and-jobs signals, international comparisons), annual panels built
 from them, an event-impact matrix, 2027 scenarios and forecast backtests.
 
@@ -102,7 +102,7 @@ Every row carries three provenance fields:
 - `source_grade` (A-D): how much to trust it;
 - `status` (observed, estimated or projected): what kind of number it is.
 
-The release has 15 CSV files and 6,430 rows in total.
+The release has 15 CSV files and 6,685 rows in total.
 
 Headline pattern in the data: the industry kept growing, but it stopped hiring at the bottom.
 NASSCOM industry revenue rose from about US$227bn (FY22) to US$315bn (FY26), while net hiring fell from about
@@ -142,7 +142,7 @@ side by side and records why they differ.
 
 | File | Rows | Size | Description |
 |---|---:|---:|---|
-| `observations.csv` | 3,277 | 1,700 KB | Every sourced data point in long format (one row per series x period), including ranges and non-numeric values. The master table. |
+| `observations.csv` | 3,393 | 1,765 KB | Every sourced data point in long format (one row per series x period), including ranges and non-numeric values. The master table. |
 | `india_it_employment_annual.csv` | 77 | 25 KB | Annual India IT / IT-BPM panel: NASSCOM revenue, headcount and net additions (original vs GCC-restated basis), GCC headcount, company headcounts from public disclosures, derived net additions. |
 | `fresher_hiring_estimates.csv` | 27 | 9 KB | All competing estimates of Indian IT fresher (entry-level) hiring, side by side, with estimator, scope and measure. The bottom-up company sum is a separate, explicitly partial row. |
 | `graduate_supply_annual.csv` | 117 | 54 KB | Engineering / CS graduate supply (AISHE, AICTE, NIRF, PLFS-based) by academic year and definition family. Families are never spliced. |
@@ -153,9 +153,9 @@ side by side and records why they differ.
 | `global_india_transmission_matrix.csv` | 29 | 20 KB | How each global event transmitted to Indian sectors, companies, policy and CS-graduate employment. |
 | `scenarios_2027.csv` | 58 | 51 KB | Conservative / base / optimistic 2027 scenarios with P5-P95 Monte Carlo intervals. Projections, not data. |
 | `forecast_backtesting.csv` | 60 | 19 KB | Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models. |
-| `source_registry.csv` | 634 | 482 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
-| `data_dictionary.csv` | 1,188 | 699 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
-| `contradictory_evidence_register.csv` | 17 | 14 KB | Documented conflicts between sources (claim A vs claim B), why they differ, and how the project treats them. |
+| `source_registry.csv` | 675 | 515 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
+| `data_dictionary.csv` | 1,285 | 756 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
+| `contradictory_evidence_register.csv` | 18 | 15 KB | Documented conflicts between sources (claim A vs claim B), why they differ, and how the project treats them. |
 | `excluded_series.csv` | 58 | 30 KB | Pointer rows for series NOT redistributed (licensing or verification), with reason, URL and how to obtain them. |
 
 Plus `README.md` (this card), `USING_THIS_DATA.md` (a plain-language guide with worked pandas examples for
@@ -238,7 +238,7 @@ Every data table has `source_url`, `source_grade` and `status`. Full variable de
 | C | Secondary report with unclear method, aggregator, or a single press relay | Staffing-firm surveys via press, aggregators, blogs citing filings | Supporting evidence, ranges |
 | D | Unverified, self-described illustrative, snippet-only or anecdotal | Unattributed figures, social posts, search snippets | Never used for major conclusions (`qa_flags` marks them) |
 
-Grade mix in `observations.csv`: A 2,018, B 647, C 561, D 51.
+Grade mix in `observations.csv`: A 2,033, B 717, C 589, D 54.
 In tables without a single source per row, the grade is assigned as follows (documented in the `grade_basis`
 column):
 
@@ -258,8 +258,8 @@ column):
 
 The research cutoff is **2026-12-18**. No row dated after the cutoff is labelled `observed`. The pipeline
 reclassifies future-dated "observed" rows to `projected`, and this release is validated for it. Status counts in
-`observations.csv`: observed 2,824, estimated 248, projected
-205.
+`observations.csv`: observed 2,871, estimated 305, projected
+217.
 
 Period conventions:
 
@@ -320,9 +320,9 @@ Every row is tagged with an `access_class`. Counts in `observations.csv`:
 - `open_statistics` (1,802 rows): official and intergovernmental statistics (IMF,
   World Bank, FRED-hosted public series, RBI, MoSPI, PIB, Eurostat, NY Fed, BLS and others), reused with
   attribution under their terms.
-- `cited_public_source` (1,204 rows): individual figures quoted from public
+- `cited_public_source` (1,287 rows): individual figures quoted from public
   articles, reports and company statements, each with its link.
-- `restricted_platform_summary` (260 rows): figures that originate from
+- `restricted_platform_summary` (293 rows): figures that originate from
   scraped, paywalled or ToS-restricted platforms (for example Levels.fyi, Naukri JobSpeak, Indeed Hiring Lab
   posts, Crunchbase News, Tracxn, Moneycontrol, Bloomberg, layoffs.fyi). Only individual summary figures as cited
   publicly are kept, each with its link, never bulk series.

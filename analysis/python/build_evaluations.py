@@ -8,6 +8,7 @@ Writes
   evaluations/data_quality/data_quality_report.md
   evaluations/model_quality/model_evaluation_report.md
   evaluations/model_quality/forecast_backtesting.csv           (copy of data/forecasts/)
+  evaluations/README.md                                        (plain-language guide)
   evaluations/research_limitations.md
   evaluations/unresolved_questions.md
   evaluations/contradictory_evidence_register.csv
@@ -25,17 +26,18 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import EVALS, FORECASTS, OUTPUTS, PROCESSED, REGISTRY, TODAY_STR, load_long, md_table, write_csv
+from common import (EVALS, FORECASTS, NOTES_DATA, NON_OBSERVATION_FILES, OUTPUTS, PROCESSED, REGISTRY, SCHEMA, TODAY_STR,
+                    load_long, md_table, write_csv)
 
 # ------------------------------------------------------------------------------------------------
 # Scorecard: 1 = absent/poor, 2 = weak, 3 = adequate with clear gaps, 4 = good, 5 = meets the brief fully.
 # ------------------------------------------------------------------------------------------------
 SCORES = [
     # dimension, criterion, score, basis
-    ("Source quality", "Primary-source coverage", 3, "19% of 532 distinct URLs are official/government/central-bank; 64% of sources graded A or B; much company data reaches us through C-grade aggregators."),
+    ("Source quality", "Primary-source coverage", 3, "{official_pct}% of {n_sources} distinct URLs are official/government/central-bank; {ab_pct}% of sources graded A or B; much company data reaches us through C-grade aggregators."),
     ("Source quality", "Global source coverage", 3, "IMF, FRED, World Bank, Crunchbase, Eurostat, NY Fed and Indeed are present; China, Japan and Korea are thin."),
     ("Source quality", "Indian source coverage", 3, "RBI, MoSPI/PLFS, AICTE, AISHE, NASSCOM and DPIIT are present, but many primary pages were 403 and read via snippets."),
-    ("Source quality", "Academic coverage", 2, "20 academic/independent sources, mostly US AI-labour papers; little Indian labour-economics literature."),
+    ("Source quality", "Academic coverage", 2, "{n_academic} academic/independent sources, mostly US AI-labour papers; little Indian labour-economics literature."),
     ("Source quality", "Industry coverage", 4, "NASSCOM, Zinnov, Naukri, Xpheno, TeamLease, Quess, Gartner, Crunchbase and Tracxn are all represented."),
     ("Source quality", "Independent research coverage", 2, "Few independent Indian studies (Avanti Fellows PLFS tabulation, ILO-IHD); most numbers come from vendors or industry bodies."),
     ("Source quality", "Niche/community sources", 2, "Used sparingly and flagged grade D; no systematic Reddit, Glassdoor or Blind evidence."),
@@ -44,11 +46,11 @@ SCORES = [
     ("Source quality", "Independent corroboration", 2, "Most key labour figures rest on one relay of one primary (e.g. Xpheno 600k->120k, Q2 FY27 company headcounts)."),
     ("Data quality", "Completeness", 2, "Core Indian labour series have gaps (TCS FY13-16, FY19; NASSCOM FY17-18, FY20; no annual fresher series)."),
     ("Data quality", "Missingness handling", 4, "Gaps are kept as gaps, gap rows are retained and no interpolation is done anywhere."),
-    ("Data quality", "Reliability", 3, "1,882 grade-A observations (mostly macro), but the employment series are largely B/C; 50 grade-D rows are flagged."),
+    ("Data quality", "Reliability", 3, "{n_a} grade-A observations (mostly macro), but the employment series are largely B/C; {n_d} grade-D rows are flagged."),
     ("Data quality", "Consistency", 3, "Units and status vocabularies are clean; cross-file restatements exist under different series IDs."),
     ("Data quality", "Comparability", 2, "Multiple breaks: NASSCOM GCC restatement, EUS->PLFS, PLFS CWS revamp, GDP/CPI rebasing, AICTE definitional families, Wipro rounding."),
     ("Data quality", "Definitions documented", 4, "Basis/definition notes are carried per row and per panel; definition families are never spliced."),
-    ("Data quality", "Duplicates", 4, "98 exact duplicates removed with a log; 0 same-key value conflicts; stable obs_id."),
+    ("Data quality", "Duplicates", 4, "{n_dup} exact duplicates removed with a log; {n_conflict} rows flagged as same-key value conflicts; stable obs_id."),
     ("Data quality", "Units", 4, "Units recorded per row; ranges stored as bounds rather than averaged."),
     ("Data quality", "Outliers", 3, "Suspect values flagged (Cognizant CY2012, AICTE placed > graduates), but there is no systematic outlier screen beyond the YoY z-scores in the data-quality report."),
     ("Data quality", "Temporal coverage", 2, "Macro 2010-2027 is good; labour-market series mostly start in FY21 or later."),
@@ -217,6 +219,12 @@ CONTRADICTIONS = [
          claim_b="The 10-K was not consulted", source_b="-", grade_b="-", nature="probable aggregator error",
          explanation="A non-monotonic dip that is inconsistent with company growth at the time.", status="unresolved",
          treatment="Kept and flagged; it affects the Cognizant backtests and break tests", confidence="LOW"),
+    dict(id="C18", topic="Freshers hired by GCCs per year",
+         claim_a="About 1.5 lakh in FY26 and 1.5-1.7 lakh forecast for FY27; its CEO said about 1.3 lakh in Aug 2026, up from 85,000 a year earlier", source_a="TeamLease Digital (via Gigantum, Sea and Job)", grade_a="C",
+         claim_b="About 60,000 forecast for FY27; 15-20% of foundit's projected 2026 GCC hires gives 77,000-102,000", source_b="HAN Digital; project calculation from foundit and Adecco", grade_b="C/D",
+         nature="who counts as a fresher (graduates only, 0-2 years or 0-3 years); all degrees, not CS only",
+         explanation="The same TeamLease article counts only about 72,000 people with 0-2 years' experience, so its 1.5 lakh probably uses a wider definition.", status="unresolved",
+         treatment="Reported as a range, roughly 0.6-1.5 lakh a year, all degrees; not used as a point estimate", confidence="LOW"),
 ]
 
 LIMITATIONS = """# Research limitations
@@ -393,10 +401,104 @@ def model_report(summ: pd.DataFrame) -> str:
     return "\n".join(lines)
 
 
+def live_counts(df: pd.DataFrame) -> dict:
+    """Counts quoted in the scorecard, computed from the data so they cannot go stale."""
+    reg = pd.read_csv(REGISTRY / "source_registry.csv")
+    raw = 0
+    for f in NOTES_DATA.glob("*.csv"):
+        if f.name not in NON_OBSERVATION_FILES:
+            d = pd.read_csv(f, dtype=str)
+            raw += len(d) if set(SCHEMA) <= set(d.columns) else 0
+    return dict(n_sources=f"{len(reg):,}", official_pct=round(reg["source_type"].str.startswith("official").mean() * 100),
+                ab_pct=round(reg["grade"].isin(["A", "B"]).mean() * 100),
+                n_academic=int(reg["source_type"].str.startswith("academic").sum()),
+                n_a=f"{(df['source_grade'] == 'A').sum():,}", n_d=int((df["source_grade"] == "D").sum()),
+                n_dup=raw - len(df), n_conflict=int(df["conflict_group"].notna().sum()))
+
+
+def guide(df, sc, dim, fd, cr, summ) -> str:
+    """evaluations/README.md: what each measure means, for a reader with no statistics background."""
+    reg = pd.read_csv(REGISTRY / "source_registry.csv")
+    share = (df["source_grade"].value_counts(normalize=True) * 100).round().astype(int)
+    h1 = summ[(summ["series"] == "ict_exports_wdi") & (summ["horizon"] == 1)].set_index("model")
+    d, nv = h1.loc["drift"], h1.loc["naive"]
+    m = dim.set_index("dimension")["mean"]
+    conf = fd["confidence"].value_counts()
+    plain = {"Source quality": "Are the numbers from good places, and do separate sources agree?",
+             "Data quality": "Is the data complete, consistent and fairly comparable over time?",
+             "Analytical quality": "Are the methods suitable, and are the claims no stronger than the evidence?",
+             "Reporting quality": "Is everything labelled, sourced, open about its gaps and repeatable?"}
+    L = ["# How to judge this project", "",
+         "This page explains every measure we use to check our own work, in plain words. You don't need statistics to read it.", "",
+         f"**Short version:** the project scores **{sc['score_1_to_5'].mean():.1f} out of 5**. Trust the direction of the trends more than the exact "
+         "numbers, and treat the 2027 figures as informed estimates.", "",
+         "## 1. The overall score", "",
+         f"We scored the project on {len(sc)} criteria, from 1 (poor) to 5 (does everything the brief asked).", "",
+         "| Part | Score | The question it answers |", "|---|---|---|"]
+    L += [f"| {k} | {m[k]:.1f} / 5 | {v} |" for k, v in plain.items()]
+    L += ["", "![Scorecard](../visualizations/evals/research_quality_scorecard.png)", "",
+          "These are our own scores, so be sceptical of them. The reason for each one is in the "
+          "[full scorecard](research_quality/research_quality_scorecard.md), so you can disagree with specifics.", "",
+          "## 2. Source grades: where did a number come from?", "",
+          "| Grade | Meaning | Share of data points |", "|---|---|---|",
+          f"| A | Official: government data, regulators, company filings | {share.get('A', 0)}% |",
+          f"| B | Research groups and industry bodies with a known method, or solid reporting of them | {share.get('B', 0)}% |",
+          f"| C | Ordinary press, staffing firms, data aggregators | {share.get('C', 0)}% |",
+          f"| D | Blogs and community posts. Never used alone for a main finding | {share.get('D', 0)}% |", "",
+          f"There are {len(df):,} data points from {len(reg):,} sources. One catch: most grade A data is about the economy (GDP, prices, exports). "
+          "The numbers about **fresher hiring** are mostly B and C, because nobody publishes an official count.", "",
+          "![Source grades by topic](../visualizations/evals/source_grade_mix.png)", "",
+          "## 3. Confidence: how sure are we of each finding?", "",
+          "| Rating | What it means | Findings |", "|---|---|---|",
+          f"| HIGH | Several good sources agree | {conf.get('HIGH', 0)} |",
+          f"| MODERATE | The direction is clear, the exact size is not | {conf.get('MODERATE', 0)} |",
+          f"| LOW | A reasonable estimate that could easily be wrong. Most 2027 numbers are here | {conf.get('LOW', 0)} |",
+          f"| INSUFFICIENT EVIDENCE | People say it, but the data can't show it | {conf.get('INSUFFICIENT EVIDENCE', 0)} |", "",
+          "![Confidence by finding](../visualizations/evals/confidence_by_finding.png)", "",
+          "## 4. Observed, estimated or projected?", "",
+          "Every data point carries one of three labels. **Observed** means it happened and someone reported it. **Estimated** means it was worked out "
+          "from other numbers. **Projected** means it is a forecast. Nothing dated after 18 December 2026 can be labelled observed, and an automatic test enforces that.", "",
+          "## 5. How we tested the forecasts", "",
+          "We hid the recent years, asked each model to predict them, and compared its answers with what really happened. "
+          "India's ICT exports, one year ahead, as the example:", "",
+          "| Measure | In plain words | Example |", "|---|---|---|",
+          f"| Average miss (MAE) | How far off, in real units | ${d['MAE']:.1f}bn |",
+          f"| Average miss in % (MAPE) | The same, as a share of the true value | {d['MAPE_pct']:.1f}% |",
+          f"| Versus a simple guess (naive) | Does it beat assuming next year equals this year? | Yes: {d['MAPE_pct']:.1f}% against {nv['MAPE_pct']:.1f}% |",
+          f"| Bias | Does it keep missing in the same direction? | {'Too low' if d['bias'] < 0 else 'Too high'} by ${abs(d['bias']):.1f}bn on average |",
+          f"| Coverage | An 80% range should contain the truth 8 times in 10 | It did {d['coverage_80'] * 10:.0f} times in 10 |", "",
+          "Simple models did as well as or better than complicated ones, so we use the simple ones. **Fresher hiring can't be tested this way** because there "
+          "isn't enough history. Its 2027 range comes from stated assumptions instead.", "",
+          "![Forecast tests](../visualizations/evals/forecast_backtest_vs_baseline.png)", "",
+          "More detail: [model evaluation](model_quality/model_evaluation_report.md).", "",
+          "## 6. When sources disagree", "",
+          f"We found {len(cr)} important conflicts. Each one is written down with both claims, why they differ and what we did: "
+          "[contradictions register](contradictory_evidence_register.csv). The best known is the claim that fresher hiring fell from 600,000 to 120,000. "
+          "It comes from one staffing firm that has not published its method, so we report a range instead.", "",
+          "## 7. Check a number yourself", "",
+          "1. Find it in `dataset_release/observations.csv` (search the series name).",
+          "2. Read `source_grade` and `status` in that row.",
+          "3. Open `source_url` and compare.",
+          "4. Wrong or out of date? Open a **Dispute a figure** issue.", "",
+          "## All the files", "",
+          "| File | What's in it |", "|---|---|",
+          "| [research_quality_scorecard.md](research_quality/research_quality_scorecard.md) | Every score, with its reason |",
+          "| [data_quality_report.md](data_quality/data_quality_report.md) | Gaps, odd values and breaks in the data |",
+          "| [model_evaluation_report.md](model_quality/model_evaluation_report.md) | Full forecast tests |",
+          "| [source_coverage_matrix.csv](source_quality/source_coverage_matrix.csv) | Sources by topic and type |",
+          "| [contradictory_evidence_register.csv](contradictory_evidence_register.csv) | Conflicting claims and how each was handled |",
+          "| [research_limitations.md](research_limitations.md) | What this project can't tell you |",
+          "| [unresolved_questions.md](unresolved_questions.md) | What we still don't know, and what would settle it |", "",
+          "*Built by `analysis/python/build_evaluations.py`, so the numbers here always match the data.*", ""]
+    return "\n".join(L)
+
+
 def main():
     df = load_long()
     rq = EVALS / "research_quality"
     sc = pd.DataFrame(SCORES, columns=["dimension", "criterion", "score_1_to_5", "basis"])
+    counts = live_counts(df)
+    sc["basis"] = [b.format(**counts) for b in sc["basis"]]
     write_csv(sc, rq / "scorecard_scores.csv")
     dim = sc.groupby("dimension", sort=False)["score_1_to_5"].agg(["mean", "min", "max", "count"]).round(2).reset_index()
     write_csv(dim, rq / "scorecard_dimension_means.csv")
@@ -423,6 +525,7 @@ def main():
     mq.mkdir(parents=True, exist_ok=True)
     shutil.copy2(FORECASTS / "forecast_backtesting.csv", mq / "forecast_backtesting.csv")
     (mq / "model_evaluation_report.md").write_text(model_report(summ), encoding="utf-8")
+    (EVALS / "README.md").write_text(guide(df, sc, dim, fd, cr, summ), encoding="utf-8")
     (EVALS / "research_limitations.md").write_text(LIMITATIONS.format(today=TODAY_STR), encoding="utf-8")
     (EVALS / "unresolved_questions.md").write_text(UNRESOLVED.format(today=TODAY_STR), encoding="utf-8")
     print(dim.to_string())

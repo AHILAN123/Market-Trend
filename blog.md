@@ -64,7 +64,7 @@ The degree isn't the ticket anymore; India makes 3 lakh of them a year. What get
 Don't, blindly. That's why it's open:
 
 - Every number links to its source and has a grade, so you can filter to only government data and filings and see what still holds.
-- When sources disagree I didn't pick the convenient one. There's a list of 17 contradictions and how each was handled.
+- When sources disagree I didn't pick the convenient one. There's a list of 18 contradictions and how each was handled.
 - The forecasts were tested on past years. Simple models beat fancy ones, so I used the simple ones.
 - I graded the project myself: **3 out of 5**. The reporting is solid, the evidence is patchy (little 2010–15 sector data, no official CS-only job data).
 - Parts of this exist already: Avanti Fellows' open PLFS/AICTE/NIRF pipelines [11] and Stanford's "Canaries" for the US [10]. What didn't exist was a CS-specific, graded, open timeline tying it all together.

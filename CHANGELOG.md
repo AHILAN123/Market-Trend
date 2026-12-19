@@ -13,7 +13,7 @@ First public release.
 - 9 research-stream notes, a full report and 7 companion reports (history 2010–20, present 2020–26, 2027 forecast, global context, transmission, international comparison, executive synthesis)
 - 21 sector one-pagers in a five-part structure, with fresher-accessibility ratings
 - Reproducible Python pipeline: datasets, structural-break tests, exploratory econometrics, 2027 scenarios with rolling-origin backtests, 33 charts, 23+ tests
-- Evaluations: quality scorecard (3.0/5), source coverage, data and model quality, contradictions register (17 items), limitations, open questions
+- Evaluations: quality scorecard (3.0/5), source coverage, data and model quality, contradictions register (18 items), limitations, open questions
 - Open dataset release (`dataset_release/`), student explainer tool (`tool/`), contribution templates
 
 ### Forecasts frozen in this release (to be scored in later releases)

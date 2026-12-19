@@ -148,3 +148,12 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Fixed both, replaced typed-in sample sizes with computed ones, and added a test that fails if two source files disagree on the same series and period. Checked 5 shared series: no conflicting values. Verified in a clean clone on Python 3.11 and the latest version.
 - Result overturned: the correlation between Indian startup funding and the US Fed funds rate was -0.98 on 5 points (2021-2025) and is -0.20 on 9 points (2014-2025). The early figure was driven by the 2021 spike. 2023-2025 funding is close to the 2017-2020 level, so 2021-22 was the anomaly.
 - To do: the README, blog and explanation still word the rate hikes as the cause of the funding fall. Reword in the next text pass.
+
+## 2026-12-19: evaluation guide, GCC panel merged, CI green
+- GitHub CI passed on main and the branch (6ede0e0, fb149b4), on Python 3.11 and the latest version.
+- Event matrix: confidence that the Fed tightening affected CS hiring lowered from HIGH to MODERATE. Wording corrected in the README, blog, explanation and two reports.
+- Added `evaluations/README.md`, a plain-language guide to every measure. It is generated from the data, as are the scorecard counts that used to be typed in (they had gone stale: 532 sources against an actual 634).
+- Charts no longer change on rebuild unless their data changes (fixed SVG ids, no timestamp).
+- Merged the Big Tech and GCC panel (116 rows). It fills the biggest gap: GCC fresher hiring is roughly 0.6-1.5 lakh a year, all degrees. Estimates conflict, so this is now contradiction C18. Five "announced plan" rows are labelled projected.
+- Open: 2027 real starting pay. The report assumes flat nominal pay (about -5% real). The model's base case assumes 0-5% nominal growth (-2.7% real), but pay has grown only about 0.3% a year since 2007. To be settled with the firm panel's pay data before v1.0.0 is tagged.
+- Still running: GoI vs world data, IT services panel, startups/quant/consulting panel, media sweep.

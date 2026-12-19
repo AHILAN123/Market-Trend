@@ -47,6 +47,7 @@ plt.rcParams.update({
     "xtick.color": INK2, "ytick.color": INK2, "axes.spines.top": False, "axes.spines.right": False,
     "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6, "axes.axisbelow": True,
     "legend.frameon": False, "lines.linewidth": 2, "lines.markersize": 6, "svg.fonttype": "none",
+    "svg.hashsalt": "market-trend",  # stable ids, so an unchanged chart gives an unchanged file
     "font.family": "DejaVu Sans",
 })
 
@@ -72,7 +73,7 @@ def finish(fig, folder, name, title, source, note="", brief_no="", subtitle=""):
     out = VIS / folder
     out.mkdir(parents=True, exist_ok=True)
     fig.savefig(out / f"{name}.png", dpi=150)
-    fig.savefig(out / f"{name}.svg")
+    fig.savefig(out / f"{name}.svg", metadata={"Date": None})
     plt.close(fig)
     INDEX.append(dict(path=f"visualizations/{folder}/{name}.png", svg=f"visualizations/{folder}/{name}.svg", title=title,
                       brief_chart=brief_no, source=source))

@@ -10,7 +10,8 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 |---|---|---|---|
 | ai_automation.csv | global | 155 | unchanged |
 | current_2026_outlook_2027.csv | india | 147 | unchanged |
-| global_events.csv | global | 25 | updated |
+| firms_bigtech_gcc.csv | india | 116 | copied |
+| global_events.csv | global | 25 | unchanged |
 | global_macro_finance.csv | global | 687 | unchanged |
 | global_macro_finance_manual.csv | global | 98 | unchanged |
 | graduate_supply_outcomes.csv | india | 255 | unchanged |
@@ -33,6 +34,7 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 - `global_macro_finance_manual.csv`: 98 rows loaded
 - `international_comparisons.csv`: 891 rows loaded
 - `current_2026_outlook_2027.csv`: 147 rows loaded
+- `firms_bigtech_gcc.csv`: 116 rows loaded
 - `graduate_supply_outcomes.csv`: 255 rows loaded
 - `india_it_gcc_startups.csv`: 283 rows loaded
 - `india_macro_labour.csv`: 430 rows loaded
@@ -48,26 +50,26 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 
 - Status values outside {observed, estimated, projected}: 0.
 - Grade values outside {A, B, C, D}: 0.
-- Period parsing: 'YYYY-YY' tokens read as split (academic/fiscal) years when every such token in the series has second part = first+1; otherwise as calendar months. Result: 197 academic/split-year rows, 667 month rows.
+- Period parsing: 'YYYY-YY' tokens read as split (academic/fiscal) years when every such token in the series has second part = first+1; otherwise as calendar months. Result: 205 academic/split-year rows, 705 month rows.
 - Indian fiscal years (FYyyyy, FYyy, FYyyyy-yy) map to Apr(yyyy-1)-Mar(yyyy); quarters Qn FYyy to the matching Indian FY quarter unless an explicit month range in parentheses overrides it (e.g. Accenture's Sep-Aug year).
 - `year_key` = decimal year of period end; it is a sort key only, not a value.
 
 | period_type | rows |
 |---|---|
-| calendar_year | 1780 |
-| month | 667 |
-| fiscal_year | 400 |
+| calendar_year | 1806 |
+| month | 705 |
+| fiscal_year | 413 |
 | quarter_cy | 305 |
 | date | 222 |
-| academic_year | 197 |
-| range | 130 |
+| academic_year | 205 |
+| range | 133 |
+| approx_year | 114 |
 | quarter_fy | 102 |
-| approx_year | 93 |
 | survey_year | 66 |
 | unknown | 26 |
+| month_range | 17 |
 | half_fy | 13 |
 | half_cy | 10 |
-| month_range | 10 |
 | multi_year | 5 |
 | us_fiscal_year | 4 |
 
@@ -75,14 +77,14 @@ Rows whose period is approximate, a range or unparsed (kept, flagged in `parse_f
 
 | parse_flag | rows |
 |---|---|
-| range | 135 |
-| approximate | 93 |
+| range | 138 |
+| approximate | 114 |
 | split_year_slash | 28 |
 | unparsed | 26 |
-| qualified_year | 21 |
+| qualified_year | 26 |
 | forecast_vintage | 12 |
+| season_or_qualified | 11 |
 | non_indian_fy | 9 |
-| season_or_qualified | 8 |
 | us_fy_cap_season | 4 |
 | target_year | 3 |
 | cumulative_to_quarter | 1 |
@@ -108,10 +110,10 @@ Rows whose period is approximate, a range or unparsed (kept, flagged in `parse_f
 |---|---|
 | FUTURE_DATED_OBSERVED_VALUE | 1 |
 | future_dated_observed_event | 1 |
-| gap_row_no_value | 5 |
-| grade_D_not_for_major_conclusions | 51 |
+| gap_row_no_value | 7 |
+| grade_D_not_for_major_conclusions | 54 |
 | nonnumeric_value | 6 |
-| range_value | 38 |
+| range_value | 49 |
 | unparsed_period | 25 |
 | verification_caveat_in_notes | 71 |
 
@@ -122,7 +124,7 @@ Future-dated rows marked `observed` in the source (they describe a scheduled pol
 | UK_GRAD_ROUTE_LEN | from 2027-01-01 | 18 | observed | projected | international_comparisons.csv |
 | EU_AIA_HR_ANNEXIII | 2027-12-02 | deferred | observed | projected | current_2026_outlook_2027.csv |
 
-**Output:** `data/processed/observations_long.csv`: 3928 rows, 1236 series, 628 distinct source URLs, from 12 files.
+**Output:** `data/processed/observations_long.csv`: 4044 rows, 1333 series, 669 distinct source URLs, from 13 files.
 
 ## 6. Curated panels
 

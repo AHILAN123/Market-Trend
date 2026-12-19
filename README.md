@@ -58,15 +58,17 @@ The fastest-growing sectors (semiconductors, manufacturing under PLI, energy, da
 
 ## How much should you trust this? (evals)
 
+New to this? Start with the [plain-language guide to every measure](evaluations/README.md).
+
 | | |
 |---|---|
 | ![Scorecard](visualizations/evals/research_quality_scorecard.png) | ![Confidence](visualizations/evals/confidence_by_finding.png) |
 | ![Source grades](visualizations/evals/source_grade_mix.png) | ![Backtests](visualizations/evals/forecast_backtest_vs_baseline.png) |
 
-- **Overall quality score: 3.0 / 5**, self-assessed and deliberately strict. The reporting is solid, but the evidence base is thin in places: little 2010–15 sector data, no official CS-only outcomes data, and no count of GCC fresher hiring.
+- **Overall quality score: 3.0 / 5**, self-assessed and deliberately strict. The reporting is solid, but the evidence base is thin in places: little 2010–15 sector data, no official CS-only outcomes data, and no agreed count of how many freshers GCCs hire (estimates run from 0.6 to 1.5 lakh a year, all degrees).
 - **Directions are reliable; levels are uncertain.** Trends rated HIGH or MODERATE have several sources behind them. The 2027 numbers are rated LOW.
 - **Forecasts were backtested.** Simple models (drift) beat complex ones on these short series, so the forecasts rely on simple models plus transparent scenario arithmetic.
-- 17 conflicting figures are logged and explained → [contradictions register](evaluations/contradictory_evidence_register.csv) · [limitations](evaluations/research_limitations.md) · [open questions](evaluations/unresolved_questions.md)
+- 18 conflicting figures are logged and explained → [contradictions register](evaluations/contradictory_evidence_register.csv) · [limitations](evaluations/research_limitations.md) · [open questions](evaluations/unresolved_questions.md)
 
 ---
 
