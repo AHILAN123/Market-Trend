@@ -46,8 +46,12 @@ Growth-rate Chow tests (shift in mean YoY growth) at the candidate dates, p-valu
 | label | 2020 | 2022 | 2023 |
 |---|---|---|---|
 | Cognizant headcount (CY, log) | 0.192 | 0.211 | 0.180 |
+| Computer engineering enrolment (AISHE, log; year the session starts) | 0.001 | 0.026 |  |
+| Computer engineering graduates (AISHE, log; year the session starts) | 0.025 | 0.329 |  |
 | India ICT services exports (WDI, log USD) | 0.026 | 0.081 | 0.490 |
 | India services exports (WDI, log USD) | 0.327 | 0.128 | 0.779 |
+| India venture deals (Bain, log count) | 0.728 | 0.547 | 0.541 |
+| India venture funding (Bain, log USD) | 0.771 | 0.174 | 0.387 |
 | India youth unemployment 15-24 (ILO modelled, %) | 0.214 | 0.334 | 0.926 |
 | Infosys headcount (log) | 0.455 | 0.439 | 0.043 |
 | Wipro headcount (log; rounded pre-FY25) | 0.997 | 0.624 | 0.081 |
@@ -61,6 +65,10 @@ Least-squares segmentation (BIC-selected):
 | Infosys headcount (log) | 2013, 2022 |
 | Cognizant headcount (CY, log) | 2016 |
 | Wipro headcount (log; rounded pre-FY25) | 2022 |
+| Computer engineering enrolment (AISHE, log; year the session starts) | 2015, 2020 |
+| Computer engineering graduates (AISHE, log; year the session starts) | 2017, 2020 |
+| India venture funding (Bain, log USD) | 2021 |
+| India venture deals (Bain, log count) | 2017, 2023 |
 | India youth unemployment 15-24 (ILO modelled, %) | 2019, 2022 |
 | Infosys net additions (derived, persons) | 2021, 2024 |
 | Cognizant net additions (derived, persons) | none |

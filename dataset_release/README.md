@@ -114,7 +114,7 @@ Every row carries three provenance fields:
 - `source_grade` (A-D): how much to trust it;
 - `status` (observed, estimated or projected): what kind of number it is.
 
-The release has 18 CSV files and 19,297 rows in total.
+The release has 18 CSV files and 19,343 rows in total.
 
 Headline pattern in the data: the industry kept growing, but it stopped hiring at the bottom.
 NASSCOM industry revenue rose from about US$227bn (FY22) to US$315bn (FY26), while net hiring fell from about
@@ -161,14 +161,14 @@ side by side and records why they differ.
 | `fresher_salary_real.csv` | 8 | 4 KB | Mass-recruiter fresher CTC (nominal) deflated to 2010 and 2025 prices with the World Bank CPI. |
 | `macro_global_annual.csv` | 425 | 124 KB | Annual global macro-finance panel (policy rates, yields, oil, FX, VC funding, US labour) from FRED, IMF, ECB and cited sources. |
 | `macro_india_annual.csv` | 393 | 120 KB | Annual India macro panel (GDP, inflation, rates, trade, labour force) from World Bank, IMF, RBI, MoSPI. |
-| `event_impact_matrix.csv` | 62 | 48 KB | Global and Indian events / policies (2008-2027) with mechanism, affected sectors, evidence and confidence. |
-| `global_india_transmission_matrix.csv` | 29 | 20 KB | How each global event transmitted to Indian sectors, companies, policy and CS-graduate employment. |
+| `event_impact_matrix.csv` | 75 | 55 KB | Global and Indian events / policies (2008-2027) with mechanism, affected sectors, evidence and confidence. |
+| `global_india_transmission_matrix.csv` | 34 | 23 KB | How each global event transmitted to Indian sectors, companies, policy and CS-graduate employment. |
 | `scenarios_2027.csv` | 67 | 58 KB | Conservative / base / optimistic 2027 scenarios with P5-P95 Monte Carlo intervals. Projections, not data. |
 | `firm_fresher_forecast.csv` | 18 | 7 KB | Freshers hired by six large Indian IT firms: FY26 actual, joined so far in FY27, and FY27 scenarios, with the evidence for each range. |
 | `company_plans_vs_actual.csv` | 8 | 2 KB | Eight cases where a firm's fresher-hiring plan can be compared with how many actually joined. |
 | `cs_graduate_supply_forecast.csv` | 15 | 3 KB | Computer engineering enrolment and graduates (AISHE, 2012-13 to 2023-24) and projected graduates to 2026-27. |
 | `forecast_backtesting.csv` | 60 | 19 KB | Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models. |
-| `source_registry.csv` | 932 | 728 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
+| `source_registry.csv` | 960 | 745 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
 | `data_dictionary.csv` | 2,018 | 1,281 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
 | `contradictory_evidence_register.csv` | 20 | 16 KB | Documented conflicts between sources (claim A vs claim B), why they differ, and how the project treats them. |
 | `excluded_series.csv` | 63 | 33 KB | Pointer rows for series NOT redistributed (licensing or verification), with reason, URL and how to obtain them. |

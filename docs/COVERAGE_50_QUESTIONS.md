@@ -2,11 +2,13 @@
 
 Every question from the [research brief](research_brief.md), with a short answer, how sure we are, and where to read more.
 
+Each link opens a page that cites the original sources. The most credible ones are listed in [Where the numbers come from](SOURCES.md).
+
 **Confidence:** HIGH = several good sources agree. MODERATE = direction clear, size less so. LOW = informed estimate. INSUFFICIENT = the evidence does not exist yet.
 
 ## Global
 
-| # | Question | Short answer | Confidence | More |
+| # | Question | Short answer | Confidence | Sources |
 |---|---|---|---|---|
 | 1 | How has the global economy changed? | Cheap money until 2021, the 2022–23 rate rises, partial easing, then an oil shock and new rate rises in 2026. | HIGH | [Global context](../reports/global_economic_context.md) |
 | 2 | How has the global tech industry changed? | Money and hiring moved from broad software growth to AI and data centres. AI took about half of global venture funding in 2025. | MODERATE | [VC notes](../research/notes/vc_startup_funding.md) |
@@ -21,7 +23,7 @@ Every question from the [research brief](research_brief.md), with a short answer
 
 ## India's economy
 
-| # | Question | Short answer | Confidence | More |
+| # | Question | Short answer | Confidence | Sources |
 |---|---|---|---|---|
 | 11 | How has India's economic structure changed? | Growth averaged roughly 6–8% outside the pandemic, led by services. Software exports rose from $97bn (FY17) to $221bn (FY26). | HIGH | [India notes](../research/notes/india_macro_policy_labour.md) |
 | 12 | How have industries come to depend on computing? | Payments, banking, government services, retail and cars all did. Few publish how many computing staff they have. | MODERATE | [Sectors](../sectors/README.md) |
@@ -34,7 +36,7 @@ Every question from the [research brief](research_brief.md), with a short answer
 
 ## Graduates and jobs
 
-| # | Question | Short answer | Confidence | More |
+| # | Question | Short answer | Confidence | Sources |
 |---|---|---|---|---|
 | 19 | How many CS graduates does India produce? | 262,408 in computer engineering in 2023-24, plus 43,611 in IT engineering. BCA and B.Sc. are extra. | HIGH | [Official data notes](../research/notes/india_official_stats_vs_world.md) |
 | 20 | How has supply changed? | Flat at about 1.5–1.6 lakh until 2018-19, then rising. Enrolment nearly doubled in four years. | HIGH | [Supply forecast](../data/forecasts/cs_graduate_supply_forecast.csv) |
@@ -51,7 +53,7 @@ Every question from the [research brief](research_brief.md), with a short answer
 
 ## AI and the future
 
-| # | Question | Short answer | Confidence | More |
+| # | Question | Short answer | Confidence | Sources |
 |---|---|---|---|---|
 | 31 | Is AI changing the economics of software? | Yes. Trials show faster work on many tasks, with mixed results for experts. | MODERATE | [AI notes](../research/notes/ai_automation_entry_level.md) |
 | 32 | Is AI reducing the need for juniors? | In the US, at firms that adopt it, yes. For India it is not proven. | MODERATE (US), INSUFFICIENT (India) | [AI notes](../research/notes/ai_automation_entry_level.md) |
@@ -66,9 +68,9 @@ Every question from the [research brief](research_brief.md), with a short answer
 
 ## Putting it together
 
-| # | Question | Short answer | Confidence | More |
+| # | Question | Short answer | Confidence | Sources |
 |---|---|---|---|---|
-| 41 | What were the main turning points? | 2020 (export growth sped up) and 2022–23 (company headcount growth stalled). Short series make the tests weak. | LOW to MODERATE | [Break tests](../analysis/outputs/structural_breaks_summary.md) |
+| 41 | What were the main turning points? | The CS enrolment surge from 2020-21 is the only one that passes a strict test. Hiring slumped in 2017–18 and from 2022, but short series make those tests weak. | LOW to MODERATE | [Events and breaks](TIMELINE_AND_BREAKS.md) |
 | 42 | Which world events mattered most? | The 2020–22 digital and funding boom, and the client budget cuts that followed. | MODERATE | [Transmission](../reports/global_india_transmission_analysis.md) |
 | 43 | Which Indian developments mattered most? | Firms growing without hiring, the expansion of CS seats, and GCC growth. | MODERATE | [Summary](../reports/executive_synthesis.md) |
 | 44 | Which sectors became more important? | GCCs, above all in banking. | MODERATE | [Banking page](../sectors/banking_fintech/README.md) |

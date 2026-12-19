@@ -13,7 +13,7 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 | firms_bigtech_gcc.csv | india | 116 | unchanged |
 | firms_it_services.csv | india | 219 | unchanged |
 | firms_startups_quant_consulting.csv | india | 198 | unchanged |
-| global_events.csv | global | 25 | unchanged |
+| global_events.csv | global | 30 | unchanged |
 | global_macro_finance.csv | global | 687 | unchanged |
 | global_macro_finance_manual.csv | global | 98 | unchanged |
 | graduate_supply_outcomes.csv | india | 255 | unchanged |

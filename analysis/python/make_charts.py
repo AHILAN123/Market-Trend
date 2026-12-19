@@ -1175,13 +1175,50 @@ def ch_india_world(df):
            "All degrees and diplomas, not CS only. Counts people in the labour force who want work, not all graduates. India's survey design changed in January 2025, so read 2025 with care.", "")
 
 
+def ch_breaks(df):
+    """Four series on one time axis, with the points where the pattern changes."""
+    fig, axs = plt.subplots(4, 1, figsize=(10, 8.4), sharex=True)
+    p = pd.read_csv(PROCESSED / "india_it_employment_annual.csv")
+    na = p[p["indicator"] == "nasscom_net_additions"].set_index("panel_year")["value"] / 1000
+    axs[0].bar(na.index, na, 0.7, color=S[0])
+    for y, v in na.items():
+        axs[0].text(y, v + 10, f"{v:.0f}", ha="center", fontsize=7)
+    axs[0].set_title("Net jobs added by India's tech industry, thousands (years with no bar have no figure)", loc="left", fontsize=9, pad=30)
+    axs[0].set_ylim(0, 560)
+    tcs = p[(p["indicator"] == "net_additions_TCS") & (p["panel_year"] == 2018)]["value"].iloc[0]
+    axs[0].text(2018, 25, f"No industry figure.\nTCS added {tcs:,.0f},\ndown from 33,380", ha="center", fontsize=6.6, color=INK2)
+    vc = annual(df, "BAIN_IN_VC_USD")["value_num"]
+    axs[1].bar(vc.index, vc, 0.7, color=S[2])
+    axs[1].set_title("Venture funding in India, USD billion (Bain)", loc="left", fontsize=9)
+    ads = df[df["series_id"] == "US_INDEED_SWDEV_IDX"].sort_values("period_start").drop_duplicates("period")
+    t = pd.to_datetime(ads["period_start"])
+    axs[2].plot(t.dt.year + (t.dt.month - 0.5) / 12 - 0.5, ads["value_num"], color=S[1], lw=1.8)
+    axs[2].set_title("US software job ads, February 2020 = 100 (Indeed)", loc="left", fontsize=9)
+    axs[2].set_ylim(0, 260)
+    e = pd.read_csv(FORECASTS / "cs_graduate_supply_forecast.csv").dropna(subset=["enrolment"])
+    axs[3].plot(e["year_ending"] - 1, e["enrolment"] / 1e5, "o-", color=S[4], ms=4)
+    axs[3].set_title("Students enrolled in computer engineering, lakh (by year the session starts)", loc="left", fontsize=9)
+    axs[3].set_ylim(0, 21)
+    marks = [(2008.6, 2009.6, "Global crisis,\nSatyam"), (2016.6, 2018.4, "IT hiring\nslump"), (2019.8, 2020.5, "COVID"),
+             (2020.5, 2022.2, "Boom"), (2022.2, 2024.2, "Reversal"), (2024.8, 2026.9, "Growth without\nhiring, AI agents")]
+    for i, (a, b, lab) in enumerate(marks):
+        for ax in axs:
+            ax.axvspan(a, b, color="#eef3fb" if i % 2 else "#f6f1ea", zorder=0, lw=0)
+        axs[0].text((a + b) / 2, 572, lab, ha="center", va="bottom", fontsize=7.2, color=INK)
+    axs[3].set_xlim(2007.8, 2026.95)
+    axs[3].set_xticks(range(2008, 2027, 2))
+    finish(fig, "structural_breaks", "timeline_breaks", "Where the timeline breaks, 2008-2026",
+           "NASSCOM (B), Bain-IVCA (A/B), Indeed Hiring Lab (B), AISHE (A), The Wire (TCS, B).",
+           "Tech industry years are fiscal (2022 = April 2021 to March 2022). Shading marks periods, not causes. Among the Indian series, only the enrolment break passes the strict statistical test.", "17", subtitle=" ")
+
+
 def main():
     df = load_long()
     charts = [ch_global_macro, ch_vc, ch_layoffs, ch_indeed, ch_eu_ict, ch_india_macro, ch_nasscom, ch_company,
               lambda d: ch_rev_vs_hc(), ch_fresher, ch_salary, ch_gcc, ch_funding, ch_exports, ch_unemployment, ch_naukri, ch_geo,
               lambda d: ch_sector_matrix(), lambda d: ch_event_timeline(), lambda d: ch_before_after(), ch_fans,
               lambda d: ch_overview(), lambda d: ch_eval_scorecard(), lambda d: ch_eval_grades(), lambda d: ch_eval_backtest(),
-              lambda d: ch_eval_confidence(), ch_top_firms, lambda d: ch_plans(), ch_campus, ch_layoff_patterns, ch_vc_deals, lambda d: ch_supply_wave(), ch_india_world, ch_dashboard]
+              lambda d: ch_eval_confidence(), ch_top_firms, lambda d: ch_plans(), ch_campus, ch_layoff_patterns, ch_vc_deals, lambda d: ch_supply_wave(), ch_india_world, ch_breaks, ch_dashboard]
     for fn in charts:
         try:
             fn(df)

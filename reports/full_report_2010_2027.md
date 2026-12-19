@@ -75,7 +75,7 @@ The squeeze on junior developers is global, so going abroad does not offer an ea
 
 The same pay gap that drives people to emigrate also supports the offshore model. A top-tier Indian entry-level engineer earns a median of about **₹14.3 lakh (~$15k)**, against $141k in the US. At purchasing-power parity the gap narrows to about two times. The mass-recruiter fresher earns **about $3.6k at market exchange rates**, about 1/40 of US pay ([Levels.fyi](https://www.levels.fyi/t/software-engineer/levels/entry-level/locations/india); [IMF PPPEX](https://www.imf.org/external/datamapper/PPPEX)). India's scale advantage is not under threat. It produced about 2.5M science and engineering first degrees in 2020, against China's 2.0M ([NSF](https://ncses.nsf.gov/pubs/nsb202332/international-comparisons-of-s-e-higher-education)), and China's own youth unemployment was 17.2% in October 2026 ([SCMP](https://www.scmp.com/economy/economic-indicators/article/3374856/chinas-youth-unemployment-rate-down-tide-fresh-graduates-continues-ebb)). The main channel for Indian graduates is work moving to India through GCCs and offshore delivery, not graduates moving abroad. That channel now favours experienced engineers.
 
-## Two structural breaks are proven, and the rest are hypotheses
+## Where the timeline breaks, and how strong the evidence is
 
 | Period | Candidate break | Key evidence | Verdict |
 |---|---|---|---|
@@ -83,11 +83,11 @@ The same pay gap that drives people to emigrate also supports the offshore model
 | 2014–17 | Digital and startup shift | ICT exports near-flat in 2014–17 ([WDI](https://api.worldbank.org/v2/country/IND/indicator/BX.GSR.CCIS.CD?format=json)); Flipkart's two-year hiring freeze ([Business Insider India](https://www.businessinsider.in/after-a-two-year-freeze-flipkart-is-set-to-hire-close-to-700-employees-this-year/amp_articleshow/63431135.cms)) | Slowdown in growth, no verified volume break |
 | 2019–20 | Seat cuts and COVID | 5.63 lakh seats cut; world GDP −2.7% in 2020 | Short shock, not a regime change |
 | 2021–22 | Liquidity-fuelled hiring boom | 450k net adds; attrition >22%; Indian VC $42bn | Cyclical spike that did not last |
-| FY23–24 | Volume correction | Top three firms −63,759 in FY24; first declines in about two decades | **Verified regime change in volume** |
-| FY25–26 | Revenue–headcount decoupling and AI | Elasticity ~0.38; AI/ML +81% since 2024 while IT hiring flat; AI >10% of revenue | **Verified break in composition**; permanence unproven (<2 years of data) |
+| FY23–24 | Volume correction | Top three firms −63,759 in FY24; first declines in about two decades | Clear in company figures; does not pass a strict statistical test |
+| FY25–26 | Revenue–headcount decoupling and AI | Elasticity ~0.38; AI/ML +81% since 2024 while IT hiring flat; AI >10% of revenue | Visible; too few years of data to call permanent |
 | 2026 | Macro re-tightening | Hormuz shock; Fed, ECB and RBI hikes | Macro regime shift; labour-market effect not yet observed |
 
-No formal statistical tests for structural breaks could be run, because no consistent 2010–2026 series exists. The NASSCOM base changed in FY25, the household labour survey (PLFS) was redesigned in 2017 and again in 2025, and both the GDP and CPI base years changed in 2026. Before 2021, the verdicts rest on narrative evidence.
+*(Corrected 19 December 2026.)* An earlier version said two breaks were proven and that no tests could be run. Both statements were wrong. Tests were run on the longest series available. **Only the rise in computer engineering enrolment from 2020-21 passes a strict test** (growth from 5% to 16% a year, p = 0.001). The slowdown in company headcount after 2022 is clear in company figures but does not pass it, because there are few yearly observations. Indian IT hiring also slumped in 2017–18, which this table missed. There is still no unbroken hiring series for 2010–2026: NASSCOM changed its base in FY25, the labour survey was redesigned in 2017 and 2025, and the GDP and CPI base years changed in 2026. See [What happened, and where the timeline breaks](../docs/TIMELINE_AND_BREAKS.md).
 
 ## Through December 2027: flat volumes and sharper sorting (forecast)
 

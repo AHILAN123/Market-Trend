@@ -232,3 +232,10 @@ def test_supply_forecast_continues_the_official_series():
     obs, proj = s[s["status"] == "observed"], s[s["status"] == "projected"]
     assert obs["year_ending"].max() + 1 == proj["year_ending"].min() and s["year_ending"].is_unique
     assert ((proj["low"] <= proj["graduates"]) & (proj["graduates"] <= proj["high"])).all()
+
+
+def test_every_event_has_a_source_and_a_checked_date():
+    e = pd.read_csv(P / "event_impact_matrix.csv")
+    assert e["event_id"].is_unique
+    assert e["source_url"].fillna("").str.startswith("http").all(), e.loc[~e["source_url"].fillna("").str.startswith("http"), "event_id"].tolist()
+    assert not e[["date", "evidence"]].apply(lambda c: c.astype(str).str.contains("NOT VERIFIED", case=False)).any().any()

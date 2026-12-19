@@ -38,6 +38,30 @@ def test_readme_counts_match_the_data():
         assert re.search(rf"\b{conflicts}\b (conflicts|such cases)", t), (name, conflicts)
 
 
+def test_every_row_with_a_source_column_is_cited():
+    """In any table that has a Source column, every row must link to something."""
+    bad = []
+    for name in ("README.md", "explanation.md", "blog.md", "docs/TIMELINE_AND_BREAKS.md", "docs/COVERAGE_50_QUESTIONS.md"):
+        col, cited = None, False
+        for line in (ROOT / name).read_text(encoding="utf-8").splitlines():
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if not line.startswith("|"):
+                col = None
+            elif col is None:
+                col = next((i for i, c in enumerate(cells) if c in ("Source", "Sources")), -1)
+                cited = cited or col >= 0
+            elif col >= 0 and not set(line) <= set("|-: ") and "](" not in cells[col] and cells[col] not in ("n/a",):
+                bad.append((name, line[:90]))
+        assert cited, f"{name} has no table with a Source column"
+    assert not bad, bad
+
+
+def test_timeline_page_matches_the_event_table():
+    text = (ROOT / "docs/TIMELINE_AND_BREAKS.md").read_text(encoding="utf-8")
+    n = len(pd.read_csv(ROOT / "data/processed/event_impact_matrix.csv"))
+    assert f"{n} events" in text
+
+
 def test_readme_forecast_matches_the_model():
     text = (ROOT / "README.md").read_text(encoding="utf-8")
     s = pd.read_csv(ROOT / "data/forecasts/scenarios_2027.csv")

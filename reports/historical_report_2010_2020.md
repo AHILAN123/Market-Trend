@@ -77,7 +77,7 @@ Sources: [World Bank WDI GDP](https://api.worldbank.org/v2/country/IND/indicator
 | 2014–17 | Digital and startup shift | Slowdown in export growth; **no verified volume break** |
 | 2019–20 | Seat cuts and COVID | Short shock, not a regime change |
 
-No formal break tests were possible: no consistent 2010–2020 hiring series exists.
+No unbroken hiring series exists for 2010–2020, so hiring breaks could not be tested. One is visible in company figures: net additions at the four largest IT firms fell by more than three-quarters in 2017–18 ([The Wire](https://thewire.in/economy/employee-addition-by-indian-information-technologys-big-4-drops-over-76)). See [Events and breaks](../docs/TIMELINE_AND_BREAKS.md).
 
 ## Data gaps
 - No verified NASSCOM employment for FY10, FY17, FY18, FY20; no fresher totals by company before FY22.

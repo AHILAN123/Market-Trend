@@ -179,3 +179,12 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Installed the package from GitHub into an empty environment, ran the README commands, all 5 data-guide examples and the release build (checksums match).
 - That showed the two new headline forecasts were missing from the public dataset. Added `cs_graduate_supply_forecast`, `firm_fresher_forecast` and `company_plans_vs_actual`.
 - Updated the private claude.ai copy of the student tool with the new figures.
+
+## 2026-12-19: every number cited, events checked, timeline breaks explained
+- Owner asked three things: cite every figure, confirm all big events were considered, and explain how the timelines broke.
+- Events: 62 to 75, and every one now has a source and a checked date (a test enforces this). Added the 2008 crisis and Satyam, Brexit, Jio, the FY18 hiring slump, IL&FS, the chip shortage, remote-work rules, the college ban and its lifting, the EU AI Act, AI coding agents, the labour codes and the TCS job cuts.
+- Finding: fresher hiring had been cut before, in 2009 and 2017-18, and recovered both times.
+- Break tests extended to enrolment, graduates and venture funding. Only computer engineering enrolment from 2020-21 passes the strict test (p = 0.001).
+- Correction: the full report said two breaks were "proven" and that no formal tests could be run. Both statements were wrong and are fixed.
+- Added docs/TIMELINE_AND_BREAKS.md, docs/SOURCES.md (generated) and a break chart. Source links added beside figures in the README, explanation and blog.
+- Outside links checked by machine. Two dead links and the failing World Bank API links were replaced. Some official sites block automated checks (403), so those links were not confirmed this way.

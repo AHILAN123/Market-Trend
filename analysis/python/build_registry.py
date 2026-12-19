@@ -22,7 +22,7 @@ from urllib.parse import urlparse
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import EVALS, METADATA, RAW_GLOBAL, RAW_INDIA, REGISTRY, load_long, write_csv
+from common import PROCESSED, EVALS, METADATA, RAW_GLOBAL, RAW_INDIA, REGISTRY, load_long, write_csv
 
 TOPIC = {
     "ai_automation.csv": "AI, automation and entry-level work",
@@ -102,15 +102,101 @@ def verification_status(rows: pd.DataFrame) -> str:
     return "as collected (not independently re-verified)"
 
 
+OFFICIAL_HOST = re.compile(r"(\.gov(\.[a-z]{2})?|\.nic\.in|europa\.eu|sansad\.in|rbi\.org\.in|npci\.org\.in|ilo\.org|imf\.org|worldbank\.org|"
+                      r"stlouisfed\.org|govdelivery\.com|sec\.gov|ril\.com)$")
+
+
+def event_grade(url: str) -> str:
+    """Events carry no grade of their own: A for official bodies and company releases, B for press and research."""
+    host = urlparse(url).netloc.split(":")[0]
+    return "C" if "wikipedia" in host else "A" if OFFICIAL_HOST.search(host) else "B"
+
+
+# Official and first-hand sources, in plain words, for docs/SOURCES.md: domain -> (who, what we used it for)
+WHO = {
+    "Indian government and regulators": {
+        "mospi.gov.in": ("Ministry of Statistics (MoSPI)", "Unemployment survey (PLFS), GDP, inflation"),
+        "dge.gov.in": ("Ministry of Labour", "Unemployment tables, provident-fund job data"),
+        "s3waas.gov.in": ("Ministry of Education (AISHE)", "College enrolment and graduates, 2012-13 to 2023-24"),
+        "rbi.org.in": ("Reserve Bank of India", "Interest rates, software exports, 2016 note ban"),
+        "pib.gov.in": ("Press Information Bureau", "Government announcements and their dates"),
+        "uidai.gov.in": ("UIDAI", "Aadhaar launch"), "npci.org.in": ("NPCI", "UPI launch and volumes"),
+        "startupindia.gov.in": ("Startup India", "Startup policy"), "digitalindia.gov.in": ("Digital India", "Digital policy"),
+        "labour.gov.in": ("Ministry of Labour", "Labour codes"), "isro.gov.in": ("ISRO", "Computer science vacancies"),
+    },
+    "International bodies and foreign governments": {
+        "ilo.org": ("International Labour Organization", "Unemployment on one definition for every country"),
+        "imf.org": ("International Monetary Fund", "Growth, inflation, price levels"),
+        "worldbank.org": ("World Bank", "Prices, exports, GDP"),
+        "stlouisfed.org": ("US Federal Reserve data (FRED)", "Interest rates, exchange rates"),
+        "federalreserve.gov": ("US Federal Reserve", "Rate decisions and projections"),
+        "newyorkfed.org": ("New York Fed", "Jobs for US graduates by subject"),
+        "europa.eu": ("European Union", "Tech employment, AI Act"), "uscis.gov": ("US immigration service", "H-1B numbers"),
+        "bls.gov": ("US Bureau of Labor Statistics", "Developer jobs and pay"),
+        "bis.gov": ("US Commerce Department (BIS)", "Chip export controls"), "commerce.gov": ("US Commerce Department", "Chip shortage"),
+        "fdic.gov": ("US FDIC", "Silicon Valley Bank failure"), "congress.gov": ("US Congress", "HIRE Act text"),
+    },
+    "Company filings": {
+        "sec.gov": ("US Securities and Exchange Commission", "Infosys, Wipro, Cognizant and Accenture filings"),
+        "nseindia.com": ("National Stock Exchange", "Tech Mahindra and LTIMindtree filings"),
+        "bseindia.com": ("Bombay Stock Exchange", "Indian company filings"),
+        "ril.com": ("Reliance Industries", "Jio launch release"),
+    },
+    "Research": {
+        "digitaleconomy.stanford.edu": ("Stanford Digital Economy Lab", "AI and young workers in the US"),
+        "githack.com": ("Hosseini and Lichtinger (Harvard)", "AI adoption and junior hiring in the US"),
+        "docs.avantifellows.org": ("Avanti Fellows", "Engineering graduates in India's labour survey"),
+        "icrier.org": ("ICRIER", "Survey of Indian IT firms on AI"), "nber.org": ("NBER", "AI and jobs"),
+        "opendoorsdata.org": ("Open Doors (IIE)", "Indian students in the US"),
+    },
+    "Industry reports": {
+        "nasscom.in": ("NASSCOM", "Tech industry revenue and jobs"), "cloudfront.net": ("NASSCOM Strategic Review 2026", "Latest industry totals"),
+        "bain.com": ("Bain and IVCA", "Venture funding in India"), "kpmg.com": ("KPMG Venture Pulse", "World venture funding"),
+        "hiringlab.indeed.com": ("Indeed Hiring Lab", "Software job ads"), "naukri.com": ("Naukri JobSpeak", "Job ads in India"),
+    },
+}
+
+
+def write_sources_page(reg: pd.DataFrame):
+    host = reg["url"].map(lambda u: urlparse(u).netloc)
+    n = reg["grade"].value_counts()
+    out = ["# Where the numbers come from", "",
+           f"The project uses {len(reg):,} sources. Each has a grade: **A** official or first-hand ({n.get('A', 0)}), **B** established research, "
+           f"industry bodies and major press ({n.get('B', 0)}), **C** weaker press, staffing firms and aggregators ({n.get('C', 0)}), "
+           f"**D** blogs and community posts ({n.get('D', 0)}). D sources are never used alone for a main finding.", "",
+           "The most credible ones are listed here. The complete list, with links, is in "
+           "[source_registry.csv](../research/source_registry/source_registry.csv).", ""]
+    for group, doms in WHO.items():
+        out += [f"## {group}", "", "| Source | What we used it for | Pages used | Example |", "|---|---|---|---|"]
+        for dom, (who, use) in doms.items():
+            m = reg[host.map(lambda h: h == dom or h.endswith("." + dom)) & ~reg["url"].str.contains("ceotransit")].sort_values(["grade", "n_observations"], ascending=[True, False])
+            if len(m):
+                out.append(f"| {who} | {use} | {len(m)} | [open]({m['url'].iloc[0].replace(' ', '%20').replace('(', '%28').replace(')', '%29')}) |")
+        out.append("")
+    out += ["## What to be careful with", "",
+            "- **Press reports.** Many company hiring numbers come from Business Today, Business Standard, Economic Times and similar outlets, because "
+            "the company page was blocked or the figure was only said on a call.",
+            "- **Pages we could not open.** Some official pages refused automated access. Their figures were read through search results or press "
+            "coverage, and the source list says so.",
+            "- **Sellers of a product.** Job portals, staffing firms and AI tool makers have an interest in the story their data tells.", "",
+            "*Built by `analysis/python/build_registry.py`.*", ""]
+    (REGISTRY.parents[1] / "docs" / "SOURCES.md").write_text("\n".join(out), encoding="utf-8")
+
+
 def build_registry(df: pd.DataFrame) -> pd.DataFrame:
     # Event / policy registers also cite sources
     extra = []
     ge = pd.read_csv(RAW_GLOBAL / "global_events.csv", dtype=str, keep_default_na=False)
     for _, e in ge.iterrows():
         if e["source_url"]:
-            extra.append(dict(source_url=e["source_url"], source_title=e["event"], source_org="", source_grade="",
+            extra.append(dict(source_url=e["source_url"], source_title=e["event"], source_org="", source_grade=event_grade(e["source_url"]),
                               source_file="global_events.csv", series_name=e["event"], period=e["date_or_period"],
                               geography=e["origin"], notes=e["evidence"], value="", access_date=""))
+    im = pd.read_csv(PROCESSED / "event_impact_matrix.csv", dtype=str, keep_default_na=False)
+    for _, e in im[im["event_id"].str.match(r"IE|F\d")].iterrows():  # events defined in build_event_matrices.py
+        extra.append(dict(source_url=e["source_url"], source_title=e["event"], source_org="", source_grade=event_grade(e["source_url"]),
+                          source_file="global_events.csv", series_name=e["event"], period=e["date"],
+                          geography=e["country_or_region"], notes=e["evidence"], value="", access_date=""))
     pol = pd.read_csv(RAW_INDIA / "india_policy_timeline.csv", dtype=str, keep_default_na=False)
     for _, p in pol.iterrows():
         if p["source_url"]:
@@ -240,6 +326,7 @@ def main():
     reg = build_registry(df)
     dd = build_dictionary(df)
     cov = build_coverage(reg, df)
+    write_sources_page(reg)
     print(f"source_registry: {len(reg)} sources; data_dictionary: {len(dd)} variables; coverage rows: {len(cov)}")
     print(reg["source_type"].value_counts().to_string())
     print(reg["verification_status"].value_counts().to_string())
