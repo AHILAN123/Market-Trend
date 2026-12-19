@@ -1,13 +1,13 @@
 # Execution log
 
-Last full run: 2026-12-19T21:26:15 (local time); Python 3.15.3.
+Last full run: 2026-12-19T21:50:49 (local time); Python 3.15.3.
 
 | step | description | seconds | status |
 |---|---|---|---|
 | `build_datasets.py` | Sync raw CSVs; build observations_long and curated panels | 2.4 | ok |
 | `build_event_matrices.py` | Event-impact and global-India transmission matrices | 0.3 | ok |
 | `build_registry.py` | Source registry, data dictionary, source coverage matrix | 1.6 | ok |
-| `descriptive_stats.py` | CAGR, YoY, real vs nominal, distributions | 0.3 | ok |
+| `descriptive_stats.py` | CAGR, YoY, real vs nominal, distributions | 0.4 | ok |
 | `structural_breaks.py` | Chow, LS segmentation, CUSUM, before/after | 1.3 | ok |
 | `econometrics.py` | Exploratory HAC regressions and elasticities | 1.0 | ok |
 | `forecast_2027.py` | Backtests, statistical forecasts, 2027 scenarios | 1.5 | ok |

@@ -100,7 +100,65 @@ configs:
 Version 1.0.0. Data cutoff 2026-12-18. Compiled by Ahilan Bhattacharya and Market-Trend contributors.
 Source repository (code, research notes, charts): https://github.com/AHILAN123/Market-Trend
 
-## Summary
+## What this dataset is, in plain words
+
+**A collection of published numbers about jobs for computer science graduates in India, 2010 to 2026, with forecasts for
+2027.** We gathered the numbers from company filings, government statistics, research and news, put them in one
+format, and marked how far each can be trusted.
+
+**One row is one published number.** For example:
+
+| What | Where | When | Number | Trust | Link |
+|---|---|---|---|---|---|
+| TCS freshers (trainees) onboarded | Global (company-wide) | FY2026 | 44,000 | Grade B, observed | [source](https://www.businesstoday.in/technology/story/tcs-sees-23000-drop-in-staff-hr-clarifies-reasons-behind-the-decline-525764-2026-04-15) |
+
+Trust grades: A is an official source or company filing, B a reputable secondary source, C a weaker one, D unverified.
+
+**What is inside** (`observations.csv`, 14,958 rows)
+
+| Subject | Examples | Rows |
+|---|---|---:|
+| Freshers and IT companies | Fresher hiring, headcount, attrition and starting pay at TCS, Infosys, Wipro, HCLTech and others | 436 |
+| Big Tech, GCCs (India offices of global companies), startups and trading firms | Campus offers, pay, share of jobs open to freshers, layoffs at each company | 309 |
+| Students and colleges | Enrolment, graduates, campus placements, unemployment by age, internships, joining delays, study abroad | 347 |
+| AI and jobs | AI use at work, exposure of jobs, measured effects on junior hiring | 155 |
+| Other industries in India | Chips, cars, telecom, health, e-commerce, data centres, space, government | 286 |
+| Startup funding and layoffs | Yearly funding by stage, unicorns, layoffs in India and worldwide | 310 |
+| Latest news and 2027 plans | Figures reported from July to December 2026, hiring plans, other people's forecasts | 246 |
+| The economy | Interest rates, inflation, growth, the rupee, software exports, jobs surveys | 1,083 |
+| Software jobs in other countries | Pay, employment, visas and graduates in the US, UK, Germany and others | 733 |
+| India compared with other countries | Official jobs, education and growth statistics from the World Bank, the ILO, UNESCO and the Indian government | 11,053 |
+
+Most rows (11,053) are official statistics that compare India with other countries. The other 3,905 were
+collected for this study, and they are the part you won't easily find in one place elsewhere. 6,683 rows are about India.
+45 rows are from before 2010 and 83 are about years after 2026.
+
+The other files are built from this one or written by us: yearly tables, 75 events
+and how they affected jobs, forecasts for 2027, and a list of places where sources disagree.
+
+**What is not inside**
+
+- No data about individual people: no students, salaries of named persons, or CVs.
+- No job adverts and no survey of our own. We collected numbers that others published.
+- No full count of freshers hired in India. Nobody publishes one.
+- Very little on tier-3 colleges, and nothing that can predict one person's chances.
+
+**Which file to open**
+
+| You want | Open |
+|---|---|
+| How many freshers were hired, and who says so | `fresher_hiring_estimates.csv` |
+| What freshers are paid, before and after inflation | `fresher_salary_real.csv` |
+| How many CS students and graduates there are | `graduate_supply_annual.csv`, `cs_graduate_supply_forecast.csv` |
+| How the IT industry grew | `india_it_employment_annual.csv` |
+| What 2027 could look like | `scenarios_2027.csv`, `firm_fresher_forecast.csv` |
+| What happened when, and why it mattered | `event_impact_matrix.csv` |
+| Where the sources contradict each other | `contradictory_evidence_register.csv` |
+| Everything | `observations.csv` |
+
+New to this? [USING_THIS_DATA.md](USING_THIS_DATA.md) has examples you can copy.
+
+## Summary for researchers
 
 An evidence-graded, reconciled dataset on how the global and Indian economy changed the job market for Indian
 computer-science undergraduates between 2010 and 2026, with scenario projections for 2027. It brings together
@@ -141,8 +199,8 @@ side by side and records why they differ.
   2026 Strategic Review, and headcount moved to the GCC-inclusive base (5.8M FY25, 5.95M FY26). Both vintages are
   kept, labelled "as first published" and "revised". Growth rates are never computed across the break. FY25 net
   additions (133k) come from a D-grade source and are flagged.
-- **The excluded single-source Nvidia claim.** One research stream reported a Nvidia CEO resignation in
-  November 2026. No other stream corroborated it, and accounts of the share-price move conflict. It is not
+- **One unverified claim left out.** One research stream reported a leadership change at Nvidia in
+  November 2026. We did not verify it and nothing else supports it. It is not
   released as an observation: it is listed in `excluded_series.csv` (rule V1) and documented in the
   contradictions register (C10). The project only names it as a risk in the conservative scenario.
 - In total, `contradictory_evidence_register.csv` documents 20 such conflicts, with treatment and confidence.

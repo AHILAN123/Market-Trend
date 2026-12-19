@@ -213,3 +213,4 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Reddit, X and LinkedIn refused access, so none of the links go there. 83 of the 132 questions rest on Quora alone. Only titles were read, not replies.
 - The page is built from `Questions/questions.csv`. The build stops if an answer uses a number its source file does not have. About 40 of the riskier answers were also compared with the source text by Claude.
 - Found while checking: one job site lists higher starting pay (Rs 4.2-4.9 lakh) than the press reports we use (Rs 3.0-3.4 lakh). The difference is now explained in the notes.
+- Dataset page: added a plain-words section at the top saying what one row is, what is inside by subject, what is not inside, and which file to open. It also says openly that 11,053 of the 14,958 rows are official statistics comparing countries. The counts are calculated from the data.

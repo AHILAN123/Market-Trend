@@ -11,7 +11,7 @@ This repo is an open, source-graded study of what happened to jobs for Indian co
 | [Questions](Questions/) | Questions people really ask online, each with a 1-2 line answer from this data |
 | [Student tool](tool/) | Realistic options for your college tier, branch and sectors |
 | [How to judge this project](evaluations/README.md) | How far to trust the numbers, explained without jargon |
-| [Open dataset](dataset_release/) | The data, and [how to use and change it](dataset_release/USING_THIS_DATA.md) |
+| [Open dataset](dataset_release/) | The data, [what it contains in plain words](dataset_release/README.md#what-this-dataset-is-in-plain-words), and [how to use and change it](dataset_release/USING_THIS_DATA.md) |
 
 *Based on 15,614 data points from 961 sources, current to 18 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
 
