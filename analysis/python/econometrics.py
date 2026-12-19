@@ -4,7 +4,7 @@ estimated on very small samples. Standard errors are Newey-West (HAC). Nothing
 here identifies a causal effect.
 
 Models
-E1  US policy rates vs Indian startup funding (contemporaneous and 1-year lag)   n = 5
+E1  US policy rates vs Indian startup funding (contemporaneous and 1-year lag)   n < 10
 E2  US / world real GDP growth vs India ICT services export growth (distributed lag 0-1, INR control)   n = 14-15
 E3  US real GDP growth vs Indian IT company headcount growth (Infosys FY, Cognizant CY)   n = 15-16
 E4  Gartner worldwide IT spending vs Indian exports - NOT ESTIMABLE (only forecast vintages for 2026-27)
@@ -39,6 +39,12 @@ def annual(df, sid, observed_only=True):
     return s.set_index("year")["value_num"].astype(float)
 
 
+def yrs(*series) -> str:
+    """Years present in every series, for notes that must not go stale when data is added."""
+    idx = sorted(set.intersection(*[set(s.index) for s in series]))
+    return f"{', '.join(map(str, idx))} (n={len(idx)})"
+
+
 def fit(y: pd.Series, X: pd.DataFrame, maxlags: int, name: str, dep: str, notes: str = ""):
     d = pd.concat([y.rename("y"), X], axis=1).dropna()
     n = len(d)
@@ -69,12 +75,12 @@ def main():
     fund = annual(df, "INC42_IN_FUNDING")
     X = pd.DataFrame({"fed_funds_avg": ffr})
     r, _ = fit(np.log(fund), X, 1, "E1a log Indian startup funding ~ Fed funds (same year)", "ln INC42 funding",
-               "n=5 (2021-2025); Inc42 C-grade; descriptive only")
+               f"Inc42 years {yrs(fund, ffr)}; C-grade; descriptive only")
     rows += r
     X = pd.DataFrame({"fed_funds_avg_lag1": ffr.shift(1, freq=None).reindex(ffr.index).rename(index=lambda i: i)})
     X = pd.DataFrame({"fed_funds_avg_lag1": pd.Series(ffr.values, index=ffr.index + 1)})
     r, _ = fit(np.log(fund), X, 1, "E1b log Indian startup funding ~ Fed funds (t-1)", "ln INC42 funding",
-               "n=5; lag aligns 2020-2024 rates with 2021-2025 funding")
+               f"Inc42 years {yrs(fund)}, each matched to the previous year's rate")
     rows += r
     corr = pd.concat([np.log(fund), ffr], axis=1).dropna().corr().iloc[0, 1]
 
@@ -162,8 +168,9 @@ def main():
 
     # E6 ---------------------------------------------------------------------------------
     gvc = annual(df, "CB_GLOBAL_VC")
+    gvc = gvc[gvc.index >= 2020]  # the 2012 figure is only an upper bound
     r, _ = fit(np.log(fund), pd.DataFrame({"ln_global_vc": np.log(gvc)}), 1, "E6 log Indian funding ~ log global VC",
-               "ln INC42 funding", "n=4 (2022-2025); global VC rose 2023->2025 while Indian funding stayed flat")
+               "ln INC42 funding", f"years {yrs(fund, gvc)}; global VC rose 2023->2025 while Indian funding stayed flat")
     rows += r
 
     # E7 ---------------------------------------------------------------------------------
@@ -201,7 +208,7 @@ def main():
           "> Samples range from n = 4 to n = 17 for the India models. With n = 5, a regression has 3 residual degrees "
           "of freedom; p-values are not meaningful and are shown only for completeness.", "",
           md_table(show, floatfmt="{:.3g}"), "",
-          f"Simple correlation of ln(Indian funding) with the same-year Fed funds rate (n=5): {corr:.2f}.", "",
+          f"Simple correlation of ln(Indian funding) with the same-year Fed funds rate (n={len(fund.index.intersection(ffr.index))}): {corr:.2f}.", "",
           "## Revenue-headcount elasticity (NASSCOM)", "", md_table(el, floatfmt="{:.2f}"), "",
           "Elasticities are ratios of two growth rates for single years, not estimates with standard errors. "
           "FY25 is excluded because the headcount base was restated to include GCCs. FY26 uses net additions "

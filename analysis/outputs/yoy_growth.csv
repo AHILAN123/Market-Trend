@@ -162,12 +162,16 @@ nasscom_exports,NASSCOM export revenue,2020,147.0,136.0,8.088235294117641,% chan
 nasscom_exports,NASSCOM export revenue,2021,150.0,147.0,2.0408163265306145,% change,estimated,6.0218531857187285
 nasscom_exports,NASSCOM export revenue,2022,170.0,150.0,13.33333333333333,% change,estimated,7.820794984660529
 nasscom_exports,NASSCOM export revenue,2023,194.0,170.0,14.117647058823524,% change,estimated,9.830598906229156
-INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2022,25.0,42.0,-40.476190476190474,% change,observed,
-INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2023,10.0,25.0,-60.0,% change,observed,
+INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2018,11.0,13.5,-18.518518518518523,% change,observed,
+INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2021,42.0,11.5,265.2173913043478,% change,observed,
+INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2022,25.0,42.0,-40.476190476190474,% change,observed,68.74089410321294
+INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2023,10.0,25.0,-60.0,% change,observed,54.91373360938578
 INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2024,12.0,10.0,19.999999999999996,% change,observed,-26.825396825396826
 INC42_IN_FUNDING,"Indian startup funding (Inc42, CY)",2025,11.0,12.0,-8.333333333333337,% change,observed,-16.111111111111114
-CB_GLOBAL_VC,Global VC (Crunchbase),2023,285.0,462.0,-38.31168831168831,% change,observed,
-CB_GLOBAL_VC,Global VC (Crunchbase),2024,328.0,285.0,15.087719298245617,% change,observed,
+CB_GLOBAL_VC,Global VC (Crunchbase),2021,643.0,335.0,91.94029850746269,% change,observed,
+CB_GLOBAL_VC,Global VC (Crunchbase),2022,462.0,643.0,-28.149300155520997,% change,observed,
+CB_GLOBAL_VC,Global VC (Crunchbase),2023,285.0,462.0,-38.31168831168831,% change,observed,8.493103346751127
+CB_GLOBAL_VC,Global VC (Crunchbase),2024,328.0,285.0,15.087719298245617,% change,observed,-17.12442305632123
 CB_GLOBAL_VC,Global VC (Crunchbase),2025,425.0,328.0,29.57317073170731,% change,observed,2.1164005727548734
 CB_GLOBAL_AI_VC,Global AI VC (Crunchbase),2023,50.0,45.8,9.170305676855905,% change,observed,
 CB_GLOBAL_AI_VC,Global AI VC (Crunchbase),2024,114.0,50.0,127.99999999999999,% change,observed,

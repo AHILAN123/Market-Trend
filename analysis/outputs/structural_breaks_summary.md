@@ -120,7 +120,7 @@ Monthly Indeed index (US):
 | label | candidate_break | pre_mean | post_mean | pre_n | post_n | note |
 |---|---|---|---|---|---|---|
 | NASSCOM net additions (persons; FY25 grade D) | FY2023 | 2.41e+05 | 1.54e+05 | 5 | 4 | pre FY2013.0,2015.0,2016.0,2021.0,2022.0; post FY2023.0,2024.0,2025.0,2026.0 |
-| Indian startup funding (Inc42, USD bn) | 2022 (Fed tightening) | 42 | 11 | 1 | 3 | 2022 is the transition year; only 2021 is 'pre' in the data |
+| Indian startup funding (Inc42, USD bn) | 2022 (Fed tightening) | 16.6 | 11 | 5 | 3 | 2022 is the transition year; pre 2014,2017,2018,2020,2021; post 2023,2024,2025 |
 
 ## Interpretation
 

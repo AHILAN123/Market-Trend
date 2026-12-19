@@ -8,8 +8,8 @@ Rolling-origin evaluation: each model is refitted at every origin with at least 
 
 | label | model | MAE | MAPE_pct | coverage_80 | MAE_skill_vs_naive | naive_MAE | naive_MAPE_pct | naive_cov80 |
 |---|---|---|---|---|---|---|---|---|
-| Indian startup funding, Inc42 (TINY) | naive | 1.5 | 12.9 | 1 | 0 | 1.5 | 12.9 | 1 |
 | India ICT services exports (WDI, CY) | drift | 5.88 | 4.86 | 0.7 | 0.525 | 12.4 | 9.04 | 0.3 |
+| Indian startup funding, Inc42 (TINY) | naive | 11 | 53.5 | 0.833 | 0 | 11 | 53.5 | 0.833 |
 | India services exports (WDI, CY) | drift | 15.1 | 6.09 | 0.7 | 0.459 | 27.9 | 10.1 | 0.6 |
 | Wipro headcount (FY; rounded pre-FY25) | drift | 1.09e+04 | 5.07 | 0.727 | 0.13 | 1.26e+04 | 6.07 | 0.818 |
 | Infosys headcount (FY) | drift | 1.54e+04 | 5.41 | 0.818 | 0.172 | 1.86e+04 | 6.8 | 0.455 |
@@ -20,7 +20,7 @@ Findings:
 - **Random walk with drift is the best one-step model for exports, Infosys and Wipro**, cutting MAE by 13-53% against naive. Damped ETS and ARIMA(1,1,0) do **not** beat drift on any series; the linear trend does worst on Cognizant. More complex models are not justified at this N.
 - **On Cognizant and the tiny series, nothing beats naive.**
 - **Bias:** every model under-forecast the post-2020 acceleration in exports (negative bias).
-- **Interval calibration is poor.** Mean 80%-interval coverage at h=1 by model: arima110_drift_log 59%, drift 78%, ets_damped_log 40%, linear_trend_log 44%, mean 67%, naive 74%. The intervals are too narrow for most models; treat them as optimistic.
+- **Interval calibration is poor.** Mean 80%-interval coverage at h=1 by model: arima110_drift_log 59%, drift 78%, ets_damped_log 40%, linear_trend_log 44%, mean 67%, naive 72%. The intervals are too narrow for most models; treat them as optimistic.
 
 ## 2. Statistical forecasts versus the scenario ranges (ICT services exports, USD bn)
 

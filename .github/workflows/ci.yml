@@ -16,9 +16,9 @@ jobs:
         # Minimum supported version, and the latest stable release (the pipeline is developed on the newest Python).
         python-version: ["3.11", "3.x"]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip

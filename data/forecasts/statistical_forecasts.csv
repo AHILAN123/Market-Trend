@@ -55,7 +55,7 @@ nasscom_net_additions,NASSCOM net additions FY21-FY26 (TINY; FY25 grade D),mean,
 nasscom_net_additions,NASSCOM net additions FY21-FY26 (TINY; FY25 grade D),mean,FY2028,201000.0,2564.385644585971,399435.61435541406,persons,FY2026,135000.0,projected,naive,False
 nasscom_net_additions,NASSCOM net additions FY21-FY26 (TINY; FY25 grade D),drift,FY2027,134400.0,-160197.3659065282,428997.3659065282,persons,FY2026,135000.0,projected,naive,False
 nasscom_net_additions,NASSCOM net additions FY21-FY26 (TINY; FY25 grade D),drift,FY2028,133800.0,-311589.3526190696,579189.3526190696,persons,FY2026,135000.0,projected,naive,False
-startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",naive,CY2026,11.000000000000002,5.920931890853785,20.435972281139026,USD bn,CY2025,11.0,projected,naive,True
-startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",naive,CY2027,11.000000000000002,4.581055274362255,26.413128144768972,USD bn,CY2025,11.0,projected,naive,True
-startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",drift,CY2026,7.869162865389066,3.9925551888542556,15.50979792962825,USD bn,CY2025,11.0,projected,naive,False
-startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",drift,CY2027,5.62942947291075,1.9968107428877027,15.870545720645904,USD bn,CY2025,11.0,projected,naive,False
+startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",naive,CY2026,11.000000000000002,4.32643687982995,27.967587037755628,USD bn,CY2025,11.0,projected,naive,True
+startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",naive,CY2027,11.000000000000002,2.9394442355536285,41.16424408956694,USD bn,CY2025,11.0,projected,naive,True
+startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",drift,CY2026,12.079983827223176,4.51733570601108,32.303556512701554,USD bn,CY2025,11.0,projected,naive,False
+startup_funding_inc42,"Indian startup funding, Inc42 (TINY)",drift,CY2027,13.266000842361226,3.084066782427108,57.06321904321092,USD bn,CY2025,11.0,projected,naive,False

@@ -83,8 +83,8 @@ The scenarios are this project's construction from cited 2026 evidence. They car
 | Cognizant headcount (CY) | naive | CY2027 | 3.516e+05 | 2.83e+05 | 4.369e+05 | persons |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | naive | FY2027 | 1.35e+05 | -1.377e+05 | 4.077e+05 | persons |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | naive | FY2028 | 1.35e+05 | -2.507e+05 | 5.207e+05 | persons |
-| Indian startup funding, Inc42 (TINY) | naive | CY2026 | 11 | 5.921 | 20.44 | USD bn |
-| Indian startup funding, Inc42 (TINY) | naive | CY2027 | 11 | 4.581 | 26.41 | USD bn |
+| Indian startup funding, Inc42 (TINY) | naive | CY2026 | 11 | 4.326 | 27.97 | USD bn |
+| Indian startup funding, Inc42 (TINY) | naive | CY2027 | 11 | 2.939 | 41.16 | USD bn |
 
 ## Backtest, horizon 1
 
@@ -118,8 +118,8 @@ The scenarios are this project's construction from cited 2026 evidence. They car
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | drift | 3 | 1.36e+05 |  | 6.79e+04 | 1 | -0.339 |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | mean | 3 | 1.38e+05 |  | 1.38e+05 | 0.667 | -0.355 |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | naive | 3 | 1.02e+05 |  | 5.17e+04 | 1 | 0 |
-| Indian startup funding, Inc42 (TINY) | drift | 2 | 5.11 | 43.7 | -5.11 | 0.5 | -2.41 |
-| Indian startup funding, Inc42 (TINY) | naive | 2 | 1.5 | 12.9 | -0.5 | 1 | 0 |
+| Indian startup funding, Inc42 (TINY) | drift | 6 | 17.5 | 93.2 | 8.2 | 0.5 | -0.59 |
+| Indian startup funding, Inc42 (TINY) | naive | 6 | 11 | 53.5 | 8.88e-16 | 0.833 | 0 |
 
 ## Backtest, horizon 2
 
@@ -153,5 +153,5 @@ The scenarios are this project's construction from cited 2026 evidence. They car
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | drift | 2 | 2.18e+05 |  | 9.1e+04 | 1 | -0.879 |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | mean | 2 | 1.3e+05 |  | 1.3e+05 | 1 | -0.117 |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | naive | 2 | 1.16e+05 |  | 4.1e+04 | 1 | 0 |
-| Indian startup funding, Inc42 (TINY) | drift | 1 | 8.62 | 78.4 | -8.62 | 0 | -7.62 |
-| Indian startup funding, Inc42 (TINY) | naive | 1 | 1 | 9.09 | -1 | 1 | 0 |
+| Indian startup funding, Inc42 (TINY) | drift | 5 | 34 | 293 | 24.3 | 0.8 | -0.877 |
+| Indian startup funding, Inc42 (TINY) | naive | 5 | 18.1 | 113 | -0.1 | 0.8 | 0 |

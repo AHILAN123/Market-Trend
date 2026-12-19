@@ -331,7 +331,7 @@ def scenario_rows(df):
             "rounds -38% in 2026; global VC at a record ($679bn in Q1-Q3 2026) but 64% AI and concentrated in the US; "
             "Nov-2026 AI equity repricing",
             "Fed SEP Dec 2026 (A); RBI Dec 2026 (A); Crunchbase (B); Tracxn (C)", "LOW",
-            "The E1 regression (n=5) is NOT used: insufficient evidence")
+            "The E1 regression (n<10) is NOT used: insufficient evidence")
 
     # 6. Software services exports ---------------------------------------------------------
     ict25 = v("ict_services_exports_usd_wb", "2025") / 1e9

@@ -78,7 +78,7 @@ FINDINGS = [
      "World Bank WDI (A), 16 contiguous years"),
     ("FY24 brought the first multi-firm headcount decline at the top Indian IT firms in ~20 years (TCS+Infosys+Wipro -63,759)", "HIGH",
      "Several B-grade outlets consistent with company figures"),
-    ("Indian startup funding fell ~75% from 2021 to 2023 and stayed flat at ~$10-12bn in 2024-2026", "HIGH",
+    ("Indian startup funding fell ~75% from its 2021 spike to 2023, back to about its 2017-2020 level (~$10-14bn), and has stayed there", "HIGH",
      "Inc42 and Tracxn agree on the direction and rough level"),
     ("US software-development postings fell ~65% from the 2022 peak and have recovered only slowly since 2025", "HIGH",
      "Indeed Hiring Lab (B), 83 monthly points (US, not India)"),
@@ -99,7 +99,7 @@ FINDINGS = [
     ("2027 base case: NASSCOM net additions of ~70-115k in FY27 (vs 135k in FY26)", "LOW",
      "Elasticity x revenue scenarios; 4 elasticity points"),
     ("US rate hikes caused the Indian startup funding collapse", "INSUFFICIENT EVIDENCE",
-     "n=5; confounded by the 2021 bubble and AI concentration of VC; easing in 2024-25 did not revive funding"),
+     "n<10 and no visible association (see econometrics E1); confounded by the 2021 bubble and AI concentration of VC; easing in 2024-25 did not revive funding"),
     ("GenAI is the main cause of the Indian entry-level hiring decline", "INSUFFICIENT EVIDENCE",
      "The decline started in 2022-23, before enterprise GenAI adoption; no Indian causal study exists"),
 ]

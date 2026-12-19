@@ -174,6 +174,8 @@ def ch_global_macro(df):
 def ch_vc(df):
     vc = annual(df, "CB_GLOBAL_VC")["value_num"]
     ai = annual(df, "CB_GLOBAL_AI_VC")["value_num"]
+    both = vc.index.intersection(ai.index)  # AI share needs both series
+    vc, ai = vc[both], ai[both]
     fig, ax = plt.subplots(figsize=(8.5, 4.6))
     yrs = vc.index
     ax.bar(yrs, ai, color=S[0], width=0.6, label="AI companies", edgecolor="white", linewidth=2)
@@ -183,8 +185,8 @@ def ch_vc(df):
     ax.set_ylabel("USD billion")
     ax.set_xticks(yrs)
     ax.set_ylim(0, vc.max() * 1.2)
-    ax.legend(loc="upper left")
-    finish(fig, "global", "global_vc_ai_share", "Global venture funding and the AI share, 2022-2025",
+    ax.legend(loc="upper center", ncol=2)
+    finish(fig, "global", "global_vc_ai_share", f"Global venture funding and the AI share, {yrs[0]}-{yrs[-1]}",
            "Crunchbase News (B). 2026 Q1-Q3: $679bn, 64% AI in Q3 (not shown; partial year).",
            "Crunchbase totals are revised over time. Indian startup funding did not follow the 2024-25 global recovery (see india/startup_funding_vs_fed).", "8")
 
@@ -490,7 +492,7 @@ def ch_funding(df):
     a1.set_title("Indian startup funding by tracker (calendar year)", loc="left")
     a1.legend(loc="upper right", fontsize=7)
     ff = annual(df, "FRED_FEDFUNDS_AVG")
-    ff = ff[ff.index >= 2019]
+    ff = ff[ff.index >= inc.index.min()]
     plot_status(a2, ff.index, ff["value_num"], ff["status"], S[0], "Effective fed funds, annual avg")
     a2.plot([2026, 2027], [ff["value_num"].iloc[-1], 4.6], "--", color=S[0])
     a2.plot(2027, 4.6, "o", mfc="white", mec=S[0])
@@ -498,10 +500,10 @@ def ch_funding(df):
     a2.set_ylabel("% per annum")
     a2.set_ylim(0, 6.5)
     a2.set_title("US policy rate", loc="left")
-    a2.set_xlim(2018.6, 2027.5)
-    finish(fig, "india", "startup_funding_vs_fed", "Indian startup funding and the US rate cycle, 2019-2027",
+    a2.set_xlim(inc.index.min() - 0.6, 2027.5)
+    finish(fig, "india", "startup_funding_vs_fed", f"Indian startup funding and the US rate cycle, {inc.index.min()}-2027",
            "Inc42 (C); Tracxn via TechCrunch, MediaBrief (B/C); FRED FEDFUNDS (A); Fed SEP 9 Dec 2026 (A); scenarios_2027.csv.",
-           "Two panels, not a dual axis. Correlation over 5 points is not evidence of causation (econometrics E1: INSUFFICIENT EVIDENCE). "
+           "Two panels, not a dual axis. Gaps are years with no Inc42 figure, not zero. Fewer than 10 points is not evidence of causation (econometrics E1: INSUFFICIENT EVIDENCE). "
            "2027 bars: orange = conservative, blue = base, aqua = optimistic.", "8")
 
 

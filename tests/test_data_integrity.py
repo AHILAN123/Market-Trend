@@ -56,6 +56,15 @@ def test_no_duplicate_keys(long):
     assert not long.duplicated(key).any()
 
 
+def test_files_sharing_a_series_agree(long):
+    """Two source files may extend the same series, but must not give different values for the same period."""
+    d = long[long["value_num"].notna()]
+    g = d.groupby(["series_id", "geography", "period"]).agg(
+        files=("source_file", "nunique"), values=("value_num", "nunique"), units=("unit", "nunique"))
+    bad = g[(g["files"] > 1) & ((g["values"] > 1) | (g["units"] > 1))]
+    assert bad.empty, f"files disagree on:\n{bad.to_string()}"
+
+
 def test_status_and_grade_vocabulary(long):
     assert set(long["status"]) <= VALID_STATUS
     assert set(long["source_grade"]) <= VALID_GRADES

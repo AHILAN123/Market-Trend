@@ -139,3 +139,12 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Changed CI from 3.11 alone to a matrix because local development is on Python 3.15.
 - Known: CI on main may fail until the next full pipeline run syncs the new raw CSVs (layoffs, VC, student impact). That run happens after the remaining streams finish.
 - To decide before v1.0.0: the CHANGELOG says 3,135 observations but the release has 2,875 (the excluded series). This is reconciled in the final pass.
+
+## 2026-12-19: usage-limit restart, CI failure diagnosed and fixed
+- Five streams (GoI vs world, 3 firm panels, media sweep) stopped at the 5-hour limit and were resumed at 09:30 IST.
+- Correction: an earlier entry said CI would recover with a pipeline rerun. That was wrong. There were two separate causes:
+  - Most failed runs never checked out the code: GitHub returned 503 or connection errors. Nothing in the repo caused that.
+  - The pipeline crashed on the new VC data, because `structural_breaks.py` and one chart assumed plain-year periods and matching year ranges.
+- Fixed both, replaced typed-in sample sizes with computed ones, and added a test that fails if two source files disagree on the same series and period. Checked 5 shared series: no conflicting values. Verified in a clean clone on Python 3.11 and the latest version.
+- Result overturned: the correlation between Indian startup funding and the US Fed funds rate was -0.98 on 5 points (2021-2025) and is -0.20 on 9 points (2014-2025). The early figure was driven by the 2021 spike. 2023-2025 funding is close to the 2017-2020 level, so 2021-22 was the anomaly.
+- To do: the README, blog and explanation still word the rate hikes as the cause of the funding fall. Reword in the next text pass.

@@ -1,7 +1,7 @@
 finding,confidence,basis
 "India ICT services exports kept growing in 2010-2025 (~9% nominal CAGR, faster after 2020)",HIGH,"World Bank WDI (A), 16 contiguous years"
 "FY24 brought the first multi-firm headcount decline at the top Indian IT firms in ~20 years (TCS+Infosys+Wipro -63,759)",HIGH,Several B-grade outlets consistent with company figures
-Indian startup funding fell ~75% from 2021 to 2023 and stayed flat at ~$10-12bn in 2024-2026,HIGH,Inc42 and Tracxn agree on the direction and rough level
+"Indian startup funding fell ~75% from its 2021 spike to 2023, back to about its 2017-2020 level (~$10-14bn), and has stayed there",HIGH,Inc42 and Tracxn agree on the direction and rough level
 US software-development postings fell ~65% from the 2022 peak and have recovered only slowly since 2025,HIGH,"Indeed Hiring Lab (B), 83 monthly points (US, not India)"
 "Industry revenue now grows ~2.5-3x faster than headcount (elasticity ~0.3-0.4, down from ~0.65-0.75 in FY22-23)",MODERATE,NASSCOM growth pairs (B); only 4 years; restatement break in FY25
 IT-services fresher intake fell roughly 60-80% from the FY22 peak and has been flat since FY25,MODERATE,"Xpheno (B, method undisclosed) is consistent in direction with company data; the level is uncertain to +/-50%"
@@ -11,5 +11,5 @@ AI/ML postings are rising (+29% in 2026) while IT-services postings are flat,MOD
 Young engineering graduates face high unemployment (~29-36% at ages 22-24 in PLFS tabulations),MODERATE,PLFS unit-data tabulations (B) with small cells
 2027 base case: IT fresher hiring about flat to -10% (Xpheno basis ~107-121k in FY27),LOW,Scenario arithmetic on C/D-grade anchors and company plans
 2027 base case: NASSCOM net additions of ~70-115k in FY27 (vs 135k in FY26),LOW,Elasticity x revenue scenarios; 4 elasticity points
-US rate hikes caused the Indian startup funding collapse,INSUFFICIENT EVIDENCE,n=5; confounded by the 2021 bubble and AI concentration of VC; easing in 2024-25 did not revive funding
+US rate hikes caused the Indian startup funding collapse,INSUFFICIENT EVIDENCE,n<10 and no visible association (see econometrics E1); confounded by the 2021 bubble and AI concentration of VC; easing in 2024-25 did not revive funding
 GenAI is the main cause of the Indian entry-level hiring decline,INSUFFICIENT EVIDENCE,"The decline started in 2022-23, before enterprise GenAI adoption; no Indian causal study exists"

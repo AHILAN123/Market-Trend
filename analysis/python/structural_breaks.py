@@ -258,12 +258,18 @@ def run_short_before_after(df):
                      test="Before/after levels only (too few, gappy points for formal tests)", candidate_break="FY2023",
                      pre_mean=pre.mean(), post_mean=post.mean(), pre_n=len(pre), post_n=len(post),
                      note=f"pre FY{','.join(map(str, pre.index))}; post FY{','.join(map(str, post.index))}"))
-    f = df[(df["series_id"] == "INC42_IN_FUNDING")].assign(y=lambda d: d["period"].astype(int)).set_index("y")["value_num"]
+    # Full calendar years only: the series also holds quarters and year-to-date figures.
+    f = df[(df["series_id"] == "INC42_IN_FUNDING") & df["annual_label"].str.startswith("CY")
+           & df["value_num"].notna() & (df["status"] != "projected")]
+    f = (f.assign(y=f["annual_label"].str[2:6].astype(int)).drop_duplicates("y").set_index("y")["value_num"]
+         .astype(float).sort_index())
+    pre, post = f[f.index <= 2021], f[f.index >= 2023]
+    contiguous = len(f) == f.index.max() - f.index.min() + 1
     rows.append(dict(series_id="INC42_IN_FUNDING", label="Indian startup funding (Inc42, USD bn)", frequency="annual", n=len(f),
-                     span=f"{f.index.min()}-{f.index.max()}", contiguous=True, model="none",
-                     test="Before/after levels only (n=5)", candidate_break="2022 (Fed tightening)",
-                     pre_mean=f[f.index <= 2021].mean(), post_mean=f[f.index >= 2023].mean(), pre_n=int((f.index <= 2021).sum()),
-                     post_n=int((f.index >= 2023).sum()), note="2022 is the transition year; only 2021 is 'pre' in the data"))
+                     span=f"{f.index.min()}-{f.index.max()}" + ("" if contiguous else " (gaps)"), contiguous=contiguous,
+                     model="none", test=f"Before/after levels only (n={len(f)})", candidate_break="2022 (Fed tightening)",
+                     pre_mean=pre.mean(), post_mean=post.mean(), pre_n=len(pre), post_n=len(post),
+                     note=f"2022 is the transition year; pre {','.join(map(str, pre.index))}; post {','.join(map(str, post.index))}"))
     return rows
 
 
