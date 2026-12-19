@@ -42,10 +42,10 @@ Sources: [World Bank WDI GDP](https://api.worldbank.org/v2/country/IND/indicator
 - **Telecom:** Jio's 2016 entry triggered consolidation, with ~40,000 jobs lost in 2016–17 and 80–90k in 2017–18 (CIEL estimates) ([Business Today](https://www.businesstoday.in/amp/magazine/the-hub/story/telecom-sector-docomo-tata-teleservices-telenor-unitech-jio-idea-148959-2018-06-11)).
 - **Policy:** Digital India (2015), UPI and GeM (2016) built DPI, with little direct hiring.
 - **GCCs:** about 1,300+ centres around FY2019 (year not explicit); no earlier verified series.
-- **Startup funding 2014–2020:** not retrieved.
+- **Startup funding (Inc42):** $5.2bn (2014), $13.5bn (2017), $11bn (2018), $11.5bn (2020). Other trackers differ; see `research/notes/vc_startup_funding.md`.
 
 ## 3. Pay
-- TCS entry ~₹3.16 lakh (2007); Infosys ~₹3.25 lakh (2010) ([Business Today](https://www.businesstoday.in/latest/trends/story/rs-316-lpa-in-2007-rs-336-lpa-in-2026-indias-it-fresher-pay-freezes-even-as-revenues-double-515211-2026-02-09); Careers360 snippet, C-grade).
+- TCS entry ~₹3.1 lakh (2008) ([People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362)); Infosys ~₹3.25 lakh (2010) (Careers360 snippet, C-grade).
 - Indian CPI rose **1.83x from 2010 to 2020** ([WDI](https://api.worldbank.org/v2/country/IND/indicator/FP.CPI.TOTL?format=json)). If nominal entry pay stayed in a ₹3.2–3.6 lakh band, real entry pay fell roughly **40–45% over the decade** (our arithmetic; no primary 2020 offer letter retrieved).
 
 ## 4. Supply and outcomes

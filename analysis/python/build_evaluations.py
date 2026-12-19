@@ -36,7 +36,7 @@ SCORES = [
     # dimension, criterion, score, basis
     ("Source quality", "Primary-source coverage", 3, "{official_pct}% of {n_sources} distinct URLs are official/government/central-bank; {ab_pct}% of sources graded A or B; much company data reaches us through C-grade aggregators."),
     ("Source quality", "Global source coverage", 3, "IMF, FRED, World Bank, Crunchbase, Eurostat, NY Fed and Indeed are present; China, Japan and Korea are thin."),
-    ("Source quality", "Indian source coverage", 3, "RBI, MoSPI/PLFS, AICTE, AISHE, NASSCOM and DPIIT are present, but many primary pages were 403 and read via snippets."),
+    ("Source quality", "Indian source coverage", 4, "PLFS from the MoSPI API, AISHE 2012-13 to 2023-24, EPFO, RBI and DPIIT, plus filings for the largest IT firms. The AICTE dashboard and TCS's site could not be read directly."),
     ("Source quality", "Academic coverage", 2, "{n_academic} academic/independent sources, mostly US AI-labour papers; little Indian labour-economics literature."),
     ("Source quality", "Industry coverage", 4, "NASSCOM, Zinnov, Naukri, Xpheno, TeamLease, Quess, Gartner, Crunchbase and Tracxn are all represented."),
     ("Source quality", "Independent research coverage", 2, "Few independent Indian studies (Avanti Fellows PLFS tabulation, ILO-IHD); most numbers come from vendors or industry bodies."),
@@ -53,7 +53,7 @@ SCORES = [
     ("Data quality", "Duplicates", 4, "{n_dup} exact duplicates removed with a log; {n_conflict} rows flagged as same-key value conflicts; stable obs_id."),
     ("Data quality", "Units", 4, "Units recorded per row; ranges stored as bounds rather than averaged."),
     ("Data quality", "Outliers", 3, "Suspect values flagged (Cognizant CY2012, AICTE placed > graduates), but there is no systematic outlier screen beyond the YoY z-scores in the data-quality report."),
-    ("Data quality", "Temporal coverage", 2, "Macro 2010-2027 is good; labour-market series mostly start in FY21 or later."),
+    ("Data quality", "Temporal coverage", 3, "Macro, graduate supply and official unemployment cover most of 2010-2025; company fresher counts start in FY21."),
     ("Analytical quality", "Statistical assumptions", 3, "Assumptions are stated; small-N and autocorrelation caveats are attached to every test, but most are violated rather than satisfied."),
     ("Analytical quality", "Model suitability", 3, "Simple baselines dominate, as they should at this N; complex models are reported only where backtested."),
     ("Analytical quality", "Causal reasoning", 3, "No causal claims are made from regressions; alternative explanations are listed per event. No identification strategy exists."),
@@ -64,7 +64,7 @@ SCORES = [
     ("Analytical quality", "Robustness checks", 2, "Some checks exist (growth-rate Chow, excluding 2020-21 in E2); there is no systematic sensitivity analysis of the scenario inputs."),
     ("Analytical quality", "Interpretation", 3, "Interpretation is cautious and tied to evidence grades; some judgement-based scenario bounds remain."),
     ("Reporting quality", "Sector coverage", 3, "18 sectors appear in the notes, but the quantitative layer covers IT services, GCCs, startups and macro; sector series are mostly single points."),
-    ("Reporting quality", "International coverage", 2, "There is a comparative dataset (EU ICT specialists, US NY Fed, Indeed), but no country-year panel analysis."),
+    ("Reporting quality", "International coverage", 3, "India is compared with 10 countries on ILO and World Bank definitions, 2010-2025, beside India's own official series. CS-specific international data is still missing."),
     ("Reporting quality", "Temporal separation", 4, "Observed, estimated and projected statuses are enforced; future-dated 'observed' rows are reclassified; a test guards the cut-off."),
     ("Reporting quality", "Positive and negative evidence", 4, "The event matrix carries both effects and alternative explanations for each event."),
     ("Reporting quality", "Forecast labelling", 5, "Every forecast row is status=projected (tested); charts use dashed lines and shading for projections."),
@@ -88,6 +88,12 @@ FINDINGS = [
      "NASSCOM growth pairs (B); only 4 years; restatement break in FY25"),
     ("IT-services fresher intake fell roughly 60-80% from the FY22 peak and has been flat since FY25", "MODERATE",
      "Xpheno (B, method undisclosed) is consistent in direction with company data; the level is uncertain to +/-50%"),
+    ("Computer engineering enrolment nearly doubled from 2019-20 (9.4 lakh) to 2023-24 (17.9 lakh), so graduate numbers will keep rising", "HIGH",
+     "AISHE (A), 12 years; some of the rise may be better college coverage"),
+    ("People with advanced education are far more likely to be unemployed in India (13.5%) than in the US, UK or Germany (about 2.5-2.7%), 2024", "HIGH",
+     "ILO harmonised surveys (A), same definition; all degrees, not CS only"),
+    ("Freshers joining TCS, Infosys, Wipro and HCLTech fell 63% from FY22 (227,000) to FY26 (83,244)", "MODERATE",
+     "Company figures via filings and press (A/B); TCS FY22 is disputed (C19), which would make it 59%; all degrees, not CS only"),
     ("Mass-recruiter fresher CTC has been ~flat in nominal terms since ~2010, a ~55-60% real decline", "MODERATE",
      "Direction HIGH; magnitude rests on sparse C/B anchors"),
     ("GCCs are the main growth channel (1.9M -> 2.36M, FY24-FY26), but their demand is skewed to experienced hires", "MODERATE",
@@ -96,6 +102,8 @@ FINDINGS = [
      "Naukri JobSpeak (A/B); postings, not hires"),
     ("Young engineering graduates face high unemployment (~29-36% at ages 22-24 in PLFS tabulations)", "MODERATE",
      "PLFS unit-data tabulations (B) with small cells"),
+    ("Computer engineering graduates reach about 4.4 lakh in 2026-27 (range 3.7-4.5), up from 2.6 lakh in 2023-24", "MODERATE",
+     "Most of these students are already enrolled; the method missed past years by about 11%, on 5 tests"),
     ("2027 base case: IT fresher hiring about flat to -10% (Xpheno basis ~107-121k in FY27)", "LOW",
      "Scenario arithmetic on C/D-grade anchors and company plans"),
     ("2027 base case: NASSCOM net additions of ~70-115k in FY27 (vs 135k in FY26)", "LOW",
@@ -191,7 +199,7 @@ CONTRADICTIONS = [
          claim_a="H1 FY27 top-5 net additions 24,398 (article headline)", source_a="Lapaas Voice", grade_a="C",
          claim_b="Q1 +5,480 + Q2 +13,918 = 19,398; UnearthInsight 12-13k for all five combined; Masai: TCS alone ~24k freshers in H1", source_b="same article; AIM; Masai", grade_b="C",
          nature="arithmetic error; gross onboarding vs net additions", explanation="Gross fresher onboarding is being mixed with net headcount change.",
-         status="partially resolved", treatment="Quarter sum 19,398 used as the H1 observation", confidence="MODERATE"),
+         status="resolved", treatment="19,398 used. Headcounts from filings give the same total: TCS +13,537, Infosys +3,948, HCLTech +3,158, Tech Mahindra +4,583, Wipro -5,828", confidence="HIGH"),
     dict(id="C13", topic="Naukri fresher signals",
          claim_a="Freshers (0-3 yrs, all sectors) +8% in 2026; Aug 2026 Naukri fresher index ~+15%", source_a="NewKerala/ANI (B); Glorytecks (D)", grade_a="B/D",
          claim_b="Oct-Nov 2026 freshers 'largely unchanged' or -0.5%; foundit fresher index ~-9% (Aug 2026); IT share of foundit fresher hiring 32% -> 24%",
@@ -225,6 +233,16 @@ CONTRADICTIONS = [
          nature="who counts as a fresher (graduates only, 0-2 years or 0-3 years); all degrees, not CS only",
          explanation="The same TeamLease article counts only about 72,000 people with 0-2 years' experience, so its 1.5 lakh probably uses a wider definition.", status="unresolved",
          treatment="Reported as a range, roughly 0.6-1.5 lakh a year, all degrees; not used as a point estimate", confidence="LOW"),
+    dict(id="C19", topic="TCS fresher counts, FY22 and FY26",
+         claim_a="100,000 in FY22; 44,000 in FY26 (CHRO, Apr 2026)", source_a="Company statements via press", grade_a="B",
+         claim_b="78,000 in FY22 (other press); about 42,000 in FY26", source_b="Press reports", grade_b="B",
+         nature="different cut-off dates and rounding; TCS's own site blocked access, so no filing was read",
+         explanation="With 78,000, the four-firm FY22 total would be about 205,000 and the fall to FY26 about 59%, not 63%.", status="unresolved",
+         treatment="100,000 and 44,000 used; the conclusion is the same either way", confidence="MODERATE"),
+    dict(id="C20", topic="Indian startup layoffs in 2025",
+         claim_a="More than 9,500 at 44 startups", source_a="Inc42", grade_a="B", claim_b="About 3,800", source_b="Other trackers via press (prior-art notes)", grade_b="C",
+         nature="which companies count as startups; reported or estimated cuts", explanation="Inc42 includes estimated cuts and the gaming firms hit by the August 2025 ban.",
+         status="unresolved", treatment="Inc42 series charted alone; not mixed with other trackers", confidence="LOW"),
 ]
 
 LIMITATIONS = """# Research limitations
@@ -264,7 +282,7 @@ Generated by `analysis/python/build_evaluations.py` on {today}. Each item lists 
 5. **What is the GCC universe?** Zinnov-NASSCOM counts 2,117 GCCs / 2.36M people; Quess counts 2,500 / 3.025M (contradiction C03). *Resolve:* a reconciliation of definitions (parent vs unit; India-only vs global roles).
 6. **What was the effect of the H-1B fee and the weighted lottery on offshore hiring in India?** Its legal status is contested (C05). *Resolve:* the court record, plus FY2027/28 cap-season data by employer.
 7. **Did the November 2026 AI repricing (and the reported Nvidia CEO resignation) happen as described, and will it cut 2027 capex?** It is single-source (C10). *Resolve:* the SEC filing and Q4 2026 hyperscaler capex guidance.
-8. **How many CS-family BTech graduates enter the market each year?** The estimates span 2.5-3.2 lakh (D) and rest on AISHE 2021-22 alone. *Resolve:* AICTE branch-wise pass-out data and later AISHE editions.
+8. **How many CS graduates actually look for a job each year?** AISHE counts 262,408 computer engineering graduates in 2023-24 plus 43,611 in IT, but not how many went on to study, changed field or were already placed. *Resolve:* a graduate tracer survey, or PLFS with the branch of study recorded.
 9. **Do 2027 campus-season outcomes for tier-2/3 colleges differ from the record IIT Day-1 results?** No tier-2/3 placement data exists. *Resolve:* state technical-university placement reports.
 10. **What do the Q3 FY27 results (January 2027) show?** These are the first observations of the forecast period, and the H2 FY27 net-additions scenario should be re-run against them.
 """
@@ -424,6 +442,7 @@ def guide(df, sc, dim, fd, cr, summ) -> str:
     d, nv = h1.loc["drift"], h1.loc["naive"]
     m = dim.set_index("dimension")["mean"]
     conf = fd["confidence"].value_counts()
+    pl = pd.read_csv(FORECASTS / "company_plans_vs_actual.csv")
     plain = {"Source quality": "Are the numbers from good places, and do separate sources agree?",
              "Data quality": "Is the data complete, consistent and fairly comparable over time?",
              "Analytical quality": "Are the methods suitable, and are the claims no stronger than the evidence?",
@@ -469,6 +488,10 @@ def guide(df, sc, dim, fd, cr, summ) -> str:
           f"| Coverage | An 80% range should contain the truth 8 times in 10 | It did {d['coverage_80'] * 10:.0f} times in 10 |", "",
           "Simple models did as well as or better than complicated ones, so we use the simple ones. **Fresher hiring can't be tested this way** because there "
           "isn't enough history. Its 2027 range comes from stated assumptions instead.", "",
+          "We did check one thing: whether IT firms keep their hiring promises. "
+          f"In {len(pl)} cases with both a plan and a result, firms hired between {pl['joined_as_pct_of_plan'].min()}% and {pl['joined_as_pct_of_plan'].max()}% of plan. "
+          "So a company's plan is a useful hint, not a guarantee.", "",
+          "![Plans against results](../visualizations/evals/company_plans_vs_actual.png)", "",
           "![Forecast tests](../visualizations/evals/forecast_backtest_vs_baseline.png)", "",
           "More detail: [model evaluation](model_quality/model_evaluation_report.md).", "",
           "## 6. When sources disagree", "",

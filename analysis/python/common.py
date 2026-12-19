@@ -46,7 +46,7 @@ NON_OBSERVATION_FILES = {"global_events.csv", "india_policy_timeline.csv"}
 # Hand-entered subset that build_global_macro_finance.py already merges into
 # global_macro_finance.csv. It is copied to raw for provenance but loaded only
 # once (the dedupe step would catch it anyway).
-SUBSET_FILES = {"global_macro_finance_manual.csv"}
+SUBSET_FILES = {"global_macro_finance_manual.csv", "official_india_series.csv"}  # the second is inside india_world_panel.csv
 
 # Which raw sub-folder each known file belongs to. Unknown future files are
 # routed by name (anything containing "global" or "international" goes to

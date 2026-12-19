@@ -211,3 +211,24 @@ def test_required_charts_exist():
               "evals/confidence_by_finding.png", "summary/readme_dashboard.png", "forecasts/scenarios_2027_overview.png"]:
         assert (ROOT / "visualizations" / f).exists(), f
         assert (ROOT / "visualizations" / f.replace(".png", ".svg")).exists(), f
+
+
+# ---------------------------------------------------------------- firm-level forecast
+def test_firm_forecast_adds_up():
+    f = pd.read_csv(F / "firm_fresher_forecast.csv")
+    sc = pd.read_csv(F / "scenarios_2027.csv")
+    sc = sc[sc["indicator"].str.contains("bottom-up") & (sc["period"] == "FY2027")].set_index("scenario")
+    assert (f["status"] == "projected").all() and (f["fy27_p50"] >= f["fy27_joined_so_far"]).all()
+    # All firms share one draw, so each percentile of the total is the sum of the firms' percentiles.
+    for s, g in f.groupby("scenario"):
+        assert g["firm"].is_unique
+        for a, b in (("fy27_p10", "p10"), ("fy27_p50", "p50"), ("fy27_p90", "p90")):
+            assert np.isclose(g[a].sum(), sc.loc[s, b], rtol=0.001)
+    assert sc.loc["conservative", "p50"] < sc.loc["base", "p50"] < sc.loc["optimistic", "p50"]
+
+
+def test_supply_forecast_continues_the_official_series():
+    s = pd.read_csv(F / "cs_graduate_supply_forecast.csv")
+    obs, proj = s[s["status"] == "observed"], s[s["status"] == "projected"]
+    assert obs["year_ending"].max() + 1 == proj["year_ending"].min() and s["year_ending"].is_unique
+    assert ((proj["low"] <= proj["graduates"]) & (proj["graduates"] <= proj["high"])).all()

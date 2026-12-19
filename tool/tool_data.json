@@ -100,7 +100,7 @@
      }
     },
     {
-     "text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and the project estimates 2.5–3.2 lakh CS-family graduates a year in 2025–26.",
+     "text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and computer engineering graduates are heading for about 4.4 lakh in 2026-27, up from 2.6 lakh in 2023-24 (forecast).",
      "src": {
       "label": "EducationPost; AISHE; project estimate",
       "url": "https://educationpost.in/news/education/aicte-data-shows-btech-seat-enrolment-hits-eightyear-high-as-computer-science-drives-growth",
@@ -923,8 +923,8 @@
     ],
     "note": "Roughly flat in nominal terms since 2007–08.",
     "src": {
-     "label": "Business Today, Feb 2026; People Matters",
-     "url": "https://www.businesstoday.in/latest/trends/story/rs-316-lpa-in-2007-rs-336-lpa-in-2026-indias-it-fresher-pay-freezes-even-as-revenues-double-515211-2026-02-09",
+     "label": "People Matters; Business Today, Feb 2026",
+     "url": "https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362",
      "repo": "research/notes/india_it_gcc_startups.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/india_it_gcc_startups.md",
      "grade": "B/C"
@@ -1362,7 +1362,7 @@
     "indicator": "Mass-recruiter fresher pay",
     "values": {
      "conservative": "flat nominal; premium tracks frozen",
-     "base": "flat ₹3–3.6 lakh, ~5% real fall",
+     "base": "flat ₹3–3.6 lakh, ~4–5% real fall",
      "optimistic": "modest rise in premium tracks only"
     }
    }
@@ -1440,14 +1440,14 @@
     "confidence": "LOW",
     "values": {
      "conservative": [
+      3.03,
+      3.19,
+      3.35
+     ],
+     "base": [
       3.06,
       3.22,
       3.38
-     ],
-     "base": [
-      3.11,
-      3.27,
-      3.44
      ],
      "optimistic": [
       3.23,
@@ -1462,14 +1462,14 @@
     "confidence": "LOW",
     "values": {
      "conservative": [
-      -5.5,
-      -4.9,
-      -4.1
+      -6.7,
+      -5.7,
+      -4.9
      ],
      "base": [
-      -3.9,
-      -2.7,
-      -1.2
+      -4.8,
+      -4.2,
+      -3.5
      ],
      "optimistic": [
       0.0,
@@ -1657,7 +1657,7 @@
    "Q3/Q4 FY27 results: conservative if net adds turn negative; guidance cut again; optimistic if guidance raised; Infosys mega-deal revenue ramps",
    "Hyperscaler capex: conservative if cuts after AI repricing; optimistic if \"rise significantly\" (Alphabet) holds"
   ],
-  "conflict_note": "The report's base case says pay falls about 5% in real terms; the Monte Carlo in data/forecasts/scenarios_2027.csv gives a narrower base fall of about 1–4%. Both are shown.",
+  "conflict_note": "The report's base case says starting pay falls about 4–5% after inflation, and the model in data/forecasts/scenarios_2027.csv gives about 4% (range 3–5%).",
   "src": {
    "label": "Forecast report 2027",
    "url": null,
@@ -2124,8 +2124,8 @@
     }
    },
    {
-    "title": "No GCC fresher counts",
-    "text": "GCC headcount is well sourced, but GCC fresher intake exists only as a staffing-firm projection.",
+    "title": "No agreed GCC fresher count",
+    "text": "GCC headcount is well sourced, but estimates of freshers hired run from about 0.6 to 1.5 lakh a year, all degrees, depending on who counts as a fresher.",
     "src": {
      "label": "GCC sector file",
      "url": null,
@@ -2136,7 +2136,7 @@
    },
    {
     "title": "Disputed fresher-hiring totals",
-    "text": "Xpheno's 600k (FY22) to 120k (FY25) has no published method. A bottom-up count of five firms alone gives about 83–88k for FY25, which leaves little room for everyone else. This repo uses a 60–80% fall instead.",
+    "text": "Xpheno's 600k (FY22) to 120k (FY25) has no published method. A bottom-up count of five firms alone gives about 83–88k for FY25, which leaves little room for everyone else. Figures from TCS, Infosys, Wipro and HCLTech show a 63% fall from FY22 to FY26.",
     "src": {
      "label": "Business Today (Xpheno); IT services sector file",
      "url": "https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21",

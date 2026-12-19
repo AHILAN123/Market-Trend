@@ -1,0 +1,11 @@
+OK   ILO source dictionary: 0 rows
+OK   MoSPI PLFS API: 3645 rows
+OK   ILO unemployment by education: 1643 rows
+OK   ILO LFPR by education: 556 rows
+OK   ILO unemployment by age (survey): 313 rows
+OK   ILO modelled UR + NEET: 1224 rows
+OK   ILO NEET (survey): 128 rows
+OK   ILO ICT employment (ISIC J, 62, ISCO 25/35): 1114 rows
+OK   World Bank WDI (Data360): 1841 rows
+OK   UNESCO UIS: 184 rows
+OK   official_india_series.csv (hand-transcribed GoI): 405 rows

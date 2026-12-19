@@ -1,0 +1,372 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="612pt" height="288pt" viewBox="0 0 612 288" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 288 
+L 612 288 
+L 612 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 216.07 226.157891 
+L 597.24 226.157891 
+L 597.24 31.682813 
+L 216.07 31.682813 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 231.3168 226.157891 
+L 231.3168 31.682813 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m332a4d2d56" d="M 0 0 
+L 0 3.5 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m332a4d2d56" x="231.3168" y="226.157891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="231.3168" y="239.236016" transform="rotate(-0 231.3168 239.236016)">−60</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 292.304 226.157891 
+L 292.304 31.682813 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m332a4d2d56" x="292.304" y="226.157891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="292.304" y="239.236016" transform="rotate(-0 292.304 239.236016)">−40</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 353.2912 226.157891 
+L 353.2912 31.682813 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m332a4d2d56" x="353.2912" y="226.157891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="353.2912" y="239.236016" transform="rotate(-0 353.2912 239.236016)">−20</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 414.2784 226.157891 
+L 414.2784 31.682813 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m332a4d2d56" x="414.2784" y="226.157891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="414.2784" y="239.236016" transform="rotate(-0 414.2784 239.236016)">0</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 475.2656 226.157891 
+L 475.2656 31.682813 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m332a4d2d56" x="475.2656" y="226.157891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="475.2656" y="239.236016" transform="rotate(-0 475.2656 239.236016)">20</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 536.2528 226.157891 
+L 536.2528 31.682813 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m332a4d2d56" x="536.2528" y="226.157891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="536.2528" y="239.236016" transform="rotate(-0 536.2528 239.236016)">40</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_13">
+      <path d="M 597.24 226.157891 
+L 597.24 31.682813 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m332a4d2d56" x="597.24" y="226.157891" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="597.24" y="239.236016" transform="rotate(-0 597.24 239.236016)">60</text>
+     </g>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="406.655" y="251.996484" transform="rotate(-0 406.655 251.996484)">Change from the same point last season</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_15">
+      <path d="M 216.07 48.558749 
+L 597.24 48.558749 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <defs>
+       <path id="m86b95d2bfb" d="M 0 0 
+L -3.5 0 
+" style="stroke: #666666; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m86b95d2bfb" x="216.07" y="48.558749" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="209.07" y="51.598124" transform="rotate(-0 209.07 51.598124)">Poornima, Jaipur: students placed</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_17">
+      <path d="M 216.07 75.34595 
+L 597.24 75.34595 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m86b95d2bfb" x="216.07" y="75.34595" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="209.07" y="78.385325" transform="rotate(-0 209.07 78.385325)">VIT: all offers</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_19">
+      <path d="M 216.07 102.133151 
+L 597.24 102.133151 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m86b95d2bfb" x="216.07" y="102.133151" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="209.07" y="105.172526" transform="rotate(-0 209.07 105.172526)">Anna University: software and product roles</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_21">
+      <path d="M 216.07 128.920352 
+L 597.24 128.920352 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m86b95d2bfb" x="216.07" y="128.920352" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="209.07" y="131.959727" transform="rotate(-0 209.07 131.959727)">IIT Kharagpur: offers from 20 software recruiters</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_23">
+      <path d="M 216.07 155.707552 
+L 597.24 155.707552 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m86b95d2bfb" x="216.07" y="155.707552" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="209.07" y="158.746927" transform="rotate(-0 209.07 158.746927)">IIT Bombay: software developer offers</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_25">
+      <path d="M 216.07 182.494753 
+L 597.24 182.494753 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m86b95d2bfb" x="216.07" y="182.494753" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="209.07" y="185.534128" transform="rotate(-0 209.07 185.534128)">RIT Kottayam: IT services offers</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_27">
+      <path d="M 216.07 209.281954 
+L 597.24 209.281954 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m86b95d2bfb" x="216.07" y="209.281954" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #666666" x="209.07" y="212.321329" transform="rotate(-0 209.07 212.321329)">NIT Durgapur: software and frontend roles</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 414.2784 40.522589 
+L 544.965257 40.522589 
+L 544.965257 56.594909 
+L 414.2784 56.594909 
+z
+" clip-path="url(#pd532f17756)" style="fill: #257de0"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 414.2784 67.30979 
+L 399.0316 67.30979 
+L 399.0316 83.38211 
+L 414.2784 83.38211 
+z
+" clip-path="url(#pd532f17756)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 414.2784 94.09699 
+L 364.068055 94.09699 
+L 364.068055 110.169311 
+L 414.2784 110.169311 
+z
+" clip-path="url(#pd532f17756)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 414.2784 120.884191 
+L 343.301917 120.884191 
+L 343.301917 136.956512 
+L 414.2784 136.956512 
+z
+" clip-path="url(#pd532f17756)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 414.2784 147.671392 
+L 322.7976 147.671392 
+L 322.7976 163.743713 
+L 414.2784 163.743713 
+z
+" clip-path="url(#pd532f17756)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 414.2784 174.458593 
+L 261.8104 174.458593 
+L 261.8104 190.530914 
+L 414.2784 190.530914 
+z
+" clip-path="url(#pd532f17756)" style="fill: #f47230"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 414.2784 201.245794 
+L 261.8104 201.245794 
+L 261.8104 217.318114 
+L 414.2784 217.318114 
+z
+" clip-path="url(#pd532f17756)" style="fill: #f47230"/>
+   </g>
+   <g id="line2d_29">
+    <path d="M 414.2784 226.157891 
+L 414.2784 31.682813 
+" clip-path="url(#pd532f17756)" style="fill: none; stroke: #191919; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 216.07 226.157891 
+L 216.07 31.682813 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 216.07 226.157891 
+L 597.24 226.157891 
+" style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="551.063977" y="50.636874" transform="rotate(-0 551.063977 50.636874)">+43%</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="392.93288" y="77.424075" transform="rotate(-0 392.93288 77.424075)">-5%</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="357.969335" y="104.211276" transform="rotate(-0 357.969335 104.211276)">-16%</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="337.203197" y="130.998477" transform="rotate(-0 337.203197 130.998477)">-23%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="316.69888" y="157.785677" transform="rotate(-0 316.69888 157.785677)">-30%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="255.71168" y="184.572878" transform="rotate(-0 255.71168 184.572878)">-50%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="255.71168" y="211.360079" transform="rotate(-0 255.71168 211.360079)">-50%</text>
+   </g>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">2026-27 placements so far: software roles are down at most campuses that report</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 276.083883)">Source: Placement offices and officials via the press, Nov-Dec 2026 (B); media_sweep_2026.csv.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 284.245742)">Note: Only campuses that gave a comparison; not a national sample. The measures differ, so compare direction, not size. Poornima's rise came from core-sector hiring.</text>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pd532f17756">
+   <rect x="216.07" y="31.682813" width="381.17" height="194.475078"/>
+  </clipPath>
+ </defs>
+</svg>

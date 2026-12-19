@@ -1,7 +1,7 @@
 # IT services (TCS, Infosys, Wipro, HCLTech, Tech Mahindra and mid-tier)
 
 ## Executive overview
-Still the largest single entry route for CS freshers, but it no longer turns revenue into fresher seats. Fresher intake fell about **60–80% from FY22 to FY24–FY25** and has stayed flat at that lower level; entry pay has been about ₹3–3.6 lakh since 2007–08.
+Still the largest single entry route for CS freshers, but it no longer turns revenue into fresher seats. Fresher intake fell about **60–80% from FY22 to FY24–FY25** (TCS, Infosys, Wipro and HCLTech: 227,000 in FY22 to 83,244 in FY26) and has stayed flat at that lower level; entry pay has been about ₹3–3.6 lakh since 2007–08.
 
 ## 1. What the scenario used to be (around 2010/2015/2020)
 - **2010–2016:** industry net additions of about **200,000 a year** (e.g. 188,000 in FY13) ([NASSCOM summary](https://es.slideshare.net/sneha_kapoor/indian-it-bpm-sector-in-india-2013-a-summary)); employee base 3.7M by FY16 ([Communications Today](https://www.communicationstoday.co.in/nasscom-statement-job-creation-and-hiring-in-indian-it-bpm-industry/)).
@@ -29,7 +29,7 @@ The Xpheno "600k → 120k" fresher claim is **disputed** (no method published); 
 
 ## 4. Negatives
 - Constant-currency growth near stagnant: TCS +2.8%, Infosys FY27 guidance cut to 1–2% ([AIM](https://analyticsindiamag.com/ai-news/infosys-ai-revenue-rises-29-in-q2-fy27-growth-guidance-cut)).
-- Entry pay ~₹3.16 lakh (2007) vs ~₹3.36 lakh (2026): roughly −55% real ([Business Today](https://www.businesstoday.in/latest/trends/story/rs-316-lpa-in-2007-rs-336-lpa-in-2026-indias-it-fresher-pay-freezes-even-as-revenues-double-515211-2026-02-09)).
+- Entry pay ~₹3.1 lakh (2008) vs ~₹3.0–3.4 lakh (2026): roughly −55% real since 2010 ([People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362)).
 - Classic fresher tasks (maintenance, manual testing, L1 support) are the most AI-exposed.
 - Onboarding deferrals (Wipro, TechM).
 

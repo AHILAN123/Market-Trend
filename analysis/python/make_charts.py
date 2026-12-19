@@ -55,8 +55,10 @@ plt.rcParams.update({
 def finish(fig, folder, name, title, source, note="", brief_no="", subtitle=""):
     for a in fig.axes:  # year axes get integer ticks (date axes have much larger limits)
         lo, hi = a.get_xlim()
-        if 1990 <= lo <= 2100 and 1990 <= hi <= 2100:
-            a.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(integer=True))
+        fixed = isinstance(a.xaxis.get_major_locator(), matplotlib.ticker.FixedLocator)
+        if 1990 <= lo <= 2100 and 1990 <= hi <= 2100 and not fixed:
+            width = a.get_position().width * fig.get_size_inches()[0]
+            a.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(integer=True, nbins=max(3, int(width / 0.5))))
     hgt = fig.get_size_inches()[1]
     fig.suptitle(title, x=0.01, ha="left", fontsize=12, fontweight="bold", y=1 - 0.06 / hgt, va="top")
     top = 1.0  # tight_layout already reserves room for the suptitle
@@ -402,8 +404,9 @@ def ch_fresher(df):
     a1.legend(loc="lower right")
     a1.set_xticks(range(2013, 2020), [f"{y - 1}-{y % 100:02d}" for y in range(2013, 2020)], rotation=30)
     _fresher_dots(a2)
-    a2.axhspan(250, 320, color="#eaf2fc", zorder=0)
-    a2.text(2021.5, 285, "CS-family BTech graduates\n2025-26 est. 250-320k (D)", fontsize=7, color=ORD["600"], va="center")
+    g26 = pd.read_csv(FORECASTS / "cs_graduate_supply_forecast.csv").set_index("year_ending").loc[2026]
+    a2.axhspan(g26["low"] / 1000, g26["high"] / 1000, color="#eaf2fc", zorder=0)
+    a2.text(2021.5, (g26["low"] + g26["high"]) / 2000, f"CS engineering graduates 2025-26\nprojected {g26['low'] / 1000:.0f}-{g26['high'] / 1000:.0f}k", fontsize=7, color=ORD["600"], va="center")
     a2.set_title("Fresher hiring: competing estimates (not one series)", loc="left", fontsize=9)
     a2.legend(loc="upper right", fontsize=6.8)
     finish(fig, "india", "graduate_supply_vs_fresher_hiring", "Graduate supply versus IT fresher hiring",
@@ -953,8 +956,12 @@ def ch_dashboard(df):
                               Line2D([], [], color=S[1], marker="o", mfc="white", ls="none", label="real, 2025 prices")], fontsize=6.5)
     ax = axs[1, 0]
     f = pd.read_csv(PROCESSED / "fresher_hiring_estimates.csv")
-    bars = [("CS-family BTech grads\n2025-26 (est., D)", 250, 320, S[0]), ("AISHE CS grads\n2021-22 (A)", 217.5, 217.5, S[0]),
-            ("IT fresher hiring FY26\nXpheno / HAN", 120, 175, S[1]), ("Top-4 disclosed\nFY26 (partial)", 77.2, 77.2, S[1])]
+    sup = pd.read_csv(FORECASTS / "cs_graduate_supply_forecast.csv")
+    now, nxt = sup[sup["status"] == "observed"].iloc[-1], sup.iloc[-1]
+    six = pd.read_csv(FORECASTS / "firm_fresher_forecast.csv").drop_duplicates("firm")["fy26_joined"].sum() / 1000
+    bars = [(f"CS engineering grads\n{now['academic_year']} (AISHE, A)", now["graduates"] / 1000, now["graduates"] / 1000, S[0]),
+            (f"CS engineering grads\n{nxt['academic_year']} (projected)", nxt["low"] / 1000, nxt["high"] / 1000, S[0]),
+            ("IT fresher hiring FY26\nXpheno / HAN", 120, 175, S[1]), ("Six largest IT firms\nFY26 (joined)", six, six, S[1])]
     for i, (lab, lo, hi, c) in enumerate(bars):
         ax.barh(i, lo, color=c, height=0.55)
         if hi > lo:
@@ -962,8 +969,8 @@ def ch_dashboard(df):
         ax.text(hi + 5, i, f"{lo:.0f}" + (f"-{hi:.0f}k" if hi > lo else "k"), va="center", fontsize=7)
     ax.set_yticks(range(len(bars)), [b[0] for b in bars], fontsize=6.5)
     ax.invert_yaxis()
-    ax.set_xlim(0, 380)
-    ax.set_xlabel("thousands", fontsize=7)
+    ax.set_xlim(0, 580)
+    ax.set_xlabel("thousands, all degrees for hiring", fontsize=7)
     ax.set_title("4. CS graduate supply vs IT fresher demand", loc="left", fontsize=8.5)
     sc = pd.read_csv(FORECASTS / "scenarios_2027.csv")
     p = pd.read_csv(PROCESSED / "india_it_employment_annual.csv")
@@ -988,13 +995,193 @@ def ch_dashboard(df):
            "not observations. Panels 2 and 4 juxtapose estimates with different definitions; they are not reconciled.")
 
 
+def ch_top_firms(df):
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(10, 4.6), gridspec_kw=dict(width_ratios=[1, 1.25]))
+    val = lambda sid, per: df[(df["series_id"] == sid) & (df["period"] == per) & df["value_num"].notna()]["value_num"].iloc[0]
+    four = ["tcs_freshers_hired_fy", "infy_freshers_hired_fy", "hcl_freshers_hired_fy", "wipro_freshers_hired_fy"]
+    top4 = {2021: val("top4_freshers_hired_fy", "FY2021"), 2022: val("top4_freshers_hired_fy", "FY2022")}
+    for y in (2023, 2025, 2026):
+        top4[y] = sum(val(f, f"FY{y}") for f in four)
+    for y, v in top4.items():
+        a1.bar(y, v / 1000, 0.62, color=S[0])
+        a1.text(y, v / 1000 + 4, f"{v / 1000:.0f}k", ha="center", fontsize=8)
+    a1.text(2024, 6, "FY24\nTCS did\nnot say", ha="center", fontsize=7.5, color=INK2)
+    a1.set_xticks(range(2021, 2027), [f"FY{y - 2000}" for y in range(2021, 2027)])
+    a1.set_xlim(2020.4, 2026.6001)
+    a1.set_ylim(0, 255)
+    a1.set_ylabel("Freshers joined, thousands")
+    a1.set_title(f"TCS, Infosys, Wipro and HCLTech: down {(1 - top4[2026] / top4[2022]) * 100:.0f}% since FY22", loc="left", fontsize=9)
+    f = pd.read_csv(FORECASTS / "firm_fresher_forecast.csv")
+    tot = pd.read_csv(FORECASTS / "scenarios_2027.csv")
+    tot = tot[tot["indicator"].str.contains("bottom-up") & (tot["period"] == "FY2027")].set_index("scenario")
+    one = f.drop_duplicates("firm")
+    pos = {"FY26": 0, "conservative": 1.3, "base": 2.3, "optimistic": 3.3}
+    b = 0
+    cols = dict(zip(one["firm"], [S[0], S[1], S[2], S[4], NEUTRAL, "#b9b9b9"]))
+    for _, r in one.iterrows():
+        a2.bar(pos["FY26"], r["fy26_joined"] / 1000, 0.7, bottom=b, color=cols[r["firm"]], label=r["firm"], edgecolor="white", linewidth=0.8)
+        b += r["fy26_joined"] / 1000
+    a2.text(0, b + 2, f"{b:.0f}k\njoined", ha="center", fontsize=8)
+    for s in ("conservative", "base", "optimistic"):
+        b = 0
+        for _, r in f[f["scenario"] == s].iterrows():
+            a2.bar(pos[s], r["fy27_p50"] / 1000, 0.7, bottom=b, color=cols[r["firm"]], alpha=0.5, edgecolor="white", linewidth=0.8)
+            b += r["fy27_p50"] / 1000
+        lo, hi, m = (tot.loc[s, k] / 1000 for k in ("p10", "p90", "p50"))
+        a2.plot([pos[s]] * 2, [lo, hi], color=INK, lw=1.4)
+        a2.text(pos[s], hi + 2, f"{m:.0f}k", ha="center", fontsize=8)
+    a2.axvspan(0.72, 3.8, color="#f2f2f2", zorder=0)
+    done = one["fy27_joined_so_far"].sum() / 1000
+    a2.plot([0.45, 3.75], [done] * 2, color=INK2, ls=":", lw=1.2)
+    a2.text(0.65, done, f"{done:.0f}k joined\nby Sep 2026", ha="center", va="bottom", fontsize=7, color=INK2)
+    a2.set_xticks(list(pos.values()), ["FY26\nactual", "FY27\nconservative", "FY27\nbase", "FY27\noptimistic"])
+    a2.set_xlim(-0.5, 3.8)
+    a2.set_ylim(0, 135)
+    a2.set_title("Six firms, FY27 scenarios (projected)", loc="left", fontsize=9)
+    a2.legend(loc="upper left", fontsize=6.8, ncol=3)
+    finish(fig, "india", "top_firms_fresher_hiring", "Freshers hired by India's largest IT firms, from company figures",
+           "Company filings, earnings calls and press (A-C); firms_it_services.csv; firm_fresher_forecast.csv.",
+           "Right panel adds Tech Mahindra and LTM. Black lines show P10-P90 within a scenario. Counts are all degrees, not CS only.", "5, 19")
+
+
+def ch_plans():
+    p = pd.read_csv(FORECASTS / "company_plans_vs_actual.csv")
+    fig, ax = plt.subplots(figsize=(8.5, 4.2))
+    lab = [f"{r['firm']}, FY{r['fiscal_year'][-2:]}" for _, r in p.iterrows()]
+    ax.barh(lab, p["joined_as_pct_of_plan"], color=[S[0] if v >= 100 else S[1] for v in p["joined_as_pct_of_plan"]], height=0.6)
+    for i, r in p.iterrows():
+        ax.text(max(r["joined_as_pct_of_plan"], 100) + 4, i, f"{r['joined_as_pct_of_plan']:.0f}%  ({r['planned']:,.0f} planned, {r['joined']:,.0f} joined)", va="center", fontsize=7.5)
+    ax.axvline(100, color=INK, lw=1)
+    ax.invert_yaxis()
+    ax.set_xlim(0, 520)
+    ax.set_xlabel("Freshers who joined, as % of the company's plan")
+    finish(fig, "evals", "company_plans_vs_actual", "Do IT firms hire the freshers they say they will?",
+           "Company statements and filings; company_plans_vs_actual.csv.",
+           "Eight cases with both a plan and an outcome. Wipro's plan was 10,000-12,000 (midpoint used). Infosys FY22 was the hiring boom.", "")
+
+
+def ch_campus(df):
+    val = lambda sid, per: df[(df["series_id"] == sid) & df["period"].str.startswith(per) & df["value_num"].notna()]["value_num"].iloc[0]
+    ratio = lambda sid: (val(sid, "2026-27") / val(sid, "2025-26") - 1) * 100
+    d = [("Poornima, Jaipur: students placed", ratio("POORNIMA_PLACED")), ("VIT: all offers", val("VIT_OFFERS_CHANGE", "2026-27")),
+         ("Anna University: software and product roles", ratio("ANNA_SOFTWARE_PLACED")),
+         ("IIT Kharagpur: offers from 20 software recruiters", ratio("IITKGP_SDE20")),
+         ("IIT Bombay: software developer offers", val("IITB_SDE_CHANGE", "2026-27")),
+         ("RIT Kottayam: IT services offers", ratio("RITK_OFFERS")), ("NIT Durgapur: software and frontend roles", val("NITDGP_SDE_CHANGE", "2026-27"))]
+    fig, ax = plt.subplots(figsize=(8.5, 4))
+    ax.barh([a for a, _ in d], [b for _, b in d], color=[S[0] if b > 0 else S[1] for _, b in d], height=0.6)
+    for i, (_, b) in enumerate(d):
+        ax.text(b + (2 if b > 0 else -2), i, f"{b:+.0f}%", va="center", ha="left" if b > 0 else "right", fontsize=8)
+    ax.axvline(0, color=INK, lw=1)
+    ax.invert_yaxis()
+    ax.set_xlim(-65, 60)
+    ax.set_xlabel("Change from the same point last season")
+    finish(fig, "india", "campus_2026_27", "2026-27 placements so far: software roles are down at most campuses that report",
+           "Placement offices and officials via the press, Nov-Dec 2026 (B); media_sweep_2026.csv.",
+           "Only campuses that gave a comparison; not a national sample. The measures differ, so compare direction, not size. Poornima's rise came from core-sector hiring.", "")
+
+
+def ch_layoff_patterns(df):
+    val = lambda sid, per: df[(df["series_id"] == sid) & (df["period"] == per) & df["value_num"].notna()]["value_num"].iloc[0] / 1000
+    fig, axs = plt.subplots(1, 3, figsize=(10.5, 3.9))
+    sets = [("Tech layoffs worldwide (layoffs.fyi)", "LFYI_TECH_LAYOFFS_EMP",
+             [("2022", "2022"), ("2023", "2023"), ("2024", "2024"), ("2025", "2025"), ("2026\nto Aug", "2026-01-01 to ~2026-08-13")]),
+            ("Indian startup layoffs (Inc42)", "INC42_IN_STARTUP_LAYOFFS",
+             [("2022", "2022 (to 2022-12-08)"), ("2023", "2023"), ("2024", "2024"), ("2025", "2025"), ("2026\nto 7 Dec", "2026 (to 2026-12-07)")]),
+            ("US job cuts blamed on AI (Challenger)", "CHALLENGER_US_AI_CITED",
+             [("2023-24\ncombined", "2023-2024 combined"), ("2025", "2025"), ("2026\nto Nov", "2026-01 to 2026-11")])]
+    for ax, (t, sid, pts) in zip(axs, sets):
+        v = [val(sid, p) for _, p in pts]
+        ax.bar([a for a, _ in pts], v, color=[S[1] if "to" in a else S[0] for a, _ in pts], width=0.62)
+        for i, x in enumerate(v):
+            ax.text(i, x + max(v) * 0.02, f"{x:,.0f}k", ha="center", fontsize=8)
+        ax.set_title(t, loc="left", fontsize=8.5)
+        ax.set_ylim(0, max(v) * 1.15)
+    axs[0].set_ylabel("People, thousands")
+    finish(fig, "global", "layoff_patterns", "Layoffs: worldwide tech, Indian startups, and cuts blamed on AI",
+           "layoffs.fyi via press (C), Inc42 (B/C), Challenger, Gray & Christmas (A/B); layoffs_aggregates.csv.",
+           "Orange = part-year. Scales differ. Indian IT firms rarely announce layoffs, so these charts understate the effect on freshers. 'Blamed on AI' is the employer's stated reason, not proof.", "3")
+
+
+def ch_vc_deals(df):
+    usd, n = (annual(df, s)["value_num"] for s in ("BAIN_IN_VC_USD", "BAIN_IN_VC_DEALS"))
+    fig, (a1, a2) = plt.subplots(2, 1, figsize=(8.5, 5), sharex=True)
+    for ax, s, c, lab, fmt in [(a1, usd, S[0], "USD billion", "{:.0f}"), (a2, n, S[1], "Deals", "{:,.0f}")]:
+        ax.bar(s.index, s, color=c, width=0.62)
+        for y, v in s.items():
+            ax.text(y, v + s.max() * 0.02, fmt.format(v), ha="center", fontsize=7.5)
+        ax.set_ylabel(lab)
+        ax.set_ylim(0, s.max() * 1.15)
+    a1.set_title("Money invested", loc="left", fontsize=9)
+    a2.set_title("Number of deals", loc="left", fontsize=9)
+    finish(fig, "india", "vc_value_and_deals", f"Venture and growth funding in India, {usd.index.min()}-{usd.index.max()}", "Bain-IVCA India Venture Capital Reports (B).",
+           "Bain's definition is wider than Inc42's or Tracxn's. Those two show 2025 falling while Bain shows it rising.", "8")
+
+
+def ch_supply_wave():
+    s = pd.read_csv(FORECASTS / "cs_graduate_supply_forecast.csv")
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(10, 4.3), gridspec_kw=dict(width_ratios=[1, 1.35]))
+    e = s.dropna(subset=["enrolment"])
+    a1.plot(e["year_ending"], e["enrolment"] / 1e5, "o-", color=S[0], ms=4)
+    for i in (0, len(e) - 1):
+        a1.annotate(f"{e['enrolment'].iloc[i] / 1e5:.1f}", (e["year_ending"].iloc[i], e["enrolment"].iloc[i] / 1e5), xytext=(0, 7), textcoords="offset points", ha="center", fontsize=8)
+    a1.set_ylim(0, 20)
+    a1.set_ylabel("Students, lakh")
+    a1.set_title("Enrolled in computer engineering", loc="left", fontsize=9)
+    a1.set_xticks(e["year_ending"][::3], e["academic_year"][::3])
+    for _, r in s.iterrows():
+        p = r["status"] == "projected"
+        a2.bar(r["year_ending"], r["graduates"] / 1e5, 0.66, color="white" if p else S[0], edgecolor=S[0], hatch="//" if p else None, linewidth=1)
+        if p:
+            a2.plot([r["year_ending"]] * 2, [r["low"] / 1e5, r["high"] / 1e5], color=INK, lw=1.4)
+        a2.text(r["year_ending"], r["high"] / 1e5 + 0.08, f"{r['graduates'] / 1e5:.1f}", ha="center", fontsize=8)
+    a2.axvspan(s.loc[s["status"] == "projected", "year_ending"].min() - 0.5, s["year_ending"].max() + 0.5, color="#f2f2f2", zorder=0)
+    a2.set_ylim(0, 5.2)
+    a2.set_xlim(s["year_ending"].min() - 0.6, s["year_ending"].max() + 0.5001)
+    a2.set_title("Graduating each year (hatched = projected)", loc="left", fontsize=9)
+    a2.set_xticks(s["year_ending"][::2], s["academic_year"][::2])
+    finish(fig, "india", "cs_supply_wave", "The supply wave: computer engineering students and graduates in India",
+           "AISHE, Ministry of Education (A); cs_graduate_supply_forecast.csv.",
+           "Undergraduate Computer Engineering only; IT engineering (about 44,000 graduates in 2023-24) and BCA/B.Sc. are extra. AISHE counts colleges that responded. "
+           "Projection = enrolment three years earlier x recent graduation ratio; lines show the range of past ratios.", "4")
+
+
+def ch_india_world(df):
+    adv, every = (df[(df["series_id"] == f"INTL_ILO_UR_EDU_Y15PLUS_{k}") & df["value_num"].notna()] for k in ("ADV", "ALLEDU"))
+    a, e = (d[d["period"] == "2024"].set_index("geography")["value_num"] for d in (adv, every))
+    both = a.index.intersection(e.index)
+    a, e = a[both].sort_values(), e[both]
+    fig, (a1, a2) = plt.subplots(1, 2, figsize=(10, 4.5), gridspec_kw=dict(width_ratios=[1.3, 1]))
+    y = np.arange(len(a))
+    a1.barh(y + 0.19, a, 0.36, color=S[1], label="Degree or other advanced education")
+    a1.barh(y - 0.19, e[a.index], 0.36, color=S[0], label="Everyone")
+    for i, c in enumerate(a.index):
+        a1.text(a[c] + 0.15, i + 0.19, f"{a[c]:.1f}", va="center", fontsize=7.5)
+        a1.text(e[c] + 0.15, i - 0.19, f"{e[c]:.1f}", va="center", fontsize=7.5)
+    a1.set_yticks(y, a.index)
+    a1.set_xlim(0, 15.5)
+    a1.set_xlabel("Unemployment rate, %, age 15 and over")
+    a1.set_title("2024, same ILO definition for every country", loc="left", fontsize=9)
+    a1.legend(loc="lower right", fontsize=7.5)
+    for c, col in [("India", S[1]), ("Indonesia", S[2]), ("United States", S[0]), ("United Kingdom", S[4])]:
+        s = adv[adv["geography"] == c].assign(y=lambda d: d["period"].astype(int)).sort_values("y")
+        s = s[s["y"] >= 2018]
+        a2.plot(s["y"], s["value_num"], "o-", color=col, ms=4, label=c)
+    a2.set_ylim(0, 20)
+    a2.set_title("Unemployment with advanced education, %", loc="left", fontsize=9)
+    a2.legend(loc="center right", fontsize=7.5)
+    finish(fig, "global", "india_vs_world_unemployment", "India's jobs problem is concentrated among its educated workers",
+           "ILOSTAT, harmonised labour-force surveys (A); india_world_panel.csv.",
+           "All degrees and diplomas, not CS only. Counts people in the labour force who want work, not all graduates. India's survey design changed in January 2025, so read 2025 with care.", "")
+
+
 def main():
     df = load_long()
     charts = [ch_global_macro, ch_vc, ch_layoffs, ch_indeed, ch_eu_ict, ch_india_macro, ch_nasscom, ch_company,
               lambda d: ch_rev_vs_hc(), ch_fresher, ch_salary, ch_gcc, ch_funding, ch_exports, ch_unemployment, ch_naukri, ch_geo,
               lambda d: ch_sector_matrix(), lambda d: ch_event_timeline(), lambda d: ch_before_after(), ch_fans,
               lambda d: ch_overview(), lambda d: ch_eval_scorecard(), lambda d: ch_eval_grades(), lambda d: ch_eval_backtest(),
-              lambda d: ch_eval_confidence(), ch_dashboard]
+              lambda d: ch_eval_confidence(), ch_top_firms, lambda d: ch_plans(), ch_campus, ch_layoff_patterns, ch_vc_deals, lambda d: ch_supply_wave(), ch_india_world, ch_dashboard]
     for fn in charts:
         try:
             fn(df)

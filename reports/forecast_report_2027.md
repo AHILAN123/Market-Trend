@@ -34,10 +34,35 @@
 | Naukri YoY: IT services / AI-ML | −5 to −10% / under +10% | ±5% / +15–30% | +10% or more / above +30% |
 | Indian startup funding | $7–9bn | $10–13bn, deal counts still falling | $14bn+ |
 | Urban youth unemployment (PLFS CWS) | above 18% | 15–18% | below 15% |
-| Mass-recruiter fresher pay | flat nominal; premium tracks frozen | flat ₹3–3.6 lakh, ~5% real fall | modest rise in premium tracks only |
+| Mass-recruiter fresher pay | flat nominal; premium tracks frozen | flat ₹3–3.6 lakh, ~4–5% real fall | modest rise in premium tracks only |
+
+## 2b. Firm by firm (added 19 December 2026)
+| Firm | FY26 joined | Joined by Sep 2026 | FY27 conservative | **FY27 base** | FY27 optimistic |
+|---|---|---|---|---|---|
+| TCS | 44,000 | 24,000 | 29,000 | **37,000** | 42,000 |
+| Infosys | 20,000 | 12,000 | 18,000 | **20,000** | 22,000 |
+| HCLTech | 11,744 | 7,192 | 9,200 | **10,500** | 11,300 |
+| Wipro | 7,500 | 1,000 | 2,500 | **5,100** | 7,500 |
+| LTM (LTIMindtree) | 6,700 | 1,308 (to June) | 4,200 | **5,300** | 6,400 |
+| Tech Mahindra | 950 | not disclosed | 1,000 | **1,800** | 3,300 |
+| **Total** | **90,894** | | **64,000** | **80,000** | **92,000** |
+
+- Evidence for each range: `data/forecasts/firm_fresher_forecast.csv`. The ranges for the rest of the year are our judgement.
+- This is weaker than the sector estimate (about 114,000 against 120,000, or −5%). Both hold only if other employers hire about 18% more freshers.
+- Company plans are a useful guide, not a promise. In eight past cases, firms hired between 68% and 340% of plan.
 
 ## 3. Supply side (forecast)
-- CS-family BTech graduates: **2.5–3.2 lakh a year (2025–26)**, rising toward **3.1–3.5 lakh by 2028** (our estimate from the 3.9 lakh 2024-25 entering cohort).
+*Updated 19 December 2026 with AISHE 2023-24. The earlier estimate of 2.5–3.2 lakh was too low.*
+
+| Computer engineering graduates | Central | Range |
+|---|---|---|
+| 2023-24 (actual) | 2.62 lakh | |
+| 2024-25 | 3.1 lakh | 2.6–3.2 |
+| 2025-26 | 3.7 lakh | 3.1–3.8 |
+| 2026-27 | **4.4 lakh** | 3.7–4.5 |
+
+- Method: enrolment three years earlier times the recent graduation ratio. On past years it missed by 11% on average, against 21% for assuming no change (5 tests).
+- IT engineering (about 44,000 in 2023-24) and BCA/B.Sc. graduates come on top.
 - In the base case, the share of CS graduates who find a formal computing job stays **at or below about half**.
 
 ## 4. Triggers: what would move us between scenarios

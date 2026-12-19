@@ -157,3 +157,20 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Merged the Big Tech and GCC panel (116 rows). It fills the biggest gap: GCC fresher hiring is roughly 0.6-1.5 lakh a year, all degrees. Estimates conflict, so this is now contradiction C18. Five "announced plan" rows are labelled projected.
 - Open: 2027 real starting pay. The report assumes flat nominal pay (about -5% real). The model's base case assumes 0-5% nominal growth (-2.7% real), but pay has grown only about 0.3% a year since 2007. To be settled with the firm panel's pay data before v1.0.0 is tagged.
 - Still running: GoI vs world data, IT services panel, startups/quant/consulting panel, media sweep.
+
+## 2026-12-19: all research merged, forecast rebuilt, docs rewritten
+- All ten gap-fill streams are finished and merged. The data went from 3,135 to 15,614 points and from 532 to 932 sources. About 11,000 points are official India-and-world comparison statistics.
+- Not merged as first written: several agents used status labels the rules don't allow ("plan", "reported", "derived"); these were converted to observed, estimated or projected, with the original meaning kept in the notes.
+- New forecasts:
+  - Bottom-up, firm by firm: the six largest IT firms hire 64,000 / 80,000 / 92,000 freshers in FY27 (FY26: 90,894). This is weaker than the sector estimate, and the forecast report says what would have to be true for both to hold.
+  - Graduate supply from official enrolment: computer engineering graduates go from 2.62 lakh (2023-24) to about 4.4 lakh (2026-27). Tested on past years: 11% average miss against 21% for no change, 5 tests.
+  - Company plans against results, 8 cases: firms hired 68% to 340% of plan.
+- Corrections:
+  - Graduate supply: the earlier 2.5-3.2 lakh estimate was too low. Replaced, and marked superseded in the data.
+  - 2027 real starting pay: base case changed from -2.7% to -4.2%. The old assumption (0-5% raises) did not fit 18 years of flat pay.
+  - The 2007 TCS pay figure traces to a Reddit post. Text now uses the 2008 figure from a better source.
+  - H1 FY27 net hiring at the top five IT firms: three figures were circulating. Company headcounts confirm 19,398 (contradiction C12, resolved).
+  - The blog's Motivation section had personal details the owner never gave. Replaced with the question from the owner's original summary.md.
+- Added: 7 charts, `docs/COVERAGE_50_QUESTIONS.md` (all 50 brief questions, including what could not be answered), and tests for internal links and README numbers. The README, blog and explanation were rewritten or updated. The README and blog now say that AI agents did the research.
+- Self-score moved from 3.0 to 3.1: Indian sources, time coverage and international coverage each went up one point.
+- Next: the owner runs `/code-review ultra`; then tag v1.0.0 and publish the dataset to Hugging Face.

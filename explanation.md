@@ -8,9 +8,9 @@ For twenty years, a CS degree in India worked like a conveyor belt. You graduate
 
 - Indian tech revenue rose from **$227bn to $315bn** between FY22 and FY26.
 - Yearly net hiring fell from **~450,000 to ~135,000** over the same years.
-- Fresher intake at IT services firms is down **roughly 60–80%** from its 2022 peak.
+- TCS, Infosys, Wipro and HCLTech hired **227,000 freshers in FY22 and 83,244 in FY26**, a fall of 63%.
 - Starting pay at the big recruiters has barely moved since 2010. After inflation, that's a **~55% pay cut** in real terms.
-- Meanwhile India produces **2.5–3.2 lakh** CS-family graduates a year, and the number is rising.
+- Meanwhile more graduates are coming. Computer engineering enrolment went from 9.4 to **17.9 lakh** in four years. Graduates could go from 2.6 lakh (2023-24) to about **4.4 lakh** in 2026-27 (forecast).
 
 ## 2. How we got here: four phases
 
@@ -49,7 +49,8 @@ The market has **split in two**. A small, globally priced top tier keeps getting
 |---|---|---|---|
 | Fresher hiring vs 2026 | falls ~20% | **about flat (~−5%)** | up ~10% |
 | Industry net hiring (FY27) | ~30k | **~90k** | ~180k |
-| Real starting pay | −5% | **−3%** | +2% |
+| Six largest IT firms, freshers (FY27, was 91k) | 64k | **80k** | 92k |
+| Real starting pay | −6% | **−4%** | +2% |
 
 **What decides which case happens:**
 - whether AI investment keeps flowing;
@@ -70,7 +71,8 @@ Based on the evidence, not opinion:
 2. **Learn to work *with* AI, not just to code.** Debugging and reviewing AI-written code, systems and security work, and domain knowledge are the tasks AI isn't absorbing.
 3. **Look beyond IT services.** Banking and finance GCCs, cybersecurity, consulting and automotive software are the most realistic alternatives for freshers.
 4. **Be realistic about pay.** The typical first job pays ₹3–4 LPA; the headline crore offers are rare outliers.
-5. **Going abroad is harder in 2026:** US H-1B fees, Canada and Australia student caps, and a shorter UK post-study visa.
+5. **Going abroad is harder in 2026:** uncertain US H-1B rules, Canada and Australia student caps, and a shorter UK post-study visa. Indian graduate students in the US fell 34% in 2025-26.
+6. **Treat an offer as a plan, not a job, until you join.** Joining dates slip, and some offers are withdrawn. Keep applying until you have a date.
 
 ## 7. How sure are we?
 
@@ -79,6 +81,6 @@ Based on the evidence, not opinion:
 - **Not sure (LOW):** the exact 2027 numbers.
 - **Unknown (INSUFFICIENT EVIDENCE):** whether AI or interest rates *caused* the Indian decline.
 
-The project's own quality score is **3.0 / 5**: honest reporting on a patchy evidence base. Details are in [evaluations/](evaluations/).
+The project's own quality score is **3.1 / 5**: honest reporting on a patchy evidence base. Details are in [evaluations/](evaluations/).
 
 *Want to help close the gaps? Submit your college's placement numbers → [CONTRIBUTING.md](CONTRIBUTING.md)*

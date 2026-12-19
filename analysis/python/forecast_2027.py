@@ -35,6 +35,8 @@ from statsmodels.tsa.exponential_smoothing.ets import ETSModel
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import FORECASTS, OUTPUTS, PROCESSED, load_long, md_table, write_csv
+from firm_fresher import FY28_GROWTH, INDICATOR, bottom_up  # noqa: E402
+from supply_forecast import supply_forecast  # noqa: E402
 
 warnings.filterwarnings("ignore")
 RNG = np.random.default_rng(20261218)
@@ -299,6 +301,20 @@ def scenario_rows(df):
             add(name, "CY2027", s, 0.25 * x27 + 0.75 * x28, "freshers",
                 "0.25 x FY27 + 0.75 x FY28 (even-flow calendar apportionment; real joining is seasonal, heavy in Jun-Dec)", ass, src, conf)
 
+    # 3b. Firm by firm ---------------------------------------------------------------------
+    firms, tot, plans = bottom_up(df, NDRAW)
+    fy26 = firms.drop_duplicates("firm")["fy26_joined"].sum()
+    done = firms.drop_duplicates("firm")["fy27_joined_so_far"].sum()
+    normal = plans[plans["joined_as_pct_of_plan"] < 200]["joined_as_pct_of_plan"]
+    for (per, s), x in tot.items():
+        add(INDICATOR, per, s, x, "freshers",
+            {"FY2027": "joined so far + range for the rest of the year, firm by firm", "FY2028": "FY27 draw x (1 + growth)",
+             "CY2027": "0.25 x FY27 + 0.75 x FY28"}[per],
+            f"{done:,.0f} had joined by Sep 2026 (Tech Mahindra not disclosed; LTM to June only). Firm ranges are in firm_fresher_forecast.csv. "
+            f"No firm has given an FY28 number; FY28 growth {FY28_GROWTH[s][0]}..{FY28_GROWTH[s][2]}%.",
+            "Company filings and calls (A/B); press (B/C); firms_it_services.md", "MODERATE" if per == "FY2027" else "LOW",
+            f"FY26 actual for the same six firms: {fy26:,.0f}. Outside the FY22 boom, joiners were {normal.min()}-{normal.max()}% of plan")
+
     # 4. GCC headcount -----------------------------------------------------------------
     gcc26 = v("gcc_employees", "FY2026")
     gg = {"conservative": (4, 6, 8), "base": (7, 9, 11), "optimistic": (10, 12, 14)}
@@ -358,7 +374,8 @@ def scenario_rows(df):
     defl = pd.read_csv(PROCESSED / "india_cpi_deflator.csv").set_index("year")
     cpi26, cpi25 = defl.loc[2026, "cpi_2010_100"], defl.loc[2025, "cpi_2010_100"]
     nom26 = RNG.uniform(3.0, 3.4, NDRAW)
-    gn = {"conservative": (0, 0, 2), "base": (0, 2, 5), "optimistic": (3, 6, 10)}
+    # Base: pay at the mass recruiters has been flat for 18 years (TCS 3.1 in 2008, 3.0-3.4 in 2026).
+    gn = {"conservative": (-2, 0, 1), "base": (0, 0, 2), "optimistic": (3, 6, 10)}
     pi = {"conservative": (5.0, 5.8, 6.5), "base": (4.4, 5.0, 5.8), "optimistic": (3.8, 4.4, 5.0)}
     src7 = "fresher_salary_real.csv; IMF WEO Oct 2026 (A/B); RBI MPS Dec 2026 (A)"
     for s in SCEN:
@@ -377,10 +394,26 @@ def scenario_rows(df):
     return pd.DataFrame(rows)
 
 
+def two_ways(sc) -> str:
+    """Compare the sector estimate (top-down) with the six-firm sum (bottom-up)."""
+    g = lambda key, s: sc[sc["indicator"].str.contains(key, regex=False) & (sc["period"] == "FY2027") & (sc["scenario"] == s)]["p50"].iloc[0]
+    firms = pd.read_csv(FORECASTS / "firm_fresher_forecast.csv").drop_duplicates("firm")["fy26_joined"].sum()
+    t = pd.DataFrame([dict(scenario=s, sector_top_down=g("Xpheno", s), six_firms_bottom_up=g(INDICATOR, s),
+                           sector_change_pct=(g("Xpheno", s) / 120000 - 1) * 100, six_firms_change_pct=(g(INDICATOR, s) / firms - 1) * 100)
+                      for s in SCEN])
+    b = t.set_index("scenario").loc["base"]
+    rest26, rest27 = 120000 - firms, b["sector_top_down"] - b["six_firms_bottom_up"]
+    return (md_table(t, floatfmt="{:,.0f}") + f"\n\nFY26: sector about 120,000 (Xpheno), six firms {firms:,.0f}. The firm-by-firm base case is the "
+            f"weaker of the two. Both can hold only if all other employers go from about {rest26:,.0f} to {rest27:,.0f} "
+            f"({(rest27 / rest26 - 1) * 100:+.0f}%). If they do not, the sector figure is too high.")
+
+
 def main():
     df = load_long()
     det, summ, fc = run_statistical(df)
     sc = scenario_rows(df)
+    sup, test = supply_forecast(df)
+    proj = sup[sup["status"] == "projected"][["academic_year", "graduates", "low", "high"]]
     cols = ["indicator", "period", "scenario", "p10", "p50", "p90", "p5", "p95", "mean", "unit", "status", "confidence",
             "method", "assumptions", "sources", "baseline_comparison", "interval"]
     sc = sc[cols]
@@ -395,6 +428,13 @@ def main():
           "Each interval is the 10th-90th percentile of Monte Carlo draws over the stated assumption ranges. It describes "
           "the spread of assumptions within a scenario; it is not a calibrated probability.", "",
           "## Scenario results", "", md_table(show, floatfmt="{:,.3g}"), "",
+          "## Fresher hiring two ways", "", two_ways(sc), "",
+          "## Computer engineering graduates on the way", "", md_table(proj, floatfmt="{:,.0f}"), "",
+          f"Latest actual ({sup[sup['status'] == 'observed']['academic_year'].iloc[-1]}): {sup[sup['status'] == 'observed']['graduates'].iloc[-1]:,.0f}. "
+          "Method: enrolment three years earlier x the recent graduation ratio. The range uses the lowest and highest ratio on record. "
+          f"Tested on past years it missed by {test['mape']:.0f}% on average, against {test['naive_mape']:.0f}% for assuming no change "
+          f"(n={test['n']}, so treat this as indicative). Undergraduate Computer Engineering only: IT engineering and BCA/B.Sc. come on top. "
+          "AISHE counts only colleges that responded, so part of the growth may be better coverage.", "",
           "## Statistical forecasts (model with the lowest one-step backtest MAE for each series)", "",
           md_table(sf, floatfmt="{:,.4g}"), "",
           "## Backtest, horizon 1", "", md_table(summ[summ["horizon"] == 1][btc], floatfmt="{:,.3g}"), "",

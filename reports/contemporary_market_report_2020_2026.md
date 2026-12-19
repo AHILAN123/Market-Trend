@@ -51,7 +51,7 @@ See `sectors/README.md` for all 21 sectors.
 ## 4. Supply and outcomes
 | Measure | Value |
 |---|---|
-| CS-family BTech graduates | est. **2.5–3.2 lakh/yr (2025–26)**; 3.9 lakh CS entrants in 2024-25 ([EducationPost](https://educationpost.in/news/education/aicte-data-shows-btech-seat-enrolment-hits-eightyear-high-as-computer-science-drives-growth)) |
+| Computer engineering graduates | **2.62 lakh in 2023-24** (AISHE), heading for about 4.4 lakh in 2026-27 (forecast); 3.9 lakh CS entrants in 2024-25 ([EducationPost](https://educationpost.in/news/education/aicte-data-shows-btech-seat-enrolment-hits-eightyear-high-as-computer-science-drives-growth)) |
 | Absorption | FY22 net adds ≈ 2x the CS cohort; FY25 all-employer fresher hiring ≈ 0.5–0.65x (our estimate) |
 | PLFS 2025, engineering grads | unemployment 35.7% (22), 29.1% (23), 33.1% (24); 34.6% in formal jobs; 4.4% formal at ₹6 lakh+ ([Avanti Fellows](https://docs.avantifellows.org/analyses/plfs/entry/engineering/)) |
 | Technical-degree youth unemployment | 18.3% (2005) → 29.4% (2022) ([ILO/IHD](https://www.ilo.org/sites/default/files/2024-08/India%20Employment%20-%20web_8%20April.pdf)) |
@@ -61,7 +61,7 @@ See `sectors/README.md` for all 21 sectors.
 Unemployment drops to 10.5% by age 26: the squeeze is a **longer transition**, not lifelong exclusion.
 
 ## 5. Pay: bimodal
-- **Mass:** TCS ~₹3.16 lakh (2007) vs ~₹3.36 lakh (2026), roughly **−55% real** (range 43–58%) ([Business Today](https://www.businesstoday.in/latest/trends/story/rs-316-lpa-in-2007-rs-336-lpa-in-2026-indias-it-fresher-pay-freezes-even-as-revenues-double-515211-2026-02-09)).
+- **Mass:** TCS ~₹3.1 lakh (2008) vs TCS and Infosys ~₹3.0–3.4 lakh (2026), roughly **−55% real since 2010** (range 43–58%) ([People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362)).
 - **Elite:**
   - IIT Kanpur had a record 817 Day 1 offers (Dec 2026) ([IIT Kanpur](https://www.iitk.ac.in/placement-day-1-2026-27)).
   - Quadeye offered up to ₹2.4 crore to ~40 IIT students ([Business Today](https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07)).
@@ -94,6 +94,6 @@ Unemployment drops to 10.5% by age 26: the squeeze is a **longer transition**, n
 | 2026 | Macro regime shift; labour effect not yet observed |
 
 ## Data gaps
-- No published method for sector-wide fresher counts; GCC fresher intake unmeasured.
+- No published method for sector-wide fresher counts; GCC fresher intake has no agreed figure (estimates run from 0.6 to 1.5 lakh a year).
 - PLFS has no CS-branch field; NASSCOM base restated at FY25; PLFS, GDP and CPI bases all changed.
 - No causal study of AI and Indian hiring.

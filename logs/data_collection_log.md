@@ -10,17 +10,26 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 |---|---|---|---|
 | ai_automation.csv | global | 155 | unchanged |
 | current_2026_outlook_2027.csv | india | 147 | unchanged |
-| firms_bigtech_gcc.csv | india | 116 | copied |
+| firms_bigtech_gcc.csv | india | 116 | unchanged |
+| firms_it_services.csv | india | 219 | unchanged |
+| firms_startups_quant_consulting.csv | india | 198 | unchanged |
 | global_events.csv | global | 25 | unchanged |
 | global_macro_finance.csv | global | 687 | unchanged |
 | global_macro_finance_manual.csv | global | 98 | unchanged |
-| graduate_supply_outcomes.csv | india | 255 | unchanged |
+| graduate_supply_outcomes.csv | india | 255 | updated |
+| india_goi_vs_harmonised.csv | india | 42 | unchanged |
 | india_it_gcc_startups.csv | india | 283 | unchanged |
 | india_macro_labour.csv | india | 430 | unchanged |
 | india_policy_timeline.csv | india | 21 | unchanged |
+| india_world_definitions.csv | india | 14 | unchanged |
+| india_world_panel.csv | india | 1.11e+04 | unchanged |
+| india_world_panel_headline_wide.csv | india | 220 | unchanged |
 | international_comparisons.csv | global | 891 | unchanged |
 | layoffs_aggregates.csv | india | 55 | unchanged |
 | layoffs_events.csv | india | 99 | unchanged |
+| media_items_2026.csv | india | 130 | unchanged |
+| media_sweep_2026.csv | india | 100 | unchanged |
+| official_india_series.csv | india | 405 | unchanged |
 | sectors_consumer_public_ai.csv | india | 173 | unchanged |
 | sectors_industrial_deeptech.csv | india | 114 | unchanged |
 | student_impact.csv | india | 92 | unchanged |
@@ -35,12 +44,21 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 - `international_comparisons.csv`: 891 rows loaded
 - `current_2026_outlook_2027.csv`: 147 rows loaded
 - `firms_bigtech_gcc.csv`: 116 rows loaded
+- `firms_it_services.csv`: 219 rows loaded
+- `firms_startups_quant_consulting.csv`: 198 rows loaded
 - `graduate_supply_outcomes.csv`: 255 rows loaded
+- `india_goi_vs_harmonised.csv`: SKIPPED, schema mismatch (missing ['series_id', 'series_name', 'geography', 'period', 'value', 'status', 'source_title', 'source_org', 'source_url', 'source_grade', 'access_date', 'notes']).
 - `india_it_gcc_startups.csv`: 283 rows loaded
 - `india_macro_labour.csv`: 430 rows loaded
 - `india_policy_timeline.csv`: not an observation table (event/policy register); used for the event matrices.
+- `india_world_definitions.csv`: SKIPPED, schema mismatch (missing ['series_id', 'series_name', 'geography', 'period', 'value', 'unit', 'status', 'source_title', 'source_org', 'source_url', 'source_grade', 'access_date', 'notes']).
+- `india_world_panel.csv`: 11053 rows loaded
+- `india_world_panel_headline_wide.csv`: SKIPPED, schema mismatch (missing ['series_id', 'series_name', 'period', 'value', 'unit', 'status', 'source_title', 'source_org', 'source_url', 'source_grade', 'access_date', 'notes']).
 - `layoffs_aggregates.csv`: 55 rows loaded
 - `layoffs_events.csv`: SKIPPED, schema mismatch (missing ['series_id', 'series_name', 'geography', 'period', 'value', 'unit', 'status']).
+- `media_items_2026.csv`: SKIPPED, schema mismatch (missing ['series_id', 'series_name', 'geography', 'period', 'value', 'unit', 'status', 'source_title', 'source_org', 'source_url', 'source_grade', 'access_date']).
+- `media_sweep_2026.csv`: 100 rows loaded
+- `official_india_series.csv`: 405 rows loaded
 - `sectors_consumer_public_ai.csv`: 173 rows loaded
 - `sectors_industrial_deeptech.csv`: 114 rows loaded
 - `student_impact.csv`: 92 rows loaded
@@ -50,58 +68,59 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 
 - Status values outside {observed, estimated, projected}: 0.
 - Grade values outside {A, B, C, D}: 0.
-- Period parsing: 'YYYY-YY' tokens read as split (academic/fiscal) years when every such token in the series has second part = first+1; otherwise as calendar months. Result: 205 academic/split-year rows, 705 month rows.
+- Period parsing: 'YYYY-YY' tokens read as split (academic/fiscal) years when every such token in the series has second part = first+1; otherwise as calendar months. Result: 2123 academic/split-year rows, 1840 month rows.
 - Indian fiscal years (FYyyyy, FYyy, FYyyyy-yy) map to Apr(yyyy-1)-Mar(yyyy); quarters Qn FYyy to the matching Indian FY quarter unless an explicit month range in parentheses overrides it (e.g. Accenture's Sep-Aug year).
 - `year_key` = decimal year of period end; it is a sort key only, not a value.
 
 | period_type | rows |
 |---|---|
-| calendar_year | 1806 |
-| month | 705 |
-| fiscal_year | 413 |
-| quarter_cy | 305 |
-| date | 222 |
-| academic_year | 205 |
-| range | 133 |
-| approx_year | 114 |
-| quarter_fy | 102 |
+| calendar_year | 9634 |
+| academic_year | 2123 |
+| month | 1840 |
+| fiscal_year | 804 |
+| quarter_cy | 793 |
+| date | 309 |
+| quarter_fy | 164 |
+| range | 155 |
+| approx_year | 145 |
 | survey_year | 66 |
 | unknown | 26 |
-| month_range | 17 |
-| half_fy | 13 |
-| half_cy | 10 |
-| multi_year | 5 |
+| month_range | 22 |
+| half_fy | 18 |
+| half_cy | 11 |
+| multi_year | 7 |
 | us_fiscal_year | 4 |
 
 Rows whose period is approximate, a range or unparsed (kept, flagged in `parse_flag`; never forced into an annual key):
 
 | parse_flag | rows |
 |---|---|
-| range | 138 |
-| approximate | 114 |
+| range | 162 |
+| approximate | 145 |
+| season_or_qualified | 42 |
 | split_year_slash | 28 |
+| qualified_year | 27 |
 | unparsed | 26 |
-| qualified_year | 26 |
 | forecast_vintage | 12 |
-| season_or_qualified | 11 |
 | non_indian_fy | 9 |
 | us_fy_cap_season | 4 |
 | target_year | 3 |
+| partial_year | 2 |
 | cumulative_to_quarter | 1 |
 | ambiguous_fy | 1 |
-| partial_year | 1 |
 
 ## 4. De-duplication
 
-- Exact duplicates on (series_id, series_name, geography, period, value, unit, source_url) removed: 102.
+- Exact duplicates on (series_id, series_name, geography, period, value, unit, source_url) removed: 507.
 
 | file | rows_removed |
 |---|---|
 | global_macro_finance_manual.csv | 98 |
 | layoffs_aggregates.csv | 4 |
+| official_india_series.csv | 405 |
 
   These are the hand-entered rows that `build_global_macro_finance.py` already merges into `global_macro_finance.csv`; the merged copy is kept.
-- Rows sharing series/name/geography/period but differing in value or source (kept, flagged `conflict_group`): 0.
+- Rows sharing series/name/geography/period but differing in value or source (kept, flagged `conflict_group`): 6.
 - Cross-file restatements of the same fact under different series IDs (e.g. `TCS_HC` in the 2026 outlook file and `headcount_tcs` in the IT/GCC file) are NOT merged in the long table; the curated panels choose one canonical series and say which.
 
 ## 5. QA flags (rows are kept; flags travel with them)
@@ -110,12 +129,12 @@ Rows whose period is approximate, a range or unparsed (kept, flagged in `parse_f
 |---|---|
 | FUTURE_DATED_OBSERVED_VALUE | 1 |
 | future_dated_observed_event | 1 |
-| gap_row_no_value | 7 |
-| grade_D_not_for_major_conclusions | 54 |
+| gap_row_no_value | 17 |
+| grade_D_not_for_major_conclusions | 55 |
 | nonnumeric_value | 6 |
-| range_value | 49 |
+| range_value | 50 |
 | unparsed_period | 25 |
-| verification_caveat_in_notes | 71 |
+| verification_caveat_in_notes | 72 |
 
 Future-dated rows marked `observed` in the source (they describe a scheduled policy parameter or legal date, not a measured value). Their working `status` is set to `projected`; the source label is kept in `status_source`:
 
@@ -124,7 +143,7 @@ Future-dated rows marked `observed` in the source (they describe a scheduled pol
 | UK_GRAD_ROUTE_LEN | from 2027-01-01 | 18 | observed | projected | international_comparisons.csv |
 | EU_AIA_HR_ANNEXIII | 2027-12-02 | deferred | observed | projected | current_2026_outlook_2027.csv |
 
-**Output:** `data/processed/observations_long.csv`: 4044 rows, 1333 series, 669 distinct source URLs, from 13 files.
+**Output:** `data/processed/observations_long.csv`: 15614 rows, 2069 series, 926 distinct source URLs, from 17 files.
 
 ## 6. Curated panels
 

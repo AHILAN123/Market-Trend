@@ -55,7 +55,7 @@ breaks are listed in the dataset card (README.md). Read that section before runn
 
 ## Example 1: fresher pay in real terms
 
-The headline starting salary at the big IT services firms has barely moved in nominal terms since 2007. Once
+The headline starting salary at the big IT services firms has barely moved in nominal terms since 2008. Once
 you adjust for inflation, it has fallen a lot.
 
 ```python
@@ -65,13 +65,13 @@ pay = pd.read_csv("fresher_salary_real.csv")
 pay = pay[["year", "employer", "nominal_lpa", "real_lpa_2025_prices", "source_grade", "source_url"]]
 print(pay.to_string(index=False))
 
-# TCS: 2007 vs 2026, in 2025 rupees (lakh per annum)
+# TCS: 2008 vs 2026, in 2025 rupees (lakh per annum)
 tcs = pay[pay["employer"] == "TCS"].set_index("year")["real_lpa_2025_prices"]
-change = tcs[2026] / tcs[2007] - 1
-print(f"TCS starting pay in 2025 rupees: {tcs[2007]:.1f} LPA (2007) -> {tcs[2026]:.1f} LPA (2026), {change:.0%}")
+change = tcs[2026] / tcs[2008] - 1
+print(f"TCS starting pay in 2025 rupees: {tcs[2008]:.1f} LPA (2008) -> {tcs[2026]:.1f} LPA (2026), {change:.0%}")
 ```
 
-Two cautions. Some of these rows are grade C (one came from a Reddit post relayed by Business Today). The
+Two cautions. Some of these rows are grade C. Avoid the 2007 row for conclusions: it traces back to a Reddit post. The
 2026 deflator uses IMF projections for the last stretch. The direction of the change is solid. Treat the exact
 percentage as approximate.
 

@@ -5,9 +5,9 @@
 
 ## Five facts
 1. **Revenue up, hiring down.** Tech revenue went from **$227bn (FY22) to $315bn (FY26)**. Net hiring went from **~450k to ~135k** ([NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf)). In FY26, 1% of revenue growth brought ~0.38% headcount growth (our estimate).
-2. **Fresher intake fell ~60–80%** from FY22 to FY24–25 at IT services and stayed flat; levels are uncertain by about ±50%. The popular "600k → 120k" figure (Xpheno) is **disputed** ([Business Today](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21)).
-3. **Pay froze.** Mass-recruiter entry pay has been ~₹3–3.6 lakh since 2007–08, about **−55% in real terms** ([Business Today](https://www.businesstoday.in/latest/trends/story/rs-316-lpa-in-2007-rs-336-lpa-in-2026-indias-it-fresher-pay-freezes-even-as-revenues-double-515211-2026-02-09)). At the top, quant firms offer up to ₹2.4 crore to ~40 IIT students. The market is **bimodal**.
-4. **Supply rose.** India produces an estimated **2.5–3.2 lakh CS-family BTech graduates a year**, rising toward 3.1–3.5 lakh by 2028. Among engineering graduates aged 22–24, only **34.6% hold formal jobs** and unemployment is 29–36% ([Avanti Fellows/PLFS](https://docs.avantifellows.org/analyses/plfs/entry/engineering/)).
+2. **Fresher intake fell ~60–80%** from FY22 to FY24–25 at IT services and stayed flat. At TCS, Infosys, Wipro and HCLTech it went from 227,000 (FY22) to 83,244 (FY26), **−63%**. Sector levels are uncertain by about ±50%. The popular "600k → 120k" figure (Xpheno) is **disputed** ([Business Today](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21)).
+3. **Pay froze.** Mass-recruiter entry pay has been ~₹3–3.6 lakh since 2007–08, about **−55% in real terms since 2010** ([People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362)). At the top, quant firms offer up to ₹2.4 crore to ~40 IIT students. The market is **bimodal**.
+4. **Supply rose.** Computer engineering graduates reached **2.62 lakh in 2023-24** (AISHE) and are heading for about **4.4 lakh in 2026-27** (forecast), because enrolment nearly doubled in four years. Among engineering graduates aged 22–24, only **34.6% hold formal jobs** and unemployment is 29–36% ([Avanti Fellows/PLFS](https://docs.avantifellows.org/analyses/plfs/entry/engineering/)).
 5. **New engines are experience-weighted.**
    - GCCs grew to **2.36M staff**, but that figure is inside NASSCOM's total, so do not add them.
    - About 56% of GCC demand is for 4–12 years' experience.
@@ -25,6 +25,7 @@
 |---|---|---|---|
 | IT revenue growth (CC) | 0–2% | **2–5%** | 5–7% |
 | All-employer engineering fresher hiring | 1.0–1.3 lakh | **1.3–1.8 lakh** | 1.8–2.1 lakh |
+| Six largest IT firms, freshers, FY27 (FY26: 90,894) | 64,000 | **80,000** | 92,000 |
 | GCC headcount growth | ~5% | **8–12%** | 12–15% |
 
 - 2027 starts from **tightening**:
@@ -46,7 +47,7 @@ The bottleneck has moved from **number of jobs** to **sorting between graduates*
 
 **Biggest unknowns:**
 - A published method for sector-wide fresher counts.
-- GCC fresher intake.
+- GCC fresher intake: estimates run from 0.6 to 1.5 lakh a year.
 - CS-specific PLFS outcomes.
 - Any causal study of AI and Indian hiring.
 

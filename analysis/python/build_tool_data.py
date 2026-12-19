@@ -248,7 +248,7 @@ def build_pay() -> dict:
         {"id": "mass", "label": "Mass-recruiter fresher CTC (TCS, Infosys, Wipro and peers)",
          "lo": 3.0, "hi": 3.6, "kind": "mass", "tiers": ["t2", "t3", "t4"],
          "note": "Roughly flat in nominal terms since 2007–08.",
-         "src": src("Business Today, Feb 2026; People Matters", bt_pay, NOTES_IT,
+         "src": src("People Matters; Business Today, Feb 2026", pm, NOTES_IT,
                     "Mass-recruiter fresher pay has stayed at roughly ₹3–3.6 LPA in nominal terms from 2007–08 to 2026", "B/C")},
     ]
     tier_of_band = {1: "t1", 11: "t1", 26: "t2", 51: "t2", 101: "t3", 151: "t3"}
@@ -345,7 +345,7 @@ def build_branches() -> list[dict]:
          "points": [
              {"text": "The sector ratings on this page were made for a median fresh BTech CS graduate, so they apply most directly to you.",
               "src": src("Sector index", None, "sectors/README.md", "\"Accessibility\" is for a median fresh BTech CS graduate")},
-             {"text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and the project estimates 2.5–3.2 lakh CS-family graduates a year in 2025–26.",
+             {"text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and computer engineering graduates are heading for about 4.4 lakh in 2026-27, up from 2.6 lakh in 2023-24 (forecast).",
               "src": src("EducationPost; AISHE; project estimate", edp, FULL, "3,90,245 of 12.53 lakh BTech entrants (about 31%)", "C")},
          ]},
         {"id": "aiml", "label": "AI, ML or data science", "related": ["artificial_intelligence", "gcc", "banking_fintech"],
@@ -456,8 +456,8 @@ def build_scenarios() -> dict:
         "weights_note": "Scenario weights are analyst judgement about the economy, not your chance of a job.",
         "table": table, "model": model, "interval_note": interval_note,
         "reading": reading, "triggers": triggers[:3],
-        "conflict_note": ("The report's base case says pay falls about 5% in real terms; the Monte Carlo in "
-                          "data/forecasts/scenarios_2027.csv gives a narrower base fall of about 1–4%. Both are shown."),
+        "conflict_note": ("The report's base case says starting pay falls about 4–5% after inflation, and the model in "
+                          "data/forecasts/scenarios_2027.csv gives about 4% (range 3–5%)."),
         "src": fr_src,
         "csv_src": {"label": "data/forecasts/scenarios_2027.csv", "url": None,
                     "repo": "data/forecasts/scenarios_2027.csv", "repo_url": BLOB + "data/forecasts/scenarios_2027.csv"},
@@ -595,11 +595,11 @@ def build_honesty() -> dict:
             {"title": "No CS-specific PLFS data",
              "text": "National labour surveys report engineering graduates as one group, so CS outcomes cannot be separated from other branches.",
              "src": src("Main report, conclusion", None, FULL, "CS-specific outcomes in PLFS")},
-            {"title": "No GCC fresher counts",
-             "text": "GCC headcount is well sourced, but GCC fresher intake exists only as a staffing-firm projection.",
+            {"title": "No agreed GCC fresher count",
+             "text": "GCC headcount is well sourced, but estimates of freshers hired run from about 0.6 to 1.5 lakh a year, all degrees, depending on who counts as a fresher.",
              "src": src("GCC sector file", None, "sectors/gcc/README.md", "fresher intake is a staffing-firm projection only")},
             {"title": "Disputed fresher-hiring totals",
-             "text": "Xpheno's 600k (FY22) to 120k (FY25) has no published method. A bottom-up count of five firms alone gives about 83–88k for FY25, which leaves little room for everyone else. This repo uses a 60–80% fall instead.",
+             "text": "Xpheno's 600k (FY22) to 120k (FY25) has no published method. A bottom-up count of five firms alone gives about 83–88k for FY25, which leaves little room for everyone else. Figures from TCS, Infosys, Wipro and HCLTech show a 63% fall from FY22 to FY26.",
              "src": src("Business Today (Xpheno); IT services sector file", xph, "sectors/it_services/README.md", "The Xpheno \"600k → 120k\" fresher claim is **disputed** (no method published)", "B")},
             {"title": "Few tier-2 and tier-3 outcomes",
              "text": "Only 263 of 2,897 AICTE engineering colleges publish NIRF outcomes, and there is no verified tier-2/3 data for the 2026-27 season.",

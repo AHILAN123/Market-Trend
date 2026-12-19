@@ -38,6 +38,15 @@ The scenarios are this project's construction from cited 2026 evidence. They car
 | IT-sector fresher hiring - HAN Digital definition (IT-BPM; FY26 est. 175k, D-grade) | FY2027 | optimistic | 1.82e+05 | 1.91e+05 | 2.01e+05 | freshers | INSUFFICIENT EVIDENCE |
 | IT-sector fresher hiring - HAN Digital definition (IT-BPM; FY26 est. 175k, D-grade) | FY2028 | optimistic | 1.98e+05 | 2.13e+05 | 2.3e+05 | freshers | INSUFFICIENT EVIDENCE |
 | IT-sector fresher hiring - HAN Digital definition (IT-BPM; FY26 est. 175k, D-grade) | CY2027 | optimistic | 1.94e+05 | 2.07e+05 | 2.22e+05 | freshers | INSUFFICIENT EVIDENCE |
+| Fresher hiring, six large Indian IT firms (bottom-up) | FY2027 | conservative | 6.03e+04 | 6.42e+04 | 6.82e+04 | freshers | MODERATE |
+| Fresher hiring, six large Indian IT firms (bottom-up) | FY2028 | conservative | 5.12e+04 | 5.67e+04 | 6.22e+04 | freshers | LOW |
+| Fresher hiring, six large Indian IT firms (bottom-up) | CY2027 | conservative | 5.39e+04 | 5.86e+04 | 6.34e+04 | freshers | LOW |
+| Fresher hiring, six large Indian IT firms (bottom-up) | FY2027 | base | 7.39e+04 | 7.97e+04 | 8.59e+04 | freshers | MODERATE |
+| Fresher hiring, six large Indian IT firms (bottom-up) | FY2028 | base | 7.27e+04 | 7.97e+04 | 8.71e+04 | freshers | LOW |
+| Fresher hiring, six large Indian IT firms (bottom-up) | CY2027 | base | 7.32e+04 | 7.97e+04 | 8.65e+04 | freshers | LOW |
+| Fresher hiring, six large Indian IT firms (bottom-up) | FY2027 | optimistic | 8.83e+04 | 9.24e+04 | 9.7e+04 | freshers | MODERATE |
+| Fresher hiring, six large Indian IT firms (bottom-up) | FY2028 | optimistic | 9.58e+04 | 1.03e+05 | 1.11e+05 | freshers | LOW |
+| Fresher hiring, six large Indian IT firms (bottom-up) | CY2027 | optimistic | 9.43e+04 | 1.01e+05 | 1.07e+05 | freshers | LOW |
 | GCC headcount in India | FY2027 | conservative | 2.48 | 2.5 | 2.53 | million persons | LOW |
 | GCC headcount in India | FY2028 | conservative | 2.61 | 2.65 | 2.69 | million persons | LOW |
 | GCC headcount in India | FY2027 | base | 2.55 | 2.57 | 2.6 | million persons | LOW |
@@ -57,15 +66,35 @@ The scenarios are this project's construction from cited 2026 evidence. They car
 | NASSCOM tech export revenue | FY2027 | conservative | 250 | 252 | 254 | USD bn | LOW |
 | NASSCOM tech export revenue | FY2027 | base | 256 | 258 | 260 | USD bn | LOW |
 | NASSCOM tech export revenue | FY2027 | optimistic | 261 | 263 | 265 | USD bn | LOW |
-| Mass-recruiter fresher CTC, nominal | CY2027 | conservative | 3.06 | 3.22 | 3.38 | INR lakh per annum | LOW |
-| Mass-recruiter fresher CTC, real (2025 prices) | CY2027 | conservative | 2.76 | 2.9 | 3.05 | INR lakh per annum (2025 prices) | LOW |
-| Mass-recruiter fresher CTC, real change 2026->2027 | CY2027 | conservative | -5.47 | -4.87 | -4.09 | % change | LOW |
-| Mass-recruiter fresher CTC, nominal | CY2027 | base | 3.11 | 3.27 | 3.44 | INR lakh per annum | LOW |
-| Mass-recruiter fresher CTC, real (2025 prices) | CY2027 | base | 2.82 | 2.97 | 3.12 | INR lakh per annum (2025 prices) | LOW |
-| Mass-recruiter fresher CTC, real change 2026->2027 | CY2027 | base | -3.89 | -2.65 | -1.2 | % change | LOW |
+| Mass-recruiter fresher CTC, nominal | CY2027 | conservative | 3.03 | 3.19 | 3.35 | INR lakh per annum | LOW |
+| Mass-recruiter fresher CTC, real (2025 prices) | CY2027 | conservative | 2.73 | 2.87 | 3.02 | INR lakh per annum (2025 prices) | LOW |
+| Mass-recruiter fresher CTC, real change 2026->2027 | CY2027 | conservative | -6.65 | -5.72 | -4.94 | % change | LOW |
+| Mass-recruiter fresher CTC, nominal | CY2027 | base | 3.06 | 3.22 | 3.38 | INR lakh per annum | LOW |
+| Mass-recruiter fresher CTC, real (2025 prices) | CY2027 | base | 2.77 | 2.92 | 3.07 | INR lakh per annum (2025 prices) | LOW |
+| Mass-recruiter fresher CTC, real change 2026->2027 | CY2027 | base | -4.82 | -4.23 | -3.46 | % change | LOW |
 | Mass-recruiter fresher CTC, nominal | CY2027 | optimistic | 3.23 | 3.4 | 3.58 | INR lakh per annum | LOW |
 | Mass-recruiter fresher CTC, real (2025 prices) | CY2027 | optimistic | 2.94 | 3.11 | 3.26 | INR lakh per annum (2025 prices) | LOW |
 | Mass-recruiter fresher CTC, real change 2026->2027 | CY2027 | optimistic | 0.0313 | 1.79 | 3.78 | % change | LOW |
+
+## Fresher hiring two ways
+
+| scenario | sector_top_down | six_firms_bottom_up | sector_change_pct | six_firms_change_pct |
+|---|---|---|---|---|
+| conservative | 96,013 | 64,186 | -20 | -29 |
+| base | 114,068 | 79,710 | -5 | -12 |
+| optimistic | 130,876 | 92,428 | 9 | 2 |
+
+FY26: sector about 120,000 (Xpheno), six firms 90,894. The firm-by-firm base case is the weaker of the two. Both can hold only if all other employers go from about 29,106 to 34,358 (+18%). If they do not, the sector figure is too high.
+
+## Computer engineering graduates on the way
+
+| academic_year | graduates | low | high |
+|---|---|---|---|
+| 2024-25 | 308,000 | 257,000 | 318,000 |
+| 2025-26 | 370,000 | 308,000 | 382,000 |
+| 2026-27 | 440,000 | 366,000 | 453,000 |
+
+Latest actual (2023-24): 262,408. Method: enrolment three years earlier x the recent graduation ratio. The range uses the lowest and highest ratio on record. Tested on past years it missed by 11% on average, against 21% for assuming no change (n=5, so treat this as indicative). Undergraduate Computer Engineering only: IT engineering and BCA/B.Sc. come on top. AISHE counts only colleges that responded, so part of the growth may be better coverage.
 
 ## Statistical forecasts (model with the lowest one-step backtest MAE for each series)
 

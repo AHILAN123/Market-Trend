@@ -29,6 +29,7 @@ STEPS = [
     ("build_evaluations.py", "Scorecard, data/model quality reports, contradictions register"),
     ("make_charts.py", "PNG + SVG charts"),
     ("build_dataset_release.py", "Open-dataset release package (dataset_release/)"),
+    ("build_tool_data.py", "Student tool; stops if a quoted figure has gone from its source file"),
 ]
 
 

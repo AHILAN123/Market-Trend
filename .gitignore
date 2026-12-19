@@ -7,5 +7,3 @@ __pycache__/
 dist/
 build/
 *.egg-info/
-# API downloads, rebuilt by build_india_world_panel.py
-data/raw/collection/cache_india_world/

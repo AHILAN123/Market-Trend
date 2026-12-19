@@ -90,6 +90,9 @@ See `analysis/outputs/econometrics_summary.md`. Only E8 (US postings vs the Fed 
 | IT-sector fresher hiring - HAN Digital definition (IT-BPM; FY26 est. 175k, D-grade) | FY2027 | 1.57e+05 | 1.66e+05 | 1.76e+05 | freshers | INSUFFICIENT EVIDENCE |
 | IT-sector fresher hiring - HAN Digital definition (IT-BPM; FY26 est. 175k, D-grade) | FY2028 | 1.53e+05 | 1.66e+05 | 1.79e+05 | freshers | INSUFFICIENT EVIDENCE |
 | IT-sector fresher hiring - HAN Digital definition (IT-BPM; FY26 est. 175k, D-grade) | CY2027 | 1.55e+05 | 1.66e+05 | 1.78e+05 | freshers | INSUFFICIENT EVIDENCE |
+| Fresher hiring, six large Indian IT firms (bottom-up) | FY2027 | 7.39e+04 | 7.97e+04 | 8.59e+04 | freshers | MODERATE |
+| Fresher hiring, six large Indian IT firms (bottom-up) | FY2028 | 7.27e+04 | 7.97e+04 | 8.71e+04 | freshers | LOW |
+| Fresher hiring, six large Indian IT firms (bottom-up) | CY2027 | 7.32e+04 | 7.97e+04 | 8.65e+04 | freshers | LOW |
 | GCC headcount in India | FY2027 | 2.55 | 2.57 | 2.6 | million persons | LOW |
 | GCC headcount in India | FY2028 | 2.76 | 2.8 | 2.84 | million persons | LOW |
 | Indian startup funding (Tracxn basis) | CY2026 (nowcast) | 11 | 11.2 | 11.3 | USD bn | MODERATE |
@@ -97,9 +100,9 @@ See `analysis/outputs/econometrics_summary.md`. Only E8 (US postings vs the Fed 
 | India ICT services exports (WDI BoP basis) | CY2026 | 217 | 220 | 224 | USD bn | MODERATE |
 | India ICT services exports (WDI BoP basis) | CY2027 | 233 | 238 | 243 | USD bn | MODERATE |
 | NASSCOM tech export revenue | FY2027 | 256 | 258 | 260 | USD bn | LOW |
-| Mass-recruiter fresher CTC, nominal | CY2027 | 3.11 | 3.27 | 3.44 | INR lakh per annum | LOW |
-| Mass-recruiter fresher CTC, real (2025 prices) | CY2027 | 2.82 | 2.97 | 3.12 | INR lakh per annum (2025 prices) | LOW |
-| Mass-recruiter fresher CTC, real change 2026->2027 | CY2027 | -3.89 | -2.65 | -1.2 | % change | LOW |
+| Mass-recruiter fresher CTC, nominal | CY2027 | 3.06 | 3.22 | 3.38 | INR lakh per annum | LOW |
+| Mass-recruiter fresher CTC, real (2025 prices) | CY2027 | 2.77 | 2.92 | 3.07 | INR lakh per annum (2025 prices) | LOW |
+| Mass-recruiter fresher CTC, real change 2026->2027 | CY2027 | -4.82 | -4.23 | -3.46 | % change | LOW |
 
 Scenario arithmetic is transparent but **not validated**: none of these indicators has the history needed for an out-of-sample test. Each row in `scenarios_2027.csv` states its assumptions, sources and confidence.
 
