@@ -1,0 +1,16 @@
+year_ending,academic_year,enrolment,graduates,low,high,status,source_grade,source_url,source_url_type,grade_basis
+2013,2012-13,633030.0,145388.0,145388.0,145388.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/20250604192794875.pdf,external,"AISHE, Ministry of Education"
+2014,2013-14,724913.0,153177.0,153177.0,153177.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/202506041593835380.pdf,external,"AISHE, Ministry of Education"
+2015,2014-15,743991.0,158081.0,158081.0,158081.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/202506041473712372.pdf,external,"AISHE, Ministry of Education"
+2016,2015-16,764799.0,160534.0,160534.0,160534.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/20250604868258281.pdf,external,"AISHE, Ministry of Education"
+2017,2016-17,802093.0,161860.0,161860.0,161860.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/20250604257561305.pdf,external,"AISHE, Ministry of Education"
+2018,2017-18,836274.0,154480.0,154480.0,154480.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/202506041358047572.pdf,external,"AISHE, Ministry of Education"
+2019,2018-19,880349.0,156570.0,156570.0,156570.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/20250604802450485.pdf,external,"AISHE, Ministry of Education"
+2020,2019-20,935270.0,172327.0,172327.0,172327.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/20250604434323531.pdf,external,"AISHE, Ministry of Education"
+2021,2020-21,1081681.0,205630.0,205630.0,205630.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/202506041612700081.pdf,external,"AISHE, Ministry of Education"
+2022,2021-22,1253748.0,217465.0,217465.0,217465.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/2025060466438560.pdf,external,"AISHE, Ministry of Education"
+2023,2022-23,1506062.0,232296.0,232296.0,232296.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/20260708401535366.pdf,external,"AISHE, Ministry of Education"
+2024,2023-24,1786849.0,262408.0,262408.0,262408.0,observed,A,https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf,external,"AISHE, Ministry of Education"
+2025,2024-25,,308000.0,257000.0,318000.0,projected,A,https://github.com/AHILAN123/Market-Trend/blob/main/analysis/python/forecast_2027.py,project,projection from grade-A inputs; the projection itself is rated MODERATE
+2026,2025-26,,370000.0,308000.0,382000.0,projected,A,https://github.com/AHILAN123/Market-Trend/blob/main/analysis/python/forecast_2027.py,project,projection from grade-A inputs; the projection itself is rated MODERATE
+2027,2026-27,,440000.0,366000.0,453000.0,projected,A,https://github.com/AHILAN123/Market-Trend/blob/main/analysis/python/forecast_2027.py,project,projection from grade-A inputs; the projection itself is rated MODERATE

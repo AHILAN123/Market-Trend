@@ -423,6 +423,24 @@ def build_scenarios():
     return sc
 
 
+def build_fresher_and_supply(obs_all: pd.DataFrame) -> dict[str, pd.DataFrame]:
+    """The firm-by-firm fresher forecast, its plans-vs-results check, and the graduate-supply forecast."""
+    notes = "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/firms_it_services.md"
+    firms = pd.read_csv(FORECASTS / "firm_fresher_forecast.csv")
+    plans = pd.read_csv(FORECASTS / "company_plans_vs_actual.csv").assign(status="observed")
+    for t in (firms, plans):
+        t["source_grade"], t["source_url"], t["source_url_type"] = "C", notes, "project"
+        t["grade_basis"] = "weakest grade among the company figures used (A-C); each figure is in observations.csv"
+    sup = pd.read_csv(FORECASTS / "cs_graduate_supply_forecast.csv")
+    aishe = obs_all[obs_all["series_id"] == "GOI_AISHE_UG_COMPENG_OUTTURN"].set_index("period")
+    seen = sup["status"] == "observed"
+    sup["source_grade"] = "A"
+    sup["source_url"] = sup["academic_year"].map(aishe["source_url"]).where(seen, FORECAST_URL)
+    sup["source_url_type"] = np.where(seen, "external", "project")
+    sup["grade_basis"] = np.where(seen, "AISHE, Ministry of Education", "projection from grade-A inputs; the projection itself is rated MODERATE")
+    return {"firm_fresher_forecast": firms, "company_plans_vs_actual": plans, "cs_graduate_supply_forecast": sup}
+
+
 def build_backtesting(obs_all: pd.DataFrame, excluded_sids: set, panel_raw: pd.DataFrame):
     import forecast_2027 as f27
     bt = pd.read_csv(FORECASTS / "forecast_backtesting.csv")
@@ -560,6 +578,9 @@ DESCRIPTIONS = {
     "event_impact_matrix": "Global and Indian events / policies (2008-2027) with mechanism, affected sectors, evidence and confidence.",
     "global_india_transmission_matrix": "How each global event transmitted to Indian sectors, companies, policy and CS-graduate employment.",
     "scenarios_2027": "Conservative / base / optimistic 2027 scenarios with P5-P95 Monte Carlo intervals. Projections, not data.",
+    "firm_fresher_forecast": "Freshers hired by six large Indian IT firms: FY26 actual, joined so far in FY27, and FY27 scenarios, with the evidence for each range.",
+    "company_plans_vs_actual": "Eight cases where a firm's fresher-hiring plan can be compared with how many actually joined.",
+    "cs_graduate_supply_forecast": "Computer engineering enrolment and graduates (AISHE, 2012-13 to 2023-24) and projected graduates to 2026-27.",
     "forecast_backtesting": "Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models.",
     "source_registry": "One row per source: publisher, date, topic, grade, methodology, limitations, verification status.",
     "data_dictionary": "One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it.",
@@ -913,6 +934,7 @@ def main():
     tables["global_india_transmission_matrix"] = tm
     starts["global_india_transmission_matrix"] = tm["event_period"].map(first_date)
     tables["scenarios_2027"] = build_scenarios()
+    tables.update(build_fresher_and_supply(obs_all))
     tables["forecast_backtesting"] = build_backtesting(obs_all, excluded_sids, panel_raw)
     tables["source_registry"] = build_registry(obs_all[obs_all["exclusion_rule"] == ""], list(tables.values()))
     tables["data_dictionary"] = build_dictionary(obs)

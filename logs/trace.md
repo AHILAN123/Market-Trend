@@ -174,3 +174,8 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Added: 7 charts, `docs/COVERAGE_50_QUESTIONS.md` (all 50 brief questions, including what could not be answered), and tests for internal links and README numbers. The README, blog and explanation were rewritten or updated. The README and blog now say that AI agents did the research.
 - Self-score moved from 3.0 to 3.1: Indian sources, time coverage and international coverage each went up one point.
 - Next: the owner runs `/code-review ultra`; then tag v1.0.0 and publish the dataset to Hugging Face.
+
+## 2026-12-19: tested as an outside user
+- Installed the package from GitHub into an empty environment, ran the README commands, all 5 data-guide examples and the release build (checksums match).
+- That showed the two new headline forecasts were missing from the public dataset. Added `cs_graduate_supply_forecast`, `firm_fresher_forecast` and `company_plans_vs_actual`.
+- Updated the private claude.ai copy of the student tool with the new figures.

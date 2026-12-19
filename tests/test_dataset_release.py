@@ -18,7 +18,8 @@ CUTOFF = pd.Timestamp("2026-12-18")
 EXPECTED = [
     "observations", "india_it_employment_annual", "fresher_hiring_estimates", "graduate_supply_annual",
     "fresher_salary_real", "macro_global_annual", "macro_india_annual", "event_impact_matrix",
-    "global_india_transmission_matrix", "scenarios_2027", "forecast_backtesting", "source_registry",
+    "global_india_transmission_matrix", "scenarios_2027", "forecast_backtesting",
+    "firm_fresher_forecast", "company_plans_vs_actual", "cs_graduate_supply_forecast", "source_registry",
     "data_dictionary", "contradictory_evidence_register", "excluded_series",
 ]
 DATA_TABLES = ["observations", "india_it_employment_annual", "fresher_hiring_estimates", "graduate_supply_annual",

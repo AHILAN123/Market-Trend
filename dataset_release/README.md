@@ -62,6 +62,18 @@ configs:
   data_files:
   - split: train
     path: scenarios_2027.csv
+- config_name: firm_fresher_forecast
+  data_files:
+  - split: train
+    path: firm_fresher_forecast.csv
+- config_name: company_plans_vs_actual
+  data_files:
+  - split: train
+    path: company_plans_vs_actual.csv
+- config_name: cs_graduate_supply_forecast
+  data_files:
+  - split: train
+    path: cs_graduate_supply_forecast.csv
 - config_name: forecast_backtesting
   data_files:
   - split: train
@@ -102,7 +114,7 @@ Every row carries three provenance fields:
 - `source_grade` (A-D): how much to trust it;
 - `status` (observed, estimated or projected): what kind of number it is.
 
-The release has 15 CSV files and 19,256 rows in total.
+The release has 18 CSV files and 19,297 rows in total.
 
 Headline pattern in the data: the industry kept growing, but it stopped hiring at the bottom.
 NASSCOM industry revenue rose from about US$227bn (FY22) to US$315bn (FY26), while net hiring fell from about
@@ -152,6 +164,9 @@ side by side and records why they differ.
 | `event_impact_matrix.csv` | 62 | 48 KB | Global and Indian events / policies (2008-2027) with mechanism, affected sectors, evidence and confidence. |
 | `global_india_transmission_matrix.csv` | 29 | 20 KB | How each global event transmitted to Indian sectors, companies, policy and CS-graduate employment. |
 | `scenarios_2027.csv` | 67 | 58 KB | Conservative / base / optimistic 2027 scenarios with P5-P95 Monte Carlo intervals. Projections, not data. |
+| `firm_fresher_forecast.csv` | 18 | 7 KB | Freshers hired by six large Indian IT firms: FY26 actual, joined so far in FY27, and FY27 scenarios, with the evidence for each range. |
+| `company_plans_vs_actual.csv` | 8 | 2 KB | Eight cases where a firm's fresher-hiring plan can be compared with how many actually joined. |
+| `cs_graduate_supply_forecast.csv` | 15 | 3 KB | Computer engineering enrolment and graduates (AISHE, 2012-13 to 2023-24) and projected graduates to 2026-27. |
 | `forecast_backtesting.csv` | 60 | 19 KB | Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models. |
 | `source_registry.csv` | 932 | 728 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
 | `data_dictionary.csv` | 2,018 | 1,281 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
@@ -218,6 +233,12 @@ Every data table has `source_url`, `source_grade` and `status`. Full variable de
 `global_india_transmission_matrix.csv`: `event_id`, `global_event`, `country_or_region_of_origin`, `event_period`, `international_economic_mechanism`, `international_sectors_affected`, `multinational_response`, `indian_sectors_affected`, `indian_policy_response`, `indian_corporate_response`, `employment_mechanism`, `undergraduate_cs_relevance`, `positive_effects`, `negative_effects`, `evidence`, `source_url`, `confidence`, `alternative_explanations`, `source_grade`, `status`, `source_url_type`
 
 `scenarios_2027.csv`: `indicator`, `period`, `scenario`, `p10`, `p50`, `p90`, `p5`, `p95`, `mean`, `unit`, `status`, `confidence`, `method`, `assumptions`, `sources`, `baseline_comparison`, `interval`, `source_grade`, `grade_basis`, `source_url`, `source_url_type`
+
+`firm_fresher_forecast.csv`: `firm`, `scenario`, `fy26_joined`, `fy27_joined_so_far`, `rest_low`, `rest_mode`, `rest_high`, `fy27_p10`, `fy27_p50`, `fy27_p90`, `status`, `basis`, `source_grade`, `source_url`, `source_url_type`, `grade_basis`
+
+`company_plans_vs_actual.csv`: `firm`, `fiscal_year`, `planned`, `joined`, `joined_as_pct_of_plan`, `status`, `source_grade`, `source_url`, `source_url_type`, `grade_basis`
+
+`cs_graduate_supply_forecast.csv`: `year_ending`, `academic_year`, `enrolment`, `graduates`, `low`, `high`, `status`, `source_grade`, `source_url`, `source_url_type`, `grade_basis`
 
 `forecast_backtesting.csv`: `series`, `label`, `unit`, `model`, `horizon`, `n_forecasts`, `origins`, `MAE`, `RMSE`, `MAPE_pct`, `bias`, `coverage_80`, `tiny_sample`, `MAE_skill_vs_naive`, `best_h1_by_MAE`, `underlying_series_id`, `source_url`, `source_grade`, `status`, `underlying_series_in_release`, `source_url_type`
 

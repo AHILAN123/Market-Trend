@@ -16,7 +16,7 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 | global_events.csv | global | 25 | unchanged |
 | global_macro_finance.csv | global | 687 | unchanged |
 | global_macro_finance_manual.csv | global | 98 | unchanged |
-| graduate_supply_outcomes.csv | india | 255 | updated |
+| graduate_supply_outcomes.csv | india | 255 | unchanged |
 | india_goi_vs_harmonised.csv | india | 42 | unchanged |
 | india_it_gcc_startups.csv | india | 283 | unchanged |
 | india_macro_labour.csv | india | 430 | unchanged |
