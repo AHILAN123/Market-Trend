@@ -68,3 +68,14 @@ def test_readme_forecast_matches_the_model():
     s = s[(s["indicator"].str.contains("bottom-up")) & (s["period"] == "FY2027")].set_index("scenario")["p50"]
     row = next(l for l in text.splitlines() if l.startswith("| Freshers hired by the six largest"))
     assert [int(x.replace(",", "")) for x in re.findall(r"\d+,\d{3}", row)][:3] == [round(s[k] / 1000) * 1000 for k in ("conservative", "base", "optimistic")]
+
+
+def test_questions_page_is_built_from_checked_answers():
+    import sys
+    sys.path.insert(0, str(ROOT / "analysis" / "python"))
+    import build_questions as b
+    q = pd.read_csv(b.FOLDER / "questions.csv", dtype=str, keep_default_na=False)
+    assert b.problems(q) == []
+    assert (b.FOLDER / "README.md").read_text(encoding="utf-8") == b.page(q)
+    wrong = q[q["evidence_file"] != ""].head(1).assign(answer="Exactly 987,654,321 freshers were hired.")
+    assert b.problems(wrong), "an invented number must be caught"

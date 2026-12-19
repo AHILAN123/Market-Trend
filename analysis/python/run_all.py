@@ -30,6 +30,7 @@ STEPS = [
     ("make_charts.py", "PNG + SVG charts"),
     ("build_dataset_release.py", "Open-dataset release package (dataset_release/)"),
     ("build_tool_data.py", "Student tool; stops if a quoted figure has gone from its source file"),
+    ("build_questions.py", "Questions page; stops if an answer uses a figure its source file does not have"),
 ]
 
 

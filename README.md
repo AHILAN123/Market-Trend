@@ -8,6 +8,7 @@ This repo is an open, source-graded study of what happened to jobs for Indian co
 |---|---|
 | [blog.md](blog.md) | The whole story in about two pages |
 | [explanation.md](explanation.md) | A 5-minute plain-language version, with advice for students |
+| [Questions](Questions/) | Questions people really ask online, each with a 1-2 line answer from this data |
 | [Student tool](tool/) | Realistic options for your college tier, branch and sectors |
 | [How to judge this project](evaluations/README.md) | How far to trust the numbers, explained without jargon |
 | [Open dataset](dataset_release/) | The data, and [how to use and change it](dataset_release/USING_THIS_DATA.md) |
@@ -126,6 +127,7 @@ Add your college's placement numbers, change the forecast assumptions, or build 
 | Folder | Contents |
 |---|---|
 | [reports/](reports/) | [Full report](reports/full_report_2010_2027.md), one-page summary, history, present, 2027 forecast, global context |
+| [Questions/](Questions/) | Real questions about CS jobs, short answers, and links to where each was asked |
 | [sectors/](sectors/README.md) | One page for each of 21 sectors |
 | [evaluations/](evaluations/README.md) | Quality scores, forecast tests, conflicts, limitations |
 | [visualizations/](visualizations/) | 41 charts as PNG and SVG |

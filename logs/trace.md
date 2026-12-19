@@ -206,3 +206,10 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Wording: the 34% fall is in US master's programmes; the four-firm fresher counts include hiring abroad and all degrees.
 - Note for the owner: a personal email address is visible in the history of commits. Not changed, because removing it means rewriting history.
 - The new release check failed on GitHub at first. Cause: two forecasting models are fitted by a search that stops at slightly different points on Linux and macOS, so their test scores differ by less than 0.04%. The check now allows 0.1% for that one file and stays strict for everything else. The forecasts themselves are identical.
+
+## 2026-12-19: Questions folder
+- Owner asked for a folder of the questions people ask online about CS jobs, each with a 1-2 line answer from our data.
+- Collected 132 questions with 239 links, in 19 topics. 39 have no direct answer in our data and the page says so.
+- Reddit, X and LinkedIn refused access, so none of the links go there. 83 of the 132 questions rest on Quora alone. Only titles were read, not replies.
+- The page is built from `Questions/questions.csv`. The build stops if an answer uses a number its source file does not have. About 40 of the riskier answers were also compared with the source text by Claude.
+- Found while checking: one job site lists higher starting pay (Rs 4.2-4.9 lakh) than the press reports we use (Rs 3.0-3.4 lakh). The difference is now explained in the notes.
