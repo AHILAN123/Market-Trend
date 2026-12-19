@@ -10,7 +10,7 @@ Which number to bump (see [CHANGELOG.md](CHANGELOG.md)):
 
 ## Steps
 
-1. **Merge the new data** into `data/raw/collection/`. If the research cut-off moved, update `CUTOFF` and `TODAY_STR` in `analysis/python/common.py` and `CUTOFF` in `tests/test_dataset_release.py`.
+1. **Merge the new data** into `data/raw/collection/`. If the research cut-off moved, update `CUTOFF` and `TODAY_STR` in `analysis/python/common.py`. The pages, charts, tests and citation take the date from there. Check the dates written in README.md, blog.md, explanation.md and the reports by hand.
 
 2. **Bump the version.**
 

@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -13,7 +14,8 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 REL = ROOT / "dataset_release"
-CUTOFF = pd.Timestamp("2026-12-18")
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "analysis" / "python"))
+from common import CUTOFF  # noqa: E402
 
 EXPECTED = [
     "observations", "india_it_employment_annual", "fresher_hiring_estimates", "graduate_supply_annual",
@@ -106,7 +108,7 @@ def test_reconciliation_rows_present(tables):
     fh = tables["fresher_hiring_estimates"]
     assert ((fh["value"] == 600000) & (fh["fiscal_year"] == 2022)).any()
     bu = fh[fh["estimator"].str.contains("Bottom-up") & (fh["fiscal_year"] == 2025)]
-    assert len(bu) == 1 and bu["value_low"].iloc[0] == 83000 and bu["value_high"].iloc[0] == 88000
+    assert len(bu) == 1 and bu["value_low"].iloc[0] == bu["value_high"].iloc[0] == 85529  # six firms, from company figures
     gcc = tables["india_it_employment_annual"]
     gcc = gcc[gcc["indicator"] == "gcc_employees"]
     assert gcc["basis"].str.contains("do not add").all()
@@ -143,3 +145,26 @@ def test_dataset_card():
 @pytest.mark.parametrize("fname", ["README.md", "USING_THIS_DATA.md"])
 def test_no_emojis(fname):
     assert not EMOJI.search((REL / fname).read_text(encoding="utf-8")), f"emoji found in {fname}"
+
+
+def test_unverified_claim_is_not_published(tables):
+    r = tables["source_registry"]
+    for name, t in tables.items():
+        if name in ("contradictory_evidence_register", "excluded_series", "event_impact_matrix", "global_india_transmission_matrix"):
+            continue  # these tables discuss it as unverified
+        text = pd.Series([" ".join(map(str, r)) for r in t.itertuples(index=False)])
+        assert not (text.str.contains("nvidia", case=False) & text.str.contains("resign", case=False)).any(), name
+    bad = r[r["source_url"].str.contains("ceotransit")]
+    assert (bad["source_grade"] == "D").all() and not bad["in_release"].astype(str).eq("True").any()
+
+
+def test_registry_counts_match_the_released_observations(tables):
+    o, r = tables["observations"], tables["source_registry"]
+    n = r.set_index("source_url")["status_mix"].fillna("").map(lambda s: sum(int(x.split(":")[1]) for x in s.split(";") if x))
+    real = o.groupby("source_url").size()
+    assert (n.reindex(real.index) == real).all()
+
+
+def test_events_are_not_published_without_evidence(tables):
+    e = tables["event_impact_matrix"]
+    assert (e.loc[e["event_id"].str.startswith("GE"), "affected_occupations"].fillna("") != "").all()

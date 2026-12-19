@@ -100,13 +100,16 @@
      }
     },
     {
-     "text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and computer engineering graduates are heading for about 4.4 lakh in 2026-27, up from 2.6 lakh in 2023-24 (forecast).",
+     "text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and computer engineering graduates are heading for about 4.4 lakh in 2026-27, up from 2.62 lakh in 2023-24 (forecast).",
      "src": {
       "label": "EducationPost; AISHE; project estimate",
       "url": "https://educationpost.in/news/education/aicte-data-shows-btech-seat-enrolment-hits-eightyear-high-as-computer-science-drives-growth",
       "repo": "reports/full_report_2010_2027.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/full_report_2010_2027.md",
-      "grade": "C"
+      "grade": "C",
+      "also": [
+       "reports/forecast_report_2027.md"
+      ]
      }
     }
    ]
@@ -309,7 +312,7 @@
    "base_2027": "Headcount +8–12%",
    "confidence": "MODERATE",
    "confidence_text": "MODERATE",
-   "confidence_detail": "Headcount and revenue are well sourced (NASSCOM-Zinnov); fresher intake is a staffing-firm projection only.",
+   "confidence_detail": "Headcount and revenue are well sourced (NASSCOM-Zinnov); fresher intake has no agreed figure: estimates run from about 0.6 lakh (HAN Digital, FY27 forecast) to 1.5 lakh a year (TeamLease, FY26), all degrees.",
    "overview": "The fastest-growing part of Indian tech employment: 2.36M staff in 2,117 GCCs (FY26).",
    "scenarios_2027": {
     "basis": "Forecast, from the main report.",
@@ -2142,7 +2145,10 @@
      "url": "https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21",
      "repo": "sectors/it_services/README.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/it_services/README.md",
-     "grade": "B"
+     "grade": "B",
+     "also": [
+      "reports/full_report_2010_2027.md"
+     ]
     }
    },
    {
@@ -2153,7 +2159,10 @@
      "url": null,
      "repo": "research/notes/current_2026_outlook_2027_structural_breaks.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/current_2026_outlook_2027_structural_breaks.md",
-     "grade": null
+     "grade": null,
+     "also": [
+      "research/notes/graduate_supply_outcomes.md"
+     ]
     }
    },
    {

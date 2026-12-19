@@ -30,7 +30,7 @@ Every row in every file has these three columns. Check them before you quote a n
   Nothing dated after 18 December 2026 is labelled observed.
 
 The number you hear most often is "fresher hiring fell from 600,000 to 120,000". It comes from one staffing
-firm that does not publish its method. Company disclosures put the top five IT firms at about 83,000 to 88,000
+firm that does not publish its method. Company disclosures put the six largest IT firms at 85,529
 freshers in FY25. Both numbers are in `fresher_hiring_estimates.csv`, next to each other, and neither is
 treated as the answer. If you use one, say whose it is.
 

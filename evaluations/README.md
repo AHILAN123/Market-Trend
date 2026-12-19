@@ -28,7 +28,7 @@ These are our own scores, so be sceptical of them. The reason for each one is in
 | C | Ordinary press, staffing firms, data aggregators | 5% |
 | D | Blogs and community posts. Never used alone for a main finding | 0% |
 
-There are 15,614 data points from 960 sources. One catch: most grade A data is about the economy (GDP, prices, exports). The numbers about **fresher hiring** are mostly B and C, because nobody publishes an official count.
+There are 15,614 data points from 961 sources. One catch: most grade A data is about the economy (GDP, prices, exports). The numbers about **fresher hiring** are mostly B and C, because nobody publishes an official count.
 
 ![Source grades by topic](../visualizations/evals/source_grade_mix.png)
 
@@ -59,7 +59,7 @@ We hid the recent years, asked each model to predict them, and compared its answ
 | Bias | Does it keep missing in the same direction? | Too low by $4.1bn on average |
 | Coverage | An 80% range should contain the truth 8 times in 10 | It did 7 times in 10 |
 
-Simple models did as well as or better than complicated ones, so we use the simple ones. **Fresher hiring can't be tested this way** because there isn't enough history. Its 2027 range comes from stated assumptions instead.
+On most series, simple models did as well as or better than complicated ones, so we rely on the simple ones. **Fresher hiring can't be tested this way** because there isn't enough history. Its 2027 range comes from stated assumptions instead.
 
 We did check one thing: whether IT firms keep their hiring promises. In 8 cases with both a plan and a result, firms hired between 68% and 340% of plan. So a company's plan is a useful hint, not a guarantee.
 

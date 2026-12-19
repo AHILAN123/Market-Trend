@@ -29,6 +29,7 @@ from __future__ import annotations
 import hashlib
 import re
 import sys
+import tempfile
 from pathlib import Path
 
 import numpy as np
@@ -471,10 +472,10 @@ def build_backtesting(obs_all: pd.DataFrame, excluded_sids: set, panel_raw: pd.D
     return bt
 
 
-def build_registry(obs_all: pd.DataFrame, rel_tables: list[pd.DataFrame]):
+def build_registry(obs: pd.DataFrame, unverified_urls: set[str]):
+    """`obs` is the released observations table: counts must describe what is actually in the release."""
     r = pd.read_csv(REGISTRY / "source_registry.csv").rename(columns={"url": "source_url", "grade": "source_grade"})
-    pairs = pd.concat([t[["source_url", "status"]] for t in rel_tables + [obs_all[["source_url", "status"]]]
-                       if {"source_url", "status"} <= set(t.columns)], ignore_index=True).dropna()
+    pairs = obs[["source_url", "status"]].dropna()
     mix = pairs.groupby("source_url")["status"].agg(lambda x: ";".join(f"{k}:{v}" for k, v in x.value_counts().sort_index().items()))
     dom = pairs.groupby("source_url")["status"].agg(lambda x: modal(x, False))
     r["status"] = r["source_url"].map(dom).fillna("observed")
@@ -484,6 +485,10 @@ def build_registry(obs_all: pd.DataFrame, rel_tables: list[pd.DataFrame]):
     excl = r["source_url"].fillna("").str.contains("|".join(x["url"] for x in EXCLUDE_RULES), case=False, regex=True)
     r["in_release"] = ~excl
     r.loc[excl, "key_findings"] = "Bulk series excluded from this release; see excluded_series.csv"
+    unv = r["source_url"].isin(unverified_urls)
+    r.loc[unv, "in_release"] = False
+    r.loc[unv, "source_grade"] = "D"
+    r.loc[unv, ["key_findings", "title"]] = "Unverified claim, not used or released; see contradictory_evidence_register.csv"
     r["platform"] = [platform_of(u, org) for u, org in zip(r["source_url"], r["organisation"])]
     r["access_class"] = [access_class(s(u), p) for u, p in zip(r["source_url"], r["platform"])]
     r["source_url_type"] = r["source_url"].map(url_type)
@@ -522,10 +527,10 @@ def grades_in_simple(text) -> list[str]:
 VALUE_COLS = ["value", "value_num", "value_low", "value_high", "nominal_lpa", "p50"]
 
 
-def validate(tables: dict[str, pd.DataFrame], starts: dict[str, pd.Series]) -> list[str]:
+def validate(tables: dict[str, pd.DataFrame], starts: dict[str, pd.Series], folder: Path) -> list[str]:
     errs = []
     for name, df in tables.items():
-        path = RELEASE / f"{name}.csv"
+        path = folder / f"{name}.csv"
         try:
             back = pd.read_csv(path)
         except Exception as ex:  # noqa: BLE001
@@ -624,10 +629,14 @@ def schema_block(name: str, df: pd.DataFrame) -> str:
     return f"`{name}.csv`: " + ", ".join(f"`{c}`" for c in df.columns)
 
 
+def size_category(n: int) -> str:
+    return "- " + ("1K<n<10K" if n < 10_000 else "10K<n<100K" if n < 100_000 else "100K<n<1M")
+
+
 def card(tables: dict[str, pd.DataFrame], sizes: dict[str, int], excluded: pd.DataFrame, obs: pd.DataFrame) -> str:
     total_rows = sum(len(t) for t in tables.values())
     yaml = ["---", "license: cc-by-4.0", "language:", "- en", f"pretty_name: \"{TITLE}\"",
-            "size_categories:", "- 1K<n<10K", "task_categories:", "- time-series-forecasting", "tags:",
+            "size_categories:", size_category(total_rows), "task_categories:", "- time-series-forecasting", "tags:",
             "- india", "- labour-market", "- employment", "- computer-science", "- graduates", "- it-services",
             "- gcc", "- ai-and-jobs", "- economics", "- forecasting", "- evidence-grading", "- tabular", "configs:"]
     for i, name in enumerate(tables):
@@ -683,8 +692,8 @@ side by side and records why they differ.
 
 - **The disputed "600k to 120k" fresher figure.** Xpheno, a staffing firm, estimated Indian IT fresher hiring at
   about 600,000 in FY22 and about 120,000 in FY25 (-80%). It does not disclose its method or scope.
-  Our bottom-up count of disclosed joiners at the five largest firms (TCS, Infosys, HCLTech, Wipro, Tech Mahindra)
-  is about 83,000-88,000 for FY25. TeamLease estimates about 230,000 engineering freshers in FY23 and about 160,000
+  Our bottom-up count of disclosed joiners at six large firms (TCS, Infosys, HCLTech, Wipro, Tech Mahindra, LTIMindtree)
+  is 85,529 for FY25 and 90,894 for FY26. TeamLease estimates about 230,000 engineering freshers in FY23 and about 160,000
   for FY26. NASSCOM's FY22 net hiring for *all* roles was 450,000, below Xpheno's 600,000 fresher figure.
   No single series is chosen: `fresher_hiring_estimates.csv` keeps each estimator, scope and measure (joiners,
   offers, plans, estimates) separate. The bottom-up row is explicitly labelled as partial. See register row C01.
@@ -700,7 +709,7 @@ side by side and records why they differ.
   November 2026. No other stream corroborated it, and accounts of the share-price move conflict. It is not
   released as an observation: it is listed in `excluded_series.csv` (rule V1) and documented in the
   contradictions register (C10). The project only names it as a risk in the conservative scenario.
-- In total, `contradictory_evidence_register.csv` documents 17 such conflicts, with treatment and confidence.
+- In total, `contradictory_evidence_register.csv` documents {len(tables["contradictory_evidence_register"])} such conflicts, with treatment and confidence.
   Other examples are the Inc42 vs Tracxn startup-funding trackers, the IMF fiscal-year vs calendar-year growth
   figures, the Wheebox "employability" scores, and AICTE placement data where more students are placed than
   graduate.
@@ -849,8 +858,8 @@ and believe a figure here should not be redistributed, open an issue in the GitH
 @misc{{bhattacharya2026markettrend,
   author       = {{Ahilan Bhattacharya}},
   title        = {{Market-Trend: the Indian CS graduate job market, 2010--2027 (open dataset release v{VERSION})}},
-  year         = {{2026}},
-  month        = dec,
+  year         = {{{CUTOFF.year}}},
+  month        = {CUTOFF:%b},
   howpublished = {{\\url{{{REPO}}}}},
   note         = {{Evidence-graded dataset, data cutoff {TODAY_STR}. Compilation licensed CC BY 4.0}}
 }}
@@ -906,17 +915,20 @@ source, URL, grade and an observed/projected label. See `CONTRIBUTING.md` in the
 # main
 # --------------------------------------------------------------------------
 def main():
-    # Remove only generated files; hand-written files (USING_THIS_DATA.md) stay.
+    # Build and check in a temporary folder. The current release is replaced only if everything passes.
     RELEASE.mkdir(parents=True, exist_ok=True)
-    for p in RELEASE.iterdir():
-        if p.is_file() and (p.suffix == ".csv" or p.name in GENERATED):
-            p.unlink()
+    with tempfile.TemporaryDirectory(dir=RELEASE.parent, prefix=".dataset_release_") as tmp:
+        build(Path(tmp))
 
+
+def build(stage: Path):
     obs_all = build_observations()
     pointers = excluded_pointer_rows(obs_all)
     excluded_ids = set(obs_all.loc[obs_all["exclusion_rule"] != "", "obs_id"].astype(str))
     excluded_sids = set(obs_all.loc[obs_all["exclusion_rule"] != "", "series_id"]) - set(
         obs_all.loc[obs_all["exclusion_rule"] == "", "series_id"])
+    unverified = (set(obs_all.loc[obs_all["exclusion_rule"].isin([v["rule_id"] for v in VERIFY_EXCLUDE]), "source_url"])
+                  - set(obs_all.loc[obs_all["exclusion_rule"] == "", "source_url"]))
     obs = finish_obs(obs_all)
     obs_start = dict(zip(obs_all["obs_id"].astype(str), pd.to_datetime(obs_all["period_start"], errors="coerce")))
 
@@ -936,7 +948,7 @@ def main():
     tables["scenarios_2027"] = build_scenarios()
     tables.update(build_fresher_and_supply(obs_all))
     tables["forecast_backtesting"] = build_backtesting(obs_all, excluded_sids, panel_raw)
-    tables["source_registry"] = build_registry(obs_all[obs_all["exclusion_rule"] == ""], list(tables.values()))
+    tables["source_registry"] = build_registry(obs, unverified)
     tables["data_dictionary"] = build_dictionary(obs)
     tables["contradictory_evidence_register"] = build_register()
     excluded = pd.DataFrame(pointers).sort_values(["exclusion_rule", "series_id", "source_url"]).reset_index(drop=True)
@@ -944,17 +956,23 @@ def main():
 
     sizes = {}
     for name, df in tables.items():
-        p = RELEASE / f"{name}.csv"
+        p = stage / f"{name}.csv"
         df.to_csv(p, index=False, lineterminator="\n")
         sizes[name] = p.stat().st_size
 
-    errs = validate(tables, starts)
+    errs = validate(tables, starts, stage)
     if errs:
         for e in errs:
             print("VALIDATION ERROR:", e)
         sys.exit(1)
 
-    (RELEASE / "README.md").write_text(card(tables, sizes, excluded, obs), encoding="utf-8")
+    (stage / "README.md").write_text(card(tables, sizes, excluded, obs), encoding="utf-8")
+    # Passed. Remove only generated files (USING_THIS_DATA.md is hand-written and stays), then move the new ones in.
+    for p in RELEASE.iterdir():
+        if p.is_file() and (p.suffix == ".csv" or p.name in GENERATED):
+            p.unlink()
+    for p in stage.iterdir():
+        p.replace(RELEASE / p.name)
     files = sorted(p for p in RELEASE.iterdir() if p.is_file() and p.name != "CHECKSUMS.sha256")
     (RELEASE / "CHECKSUMS.sha256").write_text(
         "".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n" for p in files), encoding="utf-8")

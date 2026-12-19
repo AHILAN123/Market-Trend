@@ -73,7 +73,7 @@ Based on the evidence, not opinion:
 2. **Learn to work *with* AI, not just to code.** Debugging and reviewing AI-written code, systems and security work, and domain knowledge are the tasks AI isn't absorbing.
 3. **Look beyond IT services.** Banking and finance GCCs, cybersecurity, consulting and automotive software are the most realistic alternatives for freshers.
 4. **Be realistic about pay.** The typical first job pays ₹3–4 LPA; the headline crore offers are rare outliers.
-5. **Going abroad is harder in 2026:** uncertain US H-1B rules, Canada and Australia student caps, and a shorter UK post-study visa. Indian graduate students in the US fell 34% in 2025-26 ([Telangana Today, from Open Doors](https://telanganatoday.com/indian-enrolment-in-us-masters-programmes-drops-34-4)).
+5. **Going abroad is harder in 2026:** uncertain US H-1B rules, Canada and Australia student caps, and a shorter UK post-study visa. Indian enrolment in US master's programmes fell 34% in 2025-26 ([Telangana Today, from Open Doors](https://telanganatoday.com/indian-enrolment-in-us-masters-programmes-drops-34-4)).
 6. **Treat an offer as a plan, not a job, until you join.** Joining dates slip, and some offers are withdrawn. Keep applying until you have a date.
 
 ## 7. How sure are we?

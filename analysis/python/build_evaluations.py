@@ -26,7 +26,7 @@ import numpy as np
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import (EVALS, FORECASTS, NOTES_DATA, NON_OBSERVATION_FILES, OUTPUTS, PROCESSED, REGISTRY, SCHEMA, TODAY_STR,
+from common import (CUTOFF_TEXT, EVALS, FORECASTS, NOTES_DATA, NON_OBSERVATION_FILES, OUTPUTS, PROCESSED, REGISTRY, SCHEMA, TODAY_STR,
                     load_long, md_table, write_csv)
 
 # ------------------------------------------------------------------------------------------------
@@ -57,8 +57,8 @@ SCORES = [
     ("Analytical quality", "Statistical assumptions", 3, "Assumptions are stated; small-N and autocorrelation caveats are attached to every test, but most are violated rather than satisfied."),
     ("Analytical quality", "Model suitability", 3, "Simple baselines dominate, as they should at this N; complex models are reported only where backtested."),
     ("Analytical quality", "Causal reasoning", 3, "No causal claims are made from regressions; alternative explanations are listed per event. No identification strategy exists."),
-    ("Analytical quality", "Structural-break testing", 3, "Chow, growth-mean Chow, LS segmentation, CUSUM and before/after tests were run on 8 annual series and 1 monthly series, with power caveats."),
-    ("Analytical quality", "Forecast backtesting", 3, "Rolling-origin backtests against naive were run for 7 series; the scenario indicators themselves cannot be backtested."),
+    ("Analytical quality", "Structural-break testing", 3, "Chow, growth-mean Chow, LS segmentation, CUSUM and before/after tests were run on {n_annual} annual series and 1 monthly series, with power caveats."),
+    ("Analytical quality", "Forecast backtesting", 3, "Rolling-origin backtests against naive were run for {n_backtested} series; the scenario indicators themselves cannot be backtested."),
     ("Analytical quality", "Uncertainty quantification", 2, "Scenario intervals reflect only the assumption ranges and are narrower than the statistical intervals; the nominal 80% intervals under-cover in backtests."),
     ("Analytical quality", "Inflation adjustment", 2, "Real salary rests on 5-7 sparse nominal anchors of mixed grade; the 2026-27 CPI is IMF-projected."),
     ("Analytical quality", "Robustness checks", 2, "Some checks exist (growth-rate Chow, excluding 2020-21 in E2); there is no systematic sensitivity analysis of the scenario inputs."),
@@ -117,7 +117,7 @@ FINDINGS = [
 CONTRADICTIONS = [
     dict(id="C01", topic="IT fresher hiring level and trend",
          claim_a="IT-sector fresher hiring fell from ~600,000 (FY22) to ~120,000 (FY25), -80%", source_a="Xpheno via Business Today, 21 Mar 2026", grade_a="B",
-         claim_b="Bottom-up: top-5 firms alone ~83-88k in FY25; TeamLease 2.3 lakh (FY23) -> 1.6 lakh engineering freshers; NASSCOM FY22 net hiring 450k (all roles); a podcast cites 'net IT hiring ~230k' for FY22",
+         claim_b="Company figures for six firms: 85,529 in FY25 and 90,894 in FY26; TeamLease 2.3 lakh (FY23) -> 1.6 lakh engineering freshers; NASSCOM FY22 net hiring 450k (all roles); a podcast cites 'net IT hiring ~230k' for FY22",
          source_b="Company disclosures via BT/Outsource Accelerator; TeamLease via AIM; NASSCOM via Business Standard", grade_b="B/C",
          nature="definition (gross intake vs net additions vs engineering jobs); undisclosed method; scope ('IT sector')",
          explanation="A gross intake of 600k alongside 450k net additions is internally plausible at FY22 attrition (>22%). A sector total of 120k in FY25 leaves only ~30-40k for all non-top-5 employers, which looks low. The FY22 level is not corroborated bottom-up because FY22 company fresher counts were not retrieved.",
@@ -183,8 +183,8 @@ CONTRADICTIONS = [
          explanation="Wheebox measures performance on a voluntary online test, not employment; the series is not comparable across editions.",
          status="explained (not comparable)", treatment="Not used as a labour-market indicator; shown only with a caveat",
          confidence="HIGH that it is not an employment measure"),
-    dict(id="C10", topic="Nvidia CEO resignation (Nov 2026)",
-         claim_a="Jensen Huang resigned as CEO on 12 Nov 2026; CFO named interim CEO; shares -12% intraday", source_a="current-2026 research stream citing an SEC 8-K URL and TechCrunch", grade_a="A/B as cited, unverified",
+    dict(id="C10", topic="Unverified report of a leadership change at Nvidia (Nov 2026)",
+         claim_a="One research stream reported that Nvidia's chief executive had left. UNVERIFIED: the filing it cites was not opened by this project", source_a="current-2026 research stream citing an SEC 8-K URL and TechCrunch", grade_a="A/B as cited, unverified",
          claim_b="No other research stream (global macro, AI automation, sectors) mentions it; a 'Nvidia -48%' report (Decrypt) conflicts with the -12% figure",
          source_b="Absence of corroboration across streams; Decrypt", grade_b="-",
          nature="single-source claim", explanation="Found by only one research stream; this project did not open the filing itself.",
@@ -281,7 +281,7 @@ Generated by `analysis/python/build_evaluations.py` on {today}. Each item lists 
 4. **What happened to fresher salaries between 2010 and 2022?** There is no anchor between the Infosys 2010 and 2022 values. *Resolve:* company offer letters, NIRF historical medians or Careers360 tables.
 5. **What is the GCC universe?** Zinnov-NASSCOM counts 2,117 GCCs / 2.36M people; Quess counts 2,500 / 3.025M (contradiction C03). *Resolve:* a reconciliation of definitions (parent vs unit; India-only vs global roles).
 6. **What was the effect of the H-1B fee and the weighted lottery on offshore hiring in India?** Its legal status is contested (C05). *Resolve:* the court record, plus FY2027/28 cap-season data by employer.
-7. **Did the November 2026 AI repricing (and the reported Nvidia CEO resignation) happen as described, and will it cut 2027 capex?** It is single-source (C10). *Resolve:* the SEC filing and Q4 2026 hyperscaler capex guidance.
+7. **Did the November 2026 AI repricing (and an unverified report about Nvidia's leadership) happen as described, and will it cut 2027 capex?** It is single-source (C10). *Resolve:* the SEC filing and Q4 2026 hyperscaler capex guidance.
 8. **How many CS graduates actually look for a job each year?** AISHE counts 262,408 computer engineering graduates in 2023-24 plus 43,611 in IT, but not how many went on to study, changed field or were already placed. *Resolve:* a graduate tracer survey, or PLFS with the branch of study recorded.
 9. **Do 2027 campus-season outcomes for tier-2/3 colleges differ from the record IIT Day-1 results?** No tier-2/3 placement data exists. *Resolve:* state technical-university placement reports.
 10. **What do the Q3 FY27 results (January 2027) show?** These are the first observations of the forecast period, and the H2 FY27 net-additions scenario should be re-run against them.
@@ -289,6 +289,7 @@ Generated by `analysis/python/build_evaluations.py` on {today}. Each item lists 
 
 
 def data_quality_report(df: pd.DataFrame) -> str:
+    live = live_counts(df)
     n = len(df)
     st = df["status"].value_counts()
     gr = df["source_grade"].value_counts()
@@ -347,7 +348,7 @@ def data_quality_report(df: pd.DataFrame) -> str:
         f"- Status: " + ", ".join(f"{k} {v:,}" for k, v in st.items()) + ".",
         f"- Grades: " + ", ".join(f"{k} {v:,} ({v / n * 100:.0f}%)" for k, v in gr.sort_index().items()) + ". Most grade-A rows are machine-pulled macro series (IMF, FRED, WDI, Eurostat); the Indian employment series are predominantly B/C.",
         f"- Numeric values: {df['value_num'].notna().sum():,} ({df['value_num'].notna().mean() * 100:.0f}%); ranges stored as bounds: {df['value_low'].notna().sum()}; non-numeric/gap rows: {(df['value_num'].isna() & df['value_low'].isna()).sum()}.",
-        "- Duplicates: 98 exact duplicates removed (the hand-entered macro subset); 0 same-key value conflicts. Cross-file restatements of the same fact under different series IDs remain in the long table by design.",
+        f"- Duplicates: {live['n_dup']} exact duplicates removed; {live['n_conflict']} rows flagged as same-key value conflicts. Cross-file restatements of the same fact under different series IDs remain in the long table by design.",
         "- Series length: " + f"{(df.groupby('series_id').size() == 1).sum():,} of {df['series_id'].nunique():,} series are single observations; "
         + f"{(df.groupby('series_id').size() >= 10).sum()} series have 10 or more observations.", "",
         "## QA flags", "", md_table(flags.rename_axis("flag").reset_index(name="rows")), "",
@@ -362,6 +363,19 @@ def data_quality_report(df: pd.DataFrame) -> str:
         "The macro layer is reliable (grade A, contiguous, machine-pulled). The labour-market layer, which is what the research question needs, is **thin, broken and mostly secondary**. "
         "It supports statements about direction and rough magnitude, not precise levels. See `research_quality_scorecard.md` (Data quality, mean score in the table there).", ""]
     return "\n".join(lines)
+
+
+def model_findings(summ: pd.DataFrame) -> list[str]:
+    """Which model wins one year ahead, judged only on forecasts that every model made."""
+    h1 = summ[summ["horizon"] == 1]
+    out = []
+    for _, g in h1.groupby("series", sort=False):
+        b = g.sort_values("MAE_shared").iloc[0]
+        verdict = "nothing beats naive" if b["MAE_skill_vs_naive"] <= 0 else f"{b['model']} is best, {b['MAE_skill_vs_naive'] * 100:.0f}% better than naive"
+        out.append(f"- **{b['label']}:** {verdict} ({int(b['n_shared'])} shared forecasts).")
+    best = h1.sort_values("MAE_shared").groupby("series").head(1)
+    wins = int(best["model"].isin(["naive", "drift", "mean"]).sum())
+    return out + [f"- Simple models (naive, drift or mean) win on {wins} of {len(best)} series. With so few forecasts, small differences mean little."]
 
 
 def model_report(summ: pd.DataFrame) -> str:
@@ -387,9 +401,7 @@ def model_report(summ: pd.DataFrame) -> str:
         "forecasts 1 and 2 years ahead. MAE is in the series unit (USD bn or persons).", "",
         md_table(comp, floatfmt="{:,.3g}"), "",
         "Findings:",
-        "- **Random walk with drift is the best one-step model for exports, Infosys and Wipro**, cutting MAE by 13-53% against naive. "
-        "Damped ETS and ARIMA(1,1,0) do **not** beat drift on any series; the linear trend does worst on Cognizant. More complex models are not justified at this N.",
-        "- **On Cognizant and the tiny series, nothing beats naive.**",
+        *model_findings(summ),
         "- **Bias:** every model under-forecast the post-2020 acceleration in exports (negative bias).",
         "- **Interval calibration is poor.** Mean 80%-interval coverage at h=1 by model: " + ", ".join(f"{k} {v:.0%}" for k, v in cov.items()) +
         ". The intervals are too narrow for most models; treat them as optimistic.", "",
@@ -431,7 +443,9 @@ def live_counts(df: pd.DataFrame) -> dict:
                 ab_pct=round(reg["grade"].isin(["A", "B"]).mean() * 100),
                 n_academic=int(reg["source_type"].str.startswith("academic").sum()),
                 n_a=f"{(df['source_grade'] == 'A').sum():,}", n_d=int((df["source_grade"] == "D").sum()),
-                n_dup=raw - len(df), n_conflict=int(df["conflict_group"].notna().sum()))
+                n_dup=raw - len(df), n_conflict=int((df["conflict_group"] != "").sum()),
+                n_annual=pd.read_csv(OUTPUTS / "structural_breaks.csv").query("frequency == 'annual' and model != 'none'")["series_id"].nunique(),
+                n_backtested=pd.read_csv(FORECASTS / "forecast_backtesting.csv")["series"].nunique())
 
 
 def guide(df, sc, dim, fd, cr, summ) -> str:
@@ -476,7 +490,7 @@ def guide(df, sc, dim, fd, cr, summ) -> str:
           "![Confidence by finding](../visualizations/evals/confidence_by_finding.png)", "",
           "## 4. Observed, estimated or projected?", "",
           "Every data point carries one of three labels. **Observed** means it happened and someone reported it. **Estimated** means it was worked out "
-          "from other numbers. **Projected** means it is a forecast. Nothing dated after 18 December 2026 can be labelled observed, and an automatic test enforces that.", "",
+          "from other numbers. **Projected** means it is a forecast. Nothing dated after " + CUTOFF_TEXT + " can be labelled observed, and an automatic test enforces that.", "",
           "## 5. How we tested the forecasts", "",
           "We hid the recent years, asked each model to predict them, and compared its answers with what really happened. "
           "India's ICT exports, one year ahead, as the example:", "",
@@ -486,7 +500,7 @@ def guide(df, sc, dim, fd, cr, summ) -> str:
           f"| Versus a simple guess (naive) | Does it beat assuming next year equals this year? | Yes: {d['MAPE_pct']:.1f}% against {nv['MAPE_pct']:.1f}% |",
           f"| Bias | Does it keep missing in the same direction? | {'Too low' if d['bias'] < 0 else 'Too high'} by ${abs(d['bias']):.1f}bn on average |",
           f"| Coverage | An 80% range should contain the truth 8 times in 10 | It did {d['coverage_80'] * 10:.0f} times in 10 |", "",
-          "Simple models did as well as or better than complicated ones, so we use the simple ones. **Fresher hiring can't be tested this way** because there "
+          "On most series, simple models did as well as or better than complicated ones, so we rely on the simple ones. **Fresher hiring can't be tested this way** because there "
           "isn't enough history. Its 2027 range comes from stated assumptions instead.", "",
           "We did check one thing: whether IT firms keep their hiring promises. "
           f"In {len(pl)} cases with both a plan and a result, firms hired between {pl['joined_as_pct_of_plan'].min()}% and {pl['joined_as_pct_of_plan'].max()}% of plan. "

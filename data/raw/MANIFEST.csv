@@ -1,13 +1,13 @@
 file,raw_path,source_path,route,rows,bytes,sha256,action,synced_on
 ai_automation.csv,data/raw/global/ai_automation.csv,data/raw/collection/ai_automation.csv,global,155.0,54938,01eb4af182fa474d10f42b8aff9df17b027e345e60f03d7d4f8803cbfd6db59b,unchanged,2026-12-18
-current_2026_outlook_2027.csv,data/raw/india/current_2026_outlook_2027.csv,data/raw/collection/current_2026_outlook_2027.csv,india,147.0,46798,f247ce32a8991a815071d09ff0e93b4521c47365fa44d5989d0a1f08b1bcd92f,unchanged,2026-12-18
+current_2026_outlook_2027.csv,data/raw/india/current_2026_outlook_2027.csv,data/raw/collection/current_2026_outlook_2027.csv,india,147.0,46949,5cc5350d7a8dc726f8af8487e7527e739c17b57b448fba85da5e4099081ec9e9,unchanged,2026-12-18
 firms_bigtech_gcc.csv,data/raw/india/firms_bigtech_gcc.csv,data/raw/collection/firms_bigtech_gcc.csv,india,116.0,44950,75d6865dec2c2ec56b1163ed76592786e09b1757fbcb032323998def8e1d242c,unchanged,2026-12-18
 firms_it_services.csv,data/raw/india/firms_it_services.csv,data/raw/collection/firms_it_services.csv,india,219.0,79558,ddcfb9497da826d59a347308601174686cc873b4f2e61246d680b0583fb5abd4,unchanged,2026-12-18
 firms_startups_quant_consulting.csv,data/raw/india/firms_startups_quant_consulting.csv,data/raw/collection/firms_startups_quant_consulting.csv,india,198.0,75054,36432b82ffdee941841bb803d97df0dbb5fa0ce1c3fa494451d617cfadfa18a7,unchanged,2026-12-18
 global_events.csv,data/raw/global/global_events.csv,data/raw/collection/global_events.csv,global,30.0,20519,9e2ebee4257c799fcd5df875aa21dcf0119792dc3b627cece155083286584639,unchanged,2026-12-18
 global_macro_finance.csv,data/raw/global/global_macro_finance.csv,data/raw/collection/global_macro_finance.csv,global,687.0,217878,5403d5858246f46ca225d2b4128326e367c99ece8d5f8e30d790e6cfbade4d9d,unchanged,2026-12-18
 global_macro_finance_manual.csv,data/raw/global/global_macro_finance_manual.csv,data/raw/collection/global_macro_finance_manual.csv,global,98.0,32005,96f850ddce35e75f40517a4c3e9a3e6985a8d969cce9a811804d502eb1a91588,unchanged,2026-12-18
-graduate_supply_outcomes.csv,data/raw/india/graduate_supply_outcomes.csv,data/raw/collection/graduate_supply_outcomes.csv,india,255.0,102686,21f0235e2fc88f8bf2f68f478c1b800cd3ab60b1f58a87b7f1e2fe714e88ffdb,unchanged,2026-12-18
+graduate_supply_outcomes.csv,data/raw/india/graduate_supply_outcomes.csv,data/raw/collection/graduate_supply_outcomes.csv,india,255.0,103720,98ab574ce14cc167c30dd02b95992dbb7c1ed41721548414c4192e94412a9f67,unchanged,2026-12-18
 india_goi_vs_harmonised.csv,data/raw/india/india_goi_vs_harmonised.csv,data/raw/collection/india_goi_vs_harmonised.csv,india,42.0,5405,05bdf36c127780f9baa8212c891e870c939ac6136b0c0d57997ffee0d1806c88,unchanged,2026-12-18
 india_it_gcc_startups.csv,data/raw/india/india_it_gcc_startups.csv,data/raw/collection/india_it_gcc_startups.csv,india,283.0,96839,92d86dc18881434e772664d918c033859c06f2fb56c365f6a46bb9c500ba942b,unchanged,2026-12-18
 india_macro_labour.csv,data/raw/india/india_macro_labour.csv,data/raw/collection/india_macro_labour.csv,india,430.0,153159,dfdbf097465e4ed5bf60e61c37fd23531d0ec2ce89b4dcc905c750a0005c17a3,unchanged,2026-12-18

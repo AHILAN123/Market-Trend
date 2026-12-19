@@ -31,7 +31,8 @@ ROOT = Path(__file__).resolve().parents[2]
 TOOL = ROOT / "tool"
 REPO_URL = "https://github.com/AHILAN123/Market-Trend"
 BLOB = REPO_URL + "/blob/main/"
-DATA_CUTOFF = "2026-12-18"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import CUTOFF_TEXT, TODAY_STR as DATA_CUTOFF  # noqa: E402
 
 NOTES_GRAD = "research/notes/graduate_supply_outcomes.md"
 NOTES_IT = "research/notes/india_it_gcc_startups.md"
@@ -56,9 +57,41 @@ def verify(rel: str, snippet: str) -> None:
         _errors.append(f"snippet not found in {rel}: {snippet!r}")
 
 
-def src(label: str, url: str | None, repo: str, snippet: str, grade: str | None = None) -> dict:
-    """A source reference; the snippet must appear verbatim in the repo file."""
+_also: dict[str, list[str]] = {}  # repo file -> further repo files that back numbers quoted beside it
+
+
+def numbers(text: str) -> set[str]:
+    """Figures in a text, with separators removed. Years and fiscal-year labels are not figures."""
+    t = re.sub(r"\b(?:FY|Q[1-4] ?FY|H[12] ?FY)\d{2,4}\b|\b(?:19|20)\d{2}(?:[-–/]\d{2,4})?\b|\bL\d\b", " ", plain(text))
+    found = set()
+    for n in re.findall(r"\d[\d,]*(?:\.\d+)?", t):
+        n = n.replace(",", "").rstrip(".")
+        found.add(n.rstrip("0").rstrip(".") if "." in n else n)
+    return found
+
+
+def check_numbers(item: dict) -> None:
+    """Every figure in a displayed text must appear in one of the repo files it cites."""
+    if isinstance(item, list):
+        for x in item:
+            check_numbers(x)
+    elif isinstance(item, dict):
+        if isinstance(item.get("text"), str) and item.get("src"):
+            refs = item["src"] if isinstance(item["src"], list) else [item["src"]]
+            files = [f for r in refs for f in [r["repo"], *r.get("also", [])]]
+            known = set().union(*(numbers(read(f)) for f in files))
+            missing = {n for n in numbers(item["text"]) if n not in known}
+            if missing:
+                _errors.append(f"{sorted(missing)} not in {files}: {item['text'][:110]!r}")
+        for x in item.values():
+            check_numbers(x)
+
+
+def src(label: str, url: str | None, repo: str, snippet: str, grade: str | None = None, also: tuple = ()) -> dict:
+    """A source reference; the snippet must appear verbatim in the repo file. `also`: more repo files behind the text."""
     verify(repo, snippet)
+    if also:
+        return {"label": label, "url": url, "repo": repo, "repo_url": BLOB + repo, "grade": grade, "also": list(also)}
     return {"label": label, "url": url, "repo": repo, "repo_url": BLOB + repo, "grade": grade}
 
 
@@ -345,8 +378,8 @@ def build_branches() -> list[dict]:
          "points": [
              {"text": "The sector ratings on this page were made for a median fresh BTech CS graduate, so they apply most directly to you.",
               "src": src("Sector index", None, "sectors/README.md", "\"Accessibility\" is for a median fresh BTech CS graduate")},
-             {"text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and computer engineering graduates are heading for about 4.4 lakh in 2026-27, up from 2.6 lakh in 2023-24 (forecast).",
-              "src": src("EducationPost; AISHE; project estimate", edp, FULL, "3,90,245 of 12.53 lakh BTech entrants (about 31%)", "C")},
+             {"text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and computer engineering graduates are heading for about 4.4 lakh in 2026-27, up from 2.62 lakh in 2023-24 (forecast).",
+              "src": src("EducationPost; AISHE; project estimate", edp, FULL, "3,90,245 of 12.53 lakh BTech entrants (about 31%)", "C", also=(FCST,))},
          ]},
         {"id": "aiml", "label": "AI, ML or data science", "related": ["artificial_intelligence", "gcc", "banking_fintech"],
          "points": [
@@ -597,13 +630,13 @@ def build_honesty() -> dict:
              "src": src("Main report, conclusion", None, FULL, "CS-specific outcomes in PLFS")},
             {"title": "No agreed GCC fresher count",
              "text": "GCC headcount is well sourced, but estimates of freshers hired run from about 0.6 to 1.5 lakh a year, all degrees, depending on who counts as a fresher.",
-             "src": src("GCC sector file", None, "sectors/gcc/README.md", "fresher intake is a staffing-firm projection only")},
+             "src": src("GCC sector file", None, "sectors/gcc/README.md", "fresher intake has no agreed figure")},
             {"title": "Disputed fresher-hiring totals",
              "text": "Xpheno's 600k (FY22) to 120k (FY25) has no published method. A bottom-up count of five firms alone gives about 83–88k for FY25, which leaves little room for everyone else. Figures from TCS, Infosys, Wipro and HCLTech show a 63% fall from FY22 to FY26.",
-             "src": src("Business Today (Xpheno); IT services sector file", xph, "sectors/it_services/README.md", "The Xpheno \"600k → 120k\" fresher claim is **disputed** (no method published)", "B")},
+             "src": src("Business Today (Xpheno); IT services sector file", xph, "sectors/it_services/README.md", "The Xpheno \"600k → 120k\" fresher claim is **disputed** (no method published)", "B", also=(FULL,))},
             {"title": "Few tier-2 and tier-3 outcomes",
              "text": "Only 263 of 2,897 AICTE engineering colleges publish NIRF outcomes, and there is no verified tier-2/3 data for the 2026-27 season.",
-             "src": src("Current outlook notes", None, NOTES_NOW, "There is no verified data on salaries or on tier-2/3 colleges.")},
+             "src": src("Current outlook notes", None, NOTES_NOW, "There is no verified data on salaries or on tier-2/3 colleges.", also=(NOTES_GRAD,))},
             {"title": "No causal study of AI and Indian hiring",
              "text": "The evidence that AI shrinks junior hiring is mostly from the US. For India it is commentary and correlation.",
              "src": src("Main report", None, FULL, "**no causal study of AI and Indian fresher hiring exists.**")},
@@ -629,6 +662,7 @@ def main() -> int:
         "levers": build_levers(),
         "honesty": build_honesty(),
     }
+    check_numbers(data)
     if _errors:
         print("Build failed; every figure must trace to a repo file:", file=sys.stderr)
         for e in _errors:
@@ -641,6 +675,7 @@ def main() -> int:
 
     template = (TOOL / "template.html").read_text(encoding="utf-8")
     marker = "/*__TOOL_DATA__*/null"
+    template = template.replace("{{CUTOFF}}", CUTOFF_TEXT)
     if template.count(marker) != 1:
         print(f"template must contain {marker!r} exactly once", file=sys.stderr)
         return 1

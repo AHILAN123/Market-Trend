@@ -130,11 +130,11 @@ Rows whose period is approximate, a range or unparsed (kept, flagged in `parse_f
 | FUTURE_DATED_OBSERVED_VALUE | 1 |
 | future_dated_observed_event | 1 |
 | gap_row_no_value | 17 |
-| grade_D_not_for_major_conclusions | 55 |
+| grade_D_not_for_major_conclusions | 56 |
 | nonnumeric_value | 6 |
 | range_value | 50 |
 | unparsed_period | 25 |
-| verification_caveat_in_notes | 72 |
+| verification_caveat_in_notes | 73 |
 
 Future-dated rows marked `observed` in the source (they describe a scheduled policy parameter or legal date, not a measured value). Their working `status` is set to `projected`; the source label is kept in `status_source`:
 
@@ -147,12 +147,12 @@ Future-dated rows marked `observed` in the source (they describe a scheduled pol
 
 ## 6. Curated panels
 
-- `india_it_employment_annual.csv`: NASSCOM levels and net additions kept on their published basis (FY25+ levels are on the GCC-restated base and are not differenced against FY24). Company headcounts are global period-end totals. Net additions are derived only between consecutive annual levels; TechM is excluded from derivation (definition warning) and LTIMindtree FY22->FY23 (merger). GCC headcount is included for context with a do-not-add flag. Rows: 205.
-- `fresher_hiring_estimates.csv`: competing sector estimates (Xpheno, TeamLease, HAN Digital, the unverified Quess figure, the top-5 headline) are kept side by side with their scope and measure. Company components and a labelled PARTIAL bottom-up sum are added. No single 'true' series is chosen. Rows: 27.
+- `india_it_employment_annual.csv`: NASSCOM levels and net additions kept on their published basis (FY25+ levels are on the GCC-restated base and are not differenced against FY24). Company headcounts are global period-end totals. Net additions are derived only between consecutive annual levels; TechM is excluded from derivation (definition warning) and LTIMindtree FY22->FY23 (merger). GCC headcount is included for context with a do-not-add flag. Rows: 204.
+- `fresher_hiring_estimates.csv`: competing sector estimates (Xpheno, TeamLease, HAN Digital, the unverified Quess figure, the top-5 headline) are kept side by side with their scope and measure. Company components and a labelled PARTIAL bottom-up sum are added. No single 'true' series is chosen. Rows: 30.
 - `graduate_supply_annual.csv`: supply measures kept within their definition family (AICTE degree+diploma 2012-13..2018-19, AICTE UG BTech, AISHE, research estimates). Families are never spliced into one series. Rows: 117.
 - `fresher_salary_real.csv`: only the sparse nominal anchors that exist (2007, 2008, 2010, 2022, 2026) are deflated; no line is interpolated between them. Deflator: World Bank CPI (2010=100) to 2025; 2026-2027 extended with IMF WEO Oct-2026 projected India inflation and labelled as such (`india_cpi_deflator.csv`). The PLFS take-home wage is a separate concept row. Rows: 8.
-- `macro_global_annual.csv`: IMF WEO growth/inflation (observed to 2024, estimated 2025, projected 2026-27 as tagged by the source), FRED annual averages, Crunchbase VC, Gartner forecast vintages kept separately, and year-end Fed/ECB policy levels read from decision dates (step function). Rows: 459.
-- `macro_india_annual.csv`: WDI (calendar-year BoP basis), IMF (fiscal-year basis for India; flagged), FRED INR and Bank Rate, end-March Bank Rate/derived repo, RBI repo year-end 2025-26 only, Inc42 and Tracxn startup funding as separate indicators (different trackers are not spliced), RBI software-exports survey, PLFS annual youth unemployment. Rows: 393.
+- `macro_global_annual.csv`: IMF WEO growth/inflation (observed to 2024, estimated 2025, projected 2026-27 as tagged by the source), FRED annual averages, Crunchbase VC, Gartner forecast vintages kept separately, and year-end Fed/ECB policy levels read from decision dates (step function). Rows: 455.
+- `macro_india_annual.csv`: WDI (calendar-year BoP basis), IMF (fiscal-year basis for India; flagged), FRED INR and Bank Rate, end-March Bank Rate/derived repo, RBI repo year-end 2025-26 only, Inc42 and Tracxn startup funding as separate indicators (different trackers are not spliced), RBI software-exports survey, PLFS annual youth unemployment. Rows: 381.
 
 ## 7. Rules applied throughout
 

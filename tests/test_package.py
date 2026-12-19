@@ -168,3 +168,57 @@ def test_bump_version_on_a_copy(tmp_path):
     assert f"## [{VERSION}]" in (tmp_path / "CHANGELOG.md").read_text(encoding="utf-8"), "old entry kept"
     with pytest.raises(RuntimeError, match="TODO"):  # the stub must be filled in before releasing
         release.build_release(tmp_path, tmp_path / "dist")
+
+
+def _fake_release(tmp_path, monkeypatch, damage=False):
+    import hashlib, io, zipfile
+    from market_trend import data
+    files = {"README.md": b"card", "observations.csv": b"a\n1\n", "source_registry.csv": b"a\n1\n"}
+    sums = "".join(f"{hashlib.sha256(v).hexdigest()}  {k}\n" for k, v in files.items()).encode()
+    if damage:
+        files.pop("source_registry.csv")
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        for k, v in {**files, "CHECKSUMS.sha256": sums}.items():
+            z.writestr(f"market-trend-dataset-v9.9.9/dataset_release/{k}", v)
+    monkeypatch.setattr(data, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(data.urllib.request, "urlopen", lambda *a, **k: io.BytesIO(buf.getvalue()))
+    return data
+
+
+def test_download_is_checked_and_complete(tmp_path, monkeypatch):
+    assert "source_registry" in _fake_release(tmp_path, monkeypatch).list_tables("9.9.9")
+
+
+def test_damaged_download_is_refused_and_not_cached(tmp_path, monkeypatch):
+    data = _fake_release(tmp_path, monkeypatch, damage=True)
+    with pytest.raises(RuntimeError, match="incomplete or damaged"):
+        data.list_tables("9.9.9")
+    assert not list(tmp_path.iterdir())
+
+
+def test_missing_version_gives_a_message_not_a_traceback(tmp_path, monkeypatch, capsys):
+    import urllib.error
+    from market_trend import cli, data
+    def fail(*a, **k):
+        raise urllib.error.HTTPError("https://example.org", 404, "Not Found", None, None)
+    monkeypatch.setattr(data, "CACHE_DIR", tmp_path)
+    monkeypatch.setattr(data.urllib.request, "urlopen", fail)
+    assert cli.main(["--data-version", "9.9.9", "list"]) == 1
+    assert "market-trend: error: could not download" in capsys.readouterr().err
+
+
+def test_release_comparison(tmp_path):
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("compare_release", Path(__file__).resolve().parents[1] / "scripts" / "compare_release.py")
+    cmp = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(cmp)
+    a, b = tmp_path / "a", tmp_path / "b"
+    for d, v in ((a, "1.0000000001"), (b, "1.0")):
+        d.mkdir()
+        (d / "t.csv").write_text(f"x,y\n{v},text\n")
+    assert cmp.differences(a, b) == []
+    (b / "t.csv").write_text("x,y\n1.1,text\n")
+    assert cmp.differences(a, b)
+    (b / "t.csv").write_text("x,y\n1.0,other\n")
+    assert cmp.differences(a, b)

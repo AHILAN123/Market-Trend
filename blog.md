@@ -54,7 +54,7 @@ It also hurts in ways that don't show up as layoffs. Joining dates get pushed by
 - Those crore offers were 33 out of 1,200+ at IIT Kharagpur. They're not "the market".
 - The hyped sectors (chips, electronics, energy) mostly hire other branches.
 - AI is eating routine junior work. In the US, firms that adopted AI ended up with about **9% fewer juniors** than similar firms that didn't, while senior jobs didn't change [11]. Nobody has done that study for India yet.
-- Going abroad is harder. Indian graduate students in the US fell 34% this year.
+- Going abroad is harder. Indian enrolment in US master's programmes fell 34% this year [14].
 
 ## So what happens in 2027?
 
@@ -107,5 +107,6 @@ It's all free to use: **github.com/AHILAN123/Market-Trend**. If you have your co
 | 11 | AI and junior jobs in the US | [Hosseini and Lichtinger, 2026](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf) |
 | 12 | Open education data | [Avanti Fellows](https://github.com/avantifellows/external_data_sources) |
 | 13 | Earlier hiring cuts | [Business Standard, 2009](https://www.business-standard.com/article/companies/satyam-defers-joining-dates-of-9-000-freshers-109032400199_1.html), [The Wire, 2018](https://thewire.in/economy/employee-addition-by-indian-information-technologys-big-4-drops-over-76) |
+| 14 | US master's enrolment | [Telangana Today, from Open Doors](https://telanganatoday.com/indian-enrolment-in-us-masters-programmes-drops-34-4) |
 | | All 75 events and breaks | [Timeline](docs/TIMELINE_AND_BREAKS.md) |
 | | Everything else | [Full source list](research/source_registry/source_registry.csv) |

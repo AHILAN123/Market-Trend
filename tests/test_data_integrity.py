@@ -14,7 +14,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "analysis" / "python"))
-from common import (CONFIDENCE_LEVELS, CUTOFF, NOTES_DATA, RAW, SCHEMA, VALID_GRADES, VALID_STATUS,  # noqa: E402
+from common import (event_start, parse_period, CONFIDENCE_LEVELS, CUTOFF, NOTES_DATA, RAW, SCHEMA, VALID_GRADES, VALID_STATUS,  # noqa: E402
                     load_long, route_raw)
 
 P = ROOT / "data" / "processed"
@@ -239,3 +239,46 @@ def test_every_event_has_a_source_and_a_checked_date():
     assert e["event_id"].is_unique
     assert e["source_url"].fillna("").str.startswith("http").all(), e.loc[~e["source_url"].fillna("").str.startswith("http"), "event_id"].tolist()
     assert not e[["date", "evidence"]].apply(lambda c: c.astype(str).str.contains("NOT VERIFIED", case=False)).any().any()
+
+
+def test_raw_copies_have_an_original():
+    originals = {p.name for p in NOTES_DATA.glob("*.csv")}
+    copies = {p.name for d in ("global", "india") for p in (RAW / d).glob("*.csv")}
+    assert copies == originals
+
+
+def test_event_dates_are_read_correctly():
+    for text, want in {"2022-11-30 onward (contemporary)": "2022-11-30", "2008-09 to 2009-12 (before)": "2008-09-01",
+                       "2010-2013 (historical)": "2010-01-01", "2026-03 onward": "2026-03-01", "FY2019 to FY2026": "2018-04-01"}.items():
+        assert event_start(text) == pd.Timestamp(want), text
+
+
+def test_company_year_end_in_brackets():
+    acn, infy = parse_period("FY2026 (Aug-2026)"), parse_period("FY2026 (Dec-2025)")
+    assert str(acn["period_start"])[:10] == "2025-09-01" and str(acn["period_end"])[:10] == "2026-08-31" and acn["annual_label"] == ""
+    assert str(infy["period_end"])[:10] == "2026-03-31" and infy["annual_label"] == "FY2026"
+
+
+def test_annual_panels_hold_each_figure_once():
+    for name in ("macro_india_annual", "macro_global_annual", "india_it_employment_annual"):
+        p = pd.read_csv(P / f"{name}.csv")
+        assert p["panel_year"].notna().all(), name
+        key = [c for c in ("indicator", "geography", "basis", "panel_year") if c in p.columns]
+        assert not p.duplicated(key + ["value"]).any(), p[p.duplicated(key + ["value"], keep=False)][key].to_string()
+
+
+def test_upper_bound_is_not_a_point_estimate():
+    f = pd.read_csv(P / "fresher_hiring_estimates.csv")
+    assert f.loc[f["measure"].str.contains("up to"), "value"].isna().all()
+
+
+def test_fresher_totals_agree_between_tables():
+    f, firms = pd.read_csv(P / "fresher_hiring_estimates.csv"), pd.read_csv(F / "firm_fresher_forecast.csv")
+    total = f[(f["fiscal_year"] == 2026) & f["estimator"].str.startswith("Bottom-up")]["value_low"].iloc[0]
+    assert total == firms.drop_duplicates("firm")["fy26_joined"].sum()
+
+
+def test_every_source_is_counted(long):
+    r = pd.read_csv(ROOT / "research" / "source_registry" / "source_registry.csv")
+    assert r["n_observations"].sum() >= len(long)
+    assert not r["topic"].str.contains(r"\.csv").any()

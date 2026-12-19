@@ -124,7 +124,9 @@ def get_series(df, spec):
     if spec.get("min_year"):
         s = s[s.index >= spec["min_year"]]
     s.index = s.index.astype(int)
-    return s
+    # The models step one position at a time, so a missing year would be read as no time passing: keep the last unbroken run.
+    gap = np.flatnonzero(np.diff(s.index) != 1)
+    return s.iloc[gap[-1] + 1:] if len(gap) else s
 
 
 def _interval(spec, pt, se, i):
@@ -164,10 +166,14 @@ def summarise_bt(det, spec):
                          bias=g["error"].mean() / spec["scale"], coverage_80=g["covered"].astype(float).mean(),
                          tiny_sample=spec["tiny"]))
     s = pd.DataFrame(rows)
-    for h in s["horizon"].unique():
-        base = s[(s["horizon"] == h) & (s["model"] == "naive")]["MAE"]
-        if len(base):
-            s.loc[s["horizon"] == h, "MAE_skill_vs_naive"] = 1 - s.loc[s["horizon"] == h, "MAE"] / base.iloc[0]
+    # Models that need more history start later. Compare them only on the forecasts that every model made.
+    for h, d in det.groupby("horizon"):
+        shared = set.intersection(*(set(g["origin"]) for _, g in d.groupby("model")))
+        m = d[d["origin"].isin(shared)].groupby("model")["abs_error"].mean() / spec["scale"]
+        at = s["horizon"] == h
+        s.loc[at, "n_shared"] = len(shared)
+        s.loc[at, "MAE_shared"] = s.loc[at, "model"].map(m)
+        s.loc[at, "MAE_skill_vs_naive"] = 1 - s.loc[at, "MAE_shared"] / m["naive"]
     return s
 
 
@@ -202,7 +208,7 @@ def run_statistical(df):
         sum_all.append(summarise_bt(det, spec))
         fc_all += final_forecasts(spec, y)
     det, summ, fc = pd.concat(det_all, ignore_index=True), pd.concat(sum_all, ignore_index=True), pd.DataFrame(fc_all)
-    best = summ[summ["horizon"] == 1].sort_values("MAE").groupby("series").head(1)[["series", "model"]]
+    best = summ[summ["horizon"] == 1].sort_values("MAE_shared").groupby("series").head(1)[["series", "model"]]
     summ = summ.merge(best.rename(columns={"model": "best_model"}), on="series", how="left")
     summ["best_h1_by_MAE"] = summ["model"] == summ["best_model"]
     summ = summ.drop(columns="best_model")
@@ -285,13 +291,17 @@ def scenario_rows(df):
     # 3. Fresher hiring, two definitions kept apart -----------------------------------
     g27 = {"conservative": (-30, -20, -10), "base": (-15, -5, 5), "optimistic": (0, 8, 20)}
     g28 = {"conservative": (-25, -10, 0), "base": (-10, 0, 10), "optimistic": (0, 10, 25)}
+    joined = sum(v(sid, "FY2026") for sid in ("tcs_freshers_hired_fy", "infy_freshers_hired_fy", "hcl_freshers_hired_fy"))
+    planned = (v("tcs_campus_offers", "FY2027 (offers as of Apr-2026)") + v("infy_fresher_plan", "FY2027")
+               + (v("hcl_fresher_plan_low", "FY2027") + v("hcl_fresher_plan_high", "FY2027")) / 2)
     for label, a26, conf in [("Xpheno definition (India IT sector, all degrees; FY26 ~120k)", 120000, "LOW"),
                              ("HAN Digital definition (IT-BPM; FY26 est. 175k, D-grade)", 175000, "INSUFFICIENT EVIDENCE")]:
         for s in SCEN:
             x27 = a26 * (1 + tri(*g27[s]) / 100)
             x28 = x27 * (1 + tri(*g28[s]) / 100)
-            ass = (f"FY27 growth {g27[s][0]}..{g27[s][2]}% (mode {g27[s][1]}%): the top-3 recruiters' plans fall from ~69.7k joiners "
-                   f"(FY26) to ~55.5k (FY27 offers/targets, -20%), partly offset by GCC and non-IT channels; Naukri 2026: IT flat, freshers "
+            ass = (f"FY27 growth {g27[s][0]}..{g27[s][2]}% (mode {g27[s][1]}%): TCS, Infosys and HCLTech go from {joined:,.0f} joiners "
+                   f"(FY26) to {planned:,.0f} offers and targets (FY27, {(planned / joined - 1) * 100:.0f}%). That understates TCS, which had already taken in 24,000 "
+                   f"by September, and is partly offset by GCC and non-IT channels; Naukri 2026: IT flat, freshers "
                    f"(all sectors) +8%; Oct-Nov 2026 flat. FY28 growth {g28[s][0]}..{g28[s][2]}%.")
             src = "fresher_hiring_estimates.csv; Naukri JobSpeak 2026 (A/B); company FY27 plans (B/C); Xpheno via Business Today (B)"
             name = f"IT-sector fresher hiring - {label}"

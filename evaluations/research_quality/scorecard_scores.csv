@@ -1,5 +1,5 @@
 dimension,criterion,score_1_to_5,basis
-Source quality,Primary-source coverage,3,24% of 960 distinct URLs are official/government/central-bank; 72% of sources graded A or B; much company data reaches us through C-grade aggregators.
+Source quality,Primary-source coverage,3,19% of 961 distinct URLs are official/government/central-bank; 72% of sources graded A or B; much company data reaches us through C-grade aggregators.
 Source quality,Global source coverage,3,"IMF, FRED, World Bank, Crunchbase, Eurostat, NY Fed and Indeed are present; China, Japan and Korea are thin."
 Source quality,Indian source coverage,4,"PLFS from the MoSPI API, AISHE 2012-13 to 2023-24, EPFO, RBI and DPIIT, plus filings for the largest IT firms. The AICTE dashboard and TCS's site could not be read directly."
 Source quality,Academic coverage,2,"21 academic/independent sources, mostly US AI-labour papers; little Indian labour-economics literature."
@@ -11,18 +11,18 @@ Source quality,Source diversity,3,"Many source types, but concentrated in Busine
 Source quality,Independent corroboration,2,"Most key labour figures rest on one relay of one primary (e.g. Xpheno 600k->120k, Q2 FY27 company headcounts)."
 Data quality,Completeness,2,"Core Indian labour series have gaps (TCS FY13-16, FY19; NASSCOM FY17-18, FY20; no annual fresher series)."
 Data quality,Missingness handling,4,"Gaps are kept as gaps, gap rows are retained and no interpolation is done anywhere."
-Data quality,Reliability,3,"13,697 grade-A observations (mostly macro), but the employment series are largely B/C; 55 grade-D rows are flagged."
+Data quality,Reliability,3,"13,696 grade-A observations (mostly macro), but the employment series are largely B/C; 56 grade-D rows are flagged."
 Data quality,Consistency,3,Units and status vocabularies are clean; cross-file restatements exist under different series IDs.
 Data quality,Comparability,2,"Multiple breaks: NASSCOM GCC restatement, EUS->PLFS, PLFS CWS revamp, GDP/CPI rebasing, AICTE definitional families, Wipro rounding."
 Data quality,Definitions documented,4,Basis/definition notes are carried per row and per panel; definition families are never spliced.
-Data quality,Duplicates,4,507 exact duplicates removed with a log; 15614 rows flagged as same-key value conflicts; stable obs_id.
+Data quality,Duplicates,4,507 exact duplicates removed with a log; 6 rows flagged as same-key value conflicts; stable obs_id.
 Data quality,Units,4,Units recorded per row; ranges stored as bounds rather than averaged.
 Data quality,Outliers,3,"Suspect values flagged (Cognizant CY2012, AICTE placed > graduates), but there is no systematic outlier screen beyond the YoY z-scores in the data-quality report."
 Data quality,Temporal coverage,3,"Macro, graduate supply and official unemployment cover most of 2010-2025; company fresher counts start in FY21."
 Analytical quality,Statistical assumptions,3,"Assumptions are stated; small-N and autocorrelation caveats are attached to every test, but most are violated rather than satisfied."
 Analytical quality,Model suitability,3,"Simple baselines dominate, as they should at this N; complex models are reported only where backtested."
 Analytical quality,Causal reasoning,3,No causal claims are made from regressions; alternative explanations are listed per event. No identification strategy exists.
-Analytical quality,Structural-break testing,3,"Chow, growth-mean Chow, LS segmentation, CUSUM and before/after tests were run on 8 annual series and 1 monthly series, with power caveats."
+Analytical quality,Structural-break testing,3,"Chow, growth-mean Chow, LS segmentation, CUSUM and before/after tests were run on 12 annual series and 1 monthly series, with power caveats."
 Analytical quality,Forecast backtesting,3,Rolling-origin backtests against naive were run for 7 series; the scenario indicators themselves cannot be backtested.
 Analytical quality,Uncertainty quantification,2,Scenario intervals reflect only the assumption ranges and are narrower than the statistical intervals; the nominal 80% intervals under-cover in backtests.
 Analytical quality,Inflation adjustment,2,Real salary rests on 5-7 sparse nominal anchors of mixed grade; the 2026-27 CPI is IMF-projected.

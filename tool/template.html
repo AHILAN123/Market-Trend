@@ -144,7 +144,7 @@ footer p{max-width:80ch}
 <body>
 <header class="band top">
  <div class="wrap">
-  <p class="meta">Built from the Market-Trend research on India's CS fresher market. Data to 18 December 2026.</p>
+  <p class="meta">Built from the Market-Trend research on India's CS fresher market. Data to {{CUTOFF}}.</p>
   <h1>Fresher hiring is flat, and college tier sets the pay</h1>
   <p class="lede">Pick your college, branch and the sectors you care about. You get each sector's fresher-hiring rating, realistic pay bands and the 2027 forecast bands that the research supports, with a source for every number. You do not get a placement probability: the data cannot support one.</p>
   <nav class="scroll" aria-label="Sections"><a href="#picks">Your picks</a><a href="#limits">Limits of the data</a><a href="#sectors">Sectors</a><a href="#pay">Pay</a><a href="#forecast">2027 forecast</a><a href="#levers">What helps</a><a href="#built">How it was built</a></nav>
@@ -233,8 +233,8 @@ footer p{max-width:80ch}
 <footer class="band" id="built">
  <div class="wrap">
   <h3>How this was built</h3>
-  <p>Every figure on this page is extracted by <code>analysis/python/build_tool_data.py</code> from the repo's sector files, research notes, reports and processed CSVs. The build fails if any quoted figure is no longer found verbatim in its source file. Source grades: A official or peer-reviewed, B primary vendor or institutional report, C press reporting of primary data, D anecdote or the project's own estimate.</p>
-  <p>Research and data: <a href="https://github.com/AHILAN123/Market-Trend">github.com/AHILAN123/Market-Trend</a>. Data cut-off: 18 December 2026. Forecasts were made on that date and are labelled as forecasts.</p>
+  <p>Every figure on this page is extracted by <code>analysis/python/build_tool_data.py</code> from the repo's sector files, research notes, reports and processed CSVs. The build fails if a figure in the text is no longer found in the files it cites. Source grades: A official or peer-reviewed, B primary vendor or institutional report, C press reporting of primary data, D anecdote or the project's own estimate.</p>
+  <p>Research and data: <a href="https://github.com/AHILAN123/Market-Trend">github.com/AHILAN123/Market-Trend</a>. Data cut-off: {{CUTOFF}}. Forecasts were made on that date and are labelled as forecasts.</p>
  </div>
 </footer>
 

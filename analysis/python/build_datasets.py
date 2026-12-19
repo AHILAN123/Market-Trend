@@ -67,6 +67,13 @@ def sync_raw() -> pd.DataFrame:
                          source_path=str(src.relative_to(RAW.parent.parent)), route=dest_dir.name,
                          rows=n, bytes=dest.stat().st_size, sha256=sha256(dest), action=action,
                          synced_on=TODAY_STR))
+    # A file removed from collection/ must also disappear from the raw copies, or its data would still be loaded.
+    kept = {r["raw_path"] for r in rows}
+    for d in (RAW_GLOBAL, RAW_INDIA):
+        for old in d.glob("*.csv"):
+            if str(old.relative_to(RAW.parent.parent)) not in kept:
+                old.unlink()
+                log(f"- Removed `{old.name}` from the raw copies: it is no longer in `data/raw/collection/`.")
     # Machine-pulled API caches (FRED csv, World Bank WDI json) kept as raw downloads.
     api_map = {"fred": RAW_GLOBAL / "api_cache" / "fred", "worldbank_wdi": RAW_INDIA / "api_cache" / "worldbank_wdi"}
     for sub, dest_dir in api_map.items():
@@ -299,6 +306,16 @@ def _panel_row(r, indicator, basis="", derived=False, note=None, value=None, uni
                 derived=derived, note=r["notes"] if note is None else note, obs_id=r["obs_id"])
 
 
+def one_row_per_fact(p: pd.DataFrame) -> pd.DataFrame:
+    """Two files can state the same yearly figure. Keep the best-graded copy, so sums and averages stay right.
+
+    Rows that differ in value or in basis (for example first-published and revised revenue) are all kept.
+    """
+    key = [c for c in ("indicator", "geography", "basis", "panel_year", "value") if c in p.columns]
+    first = p.sort_values("source_grade", kind="stable").drop_duplicates(key, keep="first").index
+    return p.loc[sorted(first)]
+
+
 def panel_it_employment(df) -> pd.DataFrame:
     out = []
     for _, r in _rows(df, "nasscom_employment", ["fiscal_year"]).iterrows():
@@ -361,8 +378,8 @@ def panel_it_employment(df) -> pd.DataFrame:
                       ("TCS_NETCHG_FY24", "TCS"), ("INFY_NETCHG_FY24", "Infosys"), ("WIPRO_NETCHG_FY24", "Wipro"),
                       ("HCL_NETCHG_FY24", "HCLTech"), ("TOP3_NETCHG_FY24", "TCS+Infosys+Wipro")]:
         for _, r in df[df["series_id"] == sid].iterrows():
-            if r["annual_label"] == "" and r["period_type"] != "fiscal_year":
-                fy = int("20" + r["period"][2:4]) if r["period"].startswith("FY") and len(r["period"]) == 4 else np.nan
+            if r["annual_label"] == "":  # half-years and quarters do not belong in an annual panel
+                continue
             out.append(_panel_row(r, f"reported_net_additions_{name}", "as reported (press/company)"))
     # Top-3 (TCS+Infosys+Wipro) level, only where all three annual levels exist
     for lab in sorted(set(levels.get("TCS", {})) & set(levels.get("Infosys", {})) & set(levels.get("Wipro", {}))):
@@ -383,17 +400,21 @@ def panel_it_employment(df) -> pd.DataFrame:
         "global period-end totals. Net additions are derived only between consecutive annual levels; TechM is excluded "
         "from derivation (definition warning) and LTIMindtree FY22->FY23 (merger). GCC headcount is included for "
         f"context with a do-not-add flag. Rows: {len(p)}.")
-    return p
+    return one_row_per_fact(p)
 
 
 def panel_fresher(df) -> pd.DataFrame:
     rows = []
 
-    def add(fy, estimator, scope, measure, r=None, value=np.nan, lo=np.nan, hi=np.nan, status=None, grade=None,
+    def add(fy, estimator, scope, measure, r=None, value=None, lo=np.nan, hi=np.nan, status=None, grade=None,
             org=None, url=None, note="", in_bottom_up=False, derived=False):
+        # value=None means "take it from the row"; value=np.nan means "there is no point estimate, only a bound"
+        bound_only = value is not None and pd.isna(value)
+        value = np.nan if value is None else value
         if r is not None:
-            value = r["value_num"] if pd.isna(value) else value
-            if pd.isna(value) and pd.notna(r["value_low"]):
+            if not bound_only and pd.isna(value):
+                value = r["value_num"]
+            if not bound_only and pd.isna(value) and pd.notna(r["value_low"]):
                 lo, hi = r["value_low"], r["value_high"]
             status = status or r["status"]
             grade = grade or r["source_grade"]
@@ -436,38 +457,21 @@ def panel_fresher(df) -> pd.DataFrame:
             note="Headline 90,000; listed components sum to ~81,000-88,000")
 
     # --- Company components ---
-    comp_specs = [
-        (2025, "TCS", "fresher_tcs", "FY2025", "joiners (CHRO 'as planned')"),
-        (2025, "Infosys", "fresher_infosys", "FY2025", "joiners (range; exact not disclosed)"),
-        (2025, "Wipro", "fresher_wipro", "FY2025", "joiners"),
-        (2025, "HCLTech", "fresher_hcltech", "FY2025", "plan ('more than')"),
-        (2025, "Tech Mahindra", "fresher_techm", "FY2025", "plan"),
-        (2026, "TCS", "fresher_tcs", "FY2024-FY2026 avg", "joiners, 3-yr average lower bound ('more than 40,000')"),
-        (2026, "Infosys", "fresher_infosys", "FY2026", "joiners"),
-        (2026, "Wipro", "fresher_wipro", "FY2026", "joiners ('reportedly')"),
-        (2026, "HCLTech", "fresher_hcltech", "FY2026", "joiners"),
-        (2027, "TCS", "fresher_tcs", "FY2027", "campus offers (not joiners)"),
-        (2027, "Infosys", "fresher_infosys", "FY2027", "announced target"),
+    comp_specs = [(fy, firm, sid, f"FY{fy}", "joiners") for fy in (2025, 2026) for firm, sid in [
+        ("TCS", "tcs_freshers_hired_fy"), ("Infosys", "infy_freshers_hired_fy"), ("HCLTech", "hcl_freshers_hired_fy"),
+        ("Wipro", "wipro_freshers_hired_fy"), ("Tech Mahindra", "techm_freshers_hired_fy"), ("LTIMindtree", "ltm_freshers_hired_fy")]] + [
+        (2027, "TCS", "tcs_campus_offers", "FY2027 (offers as of Apr-2026)", "campus offers (not joiners)"),
+        (2027, "Infosys", "infy_fresher_plan", "FY2027", "announced target"),
         (2027, "HCLTech", "fresher_hcltech", "FY2027", "guided range"),
-        (2027, "Wipro", "fresher_wipro", "FY2027", "no target ('We don't have any target')"),
+        (2027, "Wipro", "wipro_fresher_plan", "FY2027", "stated intent, not a target"),
+        (2027, "LTIMindtree", "ltm_fresher_plan", "FY2027", "lower bound from 'more than 1,000 a quarter'"),
     ]
     comp_rows = {}
     for fy, firm, sid, period, measure in comp_specs:
-        s = df[(df["series_id"] == sid) & (df["period"] == period)]
-        if sid == "fresher_wipro" and period == "FY2026":
-            s = s[s["value"] == "7500"]
-        if sid == "fresher_wipro" and period == "FY2025":
-            s = s[s["value"] == "10000"]
-        if not len(s):
-            continue
-        r = s.iloc[0]
-        add(fy, firm, "company (India campus/fresher intake)", measure, r, in_bottom_up=True)
+        s = df[(df["series_id"] == sid) & (df["period"] == period) & (df["value_num"].notna() | df["value_low"].notna())]
+        assert len(s), f"no company figure for {sid} {period}"
+        add(fy, firm, "company (India campus/fresher intake)", measure, s.iloc[0], in_bottom_up=True)
         comp_rows[(fy, firm)] = rows[-1]
-    # TCS FY26 D-grade alternative (44,000) recorded separately
-    r = first("TCS_FRESH_OFFERS", "FY27")
-    if r is not None:
-        add(2026, "TCS (alt. D-grade relay)", "company", "joiners", value=44000, status="observed", grade="D",
-            org=r["source_org"], url=r["source_url"], note="'~44,000 freshers hired in FY26' quoted alongside FY27 offers; unverified")
 
     # --- Bottom-up sums (partial coverage, explicitly labelled) ---
     for fy in (2025, 2026, 2027):
@@ -479,7 +483,7 @@ def panel_fresher(df) -> pd.DataFrame:
         firms = ", ".join(sorted(f for (y, f) in comp_rows if y == fy))
         stat = "projected" if fy == 2027 else ("estimated")
         add(fy, "Bottom-up sum of disclosed company figures (this project)", f"PARTIAL: {firms} only",
-            "sum of plans" if fy == 2027 else "sum of reported joiners/plans", lo=lo, hi=hi,
+            "sum of plans and offers" if fy == 2027 else "sum of reported joiners", lo=lo, hi=hi,
             value=np.nan, status=stat, grade="C", org="derived", url="",
             note=("Excludes GCCs, product firms, startups, mid-tier IT and non-IT employers; mixes joiners, offers "
                   "and plans as labelled in component rows; NOT comparable to sector-wide estimates"), derived=True)
@@ -675,7 +679,7 @@ def panel_macro(df, scope: str) -> pd.DataFrame:
             addseries(sid, sid.lower())
         for sid in ["TRACXN_IN_FUNDING", "sw_exports_total", "sw_exports_incl_mode3", "computer_services_exports",
                     "it_services_exports", "dpiit_startups_new", "dpiit_jobs_new", "gdp_real_growth_nso"]:
-            addseries(sid, sid.lower(), ptypes=("fiscal_year", "calendar_year", "half_cy", "range", "half_fy"))
+            addseries(sid, sid.lower(), ptypes=("fiscal_year", "calendar_year"))  # full years only
         for sid in ["bank_rate_eom", "repo_rate_eom"]:
             addseries(sid, sid.lower() + "_march", ptypes=("month",))
         for sid in [c for c in df["series_id"].unique() if c.startswith("plfs_ur_youth_us_")]:
@@ -691,8 +695,7 @@ def panel_macro(df, scope: str) -> pd.DataFrame:
                             note=f"Level after last decision {last_change}; 2023-2024 year-end levels are not in the data and are left missing",
                             obs_id="", geography="India"))
     p = pd.DataFrame(out)
-    p = p.sort_values(["indicator", "panel_year"], kind="stable")
-    return p
+    return one_row_per_fact(p).sort_values(["indicator", "panel_year"], kind="stable")
 
 
 def main():

@@ -188,3 +188,20 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Correction: the full report said two breaks were "proven" and that no formal tests could be run. Both statements were wrong and are fixed.
 - Added docs/TIMELINE_AND_BREAKS.md, docs/SOURCES.md (generated) and a break chart. Source links added beside figures in the README, explanation and blog.
 - Outside links checked by machine. Two dead links and the failing World Bank API links were replaced. Some official sites block automated checks (403), so those links were not confirmed this way.
+
+## 2026-12-19: full review and fixes
+- Owner tried to start the cloud ultrareview. It did not start (the session was in another folder) and Claude cannot start it. Claude ran its own deep review of all the code instead, plus a check of sources, links and leaked information.
+- Claims: 26 headline figures checked against the page each one cites. 24 confirmed; 2 pages would not load. No dead links in the 268 links of the sector pages, reports and guides. No passwords or keys in the repo or its history.
+- The code review found 24 problems. All are fixed, most with a test so they cannot return. The ones that mattered to readers:
+  - The public source list repeated an unverified claim about Nvidia's chief executive as if it were fact. It is now marked unverified everywhere.
+  - The event chart drew several events at the wrong date (ChatGPT in January 2022 instead of November).
+  - The scorecard said all 15,614 rows were in conflict. The real number is 6.
+  - Forecast models were scored on different years. Scored fairly, a more complex model wins on Infosys headcount, so the claim that simple models always win was wrong.
+  - Two tables gave different FY26 totals for the same firms, and some yearly tables listed a figure twice.
+  - News articles were counted as official sources when a company or agency name appeared in their address.
+  - Regression p-values were too small for such small samples.
+  - The student page did not really check its numbers against the sources. It does now, and four were corrected.
+  - Releases could have shipped outdated data; failed builds or downloads could leave broken files behind.
+- The headline forecasts did not change.
+- Wording: the 34% fall is in US master's programmes; the four-firm fresher counts include hiring abroad and all degrees.
+- Note for the owner: a personal email address is visible in the history of commits. Not changed, because removing it means rewriting history.

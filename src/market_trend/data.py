@@ -13,10 +13,13 @@ Every table is a flat CSV with `source_url`, `source_grade` (A-D) and `status`
 """
 from __future__ import annotations
 
+import hashlib
 import io
 import os
 import re
+import shutil
 import sys
+import tempfile
 import urllib.request
 import zipfile
 from pathlib import Path
@@ -36,6 +39,15 @@ def _is_dataset(path: Path) -> bool:
     return (path / "observations.csv").is_file() and (path / "README.md").is_file()
 
 
+def _verify(folder: Path) -> None:
+    """Compare every file with the checksums shipped in the release."""
+    for line in (folder / "CHECKSUMS.sha256").read_text(encoding="utf-8").splitlines():
+        digest, name = line.split(maxsplit=1)
+        path = folder / name.strip()
+        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != digest:
+            raise RuntimeError(f"the downloaded dataset is incomplete or damaged: {name.strip()}")
+
+
 def _download(version: str) -> Path:
     target = CACHE_DIR / f"v{version}"
     found = sorted(target.glob("*/dataset_release")) if target.exists() else []
@@ -43,18 +55,28 @@ def _download(version: str) -> Path:
         return found[0]
     url = RELEASE_URL.format(version=version)
     print(f"market-trend: downloading dataset v{version} from {url}", file=sys.stderr)
-    with urllib.request.urlopen(url, timeout=60) as resp:  # noqa: S310 - fixed https URL
-        payload = resp.read()
-    target.mkdir(parents=True, exist_ok=True)
-    with zipfile.ZipFile(io.BytesIO(payload)) as zf:
-        for name in zf.namelist():  # refuse absolute paths and ".." before extracting
-            if name.startswith("/") or ".." in Path(name).parts:
-                raise ValueError(f"unsafe path in release zip: {name}")
-        zf.extractall(target)
-    found = sorted(target.glob("*/dataset_release"))
-    if not found:
-        raise FileNotFoundError(f"release zip for v{version} has no dataset_release/ folder")
-    return found[0]
+    try:
+        with urllib.request.urlopen(url, timeout=60) as resp:  # noqa: S310 - fixed https URL
+            payload = resp.read()
+    except OSError as exc:
+        raise RuntimeError(f"could not download dataset v{version} ({exc}). Check the version number and your connection.") from exc
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    # Unpack and check in a temporary folder, so an interrupted download never looks like a finished one.
+    with tempfile.TemporaryDirectory(dir=CACHE_DIR, prefix=f".v{version}-") as tmp:
+        stage = Path(tmp) / "data"
+        with zipfile.ZipFile(io.BytesIO(payload)) as zf:
+            for name in zf.namelist():  # refuse absolute paths and ".." before extracting
+                if name.startswith("/") or ".." in Path(name).parts:
+                    raise ValueError(f"unsafe path in release zip: {name}")
+            zf.extractall(stage)
+        unpacked = sorted(stage.glob("*/dataset_release"))
+        if not unpacked:
+            raise FileNotFoundError(f"release zip for v{version} has no dataset_release/ folder")
+        _verify(unpacked[0])
+        if target.exists():  # an incomplete folder left by an older version of this tool
+            shutil.rmtree(target)
+        stage.replace(target)
+    return sorted(target.glob("*/dataset_release"))[0]
 
 
 def data_dir(version: str | None = None) -> Path:

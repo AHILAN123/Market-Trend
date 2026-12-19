@@ -44,7 +44,7 @@ Quess counts 2,500 GCCs and 3.025M staff on a different method ([CXOToday](https
 **Medium.** Real graduate programmes exist, mostly at tier-1/2 campuses, but demand is weighted to 4–12 years' experience.
 
 ## Confidence
-**MODERATE.** Headcount and revenue are well sourced (NASSCOM-Zinnov); fresher intake is a staffing-firm projection only.
+**MODERATE.** Headcount and revenue are well sourced (NASSCOM-Zinnov); fresher intake has no agreed figure: estimates run from about 0.6 lakh ([HAN Digital](https://businessnewsweek.in/technology/ai-skills-could-nearly-double-fresher-pay-in-some-tech-roles-han-digital-study/), FY27 forecast) to 1.5 lakh a year ([TeamLease](https://gigantum.net/article/news/business/a047922cc9e888), FY26), all degrees.
 
 ## Data gaps
 - No source-grade fresher share of GCC hiring.

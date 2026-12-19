@@ -12,7 +12,7 @@ This repo is an open, source-graded study of what happened to jobs for Indian co
 | [How to judge this project](evaluations/README.md) | How far to trust the numbers, explained without jargon |
 | [Open dataset](dataset_release/) | The data, and [how to use and change it](dataset_release/USING_THIS_DATA.md) |
 
-*Based on 15,614 data points from 960 sources, current to 18 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
+*Based on 15,614 data points from 961 sources, current to 18 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
 
 ---
 
@@ -31,7 +31,7 @@ This repo is an open, source-graded study of what happened to jobs for Indian co
 | Starting pay at the big recruiters | ₹3.6 lakh (Infosys) | ₹3.0–3.4 lakh | Flat for 18 years, about **−55% after inflation since 2010** | [People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362), [World Bank prices](https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=IN) |
 | Computer engineering graduates a year | 2.17 lakh (2021-22) | 2.62 lakh (2023-24, latest official) | **+21%**, and rising fast | [AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf) |
 
-You may have seen "fresher hiring fell from 600,000 to 120,000". That comes from [one staffing firm](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21) that has not published its method. The 63% above comes from the companies' own figures.
+You may have seen "fresher hiring fell from 600,000 to 120,000". That comes from [one staffing firm](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21) that has not published its method. The 63% above comes from the companies' own figures. They count everyone each firm hired, in India and abroad, from all degrees.
 
 ## More graduates, fewer openings
 
@@ -43,11 +43,11 @@ The number of students enrolled in computer engineering nearly doubled in four y
 
 ## How students are affected
 
-- **Waiting.** Firms delay joining dates instead of announcing cuts. In 2024 a union complaint counted about 2,000 Infosys recruits still waiting, some for two years ([Business Insider India](https://businessinsider.in/tech/news/infosys-delays-onboarding-of-200-graduates-for-more-than-2-years-nites-files-complaint/amp_articleshow/112669758.cms)).
+- **Waiting.** Firms delay joining dates instead of announcing cuts. In 2024 a union complaint counted about 2,000 Infosys recruits still waiting, some for two years ([People Matters](https://www.peoplematters.in/news/strategic-hr/tech-mahindra-delays-onboarding-of-1000-freshers-amid-hiring-slowdown-48782)).
 - **Offers that disappear.** IITs penalised 22 companies ([Business Today](https://www.businesstoday.in/jobs/story/oracle-among-22-firms-facing-2-year-ban-from-iit-campus-placements-over-revoked-offers-report-558027-2026-09-26)) after more than 150 offers to the 2026 batch were not honoured ([Times of India](https://timesofindia.indiatimes.com/city/hyderabad/iit-hyderabad-accounted-for-15-of-150-unhonoured-offers-two-firms-barred-for-two-years/articleshow/134525248.cms)).
 - **Fewer software roles on campus.** At most campuses that gave a comparison, software offers are down this season ([Economic Times](https://m.economictimes.com/jobs/hr-policies-trends/ai-reshapes-iit-placements-cuts-traditional-software-jobs/articleshow/136487686.cms) and others, listed in the [notes](research/notes/media_sweep_2026.md)).
 - **Unemployment.** Among engineering graduates aged 22 to 24, 29–36% are looking for work in 2025 ([Avanti Fellows, from the government labour survey](https://docs.avantifellows.org/analyses/plfs/entry/engineering/)).
-- **Fewer exits abroad.** Indian graduate students in the US fell 34% in 2025-26 ([Telangana Today, from Open Doors](https://telanganatoday.com/indian-enrolment-in-us-masters-programmes-drops-34-4)), and Canadian study permits for Indians halved in 2025 ([Tribune](https://www.tribuneindia.com/news/diaspora/indian-students-see-50-per-cent-drop-in-canadian-study-permits-in-2025/)).
+- **Fewer exits abroad.** Indian enrolment in US master's programmes fell 34% in 2025-26 ([Telangana Today, from Open Doors](https://telanganatoday.com/indian-enrolment-in-us-masters-programmes-drops-34-4)), and Canadian study permits for Indians halved in 2025 ([Tribune](https://www.tribuneindia.com/news/diaspora/indian-students-see-50-per-cent-drop-in-canadian-study-permits-in-2025/)).
 
 ![Campus season](visualizations/india/campus_2026_27.png)
 

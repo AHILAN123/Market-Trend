@@ -127,6 +127,11 @@ def enrichment(f):
                      estimated="Weak elasticity of Indian services hiring to headline IT spend", short="Mixed", long="Positive for AI/cloud niches",
                      mnc="Hyperscaler capex ~$650-725bn (2026)", policy="Budget 2026-27 data-centre tax holiday", corp="AI services revenue growth",
                      employment="Spending concentrated in hardware, not labour-intensive services", intl_sectors="Semiconductors, data centres", quality="A/B (Gartner, KPMG); C (capex press)"),
+        "GE26": dict(occupations='Campus recruits; IT services (all levels)', observed='Recruitment paused at large IT firms in 2009; joining dates deferred', estimated='Strongly negative for about a year; not counted', short='Strongly negative', long='Faded by 2010-11', mnc='Banks cut IT budgets', policy='Not researched', corp='Paused hiring; deferred joining', employment='Client budget cuts -> campus hiring paused', intl_sectors='Banking', quality='B (Business Standard)'),
+        "GE27": dict(occupations='IT services (UK accounts)', observed='Not quantified', estimated='Small negative (judgement)', short='Slightly negative', long='Unclear', mnc='UK clients delayed large projects', policy='UK-India trade deal came into force in July 2026', corp='Contracts renegotiated after the pound fell', employment='Slower deals -> fewer project starts', intl_sectors='UK banking and public sector', quality='B (NASSCOM)'),
+        "GE28": dict(occupations='Chip design and verification; mostly electronics engineers', observed='Not quantified for CS graduates', estimated='Small', short='Neutral', long='Slightly positive for niche roles', mnc='Chip users looked for new suppliers', policy='Semicon India programme, Dec 2021', corp='Chip units announced from 2023', employment='Supply diversification -> Indian chip projects', intl_sectors='Cars, electronics', quality='A (US Commerce Department, read through search results)'),
+        "GE29": dict(occupations='AI governance, testing and compliance', observed='Not quantified', estimated='Small positive, mostly for experienced staff', short='Neutral', long='Slightly positive', mnc='Firms selling in the EU set up AI compliance work', policy='None specific', corp='Compliance services', employment='Regulation -> compliance demand', intl_sectors='All sectors using AI in the EU', quality='A (European Commission)'),
+        "GE30": dict(occupations='Junior developers and testers (negative); AI engineers (positive)', observed='Not measured for India; US firms that adopted AI employ about 9% fewer juniors than similar firms', estimated='Negative for routine junior work; size unknown in India', short='Negative for routine junior roles', long='Unclear', mnc='Clients expect faster delivery', policy='IndiaAI Mission, 2024', corp='Firms hire for AI skills and need fewer people for routine code', employment='Automation of routine tasks -> fewer junior openings per project', intl_sectors='Software', quality='B (JetBrains survey; Harvard study)'),
         "GE25": dict(occupations="All export-oriented IT/BPM/GCC roles", observed="INR avg 73.9 (2021) -> 94.0 (2026, partial)", estimated="Supports offshore cost competitiveness",
                      short="Positive for exporters", long="Positive for GCC arbitrage", mnc="More offshoring at lower USD cost", policy="RBI FX management", corp="Margin tailwind",
                      employment="Cost arbitrage -> offshore demand", intl_sectors="FX", quality="A (FRED)"),
@@ -199,12 +204,12 @@ EXTRA_EVENTS = [
          occupations="Fresh graduates seeking US jobs", positive="May favour offshore delivery", negative="Fewer US entry-level opportunities", observed="Rule in force from FY2027 cap season",
          estimated="Not quantified", evidence="USCIS bulletin", url="https://content.govdelivery.com/accounts/USDHSCIS/bulletins/406da02", quality="A", confidence="MODERATE",
          short="Negative for US route", long="Offshore shift (hypothesis)", alt="Weak US tech labour market reduces demand anyway"),
-    dict(event_id="IE12", event="AI equity repricing (Nov 2026), incl. reported Nvidia CEO resignation", date_or_period="2026-11", origin="United States", category="Financial/technology", scope="global",
+    dict(event_id="IE12", event="AI share prices fall (Nov 2026)", date_or_period="2026-11", origin="United States", category="Financial/technology", scope="global",
          global_mechanism="AI valuations reprice; Nasdaq ~-12% from October high", indian_mechanism="RBI names 'repricing of AI stock valuations' as a global risk",
          indian_sectors_affected="AI startups, product firms", occupations="AI/ML engineers at startups", positive="None", negative="Possible capex cuts in 2027 (scenario risk)",
          observed="Nasdaq correction (D-grade relay); RBI statement (A)", estimated="Conservative-scenario trigger only",
-         evidence="SINGLE-SOURCE: the Nvidia CEO resignation appears only in the current-2026 research stream (citing an SEC 8-K URL and TechCrunch); no other stream corroborates it and this project did not open the filing. Treat the CEO element as UNVERIFIED.",
-         url="https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64116", quality="A (RBI risk statement); unverified (CEO claim); D (Nasdaq magnitude)",
+         evidence="RBI policy statement, 4 Dec 2026, lists a repricing of AI stock valuations as a global risk. The size of the fall comes from a weak source",
+         url="https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64116", quality="A (RBI risk statement); D (size of the fall)",
          confidence="INSUFFICIENT EVIDENCE", short="Uncertain", long="Unknown", alt="Ordinary valuation correction after rate hikes"),
     dict(event_id="IE13", event="Digital public infrastructure build-out (Aadhaar, UPI, Digital India)", date_or_period="2009 to 2016 onward", origin="India", category="Policy/infrastructure", scope="indian",
          global_mechanism="n/a", indian_mechanism="India Stack enables fintech and payments engineering", indian_sectors_affected="Fintech, banks, government IT",
@@ -249,7 +254,7 @@ def build():
     ge = pd.read_csv(RAW_GLOBAL / "global_events.csv", dtype=str, keep_default_na=False)
     impact, trans = [], []
     for _, e in ge.iterrows():
-        x = enr.get(e["event_id"], {})
+        x = enr[e["event_id"]]  # every global event needs an entry in enrichment()
         conf = norm_conf(e["confidence"])
         if not e["source_url"] and conf in ("HIGH", "MODERATE"):
             conf = "LOW"

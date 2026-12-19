@@ -32,6 +32,7 @@ REGISTRY = ROOT / "research" / "source_registry"
 # The research cut-off. Nothing dated after this may carry status "observed".
 CUTOFF = pd.Timestamp("2026-12-18")
 TODAY_STR = "2026-12-18"
+CUTOFF_TEXT = f"{CUTOFF.day} {CUTOFF:%B %Y}"  # every page that shows the date takes it from here
 
 SCHEMA = [
     "series_id", "series_name", "geography", "period", "value", "unit", "status",
@@ -208,8 +209,14 @@ def parse_period(period: str, ay_series: bool = True) -> dict:
     if m and "cap season" not in p:
         fy = _fy_end_year(m.group(1))
         start, end = dt.date(fy - 1, 4, 1), dt.date(fy, 3, 31)
-        non_std = bool(pr and pr[0] is not None)
-        if non_std:  # e.g. Accenture 'FY27 (Sep 2026-Aug 2027)'
+        # 'FY2026 (Aug-2026)' ends after March, so August is the company's own year end (Accenture).
+        # 'FY2026 (Dec-2025)' falls inside the Indian year, so December is only when it was reported.
+        own_year_end = bool(pr and pr[0] is None and pr[1] > end)
+        non_std = bool(pr and pr[0] is not None) or own_year_end
+        if own_year_end:
+            first = pr[1] + dt.timedelta(days=1)
+            start, end = first.replace(year=first.year - 1), pr[1]
+        elif non_std:  # e.g. Accenture 'FY27 (Sep 2026-Aug 2027)'
             start, end = pr[0], pr[1]
             out["parse_flag"] = "non_indian_fy"
         ambiguous = bool(re.search(r"FY\d{4}/\d{2}", p))
@@ -401,6 +408,16 @@ def parse_range(v):
         return (float(m.group(1)), np.nan)
     x = to_number(s)
     return (x, x)
+
+
+def event_start(text) -> pd.Timestamp:
+    """Start of an event from its date text: '2022-11-30 onward', '2008-09 to 2009-12', '2010-2013', 'FY2019 to FY2026'."""
+    t = str(text).strip()
+    m = re.match(r"(\d{4})(?:-(0[1-9]|1[0-2])(?!\d)(?:-(\d{2})(?!\d))?)?", t)
+    if m:
+        return pd.Timestamp(int(m.group(1)), int(m.group(2) or 1), int(m.group(3) or 1))
+    p = parse_period(t.split(" to ")[0].split(" (")[0].strip())
+    return pd.Timestamp(p["period_start"]) if p["period_start"] else pd.NaT
 
 
 def load_long() -> pd.DataFrame:

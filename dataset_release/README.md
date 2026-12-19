@@ -4,7 +4,7 @@ language:
 - en
 pretty_name: "Market-Trend: India CS Graduate Job Market Evidence, 2010-2027"
 size_categories:
-- 1K<n<10K
+- 10K<n<100K
 task_categories:
 - time-series-forecasting
 tags:
@@ -114,7 +114,7 @@ Every row carries three provenance fields:
 - `source_grade` (A-D): how much to trust it;
 - `status` (observed, estimated or projected): what kind of number it is.
 
-The release has 18 CSV files and 19,343 rows in total.
+The release has 18 CSV files and 19,329 rows in total.
 
 Headline pattern in the data: the industry kept growing, but it stopped hiring at the bottom.
 NASSCOM industry revenue rose from about US$227bn (FY22) to US$315bn (FY26), while net hiring fell from about
@@ -128,8 +128,8 @@ side by side and records why they differ.
 
 - **The disputed "600k to 120k" fresher figure.** Xpheno, a staffing firm, estimated Indian IT fresher hiring at
   about 600,000 in FY22 and about 120,000 in FY25 (-80%). It does not disclose its method or scope.
-  Our bottom-up count of disclosed joiners at the five largest firms (TCS, Infosys, HCLTech, Wipro, Tech Mahindra)
-  is about 83,000-88,000 for FY25. TeamLease estimates about 230,000 engineering freshers in FY23 and about 160,000
+  Our bottom-up count of disclosed joiners at six large firms (TCS, Infosys, HCLTech, Wipro, Tech Mahindra, LTIMindtree)
+  is 85,529 for FY25 and 90,894 for FY26. TeamLease estimates about 230,000 engineering freshers in FY23 and about 160,000
   for FY26. NASSCOM's FY22 net hiring for *all* roles was 450,000, below Xpheno's 600,000 fresher figure.
   No single series is chosen: `fresher_hiring_estimates.csv` keeps each estimator, scope and measure (joiners,
   offers, plans, estimates) separate. The bottom-up row is explicitly labelled as partial. See register row C01.
@@ -145,7 +145,7 @@ side by side and records why they differ.
   November 2026. No other stream corroborated it, and accounts of the share-price move conflict. It is not
   released as an observation: it is listed in `excluded_series.csv` (rule V1) and documented in the
   contradictions register (C10). The project only names it as a risk in the conservative scenario.
-- In total, `contradictory_evidence_register.csv` documents 17 such conflicts, with treatment and confidence.
+- In total, `contradictory_evidence_register.csv` documents 20 such conflicts, with treatment and confidence.
   Other examples are the Inc42 vs Tracxn startup-funding trackers, the IMF fiscal-year vs calendar-year growth
   figures, the Wheebox "employability" scores, and AICTE placement data where more students are placed than
   graduate.
@@ -155,21 +155,21 @@ side by side and records why they differ.
 | File | Rows | Size | Description |
 |---|---:|---:|---|
 | `observations.csv` | 14,958 | 9,907 KB | Every sourced data point in long format (one row per series x period), including ranges and non-numeric values. The master table. |
-| `india_it_employment_annual.csv` | 77 | 25 KB | Annual India IT / IT-BPM panel: NASSCOM revenue, headcount and net additions (original vs GCC-restated basis), GCC headcount, company headcounts from public disclosures, derived net additions. |
-| `fresher_hiring_estimates.csv` | 27 | 9 KB | All competing estimates of Indian IT fresher (entry-level) hiring, side by side, with estimator, scope and measure. The bottom-up company sum is a separate, explicitly partial row. |
+| `india_it_employment_annual.csv` | 75 | 25 KB | Annual India IT / IT-BPM panel: NASSCOM revenue, headcount and net additions (original vs GCC-restated basis), GCC headcount, company headcounts from public disclosures, derived net additions. |
+| `fresher_hiring_estimates.csv` | 30 | 11 KB | All competing estimates of Indian IT fresher (entry-level) hiring, side by side, with estimator, scope and measure. The bottom-up company sum is a separate, explicitly partial row. |
 | `graduate_supply_annual.csv` | 117 | 55 KB | Engineering / CS graduate supply (AISHE, AICTE, NIRF, PLFS-based) by academic year and definition family. Families are never spliced. |
 | `fresher_salary_real.csv` | 8 | 4 KB | Mass-recruiter fresher CTC (nominal) deflated to 2010 and 2025 prices with the World Bank CPI. |
-| `macro_global_annual.csv` | 425 | 124 KB | Annual global macro-finance panel (policy rates, yields, oil, FX, VC funding, US labour) from FRED, IMF, ECB and cited sources. |
-| `macro_india_annual.csv` | 393 | 120 KB | Annual India macro panel (GDP, inflation, rates, trade, labour force) from World Bank, IMF, RBI, MoSPI. |
+| `macro_global_annual.csv` | 421 | 123 KB | Annual global macro-finance panel (policy rates, yields, oil, FX, VC funding, US labour) from FRED, IMF, ECB and cited sources. |
+| `macro_india_annual.csv` | 381 | 117 KB | Annual India macro panel (GDP, inflation, rates, trade, labour force) from World Bank, IMF, RBI, MoSPI. |
 | `event_impact_matrix.csv` | 75 | 55 KB | Global and Indian events / policies (2008-2027) with mechanism, affected sectors, evidence and confidence. |
-| `global_india_transmission_matrix.csv` | 34 | 23 KB | How each global event transmitted to Indian sectors, companies, policy and CS-graduate employment. |
-| `scenarios_2027.csv` | 67 | 58 KB | Conservative / base / optimistic 2027 scenarios with P5-P95 Monte Carlo intervals. Projections, not data. |
+| `global_india_transmission_matrix.csv` | 34 | 24 KB | How each global event transmitted to Indian sectors, companies, policy and CS-graduate employment. |
+| `scenarios_2027.csv` | 67 | 59 KB | Conservative / base / optimistic 2027 scenarios with P5-P95 Monte Carlo intervals. Projections, not data. |
 | `firm_fresher_forecast.csv` | 18 | 7 KB | Freshers hired by six large Indian IT firms: FY26 actual, joined so far in FY27, and FY27 scenarios, with the evidence for each range. |
 | `company_plans_vs_actual.csv` | 8 | 2 KB | Eight cases where a firm's fresher-hiring plan can be compared with how many actually joined. |
 | `cs_graduate_supply_forecast.csv` | 15 | 3 KB | Computer engineering enrolment and graduates (AISHE, 2012-13 to 2023-24) and projected graduates to 2026-27. |
-| `forecast_backtesting.csv` | 60 | 19 KB | Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models. |
-| `source_registry.csv` | 960 | 745 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
-| `data_dictionary.csv` | 2,018 | 1,281 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
+| `forecast_backtesting.csv` | 60 | 20 KB | Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models. |
+| `source_registry.csv` | 961 | 756 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
+| `data_dictionary.csv` | 2,018 | 1,298 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
 | `contradictory_evidence_register.csv` | 20 | 16 KB | Documented conflicts between sources (claim A vs claim B), why they differ, and how the project treats them. |
 | `excluded_series.csv` | 63 | 33 KB | Pointer rows for series NOT redistributed (licensing or verification), with reason, URL and how to obtain them. |
 
@@ -240,7 +240,7 @@ Every data table has `source_url`, `source_grade` and `status`. Full variable de
 
 `cs_graduate_supply_forecast.csv`: `year_ending`, `academic_year`, `enrolment`, `graduates`, `low`, `high`, `status`, `source_grade`, `source_url`, `source_url_type`, `grade_basis`
 
-`forecast_backtesting.csv`: `series`, `label`, `unit`, `model`, `horizon`, `n_forecasts`, `origins`, `MAE`, `RMSE`, `MAPE_pct`, `bias`, `coverage_80`, `tiny_sample`, `MAE_skill_vs_naive`, `best_h1_by_MAE`, `underlying_series_id`, `source_url`, `source_grade`, `status`, `underlying_series_in_release`, `source_url_type`
+`forecast_backtesting.csv`: `series`, `label`, `unit`, `model`, `horizon`, `n_forecasts`, `origins`, `MAE`, `RMSE`, `MAPE_pct`, `bias`, `coverage_80`, `tiny_sample`, `n_shared`, `MAE_shared`, `MAE_skill_vs_naive`, `best_h1_by_MAE`, `underlying_series_id`, `source_url`, `source_grade`, `status`, `underlying_series_in_release`, `source_url_type`
 
 `source_registry.csv`: `source_id`, `title`, `author`, `organisation`, `publication_date`, `observation_period`, `country`, `sector`, `topic`, `source_url`, `access_date`, `source_type`, `source_grade`, `grade_mix`, `methodology`, `key_findings`, `limitations`, `verification_status`, `n_observations`, `status`, `status_mix`, `status_basis`, `in_release`, `platform`, `access_class`, `source_url_type`
 
@@ -378,7 +378,7 @@ and believe a figure here should not be redistributed, open an issue in the GitH
   author       = {Ahilan Bhattacharya},
   title        = {Market-Trend: the Indian CS graduate job market, 2010--2027 (open dataset release v1.0.0)},
   year         = {2026},
-  month        = dec,
+  month        = Dec,
   howpublished = {\url{https://github.com/AHILAN123/Market-Trend}},
   note         = {Evidence-graded dataset, data cutoff 2026-12-18. Compilation licensed CC BY 4.0}
 }

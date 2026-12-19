@@ -22,7 +22,7 @@ from urllib.parse import urlparse
 import pandas as pd
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import PROCESSED, EVALS, METADATA, RAW_GLOBAL, RAW_INDIA, REGISTRY, load_long, write_csv
+from common import PROCESSED, TODAY_STR, EVALS, METADATA, RAW_GLOBAL, RAW_INDIA, REGISTRY, load_long, write_csv
 
 TOPIC = {
     "ai_automation.csv": "AI, automation and entry-level work",
@@ -34,22 +34,33 @@ TOPIC = {
     "international_comparisons.csv": "International comparisons",
     "sectors_consumer_public_ai.csv": "Sectors: consumer, public, AI",
     "sectors_industrial_deeptech.csv": "Sectors: industrial and deep tech",
+    "global_macro_finance_manual.csv": "Global macro, finance and transmission",
+    "official_india_series.csv": "Official India statistics and world comparison",
+    "india_world_panel.csv": "Official India statistics and world comparison",
+    "vc_startup_funding.csv": "Venture and startup funding",
+    "layoffs_aggregates.csv": "Layoffs",
+    "firms_it_services.csv": "Companies: IT services",
+    "firms_bigtech_gcc.csv": "Companies: Big Tech and GCCs",
+    "firms_startups_quant_consulting.csv": "Companies: startups, trading firms and consulting",
+    "media_sweep_2026.csv": "News sweep, July to December 2026",
+    "student_impact.csv": "Students: internships, waiting, debt and alternatives",
     "global_events.csv": "Global events register",
     "india_policy_timeline.csv": "Indian policy timeline",
 }
+EVENT_FILES = ["global_events.csv", "india_policy_timeline.csv"]
 
 OFFICIAL = ["gov.in", "nic.in", "rbi.org.in", "federalreserve.gov", "imf.org", "worldbank.org", "stlouisfed.org",
-            "sec.gov", "europa.eu", "uscis", "govdelivery", "mospi", "pib.gov", "sansad", "eparlib", "rsdebate", "ilo.org",
+            "europa.eu", "uscis", "govdelivery", "mospi", "pib.gov", "sansad", "eparlib", "rsdebate", "ilo.org",
             "bls.gov", "census.gov", "ec.europa", "gov.uk", "canada.ca", "stats.gov.cn", "meti.go.jp", "newsonair",
             "iitk.ac.in", "aicte", "isro.gov", "digitalindia.gov", "data.gov", "oecd.org", "whitehouse.gov", "dhs.gov",
             "newyorkfed.org", "uidai", "npci", "aiu.ac.in", "education.gov", "epfindia", "dst.gov", "nasa.gov", "abs.gov.au"]
 ACADEMIC = ["stanford.edu", "nber.org", "arxiv", "pnas", "ssrn", "harvard", "mit.edu", "metr.org", "brookings", "ceew",
-            "ac.uk", "edu/", ".edu", "iza.org", "anthropic.com/research", "hiringlab", "aeaweb", "avantifellows"]
+            "ac.uk", ".edu", "iza.org", "anthropic.com", "hiringlab", "aeaweb", "avantifellows"]
 INDUSTRY = ["nasscom", "gartner", "kpmg", "zinnov", "crunchbase", "tracxn", "deloitte", "wheebox", "xpheno", "naukri",
             "teamlease", "quess", "mckinsey", "bcg", "pwc", "ey.com", "accenture", "careernet", "lumikai", "indeed",
             "cbinsights", "jll", "colliers", "cushman", "cbre", "servicenow", "github", "linkedin", "burning-glass",
             "lightcast", "iie", "opendoors", "aspiringminds", "shl", "inc42", "dsci", "comptia", "isc2"]
-COMPANY = ["tcs.com", "infosys.com", "wipro.com", "hcltech", "techmahindra", "ltimindtree", "cognizant", "nvidia",
+COMPANY = ["sec.gov", "nseindia.com", "bseindia.com", "tcs.com", "infosys.com", "wipro.com", "hcltech", "techmahindra", "ltimindtree", "cognizant", "nvidia",
            "google", "microsoft", "amazon", "meta.com", "blog.google", "about.fb", "jio", "airtel"]
 AGGREGATOR = ["stockanalysis", "lapaasvoice", "glorytecks", "wikipedia", "flexiple", "digg", "medium.com", "scribd",
               "slideshare", "dazeinfo", "naukrimitra", "macrotrends", "companiesmarketcap", "hiredoor", "applyin",
@@ -58,7 +69,8 @@ AGGREGATOR = ["stockanalysis", "lapaasvoice", "glorytecks", "wikipedia", "flexip
 
 
 def source_type(url: str, org: str, grade: str) -> str:
-    u = (url or "").lower()
+    # Host only: a headline in the address ("...google-microsoft-layoffs") says nothing about who published it.
+    u = urlparse((url or "").lower()).netloc
     o = (org or "").lower()
     if not u:
         return "no URL recorded"
@@ -208,6 +220,8 @@ def build_registry(df: pd.DataFrame) -> pd.DataFrame:
                "geography", "notes", "value", "access_date", "qa_flags", "status"]].copy()
     allrows = pd.concat([base, pd.DataFrame(extra)], ignore_index=True).fillna("")
     allrows = allrows[allrows["source_url"].str.strip() != ""]
+    unknown = sorted(set(allrows["source_file"]) - set(TOPIC))
+    assert not unknown, f"give these files a topic in TOPIC: {unknown}"
     recs = []
     for i, (url, g) in enumerate(sorted(allrows.groupby("source_url"), key=lambda t: t[0])):
         title = g["source_title"].mode().iloc[0] if g["source_title"].str.len().gt(0).any() else ""
@@ -226,12 +240,12 @@ def build_registry(df: pd.DataFrame) -> pd.DataFrame:
             observation_period=(periods[0] if len(periods) == 1 else f"{periods[0]} .. {periods[-1]}")[:80],
             country="; ".join(sorted(set(g["geography"])))[:120], sector="; ".join(TOPIC.get(f, f) for f in files),
             topic="; ".join(TOPIC.get(f, f) for f in files), url=url,
-            access_date=(g["access_date"][g["access_date"] != ""].max() if (g["access_date"] != "").any() else "2026-12-18"),
+            access_date=(g["access_date"][g["access_date"] != ""].max() if (g["access_date"] != "").any() else TODAY_STR),
             source_type=source_type(url, org, grade), grade=grade, grade_mix=mix,
             methodology="not recorded in the collected CSVs; see the research note for this topic",
             key_findings=kf[:400], limitations=(lim + (" | QA: " + ", ".join(flags) if flags else ""))[:600],
             verification_status=verification_status(g.assign(source_grade=g["source_grade"].replace("", "?"))),
-            n_observations=int((g["source_file"].isin(TOPIC) & ~g["source_file"].isin(["global_events.csv", "india_policy_timeline.csv"])).sum()),
+            n_observations=int((~g["source_file"].isin(EVENT_FILES)).sum()),
         ))
     reg = pd.DataFrame(recs)
     write_csv(reg, REGISTRY / "source_registry.csv")

@@ -1,5 +1,7 @@
 # Current State (H2 2026), 2027 Outlook Inputs, and Structural Breaks 2010–2026: Indian and Global Tech Labour Market for Indian Undergraduate CS Graduates
 
+> **Caution (added 19 December 2026):** these notes mention a change of chief executive at Nvidia. That claim comes from this one research stream, was not verified, and is not used in any finding.
+
 Research date: 2026-12-18. Companion data file: `data/current_2026_outlook_2027.csv` (147 rows, one per quantitative observation, each with a status of observed, estimated or projected, and a source grade).
 
 Source grades used throughout:
@@ -288,7 +290,7 @@ Hyperscaler capex for 2026 is in the roughly $650–725bn range, and Alphabet ha
 
     — [Motley Fool, Aug 2026 (C)](https://www.fool.com/investing/2026/08/03/microsoft-and-amazon-won-the-ai-spending-week/); [Data Center Knowledge (C)](https://www.datacenterknowledge.com/data-center-construction/hyperscalers-say-ai-race-has-entered-a-new-phase)
 - **AI repricing in November 2026:**
-  - Nvidia 8-K: Jensen Huang resigned as CEO and director, effective immediately, and CFO Colette Kress became interim CEO. — [SEC 8-K (A)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm)
+  - *(Removed 19 December 2026: an unverified claim about Nvidia's leadership. See contradiction C10.)*
   - The resignation was dated 12 Nov 2026, and shares fell nearly 12% in early trading. — [TechCrunch (B)](https://techcrunch.com/2026/11/12/nvidias-jensen-huang-resigns-chipmaker-names-cfo-colette-kress-as-interim-ceo/)
   - The Nasdaq fell about 12% from its October record, entering a correction. — [Latin Times (D)](https://www.latintimes.com/wall-streets-ai-bet-faces-reckoning-nasdaq-correction-deepens-after-nvidia-fallout-601517)
   - A reported "48% Nvidia crash" (Decrypt) conflicts with other sources and is treated as unreliable.

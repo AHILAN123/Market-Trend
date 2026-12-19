@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import subprocess
 import sys
+import zipfile
 
 import pandas as pd
 
@@ -86,7 +87,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser().parse_args(argv)
     try:
         return args.func(args)
-    except (FileNotFoundError, KeyError, RuntimeError, ValueError) as exc:
+    except (OSError, KeyError, RuntimeError, ValueError, zipfile.BadZipFile) as exc:  # OSError covers failed downloads
         msg = exc.args[0] if isinstance(exc, KeyError) and exc.args else exc
         print(f"market-trend: error: {msg}", file=sys.stderr)
         return 1

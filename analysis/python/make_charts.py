@@ -30,7 +30,7 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import Patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import CUTOFF, EVALS, FORECASTS, OUTPUTS, PROCESSED, VIS, load_long, parse_period, write_csv
+from common import event_start, CUTOFF, EVALS, FORECASTS, OUTPUTS, PROCESSED, VIS, load_long, parse_period, write_csv
 
 S = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
 INK, INK2, GRID, NEUTRAL = "#191919", "#666666", "#e6e6e6", "#9c9c9c"
@@ -164,7 +164,7 @@ def ch_global_macro(df):
     a2.axhline(0, color=NEUTRAL, lw=0.8)
     a2.set_ylabel("Real GDP growth, % y/y")
     a2.set_title("Real GDP growth (IMF WEO Oct 2026; 2025 estimated, 2026-27 projected)", loc="left")
-    shade_forecast(a2, pd.Timestamp("2026-12-18"), pd.Timestamp("2027-12-31"))
+    shade_forecast(a2, CUTOFF, pd.Timestamp("2027-12-31"))
     status_legend(a2, "lower left", extra=[Line2D([], [], color=c, label=l) for l, c in [("World", S[0]), ("United States", S[1]), ("India (FY)", S[2])]])
     a2.xaxis.set_major_locator(mdates.YearLocator(2))
     a2.xaxis.set_major_formatter(mdates.DateFormatter("%Y"))
@@ -649,11 +649,7 @@ def ch_sector_matrix():
 # ---------------------------------------------------------------------------------------------
 def ch_event_timeline():
     ev = pd.read_csv(PROCESSED / "event_impact_matrix.csv")
-    starts = []
-    for d in ev["date"]:
-        p = parse_period(str(d).split(" to ")[0].split(" (")[0].strip())
-        starts.append(pd.to_datetime(p["period_start"]) if p["period_start"] else pd.NaT)
-    ev["start"] = starts
+    ev["start"] = ev["date"].map(event_start)
     ev = ev.dropna(subset=["start"])
     ev = ev[ev["start"] >= pd.Timestamp("2008-01-01")]
     # keep all global/India/forecast events; of the policy timeline keep verified-date policies and data breaks
@@ -676,7 +672,7 @@ def ch_event_timeline():
         for _, r in ev[ev["lane"] == ln].sort_values("start").iterrows():
             rows.append(("ev", ln, r))
     fig, ax = plt.subplots(figsize=(10, 0.15 * len(rows) + 1.6))
-    ax.axvspan(pd.Timestamp("2026-12-19"), pd.Timestamp("2028-12-31"), color="#f2f2f2", zorder=0)
+    ax.axvspan(CUTOFF + pd.Timedelta(days=1), pd.Timestamp("2028-12-31"), color="#f2f2f2", zorder=0)
     for i, (kind, ln, r) in enumerate(rows):
         if kind == "lane":
             ax.text(pd.Timestamp("2008-02-01"), i, ln.upper(), fontsize=7.5, fontweight="bold", va="center", color=INK)
@@ -700,7 +696,7 @@ def ch_event_timeline():
     finish(fig, "structural_breaks", "event_timeline", "Timeline of global events, Indian policy and data breaks, 2008-2027",
            "data/processed/event_impact_matrix.csv (global_events.csv, india_policy_timeline.csv, research notes).",
            "Points mark event start dates. Colour = confidence that the event affected CS-graduate employment (not whether it happened). "
-           "Indian policies whose dates or effects are unverified are omitted here but listed in the matrix. IE12 (incl. the single-source Nvidia CEO claim) is "
+           "Indian policies whose dates or effects are unverified are omitted here but listed in the matrix. IE12 (the fall in AI share prices) is "
            "INSUFFICIENT EVIDENCE.", "16, 17")
 
 

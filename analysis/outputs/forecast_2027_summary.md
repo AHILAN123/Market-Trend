@@ -104,83 +104,83 @@ Latest actual (2023-24): 262,408. Method: enrolment three years earlier x the re
 | India ICT services exports (WDI, CY) | drift | CY2027 | 238.5 | 213.9 | 265.8 | USD bn |
 | India services exports (WDI, CY) | drift | CY2026 | 448.3 | 405 | 496.3 | USD bn |
 | India services exports (WDI, CY) | drift | CY2027 | 487.6 | 420.5 | 565.4 | USD bn |
-| Infosys headcount (FY) | drift | FY2027 | 3.511e+05 | 3.227e+05 | 3.82e+05 | persons |
-| Infosys headcount (FY) | drift | FY2028 | 3.752e+05 | 3.318e+05 | 4.241e+05 | persons |
+| Infosys headcount (FY) | arima110_drift_log | FY2027 | 3.477e+05 | 3.216e+05 | 3.759e+05 | persons |
+| Infosys headcount (FY) | arima110_drift_log | FY2028 | 3.709e+05 | 3.285e+05 | 4.188e+05 | persons |
 | Wipro headcount (FY; rounded pre-FY25) | drift | FY2027 | 2.547e+05 | 2.341e+05 | 2.771e+05 | persons |
 | Wipro headcount (FY; rounded pre-FY25) | drift | FY2028 | 2.679e+05 | 2.37e+05 | 3.028e+05 | persons |
 | Cognizant headcount (CY) | naive | CY2026 | 3.516e+05 | 3.015e+05 | 4.1e+05 | persons |
 | Cognizant headcount (CY) | naive | CY2027 | 3.516e+05 | 2.83e+05 | 4.369e+05 | persons |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | naive | FY2027 | 1.35e+05 | -1.377e+05 | 4.077e+05 | persons |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | naive | FY2028 | 1.35e+05 | -2.507e+05 | 5.207e+05 | persons |
-| Indian startup funding, Inc42 (TINY) | naive | CY2026 | 11 | 4.326 | 27.97 | USD bn |
-| Indian startup funding, Inc42 (TINY) | naive | CY2027 | 11 | 2.939 | 41.16 | USD bn |
+| Indian startup funding, Inc42 (TINY) | naive | CY2026 | 11 | 3.745 | 32.31 | USD bn |
+| Indian startup funding, Inc42 (TINY) | naive | CY2027 | 11 | 2.397 | 50.48 | USD bn |
 
 ## Backtest, horizon 1
 
 | label | model | n_forecasts | MAE | MAPE_pct | bias | coverage_80 | MAE_skill_vs_naive |
 |---|---|---|---|---|---|---|---|
-| India ICT services exports (WDI, CY) | arima110_drift_log | 6 | 7.41 | 5.38 | -2.25 | 0.5 | 0.402 |
-| India ICT services exports (WDI, CY) | drift | 10 | 5.88 | 4.86 | -4.14 | 0.7 | 0.525 |
-| India ICT services exports (WDI, CY) | ets_damped_log | 8 | 19.7 | 13.9 | -19.7 | 0.125 | -0.587 |
-| India ICT services exports (WDI, CY) | linear_trend_log | 10 | 17.2 | 12.1 | -13.6 | 0.3 | -0.386 |
+| India ICT services exports (WDI, CY) | arima110_drift_log | 6 | 7.41 | 5.38 | -2.25 | 0.5 | 0.58 |
+| India ICT services exports (WDI, CY) | drift | 10 | 5.88 | 4.86 | -4.14 | 0.7 | 0.582 |
+| India ICT services exports (WDI, CY) | ets_damped_log | 8 | 19.7 | 13.9 | -19.7 | 0.125 | -0.361 |
+| India ICT services exports (WDI, CY) | linear_trend_log | 10 | 17.2 | 12.1 | -13.6 | 0.3 | -0.413 |
 | India ICT services exports (WDI, CY) | naive | 10 | 12.4 | 9.04 | -12.4 | 0.3 | 0 |
-| India services exports (WDI, CY) | arima110_drift_log | 6 | 24 | 8.77 | -10.1 | 0.5 | 0.142 |
-| India services exports (WDI, CY) | drift | 10 | 15.1 | 6.09 | -8.03 | 0.7 | 0.459 |
-| India services exports (WDI, CY) | ets_damped_log | 8 | 43.6 | 13.9 | -39.7 | 0.125 | -0.56 |
-| India services exports (WDI, CY) | linear_trend_log | 10 | 32.1 | 10.7 | -26.3 | 0.4 | -0.15 |
+| India services exports (WDI, CY) | arima110_drift_log | 6 | 24 | 8.77 | -10.1 | 0.5 | 0.349 |
+| India services exports (WDI, CY) | drift | 10 | 15.1 | 6.09 | -8.03 | 0.7 | 0.453 |
+| India services exports (WDI, CY) | ets_damped_log | 8 | 43.6 | 13.9 | -39.7 | 0.125 | -0.404 |
+| India services exports (WDI, CY) | linear_trend_log | 10 | 32.1 | 10.7 | -26.3 | 0.4 | -0.248 |
 | India services exports (WDI, CY) | naive | 10 | 27.9 | 10.1 | -25.6 | 0.6 | 0 |
-| Infosys headcount (FY) | arima110_drift_log | 7 | 1.9e+04 | 6.06 | 9.25e+03 | 0.714 | -0.0238 |
-| Infosys headcount (FY) | drift | 11 | 1.54e+04 | 5.41 | 7.02e+03 | 0.818 | 0.172 |
-| Infosys headcount (FY) | ets_damped_log | 9 | 2.39e+04 | 7.88 | -4.97e+03 | 0.222 | -0.284 |
-| Infosys headcount (FY) | linear_trend_log | 11 | 2.03e+04 | 6.85 | 8.41e+03 | 0.455 | -0.0926 |
+| Infosys headcount (FY) | arima110_drift_log | 7 | 1.9e+04 | 6.06 | 9.25e+03 | 0.714 | 0.127 |
+| Infosys headcount (FY) | drift | 11 | 1.54e+04 | 5.41 | 7.02e+03 | 0.818 | 0.121 |
+| Infosys headcount (FY) | ets_damped_log | 9 | 2.39e+04 | 7.88 | -4.97e+03 | 0.222 | -0.283 |
+| Infosys headcount (FY) | linear_trend_log | 11 | 2.03e+04 | 6.85 | 8.41e+03 | 0.455 | -0.249 |
 | Infosys headcount (FY) | naive | 11 | 1.86e+04 | 6.8 | -1.39e+04 | 0.455 | 0 |
-| Wipro headcount (FY; rounded pre-FY25) | arima110_drift_log | 7 | 1.54e+04 | 6.75 | 1.22e+03 | 0.571 | -0.229 |
-| Wipro headcount (FY; rounded pre-FY25) | drift | 11 | 1.09e+04 | 5.07 | 1.68e+03 | 0.727 | 0.13 |
-| Wipro headcount (FY; rounded pre-FY25) | ets_damped_log | 9 | 1.51e+04 | 6.59 | -5.83e+03 | 0.667 | -0.2 |
-| Wipro headcount (FY; rounded pre-FY25) | linear_trend_log | 11 | 1.4e+04 | 6.28 | -1.14e+03 | 0.636 | -0.119 |
+| Wipro headcount (FY; rounded pre-FY25) | arima110_drift_log | 7 | 1.54e+04 | 6.75 | 1.22e+03 | 0.571 | 0.00135 |
+| Wipro headcount (FY; rounded pre-FY25) | drift | 11 | 1.09e+04 | 5.07 | 1.68e+03 | 0.727 | 0.0295 |
+| Wipro headcount (FY; rounded pre-FY25) | ets_damped_log | 9 | 1.51e+04 | 6.59 | -5.83e+03 | 0.667 | -0.186 |
+| Wipro headcount (FY; rounded pre-FY25) | linear_trend_log | 11 | 1.4e+04 | 6.28 | -1.14e+03 | 0.636 | -0.297 |
 | Wipro headcount (FY; rounded pre-FY25) | naive | 11 | 1.26e+04 | 6.07 | -9.29e+03 | 0.818 | 0 |
-| Cognizant headcount (CY) | arima110_drift_log | 6 | 3.33e+04 | 10.1 | 3.33e+04 | 0.667 | -0.921 |
-| Cognizant headcount (CY) | drift | 10 | 2.52e+04 | 8.21 | 2.28e+04 | 1 | -0.457 |
-| Cognizant headcount (CY) | ets_damped_log | 8 | 1.76e+04 | 5.61 | 9.08e+03 | 0.875 | -0.0177 |
-| Cognizant headcount (CY) | linear_trend_log | 10 | 6.32e+04 | 19.9 | 6.32e+04 | 0.4 | -2.65 |
+| Cognizant headcount (CY) | arima110_drift_log | 6 | 3.33e+04 | 10.1 | 3.33e+04 | 0.667 | -0.956 |
+| Cognizant headcount (CY) | drift | 10 | 2.52e+04 | 8.21 | 2.28e+04 | 1 | -0.624 |
+| Cognizant headcount (CY) | ets_damped_log | 8 | 1.76e+04 | 5.61 | 9.08e+03 | 0.875 | -0.00765 |
+| Cognizant headcount (CY) | linear_trend_log | 10 | 6.32e+04 | 19.9 | 6.32e+04 | 0.4 | -3.62 |
 | Cognizant headcount (CY) | naive | 10 | 1.73e+04 | 5.63 | -1.3e+04 | 1 | 0 |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | drift | 3 | 1.36e+05 |  | 6.79e+04 | 1 | -0.339 |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | mean | 3 | 1.38e+05 |  | 1.38e+05 | 0.667 | -0.355 |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | naive | 3 | 1.02e+05 |  | 5.17e+04 | 1 | 0 |
-| Indian startup funding, Inc42 (TINY) | drift | 6 | 17.5 | 93.2 | 8.2 | 0.5 | -0.59 |
-| Indian startup funding, Inc42 (TINY) | naive | 6 | 11 | 53.5 | 8.88e-16 | 0.833 | 0 |
+| Indian startup funding, Inc42 (TINY) | drift | 3 | 10.1 | 99.8 | 8.51 | 1 | -0.691 |
+| Indian startup funding, Inc42 (TINY) | naive | 3 | 6 | 58.6 | 4.67 | 1 | 0 |
 
 ## Backtest, horizon 2
 
 | label | model | n_forecasts | MAE | MAPE_pct | bias | coverage_80 | MAE_skill_vs_naive |
 |---|---|---|---|---|---|---|---|
-| India ICT services exports (WDI, CY) | arima110_drift_log | 5 | 13.6 | 8.8 | -6.28 | 0.8 | 0.458 |
-| India ICT services exports (WDI, CY) | drift | 9 | 11.9 | 9.06 | -9.63 | 0.556 | 0.524 |
-| India ICT services exports (WDI, CY) | ets_damped_log | 7 | 33.5 | 22.3 | -33.5 | 0 | -0.341 |
-| India ICT services exports (WDI, CY) | linear_trend_log | 9 | 23 | 15.8 | -18.9 | 0.333 | 0.08 |
+| India ICT services exports (WDI, CY) | arima110_drift_log | 5 | 13.6 | 8.8 | -6.28 | 0.8 | 0.632 |
+| India ICT services exports (WDI, CY) | drift | 9 | 11.9 | 9.06 | -9.63 | 0.556 | 0.539 |
+| India ICT services exports (WDI, CY) | ets_damped_log | 7 | 33.5 | 22.3 | -33.5 | 0 | -0.135 |
+| India ICT services exports (WDI, CY) | linear_trend_log | 9 | 23 | 15.8 | -18.9 | 0.333 | 0.0218 |
 | India ICT services exports (WDI, CY) | naive | 9 | 25 | 17.8 | -25 | 0.111 | 0 |
-| India services exports (WDI, CY) | arima110_drift_log | 5 | 38.6 | 11.8 | -30.7 | 0.6 | 0.265 |
-| India services exports (WDI, CY) | drift | 9 | 27.5 | 9.91 | -19.1 | 0.556 | 0.476 |
-| India services exports (WDI, CY) | ets_damped_log | 7 | 56.1 | 17.2 | -52.9 | 0.286 | -0.0684 |
-| India services exports (WDI, CY) | linear_trend_log | 9 | 40.3 | 12.7 | -37 | 0.444 | 0.232 |
+| India services exports (WDI, CY) | arima110_drift_log | 5 | 38.6 | 11.8 | -30.7 | 0.6 | 0.477 |
+| India services exports (WDI, CY) | drift | 9 | 27.5 | 9.91 | -19.1 | 0.556 | 0.521 |
+| India services exports (WDI, CY) | ets_damped_log | 7 | 56.1 | 17.2 | -52.9 | 0.286 | 0.059 |
+| India services exports (WDI, CY) | linear_trend_log | 9 | 40.3 | 12.7 | -37 | 0.444 | 0.169 |
 | India services exports (WDI, CY) | naive | 9 | 52.5 | 17.9 | -52.1 | 0.111 | 0 |
-| Infosys headcount (FY) | arima110_drift_log | 6 | 4.41e+04 | 13.7 | 1.95e+04 | 0.333 | -0.372 |
-| Infosys headcount (FY) | drift | 10 | 3.08e+04 | 10.4 | 1.48e+04 | 0.5 | 0.0425 |
-| Infosys headcount (FY) | ets_damped_log | 8 | 3.3e+04 | 10.8 | -1.24e+04 | 0.125 | -0.0262 |
-| Infosys headcount (FY) | linear_trend_log | 10 | 2.6e+04 | 8.88 | 1.11e+04 | 0.5 | 0.191 |
+| Infosys headcount (FY) | arima110_drift_log | 6 | 4.41e+04 | 13.7 | 1.95e+04 | 0.333 | -0.197 |
+| Infosys headcount (FY) | drift | 10 | 3.08e+04 | 10.4 | 1.48e+04 | 0.5 | -0.162 |
+| Infosys headcount (FY) | ets_damped_log | 8 | 3.3e+04 | 10.8 | -1.24e+04 | 0.125 | -0.0246 |
+| Infosys headcount (FY) | linear_trend_log | 10 | 2.6e+04 | 8.88 | 1.11e+04 | 0.5 | 0.0655 |
 | Infosys headcount (FY) | naive | 10 | 3.21e+04 | 11.5 | -2.82e+04 | 0.4 | 0 |
-| Wipro headcount (FY; rounded pre-FY25) | arima110_drift_log | 6 | 3.33e+04 | 14.2 | 3.48e+03 | 0.333 | -0.419 |
-| Wipro headcount (FY; rounded pre-FY25) | drift | 10 | 2.18e+04 | 9.68 | 3.76e+03 | 0.6 | 0.0716 |
-| Wipro headcount (FY; rounded pre-FY25) | ets_damped_log | 8 | 1.95e+04 | 8.33 | -9.83e+03 | 0.625 | 0.171 |
-| Wipro headcount (FY; rounded pre-FY25) | linear_trend_log | 10 | 1.72e+04 | 7.62 | -2.16e+03 | 0.5 | 0.266 |
+| Wipro headcount (FY; rounded pre-FY25) | arima110_drift_log | 6 | 3.33e+04 | 14.2 | 3.48e+03 | 0.333 | -0.112 |
+| Wipro headcount (FY; rounded pre-FY25) | drift | 10 | 2.18e+04 | 9.68 | 3.76e+03 | 0.6 | -0.0868 |
+| Wipro headcount (FY; rounded pre-FY25) | ets_damped_log | 8 | 1.95e+04 | 8.33 | -9.83e+03 | 0.625 | 0.158 |
+| Wipro headcount (FY; rounded pre-FY25) | linear_trend_log | 10 | 1.72e+04 | 7.62 | -2.16e+03 | 0.5 | 0.162 |
 | Wipro headcount (FY; rounded pre-FY25) | naive | 10 | 2.35e+04 | 11 | -1.86e+04 | 0.6 | 0 |
-| Cognizant headcount (CY) | arima110_drift_log | 5 | 5.56e+04 | 16.2 | 5.56e+04 | 0.6 | -1.05 |
-| Cognizant headcount (CY) | drift | 9 | 5.48e+04 | 17.6 | 5.48e+04 | 0.889 | -1.02 |
-| Cognizant headcount (CY) | ets_damped_log | 7 | 2.23e+04 | 7.05 | 1.35e+04 | 0.714 | 0.175 |
-| Cognizant headcount (CY) | linear_trend_log | 9 | 9.42e+04 | 29.6 | 9.42e+04 | 0.222 | -2.48 |
+| Cognizant headcount (CY) | arima110_drift_log | 5 | 5.56e+04 | 16.2 | 5.56e+04 | 0.6 | -0.937 |
+| Cognizant headcount (CY) | drift | 9 | 5.48e+04 | 17.6 | 5.48e+04 | 0.889 | -0.841 |
+| Cognizant headcount (CY) | ets_damped_log | 7 | 2.23e+04 | 7.05 | 1.35e+04 | 0.714 | 0.447 |
+| Cognizant headcount (CY) | linear_trend_log | 9 | 9.42e+04 | 29.6 | 9.42e+04 | 0.222 | -2.66 |
 | Cognizant headcount (CY) | naive | 9 | 2.71e+04 | 8.64 | -2.29e+04 | 1 | 0 |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | drift | 2 | 2.18e+05 |  | 9.1e+04 | 1 | -0.879 |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | mean | 2 | 1.3e+05 |  | 1.3e+05 | 1 | -0.117 |
 | NASSCOM net additions FY21-FY26 (TINY; FY25 grade D) | naive | 2 | 1.16e+05 |  | 4.1e+04 | 1 | 0 |
-| Indian startup funding, Inc42 (TINY) | drift | 5 | 34 | 293 | 24.3 | 0.8 | -0.877 |
-| Indian startup funding, Inc42 (TINY) | naive | 5 | 18.1 | 113 | -0.1 | 0.8 | 0 |
+| Indian startup funding, Inc42 (TINY) | drift | 2 | 22.1 | 185 | 20.2 | 1 | -2.16 |
+| Indian startup funding, Inc42 (TINY) | naive | 2 | 7 | 58.7 | 6 | 1 | 0 |

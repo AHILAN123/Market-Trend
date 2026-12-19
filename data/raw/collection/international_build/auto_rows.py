@@ -1,5 +1,6 @@
 import json,csv,collections,sys
-S='/private/tmp/claude-501/s/212451962607/scratchpad/dl/'
+import os
+S=os.environ.get('MARKET_TREND_DOWNLOADS','downloads')+'/'  # folder holding the original downloads
 OUT=sys.argv[1]
 A='2026-12-18'
 rows=[]
