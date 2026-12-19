@@ -79,3 +79,13 @@ def test_questions_page_is_built_from_checked_answers():
     assert (b.FOLDER / "README.md").read_text(encoding="utf-8") == b.page(q)
     wrong = q[q["evidence_file"] != ""].head(1).assign(answer="Exactly 987,654,321 freshers were hired.")
     assert b.problems(wrong), "an invented number must be caught"
+
+
+def test_blog_numbers_match_the_data():
+    import sys
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import build_blog as b
+    text = (ROOT / "blog.md").read_text(encoding="utf-8")
+    assert b.problems(text) == []
+    for right, wrong in (("**83 thousand**", "**38 thousand**"), ("33,380", "33,390"), ("[19]", "[29]"), ("(explanation.md)", "(explanations.md)")):
+        assert b.problems(text.replace(right, wrong)), f"a mistake was not caught: {wrong}"

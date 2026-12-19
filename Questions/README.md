@@ -230,7 +230,7 @@ We can show the facts, not prove the reason. Starting pay at the big recruiters 
 <sub>Asked on: [Quora](https://www.quora.com/Why-do-IT-companies-in-India-give-very-low-salaries-for-freshers-even-though-the-employees-have-excelled-in-engineering), [Quora](https://www.quora.com/What-is-wrong-with-the-Indian-IT-industry-Why-are-engineers-underpaid-and-why-does-every-company-offer-a-meager-3-2-LPA). Data: [README.md](../README.md). How sure: moderate.</sub>
 
 **Do TCS and Infosys still pay freshers the same as 10 years ago?**<br>
-Nearly: starting pay has been flat for 18 years, at about Rs 3.0-3.4 lakh now. After inflation, it is worth about 55% less than in 2010.<br>
+Nearly: starting pay has been flat for 18 years, at about Rs 3.0-3.4 lakh now. After inflation, it is worth less than half of what it was in 2010.<br>
 <sub>Asked on: [Quora](https://www.quora.com/Do-big-companies-like-TCS-and-Infosys-really-offer-the-same-salary-packages-they-did-10-years-ago-for-fresh-graduates), [Quora](https://www.quora.com/Why-do-freshers-of-the-IT-sector-still-get-a-decade-old-salary), [Quora](https://www.quora.com/Why-are-service-based-companies-like-TCS-WIPRO-and-Infosys-giving-the-same-salary-package-3-35-LPA-for-freshers-since-ages-Why-are-they-not-increasing-the-salary-even-if-the-cost-of-living-is-increasing-every-year). Data: [README.md](../README.md). How sure: moderate.</sub>
 
 **Is 3.5 LPA okay for a fresher?**<br>

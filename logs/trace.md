@@ -220,3 +220,6 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Their website has no posts yet, so the style comes from their notes, earlier blog draft and messages.
 - Added facts that a careful reader would raise: FY22 was a record year and FY21 was about 82,000; NASSCOM changed its counting around FY25; the hiring counts include all degrees and hiring abroad.
 - Owner suggested saying the questions came from X and Reddit. They did not (neither could be read), so the blog says "mostly on Quora".
+- Blog made fuller at the owner's request: five parts (story, now, good and bad, 2027, trust), a short-version table, sector chances, college pay, India against the US, 2027 scenarios and five common questions.
+- New script `scripts/build_blog.py` checks the blog against the data and builds the website page. It is also a test, so the blog cannot go out of date unnoticed.
+- Mistake found while checking: the repo said starting pay is "about 55% lower since 2010". That compared 2010 with 2025. The repo's own table gives 58 to 62% by 2026. The main pages now say "less than half".

@@ -61,7 +61,7 @@ See `sectors/README.md` for all 21 sectors.
 Unemployment drops to 10.5% by age 26: the squeeze is a **longer transition**, not lifelong exclusion.
 
 ## 5. Pay: bimodal
-- **Mass:** TCS ~₹3.1 lakh (2008) vs TCS and Infosys ~₹3.0–3.4 lakh (2026), roughly **−55% real since 2010** (range 43–58%) ([People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362)).
+- **Mass:** TCS ~₹3.1 lakh (2008) vs TCS and Infosys ~₹3.0–3.4 lakh (2026), **−58% to −62% real from 2010 to 2026** ([People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362)).
 - **Elite:**
   - IIT Kanpur had a record 817 Day 1 offers (Dec 2026) ([IIT Kanpur](https://www.iitk.ac.in/placement-day-1-2026-27)).
   - Quadeye offered up to ₹2.4 crore to ~40 IIT students ([Business Today](https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07)).

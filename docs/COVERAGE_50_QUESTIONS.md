@@ -44,7 +44,7 @@ Each link opens a page that cites the original sources. The most credible ones a
 | 22 | Is supply growing faster than demand? | Yes. Graduates are rising while hiring is flat or falling. | HIGH for direction | [Forecast](../reports/forecast_report_2027.md) |
 | 23 | How much of the market is open to freshers? | A small and shrinking part: 15% of GCC hiring in 2025, and 4.5% of US software ads. No figure exists for the whole Indian market. | LOW | [GCC notes](../research/notes/firms_bigtech_gcc.md) |
 | 24 | How many graduates work in computing? | About half (51.6%) of formally employed engineering graduates aged 21–34 work in software or IT. No CS-only figure exists. | MODERATE | [Graduate notes](../research/notes/graduate_supply_outcomes.md) |
-| 25 | How has pay changed after inflation? | Down about 55% since 2010 at the big recruiters. | MODERATE | [Full report](../reports/full_report_2010_2027.md) |
+| 25 | How has pay changed after inflation? | Down by more than half since 2010 at the big recruiters (58–62% by 2026). | MODERATE | [Full report](../reports/full_report_2010_2027.md) |
 | 26 | How has job quality changed? | Longer waits to join, withdrawn offers, training bonds. These are documented cases, not national rates. | LOW | [Student notes](../research/notes/student_impact.md) |
 | 27 | Which sectors are most open to freshers? | IT services, bank GCCs, consulting, entry-level security, automotive software. | MODERATE (judgement) | [Sectors](../sectors/README.md) |
 | 28 | Which skills are increasingly required? | AI and ML, data, cloud and security, plus checking AI-written code. | MODERATE | [Student notes](../research/notes/student_impact.md) |

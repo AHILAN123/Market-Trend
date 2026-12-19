@@ -29,7 +29,7 @@ The Xpheno "600k → 120k" fresher claim is **disputed** (no method published); 
 
 ## 4. Negatives
 - Constant-currency growth near stagnant: TCS +2.8%, Infosys FY27 guidance cut to 1–2% ([AIM](https://analyticsindiamag.com/ai-news/infosys-ai-revenue-rises-29-in-q2-fy27-growth-guidance-cut)).
-- Entry pay ~₹3.1 lakh (2008) vs ~₹3.0–3.4 lakh (2026): roughly −55% real since 2010 ([People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362)).
+- Entry pay ~₹3.1 lakh (2008) vs ~₹3.0–3.4 lakh (2026): −58% to −62% real since 2010 ([People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362)).
 - Classic fresher tasks (maintenance, manual testing, L1 support) are the most AI-exposed.
 - Onboarding deferrals (Wipro, TechM).
 

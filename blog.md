@@ -1,8 +1,9 @@
 <!--
   NOTES FOR AHILAN (readers can't see these)
-  - "ADD PHOTO" marks where a picture fits, with a chart that already exists.
+  - This file is the master copy. Edit here, then run:  python scripts/build_blog.py ~/ahilan123.github.io
+    That checks the numbers against the data and rebuilds blog.html.
   - "YOUR WORDS" marks where only you can write it. Delete the note when done.
-  - If you change a number, change its [source number] too.
+  - To add a photo, copy one of the picture blocks below (picture line, then the caption in *stars*).
 -->
 
 # 2.27 lakh freshers to 83 thousand: what happened to CS jobs in India?
@@ -23,6 +24,20 @@ I wanted to know where they went, with numbers and not vibes. This is what I fou
 > - Want the whole thing in 5 minutes? **[Read the simple version](explanation.md)**.
 > - Don't believe me? Good. **[See how far you can trust this](evaluations/README.md)**.
 
+## The short version
+
+| | At the peak (FY22) | Now (FY26) |
+|---|---|---|
+| Freshers hired by the big four [1] | 2.27 lakh | **83 thousand** |
+| Jobs the whole industry added in the year [2] | 4.5 lakh | **1.35 lakh** |
+| Industry revenue [2] | $227bn | **$315bn** |
+| Computer engineering graduates a year [6] | 2.2 lakh (2021-22) | **2.6 lakh** (2023-24), heading for 4.4 lakh |
+| Starting pay at the big recruiters [3] | about ₹3.6 lakh | **₹3 to 3.4 lakh** |
+
+More money, more graduates, fewer seats, same pay. Everything below is just me explaining this table.
+
+# Part 1: The story
+
 ## Why I did this
 
 <!-- YOUR WORDS: 1-2 lines on the moment this idea came to you. A real moment beats any statistic here. -->
@@ -33,33 +48,66 @@ The news says record revenue, new offices, AI creating jobs. Students say they c
 
 ## What I actually looked at
 
-**15,600+ data points from 960+ sources**, across [21 sectors](sectors/README.md). Government surveys, college data, company results, job portals, startup funding, layoffs, plus world data to compare with. Every source gets a grade from A (government data, company filings) to D (unverified, so I don't build on it). [Here's exactly what the dataset has](dataset_release/README.md#what-this-dataset-is-in-plain-words).
+**15,600+ data points from 960+ sources**, across [21 sectors](sectors/README.md):
+
+- **India:** government labour surveys, college data, RBI, company results, job portals, startup funding, layoffs.
+- **World:** IMF, World Bank, ILO and the US Fed, to see what is an India problem and what is everyone's problem.
+
+Every source gets a grade from A (government data, company filings) to D (unverified, so I don't build on it). [Here's exactly what the dataset has](dataset_release/README.md#what-this-dataset-is-in-plain-words).
 
 ## How it used to be
 
-From 2010 to 2019 the deal was simple. Foreign companies sent work to India, and the big IT firms hired freshers in bulk from campus and trained them. The pay was low (TCS paid ₹3.1 lakh in 2008 [3]), but you mostly got in.
+From 2010 to 2019 the deal was simple. Foreign companies sent work to India, and the big IT firms hired freshers in bulk from campus and trained them. The pay was low (TCS paid ₹3.1 lakh in 2008 [3]), but the door was wide open.
 
 It did break sometimes. In 2009, Satyam made 9,000 freshers wait to join. In 2017-18, TCS added 7,775 people, down from 33,380 the year before [4]. Both times, hiring came back.
 
 Then 2020 to 2022 happened. Everything went online, Indian startups raised $42bn in 2021 alone [5], and the industry added a record 4.5 lakh people in one year [2]. **That was the peak, and it was not normal.**
 
-## How it is now
+## How it broke
 
-![Freshers hired by the largest firms](visualizations/india/top_firms_fresher_hiring.png)
+1. **2022 to 2024, the hangover.** Clients cut budgets and firms realised they had hired too many. TCS, Infosys and Wipro together lost 63,759 people in FY24 [15].
+2. **2023 onward, growing without hiring.** A 1% rise in revenue used to bring about 0.7% more staff. Now it brings [about 0.4%](docs/TIMELINE_AND_BREAKS.md).
+3. **2025 onward, AI.** It started taking the routine junior work, the same work freshers used to learn on.
 
-See the left side. FY26 is roughly where FY21 was, before the boom. So one honest way to read this is that the party ended. But here's the catch: **the number of students didn't go back.**
+That's the order things happened in. It's not proof of what caused what. [All 75 events are here, with dates and sources](docs/TIMELINE_AND_BREAKS.md).
+
+# Part 2: Where we are now
+
+## The jobs
+
+[![Freshers hired by TCS, Infosys, Wipro and HCLTech, FY21 to FY26](visualizations/blog/freshers-hired.png)](visualizations/india/top_firms_fresher_hiring.png)
+*FY22 was the odd one out. Click for the full chart.*
+
+Look at FY21 and FY26. At these four firms, we are roughly back to where we were before the boom. So one honest way to read this is that the party ended. But here's the catch: **the number of students didn't go back.**
+
+## The students
 
 Computer engineering enrolment went from 9.4 lakh to **17.9 lakh** in four years [6]. About 2.6 lakh graduated in 2023-24. By 2026-27, I expect around [**4.4 lakh**](reports/forecast_report_2027.md) (somewhere between 3.7 and 4.5).
 
-![Computer engineering students and graduates](visualizations/india/cs_supply_wave.png)
+[![Computer engineering graduates a year, rising to a forecast 4.4 lakh in 2026-27](visualizations/blog/graduates.png)](visualizations/india/cs_supply_wave.png)
+*The line of people gets longer every year. Click for the full chart, with enrolment.*
 
-Same seats as before the boom, way more people standing in line. That's the whole problem in one line.
+About the same seats as before the boom, way more people standing in line. That's the whole problem in one line. And of all the Indian trends I tested, this jump in students is the only one that passes a [strict statistical test](docs/TIMELINE_AND_BREAKS.md).
 
-And pay? The big recruiters still start freshers at ₹3 to 3.4 lakh [3]. Almost the same number as 2008. After inflation, that's about **55% less than in 2010**.
+## The pay
 
-<!-- ADD PHOTO: salary then vs now. A simple one you make yourself will work best. Data: data/processed/fresher_salary_real.csv -->
+[![Fresher pay in 2010 and 2026, on paper and after inflation](visualizations/blog/pay.png)](visualizations/india/fresher_salary_real_vs_nominal.png)
+*Same number on the offer letter, less than half the value. Click for the full chart.*
 
-It also hurts in ways that never show up as "layoffs". Joining dates get pushed. IITs penalised 22 companies after 150+ offers weren't honoured [7]. Among engineering graduates aged 22 to 24, **29 to 36% of those looking for work don't have it** [8].
+The big recruiters still start freshers at ₹3 to 3.4 lakh [3]. Almost the same number as 2008. After inflation, it's worth **less than half of what it was in 2010**.
+
+## Your college still matters, mostly for pay
+
+Colleges ranked 1 to 10 report a typical package of **₹19.5 lakh**. Colleges ranked 151 to 200 report **₹4 lakh** [17]. The share of students they say they placed differs much less. Colleges report these numbers themselves, and most tier-3 colleges don't report at all.
+
+## The part that never shows up as "layoffs"
+
+- **Waiting.** In 2024, a union complaint counted about 2,000 Infosys recruits still waiting to join, some for two years [16].
+- **Offers that vanish.** IITs penalised 22 companies after 150+ offers weren't honoured [7].
+- **No job at all.** Among engineering graduates aged 22 to 24, **29 to 36% of those looking for work don't have it** [8].
+- **A degree doesn't protect you here.** In India, 13.5% of people with advanced education are unemployed, against 4.2% of everyone. In the US it's the other way round: 2.6% against 4.0% [18].
+
+# Part 3: The good, the bad and the AI question
 
 ## The positives
 
@@ -67,35 +115,84 @@ It's not all bad, I mean it.
 
 - Global companies' own offices in India (GCCs) grew from 19 lakh to **23.6 lakh people** in two years [9].
 - AI/ML job posts went up **29% in 2026** [10].
-- IT services, banking tech, consulting, entry-level security and automotive software still take freshers.
+- Hiring was cut in 2009 and in 2017-18, and it came back both times.
 - The top is booming. In December 2026, one IIT Kharagpur student got an offer of about **₹9 crore** [11].
-
-<!-- ADD PHOTO: visualizations/india/ai_ml_vs_it_postings.png -->
 
 ## The negatives
 
 - That ₹9 crore is not "the market". At the same campus, only **33 of 1,200+ offers** crossed ₹1 crore [11].
 - Most of the new jobs want **experience**. By one staffing firm's count, freshers went from 28% of GCC hiring to 15% in a year [12].
-- AI is eating the routine junior work. In the US, firms that adopted AI ended up with about **9% fewer juniors** than similar firms, while senior jobs didn't change [13]. I found no such study for India, so anyone telling you "AI took your job" here is guessing.
-- Going abroad got harder too. Indian enrolment in US master's programmes fell 34% in 2025-26 [14].
+- Going abroad got harder too. Indian enrolment in US master's programmes fell 34% in 2025-26 [14], and Canadian study permits for Indians halved in 2025 [19].
+
+## So is AI the reason?
+
+Partly. And not first.
+
+Fresher hiring started falling in 2022-23, before companies were using AI widely. But it is eating the routine junior work now. In the US, firms that adopted AI ended up with about **9% fewer juniors** than similar firms, while senior jobs didn't change [13].
+
+I found no such study for India, so anyone who tells you exactly how many jobs AI took here is guessing.
+
+## Where freshers can still get in
+
+| Sector | Chances for a fresher | The catch |
+|---|---|---|
+| [IT services](sectors/it_services/README.md) | Most seats by far | Low, flat pay |
+| [Banks' tech centres](sectors/banking_fintech/README.md) | Medium to high | Fintech startups are flat |
+| [Consulting](sectors/consulting/README.md) | Medium to high | Intake is roughly flat |
+| [Cybersecurity](sectors/cybersecurity/README.md) | Medium, through security monitoring jobs | The shortage is easing |
+| [Cars and EVs](sectors/automotive_ev/README.md) | Medium | Engineering firms are cautious |
+| [AI](sectors/artificial_intelligence/README.md) | Low to medium | Most posts want experience |
+| [Chips](sectors/semiconductors/README.md) | Low to medium | Mostly for electronics students |
+
+These ratings are judgement based on evidence, not a measurement. [All 21 sectors are here](sectors/README.md).
+
+# Part 4: What comes next
 
 ## So what happens in 2027?
 
-I added up what each big IT firm has said and already done. The six largest hired about 91,000 freshers in FY26. For FY27 I get about **80,000** (64,000 if it goes badly, 92,000 if it goes well). [The full forecast is here](reports/forecast_report_2027.md), and I'll check it against what really happens.
+I added up what each big IT firm has said and already done. The six largest hired about 91,000 freshers in FY26. For FY27, I get about **80,000**.
 
-**No version of this brings back 2022.**
+[![Freshers at the six largest IT firms: FY26 actual and three FY27 forecasts](visualizations/blog/forecast.png)](visualizations/india/top_firms_fresher_hiring.png)
+*My forecast for April 2026 to March 2027. Click for the firm-by-firm version.*
+
+| In 2027 | If it goes badly | Most likely | If it goes well |
+|---|---|---|---|
+| Freshers at the six largest firms | 64,000 | **80,000** | 92,000 |
+| Jobs added by the whole industry | 31,000 | **93,000** | 179,000 |
+| Starting pay after inflation | down 6% | **down 4%** | up 2% |
+
+**No version of this brings back 2022.** I'm fairly unsure about the exact numbers, and I'd rather say that than pretend. [The full forecast is here](reports/forecast_report_2027.md), and I'll check it against what really happens. The first test is January 2027, when TCS reports its results.
 
 ## So what do you do?
 
-The degree isn't the ticket anymore. My honest read is that the safer side is the work AI is still bad at: checking and fixing AI-written code, systems, security, or really knowing one field like banking.
+The degree isn't the ticket anymore. This part is my reading of the evidence, not a formula:
+
+- **First or second year:** the decisive moment is moving earlier. At top colleges, companies now pick a lot of people through third-year summer internships. Use this time to build something you can show.
+- **Final year:** don't wait only for campus. National tests like TCS NQT put everyone through the same exam, and the score decides the pay track.
+- **Already have an offer:** treat it as a plan, not a job, until you join. Keep applying till you have a date.
+- **Everyone:** get good at what AI is still bad at. Checking and fixing AI-written code, systems, security, or really knowing one field like banking.
 
 Most of us are not getting the crore offer. Most of us are in the middle, with flat pay and longer waits. So plan for the middle, and not for the headline.
 
 <!-- YOUR WORDS: what are you doing differently after seeing this? One line. -->
 
-Still have a doubt? **[It's probably answered here](Questions/README.md)**. And where the data has no answer, it says so.
+## Five questions everyone asks
 
-## Why would you believe this?
+**Is CS still worth it?** It can be, but the degree alone no longer gets you hired.
+
+**Is 3.5 LPA okay for a fresher?** It's normal at the big recruiters, where ₹3 to 4.5 lakh is typical.
+
+**Can a company cancel my campus offer?** Yes, it happens even at IITs.
+
+**Is testing still a safe place to start?** It's one of the riskier ones. Junior testing and first-line support are among the jobs most exposed to automation.
+
+**When will mass hiring come back?** Not soon, on my forecast. Even the good case for FY27 is 92,000 at six firms. In FY22, just four of them hired 2.27 lakh.
+
+**[The other 127, with sources, are here](Questions/README.md)**. Where the data has no answer, it says so.
+
+# Part 5: Can you trust this?
+
+## Why would you believe me?
 
 Don't, blindly. I used AI agents to collect and crunch this, which is exactly why every number has a link you can open.
 
@@ -104,16 +201,23 @@ Don't, blindly. I used AI agents to collect and crunch this, which is exactly wh
 - I was wrong on the way too. With 5 years of data, US interest rates explained the startup crash almost perfectly. With 9 years, the link mostly vanished.
 - The project gives itself **3.1 out of 5**. Not 5. There are real gaps.
 
+| How sure am I? | About what |
+|---|---|
+| **Sure** | Revenue kept growing, headcount fell in FY24, startup funding crashed |
+| **Fairly sure** | How much fresher hiring fell, how much pay lost to inflation, GCCs preferring experience |
+| **Not sure** | The exact 2027 numbers |
+| **Nobody knows yet** | Whether AI or interest rates caused the fall in India |
+
 ## Where it could be wrong
 
 - **Hiring counts** cover everyone each firm hired, in India and abroad, from all degrees and not just CS.
-- **Revenue:** NASSCOM changed how it counts the industry around FY25, so trust the direction more than the exact growth.
+- **Revenue and jobs added:** NASSCOM changed how it counts the industry around FY25, so trust the direction more than the exact growth.
 - **Colleges:** most placement data is from IITs and ranked colleges. Tier-3 is almost invisible, and that's where most of the worry is.
 - **The questions** lean heavily on Quora. I couldn't read Reddit or X.
 
 ## How this works, and how you can use it
 
-Every figure sits in a table with its link, grade and date. A script checks the tables, makes the charts and runs the forecast, and anyone can rerun it. Change my assumptions, or add your own college.
+Every figure sits in a table with its link, grade and date. A script checks the tables, makes the charts and runs the forecast, and anyone can rerun it. Another script checks the main numbers in this post against that data.
 
 | You want | Go here |
 |---|---|
@@ -145,4 +249,9 @@ It's all open: **[github.com/AHILAN123/Market-Trend](https://github.com/AHILAN12
 | 12 | Fresher share of GCC hiring | [Quess via Business Standard](https://www.business-standard.com/economy/news/freshers-lose-ground-as-shorter-job-tenures-gain-traction-in-india-report-126081901290_1.html) |
 | 13 | AI and junior jobs in the US | [Hosseini and Lichtinger, 2026](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf) |
 | 14 | US master's enrolment | [Telangana Today, from Open Doors](https://telanganatoday.com/indian-enrolment-in-us-masters-programmes-drops-34-4) |
+| 15 | Headcount losses in FY24 | [Entrepreneur India](https://india.entrepreneur.com/news-and-trends/indian-it-majors-lost-over-63000-employees-in-fy24/473004) |
+| 16 | Recruits still waiting to join | [People Matters](https://www.peoplematters.in/news/strategic-hr/tech-mahindra-delays-onboarding-of-1000-freshers-amid-hiring-slowdown-48782) |
+| 17 | Pay and placement by college rank | [Avanti Fellows, from NIRF](https://docs.avantifellows.org/analyses/employability/) |
+| 18 | Unemployment, India and the US | [ILO](https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_A&ref_area=IND+USA+CHN+GBR+DEU+JPN+KOR+BRA+IDN+VNM+PHL&timefrom=2010&format=.csv&sex=SEX_T) |
+| 19 | Canadian study permits | [Tribune](https://www.tribuneindia.com/news/diaspora/indian-students-see-50-per-cent-drop-in-canadian-study-permits-in-2025/) |
 | | Everything else | [Full source list](research/source_registry/source_registry.csv), [credible sources by topic](docs/SOURCES.md) |
