@@ -18,7 +18,7 @@ For twenty years, a CS degree in India worked like a conveyor belt. You graduate
 |---|---|---|
 | **2010–2019: the steady belt** | Global companies outsourced to India; TCS, Infosys and Wipro hired tens of thousands of freshers a year | Mass hiring, flat pay. Getting a job was easy, but the pay was low |
 | **2020–2022: the boom** | Near-zero interest rates, the shift to digital during COVID, a startup funding bubble ($42bn in 2021) | Record hiring (~450k net in FY22), high attrition, bidding wars |
-| **2022–2024: the bust** | US rate hikes, client budget cuts, startup funding −75% | FY24 saw the first headcount fall at the top IT firms in ~20 years; offers deferred for months |
+| **2022–2024: the bust** | Client budget cuts, over-hiring unwound, US rates rose, startup funding −75% from its 2021 spike (back to about its 2017–2020 level) | FY24 saw the first headcount fall at the top IT firms in ~20 years; offers deferred for months |
 | **2025–2026: grow without hiring** | Firms push "non-linear" growth; AI handles routine coding and testing; GCCs expand but want experience | Revenue grows 2.5–3× faster than headcount; fresher hiring stays low |
 
 2026 added another shock. A Middle East war closed the Strait of Hormuz, oil and inflation jumped, and the US Fed, the ECB and India's RBI all **raised interest rates again**. That makes 2027 harder.
@@ -27,7 +27,7 @@ For twenty years, a CS degree in India worked like a conveyor belt. You graduate
 
 **Partly. And not first.**
 
-- India's fresher collapse began in **2022–23**, before companies were using AI at scale. The first causes were interest rates, over-hiring and weak client demand.
+- India's fresher collapse began in **2022–23**, before companies were using AI at scale. The more likely first causes are over-hiring in the boom and weak client demand. Interest rates rose at the same time, but the data can't show they caused it.
 - In the US, firms that adopted AI cut **junior** hiring by about **9%** relative to similar firms. They did it by hiring fewer people, not by layoffs, and senior jobs were unaffected.
 - India has no comparable study yet. What we can see is that IT services job postings are flat while **AI/ML postings grew +29% in 2026**, and those AI/ML roles mostly want experience.
 

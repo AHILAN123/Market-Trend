@@ -15,7 +15,7 @@
 | **Taper tantrum, 2013** | USD up, INR 45.7 → 58.5 | Exporters' INR margins up | No measured hiring effect | HIGH (FX); LOW (hiring) |
 | **COVID, 2020** | GDP shock, then emergency easing (Fed 0.25%) | EPFO adds negative Apr–May 2020, recovered by Sep | Short shock, not regime change | HIGH |
 | **Liquidity boom, 2020–21** | Near-zero rates; Nasdaq to 15,645; VC flood | Indian funding $42bn (2021); net adds 450k (FY22); attrition >22% | Peak fresher demand; FY22 net adds ≈ 2x CS cohort | HIGH |
-| **Fed tightening, 2022–23 (+525bp)** | Valuations ↓ (Nasdaq −33%), crossover/late-stage VC ↓ | Indian funding → ~$10bn (2023); startup layoffs ~18k (2022), ~17k (2023) | Startup route shrinks; IT fresher intake −60–80% by FY24–25 | MODERATE (strongest episode) |
+| **Fed tightening, 2022–23 (+525bp)** | Valuations ↓ (Nasdaq −33%), crossover/late-stage VC ↓ | Indian funding → ~$10bn (2023); startup layoffs ~18k (2022), ~17k (2023) | Startup route shrinks; IT fresher intake −60–80% by FY24–25 | LOW for funding (correlation −0.20 over nine years, 2014–2025); MODERATE for timing |
 | **GenAI shock, Nov 2022 →** | Capital reallocated to AI; junior tasks automated | AI/ML hiring +81% since 2024; IT flat; AI >10% of TCS/Infosys revenue | Fewer junior seats per $ of revenue (elasticity ~0.38) | MODERATE |
 | **Big Tech efficiency layoffs, 2022–25** | Budgets shift from headcount to AI capex | Client services budgets squeezed | Fewer entry roles at services firms and India R&D centres | MODERATE |
 | **2024–25 easing** | Cheaper money, but VC flows to US AI megadeals | Indian funding flat at $11–12bn; SoftBank/Tiger zero India deals (2025) | No rebound in startup fresher hiring | MODERATE |

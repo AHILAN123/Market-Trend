@@ -24,7 +24,7 @@
 
 \*The widely quoted "600k → 120k" fresher figure comes from one staffing firm that doesn't publish its method, and company filings contradict it. We report the range, not that figure ([why](evaluations/contradictory_evidence_register.csv)).
 
-**Why it happened, in order:** cheap money inflated hiring (2020–22) → rate hikes and over-hiring broke it (2022–24) → IT firms learned to grow revenue without headcount (FY23 onward) → AI started removing routine junior work (2025 onward). Whether AI *caused* the Indian decline is rated **insufficient evidence**: the fall started before enterprise AI adoption.
+**Why it happened, in order:** a funding and hiring boom (2020–22) → clients cut budgets and firms had over-hired, as interest rates rose (2022–24) → IT firms learned to grow revenue without headcount (FY23 onward) → AI started removing routine junior work (2025 onward). This is the order things happened in, not proof of cause. Whether AI *caused* the Indian decline is rated **insufficient evidence**: the fall started before enterprise AI adoption. So is the role of US interest rates: their correlation with Indian startup funding is only −0.20 across the nine years with data.
 
 ![Timeline](visualizations/structural_breaks/event_timeline.png)
 

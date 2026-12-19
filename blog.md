@@ -26,7 +26,7 @@ From 2010 to 2019 the model was simple: US and European companies outsourced wor
 
 ## How it is now
 
-Money got expensive in 2022, clients cut budgets, and the boom reversed. In FY24 TCS, Infosys and Wipro together **lost 63,759 employees** [3], the first fall like that in ~20 years. Startup funding dropped ~75% and has stayed around $10–12bn a year [5].
+Money got expensive in 2022, clients cut budgets, and the boom reversed. In FY24 TCS, Infosys and Wipro together **lost 63,759 employees** [3], the first fall like that in ~20 years. Startup funding dropped ~75% and has stayed around $10–12bn a year [5], which is roughly where it was in 2017–2020. So 2021 was the weird year, not now.
 
 What matters most for us: **revenue came back, hiring didn't.** Industry revenue went from $227bn (FY22) to $315bn (FY26), but net hiring fell from ~450k to ~135k a year [2]. Revenue now grows 2.5–3x faster than headcount. Fresher intake at IT services firms is down roughly **60–80%** from the peak. (You'll see "600k to 120k" quoted everywhere, but it comes from one staffing firm with no published method, and company filings don't match it [4], so trust the range, not the number.)
 
