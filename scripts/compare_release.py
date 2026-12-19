@@ -8,6 +8,7 @@ Anything else (a missing file, column or row, a changed value or text) is an err
 """
 from __future__ import annotations
 
+import os
 import sys
 from pathlib import Path
 
@@ -35,11 +36,16 @@ def differences(a: Path, b: Path) -> list[str]:
                 real = ~np.isclose(p, q, rtol=TOLERANCE, atol=1e-12)  # text becomes NaN, which never counts as close
                 if real.any():
                     i = np.flatnonzero(diff)[np.flatnonzero(real)[0]]
-                    out.append(f"{name}, {c}: {int(real.sum())} cells differ, e.g. row {i + 2}: {x[c].iloc[i][:60]!r} against {y[c].iloc[i][:60]!r}")
+                    with np.errstate(all="ignore"):
+                        gap = np.nanmax(np.append(np.abs(p - q) / np.maximum(np.abs(p), np.abs(q)), 0))
+                    out.append(f"{name}, {c}: {int(real.sum())} cells differ (largest gap {gap:.2g}), e.g. row {i + 2}: "
+                               f"{x[c].iloc[i][:60]!r} against {y[c].iloc[i][:60]!r}")
     return out
 
 
 if __name__ == "__main__":
     found = differences(Path(sys.argv[1]), Path(sys.argv[2]))
     print("\n".join(found) or "The two copies hold the same data.")
+    if found and os.environ.get("GITHUB_ACTIONS"):  # also show the result on the run's public summary page
+        print("::error title=Committed dataset is out of date::" + "%0A".join(found[:40]).replace("\r", ""))
     sys.exit(bool(found))
