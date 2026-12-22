@@ -351,32 +351,32 @@ L 303.737875 272.991797
 " style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_17">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="50.962109" y="39.602812" transform="rotate(-0 50.962109 39.602812)">AICTE engineering degree + diploma, 2012-13 to 2018-19</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="50.962109" y="39.602812" transform="rotate(-0 50.962109 39.602812)">Engineering degree and diploma students (AICTE)</text>
    </g>
    <g id="legend_1">
     <g id="line2d_33">
-     <path d="M 196.190375 249.069297 
-L 204.190375 249.069297 
-L 212.190375 249.069297 
+     <path d="M 201.329125 249.069297 
+L 209.329125 249.069297 
+L 217.329125 249.069297 
 " style="fill: none; stroke: #257de0; stroke-width: 2; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#m4c0b4a528f" x="204.190375" y="249.069297" style="fill: #257de0; stroke: #257de0"/>
+      <use xlink:href="#m4c0b4a528f" x="209.329125" y="249.069297" style="fill: #257de0; stroke: #257de0"/>
      </g>
     </g>
     <g id="text_18">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="218.590375" y="251.869297" transform="rotate(-0 218.590375 251.869297)">Passed (graduated)</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="223.729125" y="251.869297" transform="rotate(-0 223.729125 251.869297)">Graduated</text>
     </g>
     <g id="line2d_34">
-     <path d="M 196.190375 261.069922 
-L 204.190375 261.069922 
-L 212.190375 261.069922 
+     <path d="M 201.329125 261.069922 
+L 209.329125 261.069922 
+L 217.329125 261.069922 
 " style="fill: none; stroke: #f47230; stroke-width: 2; stroke-linecap: square"/>
      <g>
-      <use xlink:href="#m75a9d8b4f9" x="204.190375" y="261.069922" style="fill: #f47230; stroke: #f47230"/>
+      <use xlink:href="#m75a9d8b4f9" x="209.329125" y="261.069922" style="fill: #f47230; stroke: #f47230"/>
      </g>
     </g>
     <g id="text_19">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="218.590375" y="263.869922" transform="rotate(-0 218.590375 263.869922)">Placed on campus</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="223.729125" y="263.869922" transform="rotate(-0 223.729125 263.869922)">Placed on campus</text>
     </g>
    </g>
   </g>
@@ -800,62 +800,62 @@ L 710.28 272.991797
 " style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_34">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #1757ac" transform="translate(361.923397 148.032598)">CS engineering graduates 2025-26</text>
-    <text style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #1757ac" transform="translate(361.923397 156.434512)">projected 308-382k</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #1757ac" transform="translate(361.923397 148.032598)">Computer engineering graduates in 2025-26,</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #1757ac" transform="translate(361.923397 156.434512)">our forecast: 308-382k</text>
    </g>
    <g id="text_35">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="356.393927" y="39.602812" transform="rotate(-0 356.393927 39.602812)">Fresher hiring: competing estimates (not one series)</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="356.393927" y="39.602812" transform="rotate(-0 356.393927 39.602812)">Freshers hired by IT in a year: the counts disagree</text>
    </g>
    <g id="legend_2">
     <g id="line2d_81">
      <g>
-      <use xlink:href="#m651a6f556e" x="574.66675" y="54.50975" style="fill: #ffffff; stroke: #257de0; stroke-width: 1.5"/>
+      <use xlink:href="#m651a6f556e" x="587.303063" y="54.50975" style="fill: #ffffff; stroke: #257de0; stroke-width: 1.5"/>
      </g>
     </g>
     <g id="text_36">
-     <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="586.90675" y="56.88975" transform="rotate(-0 586.90675 56.88975)">Xpheno (IT sector, all degrees)</text>
+     <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="599.543063" y="56.88975" transform="rotate(-0 599.543063 56.88975)">Xpheno (IT sector, all degrees)</text>
     </g>
     <g id="line2d_82">
      <g>
-      <use xlink:href="#m19343dc6f6" x="574.66675" y="64.710281" style="fill: #ffffff; stroke: #f47230; stroke-width: 1.5; stroke-linejoin: miter"/>
+      <use xlink:href="#m19343dc6f6" x="587.303063" y="64.710281" style="fill: #ffffff; stroke: #f47230; stroke-width: 1.5; stroke-linejoin: miter"/>
      </g>
     </g>
     <g id="text_37">
-     <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="586.90675" y="67.090281" transform="rotate(-0 586.90675 67.090281)">TeamLease (engineering)</text>
+     <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="599.543063" y="67.090281" transform="rotate(-0 599.543063 67.090281)">TeamLease (engineering)</text>
     </g>
     <g id="line2d_83">
      <g>
-      <use xlink:href="#md22d9e2687" x="574.66675" y="74.910812" style="fill: #ffffff; stroke: #ee7fac; stroke-width: 1.5; stroke-linejoin: miter"/>
+      <use xlink:href="#md22d9e2687" x="587.303063" y="74.910812" style="fill: #ffffff; stroke: #ee7fac; stroke-width: 1.5; stroke-linejoin: miter"/>
      </g>
     </g>
     <g id="text_38">
-     <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="586.90675" y="77.290812" transform="rotate(-0 586.90675 77.290812)">HAN Digital (IT-BPM, grade D)</text>
+     <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="599.543063" y="77.290812" transform="rotate(-0 599.543063 77.290812)">HAN Digital (weak source)</text>
     </g>
     <g id="line2d_84">
      <g>
-      <use xlink:href="#m648d8f3863" x="574.66675" y="85.111344" style="fill: #ffffff; stroke: #00b894; stroke-width: 1.5; stroke-linejoin: miter"/>
+      <use xlink:href="#m648d8f3863" x="587.303063" y="85.111344" style="fill: #ffffff; stroke: #00b894; stroke-width: 1.5; stroke-linejoin: miter"/>
      </g>
     </g>
     <g id="text_39">
-     <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="586.90675" y="87.491344" transform="rotate(-0 586.90675 87.491344)">Disclosed company sum (PARTIAL)</text>
+     <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="599.543063" y="87.491344" transform="rotate(-0 599.543063 87.491344)">Added up from 3-5 companies</text>
     </g>
     <g id="line2d_85">
      <g>
-      <use xlink:href="#mbd3cd15570" x="574.66675" y="95.311875" style="fill: #ffffff; stroke: #9c9c9c; stroke-width: 1.5; stroke-linejoin: miter"/>
+      <use xlink:href="#mbd3cd15570" x="587.303063" y="95.311875" style="fill: #ffffff; stroke: #9c9c9c; stroke-width: 1.5; stroke-linejoin: miter"/>
      </g>
     </g>
     <g id="text_40">
-     <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="586.90675" y="97.691875" transform="rotate(-0 586.90675 97.691875)">Quess (UNVERIFIED)</text>
+     <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="599.543063" y="97.691875" transform="rotate(-0 599.543063 97.691875)">Quess (not verified)</text>
     </g>
    </g>
   </g>
   <g id="text_41">
-   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="7.2" y="13.438125" transform="rotate(-0 7.2 13.438125)">Graduate supply versus IT fresher hiring</text>
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="7.2" y="13.438125" transform="rotate(-0 7.2 13.438125)">Graduates and fresher jobs, by who is counting</text>
   </g>
   <g id="text_42">
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 325.234023)">Source: AICTE statistics via AIU (A); Xpheno, TeamLease via Business Today/AIM (B/C); HAN Digital (D); company disclosures (B/C); fresher_hiring_estimates.csv.</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 333.395883)">Note: Estimates differ in scope (gross intake vs engineering jobs vs IT-BPM) and are NOT reconciled; the bottom-up sum covers 3-5 firms only. Vertical lines show ranges;</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 341.557742)">hollow = estimate/plan; FY27 bars are this project's scenarios (P10-P90).</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 333.395883)">Note: Each source counts something different, so do not join the dots. Vertical lines show ranges; hollow = estimate or plan. The coloured bars at FY27 are our forecast.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 341.557742)">Orange = bad case, blue = most likely, green = good case.</text>
   </g>
  </g>
  <defs>

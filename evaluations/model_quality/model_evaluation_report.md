@@ -83,7 +83,7 @@ Least-squares segmentation (BIC-selected):
 Verdicts (statistical regime description only; causes are not established):
 - **2020 (COVID and the boom):** ICT exports growth accelerated (growth-mean Chow p=0.026, which fails Bonferroni; before/after mean growth 5.3% -> 13.6%). LOW-MODERATE.
 - **2022-2023 (correction):** company headcount growth slowed sharply (Infosys growth-mean p=0.043 at 2023; mean growth 10.8% -> 1.1%; segmentation picks 2022 for Infosys and Wipro; Cognizant's recursive CUSUM leaves its band in 2023). Consistent with the FY24 multi-firm decline. MODERATE that a break occurred; none survives a Bonferroni correction.
-- **US software postings (monthly):** BIC selects regimes starting 2020-08, 2021-11, 2022-11, 2023-12 and 2025-03. The decline regime begins in Nov 2022, which coincides with both the Fed's hiking cycle and ChatGPT's release, so the two cannot be separated. HIGH that a break occurred; INSUFFICIENT EVIDENCE on its cause.
+- **US software postings (monthly):** BIC selects regimes starting 2020-08, 2021-11, 2022-11, 2023-12 and 2025-03. The peak was February 2022, and postings were already 36% lower in November 2022; ChatGPT came out on the 30th, so it cannot have started the fall. What it added later cannot be separated from the Fed's rate rises. HIGH that a break occurred; INSUFFICIENT EVIDENCE on its cause.
 - **Not testable:** 2010-13, 2014-16 and 2017-19 on Indian labour data (no long series), and NASSCOM net additions or startup funding (too few points; before/after levels only).
 
 ## 4. Econometrics

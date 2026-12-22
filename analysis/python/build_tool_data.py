@@ -630,7 +630,7 @@ def build_honesty() -> dict:
 def main() -> int:
     data = {
         "meta": {
-            "title": "Fresher market explainer",
+            "title": "Where CS freshers get hired in India: student tool",
             "data_cutoff": DATA_CUTOFF,
             "repo_url": REPO_URL,
             "blob": BLOB,

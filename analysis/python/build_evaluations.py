@@ -85,9 +85,9 @@ FINDINGS = [
     ("Indian startup funding fell ~75% from its 2021 spike to 2023, back to about its 2017-2020 level (~$10-14bn), and has stayed there", "HIGH",
      "Inc42 and Tracxn agree on the direction and rough level",
      "Startup funding crashed after 2021 and has stayed low"),
-    ("US software-development postings fell ~65% from the 2022 peak and have recovered only slowly since 2025", "HIGH",
+    ("US software-development postings fell 73% from February 2022 to March 2025 and were still 64% below that peak in December 2026", "HIGH",
      "Indeed Hiring Lab (B), 83 monthly points (US, not India)",
-     "US software job ads fell by about two-thirds and are recovering slowly"),
+     "US software job ads fell by almost three-quarters and are recovering slowly"),
     ("Industry revenue now grows ~2.5-3x faster than headcount (elasticity ~0.3-0.4, down from ~0.65-0.75 in FY22-23)", "MODERATE",
      "NASSCOM growth pairs (B); only 4 years; restatement break in FY25",
      "Tech revenue now grows much faster than the number of staff"),
@@ -460,8 +460,9 @@ def model_report(summ: pd.DataFrame) -> str:
         "- **2020 (COVID and the boom):** ICT exports growth accelerated (growth-mean Chow p=0.026, which fails Bonferroni; before/after mean growth 5.3% -> 13.6%). LOW-MODERATE.",
         "- **2022-2023 (correction):** company headcount growth slowed sharply (Infosys growth-mean p=0.043 at 2023; mean growth 10.8% -> 1.1%; segmentation picks 2022 for Infosys and Wipro; Cognizant's recursive CUSUM leaves its band in 2023). "
         "Consistent with the FY24 multi-firm decline. MODERATE that a break occurred; none survives a Bonferroni correction.",
-        "- **US software postings (monthly):** BIC selects regimes starting 2020-08, 2021-11, 2022-11, 2023-12 and 2025-03. The decline regime begins in Nov 2022, "
-        "which coincides with both the Fed's hiking cycle and ChatGPT's release, so the two cannot be separated. HIGH that a break occurred; INSUFFICIENT EVIDENCE on its cause.",
+        "- **US software postings (monthly):** BIC selects regimes starting 2020-08, 2021-11, 2022-11, 2023-12 and 2025-03. The peak was February 2022, and postings were already 36% lower "
+        "in November 2022; ChatGPT came out on the 30th, so it cannot have started the fall. What it added later cannot be separated from the Fed's rate rises. "
+        "HIGH that a break occurred; INSUFFICIENT EVIDENCE on its cause.",
         "- **Not testable:** 2010-13, 2014-16 and 2017-19 on Indian labour data (no long series), and NASSCOM net additions or startup funding (too few points; before/after levels only).", "",
         "## 4. Econometrics", "",
         "See `analysis/outputs/econometrics_summary.md`. Only E8 (US postings vs the Fed rate, n=71) has a usable sample, and it is confounded. "

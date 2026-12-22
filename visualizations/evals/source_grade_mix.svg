@@ -148,7 +148,7 @@ L 562.346786 31.682812
      </g>
     </g>
     <g id="text_8">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="415.925" y="309.596484" transform="rotate(-0 415.925 309.596484)">Distinct source URLs (a source can serve several topics)</text>
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="415.925" y="309.596484" transform="rotate(-0 415.925 309.596484)">Number of sources (one source can count for several topics)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -1420,57 +1420,57 @@ L 602.28 283.757891
    </g>
    <g id="legend_1">
     <g id="patch_105">
-     <path d="M 473.493281 241.454375 
-L 488.493281 241.454375 
-L 488.493281 236.204375 
-L 473.493281 236.204375 
+     <path d="M 456.584297 241.454375 
+L 471.584297 241.454375 
+L 471.584297 236.204375 
+L 456.584297 236.204375 
 z
 " style="fill: #0e3d7e; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
     </g>
     <g id="text_59">
-     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="494.493281" y="241.454375" transform="rotate(-0 494.493281 241.454375)">A primary</text>
+     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="477.584297" y="241.454375" transform="rotate(-0 477.584297 241.454375)">A: official data, company filings</text>
     </g>
     <g id="patch_106">
-     <path d="M 473.493281 252.704961 
-L 488.493281 252.704961 
-L 488.493281 247.454961 
-L 473.493281 247.454961 
+     <path d="M 456.584297 252.704961 
+L 471.584297 252.704961 
+L 471.584297 247.454961 
+L 456.584297 247.454961 
 z
 " style="fill: #1b64be; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
     </g>
     <g id="text_60">
-     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="494.493281" y="252.704961" transform="rotate(-0 494.493281 252.704961)">B research/reputable press</text>
+     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="477.584297" y="252.704961" transform="rotate(-0 477.584297 252.704961)">B: research, major newspapers</text>
     </g>
     <g id="patch_107">
-     <path d="M 473.493281 263.955547 
-L 488.493281 263.955547 
-L 488.493281 258.705547 
-L 473.493281 258.705547 
+     <path d="M 456.584297 263.955547 
+L 471.584297 263.955547 
+L 471.584297 258.705547 
+L 456.584297 258.705547 
 z
 " style="fill: #338ced; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
     </g>
     <g id="text_61">
-     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="494.493281" y="263.955547" transform="rotate(-0 494.493281 263.955547)">C secondary/aggregator</text>
+     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="477.584297" y="263.955547" transform="rotate(-0 477.584297 263.955547)">C: second-hand</text>
     </g>
     <g id="patch_108">
-     <path d="M 473.493281 275.206133 
-L 488.493281 275.206133 
-L 488.493281 269.956133 
-L 473.493281 269.956133 
+     <path d="M 456.584297 275.206133 
+L 471.584297 275.206133 
+L 471.584297 269.956133 
+L 456.584297 269.956133 
 z
 " style="fill: #84b9f3; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
     </g>
     <g id="text_62">
-     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="494.493281" y="275.206133" transform="rotate(-0 494.493281 275.206133)">D unverified</text>
+     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="477.584297" y="275.206133" transform="rotate(-0 477.584297 275.206133)">D: not verified</text>
     </g>
    </g>
   </g>
   <g id="text_63">
-   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">Source grade mix by research topic</text>
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">How good are the sources, topic by topic?</text>
   </g>
   <g id="text_64">
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 333.395883)">Source: evaluations/source_quality/source_coverage_matrix.csv (built from research/source_registry/source_registry.csv).</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 341.557742)">Note: 998 distinct URLs: A 290, B 427, C 264, D 17. Event and policy registers are ungraded for some rows.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 341.557742)">Note: 998 different sources: A 290, B 427, C 264, D 17. Some sources in the event and policy lists have no grade.</text>
   </g>
  </g>
  <defs>

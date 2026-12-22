@@ -9,7 +9,7 @@ description = "Evidence-graded open data on the Indian CS graduate job market (2
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE", "LICENSE-DATA.md"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [{ name = "Ahilan Bhattacharya" }, { name = "Market-Trend contributors" }]
 keywords = ["india", "labour market", "computer science graduates", "it services", "gcc", "open data", "forecasting"]
 classifiers = [

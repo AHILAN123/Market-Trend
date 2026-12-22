@@ -358,7 +358,7 @@ L 602.28 233.675
   <g id="text_24">
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 282.250023)">Source: Company filings and press (A-C); AISHE, Ministry of Education (A); our forecast.</text>
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 290.411883)">Note: TCS, Infosys, Wipro and HCLTech. This measures crowding, not your chance of a job: these firms also hire from other branches and degrees, and there are other</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 298.573742)">employers. Hatched = uses our forecast: of graduates for FY26, and of both graduates and jobs for FY27.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 298.573742)">employers. Striped = uses our forecast: of graduates for FY26, and of both graduates and jobs for FY27.</text>
   </g>
  </g>
  <defs>

@@ -120,7 +120,7 @@ The most realistic ones in our data are the India tech offices of banks and othe
 
 ### What will the job market look like for the 2027 batch?
 
-Our forecast: about the same as 2026, with more people competing. We expect the six largest IT firms to hire about 80,000 freshers in FY27 (range 64,000 to 92,000), against 90,894 in FY26.
+Our forecast: about the same as 2026, with more people competing. We expect the six largest IT firms to hire about 80,000 freshers in FY27 (range 64,000 to 92,000), against 90,894 in FY26. Some recruiters expect 5 to 23% more.
 
 > **Our view:** Don't wait for a boom to save you. Start early, apply wide, and treat anything above our range as a bonus.
 

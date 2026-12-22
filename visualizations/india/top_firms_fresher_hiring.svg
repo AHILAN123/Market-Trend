@@ -354,7 +354,7 @@ L 505.978356 45.602813
      </g>
      <g id="text_22">
       <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(496.144606 285.713906)">FY27</text>
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(480.280231 295.316094)">conservative</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(487.981481 295.316094)">bad case</text>
      </g>
     </g>
     <g id="xtick_9">
@@ -370,7 +370,7 @@ L 587.699013 45.602813
      </g>
      <g id="text_23">
       <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(577.865263 285.713906)">FY27</text>
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(578.163388 295.316094)">base</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(566.095888 295.316094)">most likely</text>
      </g>
     </g>
     <g id="xtick_10">
@@ -386,7 +386,7 @@ L 669.419671 45.602813
      </g>
      <g id="text_24">
       <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(659.585921 285.713906)">FY27</text>
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(649.783421 295.316094)">optimistic</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(648.979046 295.316094)">good case</text>
      </g>
     </g>
    </g>
@@ -737,7 +737,7 @@ L 710.28 271.835
     <text style="font-size: 7px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(430.836725 193.20405)">by Sep 2026</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="358.881172" y="39.602813" transform="rotate(-0 358.881172 39.602813)">Six firms, FY27 scenarios (projected)</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="358.881172" y="39.602813" transform="rotate(-0 358.881172 39.602813)">Six firms: FY26, and our forecast for FY27</text>
    </g>
    <g id="legend_1">
     <g id="patch_38">
@@ -813,7 +813,7 @@ z
   </g>
   <g id="text_45">
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 319.067883)">Source: Company filings, earnings calls and press (A-C); firms_it_services.csv; firm_fresher_forecast.csv.</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 327.229742)">Note: Right panel adds Tech Mahindra and LTM. Black lines show P10-P90 within a scenario. Counts are all degrees, not CS only.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 327.229742)">Note: The right side adds Tech Mahindra and LTM. Black lines show the middle 80% of our model runs. Counts cover all degrees, not only CS.</text>
   </g>
  </g>
  <defs>

@@ -204,10 +204,16 @@ def main() -> int:
             if head + "\n" != stamp(rest):
                 print(f"{target} was edited by hand. Move those edits into blog.md, then run this again with --force.")
                 return 1
-        charts(figures())
-        out = page(text, (site / "blogs.html").read_text(encoding="utf-8"), site)
+        f = figures()
+        charts(f)
+        listing = site / "blogs.html"  # the list of posts quotes three counts; keep them up to date
+        cards = listing.read_text(encoding="utf-8")
+        cards = re.sub(r"[\d,]+\+ data points from [\d,]+\+ sources", f"{f['points'] // 100 * 100:,}+ data points from {f['sources'] // 10 * 10}+ sources", cards)
+        cards = re.sub(r"\d+ questions, answered", f"{f['questions']} questions, answered", cards)
+        listing.write_text(cards, encoding="utf-8")
+        out = page(text, cards, site)
         target.write_text(stamp(out) + out, encoding="utf-8")
-        print(f"Built {target}")
+        print(f"Built {target} and updated the counts in {listing.name}")
     return 0
 
 

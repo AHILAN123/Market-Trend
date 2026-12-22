@@ -1,6 +1,6 @@
 # The student tool
 
-One page for students who will look for a first tech job in India in 2027. Open [`index.html`](index.html) in any browser: download the file and double-click it. It works offline and sends nothing anywhere.
+One page for students who will look for a first tech job in India in 2027. **[Open it now](https://htmlpreview.github.io/?https://github.com/AHILAN123/Market-Trend/blob/main/tool/index.html)** through htmlpreview, a free viewer for pages stored on GitHub. Or download [`index.html`](index.html) and double-click it: it works offline and sends nothing anywhere.
 
 You pick your college type, your branch and the sectors you like. The page then shows:
 

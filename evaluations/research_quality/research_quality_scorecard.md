@@ -80,7 +80,7 @@ Ratings: HIGH, MODERATE, LOW, INSUFFICIENT EVIDENCE.
 | India ICT services exports kept growing in 2010-2025 (~9% nominal CAGR, faster after 2020) | HIGH | World Bank WDI (A), 16 contiguous years |
 | FY24 brought the first multi-firm headcount decline at the top Indian IT firms in ~20 years (TCS+Infosys+Wipro -63,759) | HIGH | Several B-grade outlets consistent with company figures |
 | Indian startup funding fell ~75% from its 2021 spike to 2023, back to about its 2017-2020 level (~$10-14bn), and has stayed there | HIGH | Inc42 and Tracxn agree on the direction and rough level |
-| US software-development postings fell ~65% from the 2022 peak and have recovered only slowly since 2025 | HIGH | Indeed Hiring Lab (B), 83 monthly points (US, not India) |
+| US software-development postings fell 73% from February 2022 to March 2025 and were still 64% below that peak in December 2026 | HIGH | Indeed Hiring Lab (B), 83 monthly points (US, not India) |
 | Industry revenue now grows ~2.5-3x faster than headcount (elasticity ~0.3-0.4, down from ~0.65-0.75 in FY22-23) | MODERATE | NASSCOM growth pairs (B); only 4 years; restatement break in FY25 |
 | IT-services fresher intake fell roughly 60-80% from the FY22 peak and has been flat since FY25 | MODERATE | Xpheno (B, method undisclosed) is consistent in direction with company data; the level is uncertain to +/-50% |
 | Computer engineering enrolment nearly doubled from 2019-20 (9.4 lakh) to 2023-24 (17.9 lakh), so graduate numbers will keep rising | HIGH | AISHE (A), 12 years; some of the rise may be better college coverage |

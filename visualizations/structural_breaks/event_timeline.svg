@@ -30,26 +30,26 @@ z
   <g id="axes_1">
    <g id="patch_2">
     <path d="M 19.8 836.358763 
-L 703.967195 836.358763 
-L 703.967195 34.635635 
-L 19.8 34.635635 
+L 710.28 836.358763 
+L 710.28 34.193994 
+L 19.8 34.193994 
 z
 " style="fill: #ffffff"/>
    </g>
    <g id="patch_3">
-    <path d="M 638.048087 836.358763 
-L 703.967195 836.358763 
-L 703.967195 34.635635 
-L 638.048087 34.635635 
+    <path d="M 643.752657 836.358763 
+L 710.28 836.358763 
+L 710.28 34.193994 
+L 643.752657 34.193994 
 z
-" clip-path="url(#p02bb8a45e1)" style="fill: #f2f2f2; stroke: #f2f2f2; stroke-linejoin: miter"/>
+" clip-path="url(#p9bc7d172ff)" style="fill: #f2f2f2; stroke: #f2f2f2; stroke-linejoin: miter"/>
    </g>
    <g id="matplotlib.axis_1">
     <g id="xtick_1">
      <g id="line2d_1">
       <path d="M 19.8 836.358763 
-L 19.8 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+L 19.8 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_2">
       <defs>
@@ -67,160 +67,160 @@ L 0 3.5
     </g>
     <g id="xtick_2">
      <g id="line2d_3">
-      <path d="M 85.005505 836.358763 
-L 85.005505 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 85.607155 836.358763 
+L 85.607155 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_4">
       <g>
-       <use xlink:href="#m332a4d2d56" x="85.005505" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+       <use xlink:href="#m332a4d2d56" x="85.607155" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_2">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="85.005505" y="849.436888" transform="rotate(-0 85.005505 849.436888)">2010</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="85.607155" y="849.436888" transform="rotate(-0 85.607155 849.436888)">2010</text>
      </g>
     </g>
     <g id="xtick_3">
      <g id="line2d_5">
-      <path d="M 150.121809 836.358763 
-L 150.121809 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 151.324287 836.358763 
+L 151.324287 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_6">
       <g>
-       <use xlink:href="#m332a4d2d56" x="150.121809" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+       <use xlink:href="#m332a4d2d56" x="151.324287" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_3">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="150.121809" y="849.436888" transform="rotate(-0 150.121809 849.436888)">2012</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="151.324287" y="849.436888" transform="rotate(-0 151.324287 849.436888)">2012</text>
      </g>
     </g>
     <g id="xtick_4">
      <g id="line2d_7">
-      <path d="M 215.327313 836.358763 
-L 215.327313 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 217.131442 836.358763 
+L 217.131442 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_8">
       <g>
-       <use xlink:href="#m332a4d2d56" x="215.327313" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+       <use xlink:href="#m332a4d2d56" x="217.131442" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_4">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="215.327313" y="849.436888" transform="rotate(-0 215.327313 849.436888)">2014</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="217.131442" y="849.436888" transform="rotate(-0 217.131442 849.436888)">2014</text>
      </g>
     </g>
     <g id="xtick_5">
      <g id="line2d_9">
-      <path d="M 280.443617 836.358763 
-L 280.443617 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 282.848574 836.358763 
+L 282.848574 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_10">
       <g>
-       <use xlink:href="#m332a4d2d56" x="280.443617" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+       <use xlink:href="#m332a4d2d56" x="282.848574" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="280.443617" y="849.436888" transform="rotate(-0 280.443617 849.436888)">2016</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="282.848574" y="849.436888" transform="rotate(-0 282.848574 849.436888)">2016</text>
      </g>
     </g>
     <g id="xtick_6">
      <g id="line2d_11">
-      <path d="M 345.649122 836.358763 
-L 345.649122 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 348.655729 836.358763 
+L 348.655729 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_12">
       <g>
-       <use xlink:href="#m332a4d2d56" x="345.649122" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+       <use xlink:href="#m332a4d2d56" x="348.655729" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_6">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="345.649122" y="849.436888" transform="rotate(-0 345.649122 849.436888)">2018</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="348.655729" y="849.436888" transform="rotate(-0 348.655729 849.436888)">2018</text>
      </g>
     </g>
     <g id="xtick_7">
      <g id="line2d_13">
-      <path d="M 410.765426 836.358763 
-L 410.765426 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 414.37286 836.358763 
+L 414.37286 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_14">
       <g>
-       <use xlink:href="#m332a4d2d56" x="410.765426" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+       <use xlink:href="#m332a4d2d56" x="414.37286" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_7">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="410.765426" y="849.436888" transform="rotate(-0 410.765426 849.436888)">2020</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="414.37286" y="849.436888" transform="rotate(-0 414.37286 849.436888)">2020</text>
      </g>
     </g>
     <g id="xtick_8">
      <g id="line2d_15">
-      <path d="M 475.97093 836.358763 
-L 475.97093 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 480.180016 836.358763 
+L 480.180016 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_16">
       <g>
-       <use xlink:href="#m332a4d2d56" x="475.97093" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+       <use xlink:href="#m332a4d2d56" x="480.180016" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_8">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="475.97093" y="849.436888" transform="rotate(-0 475.97093 849.436888)">2022</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="480.180016" y="849.436888" transform="rotate(-0 480.180016 849.436888)">2022</text>
      </g>
     </g>
     <g id="xtick_9">
      <g id="line2d_17">
-      <path d="M 541.087235 836.358763 
-L 541.087235 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 545.897147 836.358763 
+L 545.897147 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_18">
       <g>
-       <use xlink:href="#m332a4d2d56" x="541.087235" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+       <use xlink:href="#m332a4d2d56" x="545.897147" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_9">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="541.087235" y="849.436888" transform="rotate(-0 541.087235 849.436888)">2024</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="545.897147" y="849.436888" transform="rotate(-0 545.897147 849.436888)">2024</text>
      </g>
     </g>
     <g id="xtick_10">
      <g id="line2d_19">
-      <path d="M 606.292739 836.358763 
-L 606.292739 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 611.704302 836.358763 
+L 611.704302 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_20">
       <g>
-       <use xlink:href="#m332a4d2d56" x="606.292739" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+       <use xlink:href="#m332a4d2d56" x="611.704302" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_10">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="606.292739" y="849.436888" transform="rotate(-0 606.292739 849.436888)">2026</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="611.704302" y="849.436888" transform="rotate(-0 611.704302 849.436888)">2026</text>
      </g>
     </g>
     <g id="xtick_11">
      <g id="line2d_21">
-      <path d="M 671.409043 836.358763 
-L 671.409043 34.635635 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
+      <path d="M 677.421434 836.358763 
+L 677.421434 34.193994 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.6; stroke-linecap: square"/>
      </g>
      <g id="line2d_22">
       <g>
-       <use xlink:href="#m332a4d2d56" x="671.409043" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
+       <use xlink:href="#m332a4d2d56" x="677.421434" y="836.358763" style="fill: #666666; stroke: #666666; stroke-width: 0.8"/>
       </g>
      </g>
      <g id="text_11">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="671.409043" y="849.436888" transform="rotate(-0 671.409043 849.436888)">2028</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="677.421434" y="849.436888" transform="rotate(-0 677.421434 849.436888)">2028</text>
      </g>
     </g>
    </g>
    <g id="matplotlib.axis_2"/>
    <g id="line2d_23">
-    <path d="M 19.8 40.740126 
-L 703.967195 40.740126 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+    <path d="M 19.8 40.301848 
+L 710.28 40.301848 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_24">
     <defs>
@@ -236,18 +236,18 @@ C -1.428845 2.460243 -0.729309 2.75 0 2.75
 z
 " style="stroke: #338ced"/>
     </defs>
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="41.564902" y="57.018768" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="41.765726" y="56.589457" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_25">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="49.68214" y="67.192919" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="49.957862" y="66.769213" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_26">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="85.005505" y="77.367071" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="85.607155" y="76.948969" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_27">
@@ -264,13 +264,13 @@ C -1.428845 2.460243 -0.729309 2.75 0 2.75
 z
 " style="stroke: #1757ac"/>
     </defs>
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="193.473211" y="87.541222" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="195.075692" y="87.128725" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_28">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="228.796576" y="97.715373" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="230.724986" y="97.308481" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_29">
@@ -287,103 +287,103 @@ C -1.428845 2.460243 -0.729309 2.75 0 2.75
 z
 " style="stroke: #84b9f3"/>
     </defs>
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="277.678404" y="107.889525" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="280.057846" y="107.488237" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_30">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="295.96449" y="118.063676" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="298.512657" y="117.667993" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_31">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="321.119007" y="128.237827" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="323.899275" y="127.847749" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_32">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="361.794397" y="138.411979" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="364.949977" y="138.027505" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_33">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="394.352549" y="148.58613" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="397.808542" y="148.207261" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_34">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="410.765426" y="158.760282" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="414.37286" y="158.387017" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_35">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="416.117451" y="168.934433" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="419.774269" y="168.566773" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_36">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="424.323889" y="179.108584" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="428.056428" y="178.746529" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_37">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="475.97093" y="189.282736" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="480.180016" y="188.926285" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_38">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="480.787753" y="199.456887" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="485.041283" y="199.106041" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_39">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="481.233755" y="209.631038" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="485.4914" y="209.285797" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_40">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="489.440193" y="219.80519" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="493.773559" y="219.465553" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_41">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="500.857847" y="229.979341" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="505.296563" y="229.645308" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_42">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="503.087857" y="240.153493" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="507.54715" y="239.825064" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_43">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="505.674669" y="250.327644" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="510.157831" y="250.00482" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_44">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="513.791907" y="260.501795" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="518.349966" y="260.184576" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_45">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="541.087235" y="270.675947" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="545.897147" y="270.364332" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_46">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="554.645698" y="280.850098" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="559.580714" y="280.544088" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_47">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="560.086923" y="291.024249" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="565.072146" y="290.723844" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_48">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="581.851825" y="301.198401" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="587.037872" y="300.9036" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_49">
@@ -400,510 +400,510 @@ C -1.428845 2.460243 -0.729309 2.75 0 2.75
 z
 " style="stroke: #666666"/>
     </defs>
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m9909e79d2d" x="595.410288" y="311.372552" style="fill: #d0d0d0; stroke: #666666"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m9909e79d2d" x="600.721439" y="311.083356" style="fill: #d0d0d0; stroke: #666666"/>
     </g>
    </g>
    <g id="line2d_50">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="597.015896" y="321.546704" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="602.341862" y="321.263112" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_51">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="609.057952" y="331.720855" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="614.49503" y="331.442868" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_52">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="611.377163" y="341.895006" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="616.83564" y="341.622624" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_53">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="611.555564" y="352.069158" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="617.015687" y="351.80238" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_54">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="619.762002" y="362.243309" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="625.297846" y="361.982136" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_55">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m9909e79d2d" x="633.409666" y="372.41746" style="fill: #d0d0d0; stroke: #666666"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m9909e79d2d" x="639.071437" y="372.161892" style="fill: #d0d0d0; stroke: #666666"/>
     </g>
    </g>
    <g id="line2d_56">
-    <path d="M 19.8 376.487121 
-L 703.967195 376.487121 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+    <path d="M 19.8 376.233794 
+L 710.28 376.233794 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_57">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="52.447352" y="392.765763" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="52.748589" y="392.521404" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_58">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="52.447352" y="402.939915" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="52.748589" y="402.70116" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_59">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="109.178817" y="413.114066" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="110.003515" y="412.880916" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_60">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="264.030741" y="423.288217" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="266.284256" y="423.060672" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_61">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="281.781624" y="433.462369" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="284.198926" y="433.240427" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_62">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="289.452859" y="443.63652" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="291.940944" y="443.420183" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_63">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="302.565321" y="453.810671" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="305.174394" y="453.599939" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_64">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="308.274147" y="463.984823" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="310.935896" y="463.779695" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_65">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="321.119007" y="474.158974" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="323.899275" y="473.959451" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_66">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="329.236245" y="484.333126" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="332.091411" y="484.139207" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_67">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="353.677159" y="494.507277" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="356.757841" y="494.318963" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_68">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="367.324823" y="504.681428" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="370.531432" y="504.498719" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_69">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="410.765426" y="514.85558" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="414.37286" y="514.678475" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_70">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="410.765426" y="525.029731" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="414.37286" y="524.858231" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_71">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="429.497513" y="535.203882" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="433.277789" y="535.037987" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_72">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="438.328355" y="545.378034" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="442.190112" y="545.217743" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_73">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="451.440816" y="555.552185" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="455.423562" y="555.397499" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_74">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="473.205718" y="565.726337" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="477.389288" y="565.577255" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_75">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="474.454523" y="575.900488" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="478.649617" y="575.757011" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_76">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="500.322644" y="586.074639" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="504.756422" y="585.936767" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_77">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="516.55712" y="596.248791" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="521.140694" y="596.116523" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_78">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="520.660339" y="606.422942" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="525.281773" y="606.296279" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_79">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="546.974462" y="616.597093" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="551.838696" y="616.476035" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_80">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="569.898969" y="626.771245" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="574.974728" y="626.655791" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_81">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="576.4998" y="636.945396" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="581.636464" y="636.835546" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_82">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="581.762625" y="647.119548" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="586.947849" y="647.015302" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_83">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="589.879862" y="657.293699" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="595.139984" y="657.195058" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_84">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="592.199073" y="667.46785" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="597.480595" y="667.374814" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_85">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="592.645075" y="677.642002" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="597.930712" y="677.55457" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_86">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="602.011119" y="687.816153" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="607.383176" y="687.734326" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_87">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="602.635522" y="697.990304" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="608.01334" y="697.914082" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_88">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="609.057952" y="708.164456" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="614.49503" y="708.093838" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_89">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="622.438014" y="718.338607" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="627.99855" y="718.273594" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_90">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="630.644453" y="728.512759" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="636.280709" y="728.45335" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_91">
-    <path d="M 19.8 732.582419 
-L 703.967195 732.582419 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+    <path d="M 19.8 732.525252 
+L 710.28 732.525252 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_92">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="573.734587" y="748.861061" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="578.845737" y="748.812862" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_93">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="573.734587" y="759.035213" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="578.845737" y="758.992618" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_94">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="576.4998" y="769.209364" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="581.636464" y="769.172374" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_95">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#m78b26477ff" x="606.292739" y="779.383515" style="fill: #1757ac; stroke: #1757ac"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#m78b26477ff" x="611.704302" y="779.35213" style="fill: #1757ac; stroke: #1757ac"/>
     </g>
    </g>
    <g id="line2d_96">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="606.292739" y="789.557667" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="611.704302" y="789.531886" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_97">
-    <path d="M 19.8 793.627327 
-L 703.967195 793.627327 
-" clip-path="url(#p02bb8a45e1)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
+    <path d="M 19.8 793.603788 
+L 710.28 793.603788 
+" clip-path="url(#p9bc7d172ff)" style="fill: none; stroke: #e6e6e6; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_98">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mde0f506a13" x="638.850891" y="809.90597" style="fill: #338ced; stroke: #338ced"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mde0f506a13" x="644.562868" y="809.891398" style="fill: #338ced; stroke: #338ced"/>
     </g>
    </g>
    <g id="line2d_99">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="644.113716" y="820.080121" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="649.874253" y="820.071154" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="line2d_100">
-    <g clip-path="url(#p02bb8a45e1)">
-     <use xlink:href="#mf4d57fd295" x="650.625346" y="830.254272" style="fill: #84b9f3; stroke: #84b9f3"/>
+    <g clip-path="url(#p9bc7d172ff)">
+     <use xlink:href="#mf4d57fd295" x="656.445966" y="830.25091" style="fill: #84b9f3; stroke: #84b9f3"/>
     </g>
    </g>
    <g id="patch_4">
     <path d="M 19.8 836.358763 
-L 703.967195 836.358763 
+L 710.28 836.358763 
 " style="fill: none; stroke: #9c9c9c; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
    </g>
    <g id="text_12">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="22.565213" y="48.792859" transform="rotate(-0 22.565213 48.792859)">GLOBAL EVENTS</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="22.590728" y="48.357944" transform="rotate(-0 22.590728 48.357944)">GLOBAL EVENTS</text>
    </g>
    <g id="text_13">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="48.254933" y="58.655537" transform="rotate(-0 48.254933 58.655537)">GE26 Global financial crisis (Lehman Brothers collapse)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="48.517486" y="58.226227" transform="rotate(-0 48.517486 58.226227)">GE26 Global financial crisis (Lehman Brothers collapse)</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="56.372171" y="68.829689" transform="rotate(-0 56.372171 68.829689)">GE01 Post-GFC zero interest rate policy and QE (Fed ZIRP)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="56.709622" y="68.405983" transform="rotate(-0 56.709622 68.405983)">GE01 US interest rates cut to zero</text>
    </g>
    <g id="text_15">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="91.695536" y="79.00384" transform="rotate(-0 91.695536 79.00384)">GE02 Euro-area sovereign debt crisis</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="92.358915" y="78.585739" transform="rotate(-0 92.358915 78.585739)">GE02 Euro-area sovereign debt crisis</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="200.163242" y="89.177992" transform="rotate(-0 200.163242 89.177992)">GE03 US 'taper tantrum' and rupee depreciation</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="201.827452" y="88.765495" transform="rotate(-0 201.827452 88.765495)">GE03 US hints at less easy money; rupee falls</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="235.486607" y="99.352143" transform="rotate(-0 235.486607 99.352143)">GE04 Oil price collapse</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="237.476746" y="98.945251" transform="rotate(-0 237.476746 98.945251)">GE04 Oil price collapse</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="284.368436" y="109.526294" transform="rotate(-0 284.368436 109.526294)">GE05 Fed normalisation (first hiking cycle)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="286.809606" y="109.125007" transform="rotate(-0 286.809606 109.125007)">GE05 US interest rates start to rise</text>
    </g>
    <g id="text_19">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="302.654521" y="119.700446" transform="rotate(-0 302.654521 119.700446)">GE27 Brexit referendum</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="305.264417" y="119.304763" transform="rotate(-0 305.264417 119.304763)">GE27 Brexit referendum</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="314.428976" y="129.874597" transform="rotate(-0 314.428976 129.874597)">GE06 US immigration tightening ('Buy American and Hire [...]</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="317.147515" y="129.484518" transform="rotate(-0 317.147515 129.484518)">GE06 US tightens work visas</text>
    </g>
    <g id="text_21">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="355.104366" y="140.048748" transform="rotate(-0 355.104366 140.048748)">GE07 US-China trade war</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="358.198216" y="139.664274" transform="rotate(-0 358.198216 139.664274)">GE07 US-China trade war</text>
    </g>
    <g id="text_22">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="387.662518" y="150.2229" transform="rotate(-0 387.662518 150.2229)">GE08 Fed 'mid-cycle' cuts</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="391.056782" y="149.84403" transform="rotate(-0 391.056782 149.84403)">GE08 US interest rates cut</text>
    </g>
    <g id="text_23">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="404.075395" y="160.397051" transform="rotate(-0 404.075395 160.397051)">GE28 Global chip shortage</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="407.6211" y="160.023786" transform="rotate(-0 407.6211 160.023786)">GE28 Global chip shortage</text>
    </g>
    <g id="text_24">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="409.42742" y="170.571202" transform="rotate(-0 409.42742 170.571202)">GE09 COVID-19 shock and emergency easing</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="413.022508" y="170.203296" transform="rotate(-0 413.022508 170.203296)">GE09 COVID-19</text>
    </g>
    <g id="text_25">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="417.633858" y="180.745354" transform="rotate(-0 417.633858 180.745354)">GE10 Liquidity-fuelled tech/VC boom</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="421.304668" y="180.383298" transform="rotate(-0 421.304668 180.383298)">GE10 Easy money and a tech boom</text>
    </g>
    <g id="text_26">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="469.280899" y="190.919505" transform="rotate(-0 469.280899 190.919505)">GE25 Sustained rupee depreciation</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="473.428256" y="190.563054" transform="rotate(-0 473.428256 190.563054)">GE25 Rupee keeps falling</text>
    </g>
    <g id="text_27">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="474.097722" y="201.093657" transform="rotate(-0 474.097722 201.093657)">GE11 Russia-Ukraine war energy shock</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="478.289523" y="200.74281" transform="rotate(-0 478.289523 200.74281)">GE11 Russia-Ukraine war energy shock</text>
    </g>
    <g id="text_28">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="474.543724" y="211.267808" transform="rotate(-0 474.543724 211.267808)">GE12 Fed 2022-23 tightening (525bp)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="478.73964" y="210.922566" transform="rotate(-0 478.73964 210.922566)">GE12 US interest rates rise fast</text>
    </g>
    <g id="text_29">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="482.750162" y="221.441959" transform="rotate(-0 482.750162 221.441959)">GE30 AI coding tools become AI coding agents</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="487.021799" y="221.102322" transform="rotate(-0 487.021799 221.102322)">GE30 AI coding tools become agents</text>
    </g>
    <g id="text_30">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="494.167815" y="231.616111" transform="rotate(-0 494.167815 231.616111)">GE13 US advanced-computing/semiconductor export controls</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="498.544803" y="231.282078" transform="rotate(-0 498.544803 231.282078)">GE13 US limits exports of advanced chips</text>
    </g>
    <g id="text_31">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="496.397826" y="241.790262" transform="rotate(-0 496.397826 241.790262)">GE16 Big Tech 'efficiency' layoffs and client cost-cutting</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="500.79539" y="241.461834" transform="rotate(-0 500.79539 241.461834)">GE16 Big Tech layoffs</text>
    </g>
    <g id="text_32">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="498.984638" y="251.964413" transform="rotate(-0 498.984638 251.964413)">GE14 Generative AI shock (ChatGPT release) and AI capital reallocation</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="503.40607" y="251.64159" transform="rotate(-0 503.40607 251.64159)">GE14 ChatGPT comes out</text>
    </g>
    <g id="text_33">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="507.101876" y="262.138565" transform="rotate(-0 507.101876 262.138565)">GE15 US regional bank failures (SVB)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="511.598206" y="261.821346" transform="rotate(-0 511.598206 261.821346)">GE15 US regional bank failures (SVB)</text>
    </g>
    <g id="text_34">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="534.397203" y="272.312716" transform="rotate(-0 534.397203 272.312716)">GE24 AI infrastructure capex boom</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="539.145387" y="272.001102" transform="rotate(-0 539.145387 272.001102)">GE24 Building boom in AI data centres</text>
    </g>
    <g id="text_35">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="547.955667" y="282.486868" transform="rotate(-0 547.955667 282.486868)">GE17 Fed/ECB/RBI easing cycle</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="552.828954" y="282.180858" transform="rotate(-0 552.828954 282.180858)">GE17 Rates cut in the US, Europe and India</text>
    </g>
    <g id="text_36">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="553.396892" y="292.661019" transform="rotate(-0 553.396892 292.661019)">GE29 EU AI Act enters into force</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="558.320386" y="292.360614" transform="rotate(-0 558.320386 292.360614)">GE29 EU AI Act enters into force</text>
    </g>
    <g id="text_37">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="575.161794" y="302.83517" transform="rotate(-0 575.161794 302.83517)">GE18 US tariff escalation on India (up to 50%)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="580.286112" y="302.54037" transform="rotate(-0 580.286112 302.54037)">GE18 US tariffs on India, up to 50%</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="588.720257" y="313.009322" transform="rotate(-0 588.720257 313.009322)">GE20 Proposed US outsourcing tax (HIRE Act)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="593.969679" y="312.720126" transform="rotate(-0 593.969679 312.720126)">GE20 Proposed US tax on outsourcing (HIRE Act)</text>
    </g>
    <g id="text_39">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="590.325865" y="323.183473" transform="rotate(-0 590.325865 323.183473)">GE19 US H-1B $100,000 fee proclamation</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="595.590102" y="322.899882" transform="rotate(-0 595.590102 322.899882)">GE19 US asks $100,000 for new H-1B visas</text>
    </g>
    <g id="text_40">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="602.367921" y="333.357624" transform="rotate(-0 602.367921 333.357624)">GE21 US Supreme Court IEEPA tariff ruling and US-India interim [...]</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="607.74327" y="333.079637" transform="rotate(-0 607.74327 333.079637)">GE21 US Supreme Court tariff ruling; India-US interim deal</text>
    </g>
    <g id="text_41">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="604.687132" y="343.531776" transform="rotate(-0 604.687132 343.531776)">IE11 H-1B wage-weighted lottery</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="610.08388" y="343.259393" transform="rotate(-0 610.08388 343.259393)">IE11 H-1B lottery favours higher pay</text>
    </g>
    <g id="text_42">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="604.865532" y="353.705927" transform="rotate(-0 604.865532 353.705927)">GE22 Middle East war and Strait of Hormuz closure (2026 oil shock)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="610.263927" y="353.439149" transform="rotate(-0 610.263927 353.439149)">GE22 Middle East war closes the Strait of Hormuz</text>
    </g>
    <g id="text_43">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="613.071971" y="363.880079" transform="rotate(-0 613.071971 363.880079)">GE23 2026 global re-tightening (Fed, ECB, RBI hikes)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="618.546086" y="363.618905" transform="rotate(-0 618.546086 363.618905)">GE23 Rates rise again in the US, Europe and India</text>
    </g>
    <g id="text_44">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="626.719634" y="374.05423" transform="rotate(-0 626.719634 374.05423)">IE12 AI share prices fall (Nov 2026)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="632.319677" y="373.798661" transform="rotate(-0 632.319677 373.798661)">IE12 AI share prices fall (Nov 2026)</text>
    </g>
    <g id="text_45">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="22.565213" y="384.539854" transform="rotate(-0 22.565213 384.539854)">INDIA: POLICY, INDUSTRY, SECTOR</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="22.590728" y="384.28989" transform="rotate(-0 22.590728 384.28989)">INDIA: POLICY, COMPANIES, SECTORS</text>
    </g>
    <g id="text_46">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="59.137384" y="394.402533" transform="rotate(-0 59.137384 394.402533)">IE14 Satyam accounting fraud</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="59.500349" y="394.158173" transform="rotate(-0 59.500349 394.158173)">IE14 Satyam accounting fraud</text>
    </g>
    <g id="text_47">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="59.137384" y="404.576684" transform="rotate(-0 59.137384 404.576684)">IE13 Digital public infrastructure build-out (Aadhaar, UPI, [...]</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="59.500349" y="404.337929" transform="rotate(-0 59.500349 404.337929)">IE13 Digital public services (Aadhaar, UPI)</text>
    </g>
    <g id="text_48">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="115.868849" y="414.750835" transform="rotate(-0 115.868849 414.750835)">IP01 Aadhaar unique digital identity</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="116.755275" y="414.517685" transform="rotate(-0 116.755275 414.517685)">IP01 Aadhaar unique digital identity</text>
    </g>
    <g id="text_49">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="270.720772" y="424.924987" transform="rotate(-0 270.720772 424.924987)">IP02 Digital India programme</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="273.036016" y="424.697441" transform="rotate(-0 273.036016 424.697441)">IP02 Digital India programme</text>
    </g>
    <g id="text_50">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="288.471655" y="435.099138" transform="rotate(-0 288.471655 435.099138)">IP03 Startup India (DPIIT recognition, tax/fund-of-funds support)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="290.950686" y="434.877197" transform="rotate(-0 290.950686 434.877197)">IP03 Startup India</text>
    </g>
    <g id="text_51">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="296.142891" y="445.27329" transform="rotate(-0 296.142891 445.27329)">IP04 Unified Payments Interface (UPI)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="298.692704" y="445.056953" transform="rotate(-0 298.692704 445.056953)">IP04 Unified Payments Interface (UPI)</text>
    </g>
    <g id="text_52">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="309.255352" y="455.447441" transform="rotate(-0 309.255352 455.447441)">IE15 Jio launches cheap 4G</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="311.926154" y="455.236709" transform="rotate(-0 311.926154 455.236709)">IE15 Jio launches cheap 4G</text>
    </g>
    <g id="text_53">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="314.964178" y="465.621592" transform="rotate(-0 314.964178 465.621592)">IP05 Demonetisation of INR 500/1000 notes</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="317.687656" y="465.416465" transform="rotate(-0 317.687656 465.416465)">IP05 Rs 500 and 1,000 notes withdrawn</text>
    </g>
    <g id="text_54">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="314.428976" y="475.795744" transform="rotate(-0 314.428976 475.795744)">IE16 Indian IT hiring slump of FY18</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="317.147515" y="475.596221" transform="rotate(-0 317.147515 475.596221)">IE16 Indian IT hiring slump of FY18</text>
    </g>
    <g id="text_55">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="322.546214" y="485.969895" transform="rotate(-0 322.546214 485.969895)">IP06 Goods and Services Tax</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="325.339651" y="485.775977" transform="rotate(-0 325.339651 485.775977)">IP06 Goods and Services Tax</text>
    </g>
    <g id="text_56">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="346.987128" y="496.144046" transform="rotate(-0 346.987128 496.144046)">IE07 GCC expansion</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="350.006081" y="495.955733" transform="rotate(-0 350.006081 495.955733)">IE07 Global companies' offices (GCCs) expand</text>
    </g>
    <g id="text_57">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="360.634792" y="506.318198" transform="rotate(-0 360.634792 506.318198)">IE17 IL&amp;FS default and credit squeeze</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="363.779671" y="506.135489" transform="rotate(-0 363.779671 506.135489)">IE17 IL&amp;FS default; loans dry up</text>
    </g>
    <g id="text_58">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="404.075395" y="516.492349" transform="rotate(-0 404.075395 516.492349)">IE18 Engineering colleges: ban on new ones, then lifted</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="407.6211" y="516.315245" transform="rotate(-0 407.6211 516.315245)">IE18 Engineering colleges: ban on new ones, then lifted</text>
    </g>
    <g id="text_59">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="404.075395" y="526.666501" transform="rotate(-0 404.075395 526.666501)">IE05 EdTech boom and collapse (incl. Byju's)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="407.6211" y="526.495001" transform="rotate(-0 407.6211 526.495001)">IE05 EdTech boom and collapse (incl. Byju's)</text>
    </g>
    <g id="text_60">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="422.807482" y="536.840652" transform="rotate(-0 422.807482 536.840652)">IP07 National Education Policy 2020</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="426.526029" y="536.674756" transform="rotate(-0 426.526029 536.674756)">IP07 National Education Policy 2020</text>
    </g>
    <g id="text_61">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="431.638323" y="547.014803" transform="rotate(-0 431.638323 547.014803)">IE19 Remote work made permanent for outsourcing firms</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="435.438352" y="546.854512" transform="rotate(-0 435.438352 546.854512)">IE19 Remote work made permanent for outsourcing firms</text>
    </g>
    <g id="text_62">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="444.750785" y="557.188955" transform="rotate(-0 444.750785 557.188955)">IE02 Indian IT hiring boom and attrition spike</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="448.671802" y="557.034268" transform="rotate(-0 448.671802 557.034268)">IE02 Indian IT hiring boom</text>
    </g>
    <g id="text_63">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="466.515686" y="567.363106" transform="rotate(-0 466.515686 567.363106)">IE08 India Semiconductor Mission 1.0 and 2.0</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="470.637528" y="567.214024" transform="rotate(-0 470.637528 567.214024)">IE08 India Semiconductor Mission 1.0 and 2.0</text>
    </g>
    <g id="text_64">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="467.764492" y="577.537257" transform="rotate(-0 467.764492 577.537257)">IP09 India Semiconductor Mission (ISM 1.0)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="471.897857" y="577.39378" transform="rotate(-0 471.897857 577.39378)">IP09 India Semiconductor Mission (ISM 1.0)</text>
    </g>
    <g id="text_65">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="493.632613" y="587.711409" transform="rotate(-0 493.632613 587.711409)">IP11 5G commercial rollout</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="498.004662" y="587.573536" transform="rotate(-0 498.004662 587.573536)">IP11 5G commercial rollout</text>
    </g>
    <g id="text_66">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="509.867089" y="597.88556" transform="rotate(-0 509.867089 597.88556)">IE01 Indian IT services headcount contraction (FY24)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="514.388934" y="597.753292" transform="rotate(-0 514.388934 597.753292)">IE01 Indian IT firms shrink (FY24)</text>
    </g>
    <g id="text_67">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="513.970308" y="608.059712" transform="rotate(-0 513.970308 608.059712)">IP08 PLI 2.0 for IT hardware (Rs 17,000 crore)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="518.530013" y="607.933048" transform="rotate(-0 518.530013 607.933048)">IP08 Incentives for making IT hardware (PLI 2.0)</text>
    </g>
    <g id="text_68">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="540.284431" y="618.233863" transform="rotate(-0 540.284431 618.233863)">IP13 IndiaAI Mission</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="545.086936" y="618.112804" transform="rotate(-0 545.086936 618.112804)">IP13 IndiaAI Mission</text>
    </g>
    <g id="text_69">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="563.208938" y="628.408014" transform="rotate(-0 563.208938 628.408014)">IP18 State GCC policies (Karnataka first, then others in 2025)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="568.222967" y="628.29256" transform="rotate(-0 568.222967 628.29256)">IP18 States' GCC policies</text>
    </g>
    <g id="text_70">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="569.809769" y="638.582166" transform="rotate(-0 569.809769 638.582166)">IP17 Union Budget 2025-26: GCC framework, AI centre for [...]</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="574.884704" y="638.472316" transform="rotate(-0 574.884704 638.472316)">IP17 Union Budget 2025-26: plan for GCCs</text>
    </g>
    <g id="text_71">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="575.072593" y="648.756317" transform="rotate(-0 575.072593 648.756317)">IE03 Revenue-headcount decoupling and AI-skewed demand</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="580.196089" y="648.652072" transform="rotate(-0 580.196089 648.652072)">IE03 Firms grow without hiring much</text>
    </g>
    <g id="text_72">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="583.189831" y="658.930468" transform="rotate(-0 583.189831 658.930468)">IP14 Research, Development and Innovation (RDI) Scheme</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="588.388224" y="658.831828" transform="rotate(-0 588.388224 658.831828)">IP14 Research and innovation fund (RDI)</text>
    </g>
    <g id="text_73">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="585.509042" y="669.10462" transform="rotate(-0 585.509042 669.10462)">IE21 TCS announces about 12,000 job cuts</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="590.728834" y="669.011584" transform="rotate(-0 590.728834 669.011584)">IE21 TCS announces about 12,000 job cuts</text>
    </g>
    <g id="text_74">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="585.955044" y="679.278771" transform="rotate(-0 585.955044 679.278771)">IE06 Real-money gaming ban (Promotion and Regulation of Online [...]</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="591.178952" y="679.19134" transform="rotate(-0 591.178952 679.19134)">IE06 Ban on real-money games</text>
    </g>
    <g id="text_75">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="595.321088" y="689.452923" transform="rotate(-0 595.321088 689.452923)">IP12 Data protection rules notified (DPDP Act 2023, Rules 2025)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="600.631416" y="689.371096" transform="rotate(-0 600.631416 689.371096)">IP12 Rules for the privacy law (DPDP)</text>
    </g>
    <g id="text_76">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="595.945491" y="699.627074" transform="rotate(-0 595.945491 699.627074)">IE20 Four labour codes take effect</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="601.26158" y="699.550852" transform="rotate(-0 601.26158 699.550852)">IE20 Four labour codes take effect</text>
    </g>
    <g id="text_77">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="602.367921" y="709.801225" transform="rotate(-0 602.367921 709.801225)">IP16 Union Budget 2026-27 technology measures</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="607.74327" y="709.730608" transform="rotate(-0 607.74327 709.730608)">IP16 Union Budget 2026-27: tech measures</text>
    </g>
    <g id="text_78">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="615.747983" y="719.975377" transform="rotate(-0 615.747983 719.975377)">IP10 India Semiconductor Mission 2.0</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="621.24679" y="719.910364" transform="rotate(-0 621.24679 719.910364)">IP10 India Semiconductor Mission 2.0</text>
    </g>
    <g id="text_79">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="623.954422" y="730.149528" transform="rotate(-0 623.954422 730.149528)">IE09 RBI 2026 tightening</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="629.528949" y="730.09012" transform="rotate(-0 629.528949 730.09012)">IE09 India's interest rates rise</text>
    </g>
    <g id="text_80">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="22.565213" y="740.635152" transform="rotate(-0 22.565213 740.635152)">MEASUREMENT BREAKS</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="22.590728" y="740.581348" transform="rotate(-0 22.590728 740.581348)">CHANGES IN HOW THINGS ARE COUNTED</text>
    </g>
    <g id="text_81">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="567.044556" y="750.497831" transform="rotate(-0 567.044556 750.497831)">IE10 PLFS revamp (monthly CWS estimates) and new GDP/CPI bases</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="572.093977" y="750.449631" transform="rotate(-0 572.093977 750.449631)">IE10 Jobs survey goes monthly; new GDP and price series</text>
    </g>
    <g id="text_82">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="567.044556" y="760.671982" transform="rotate(-0 567.044556 760.671982)">IP19 PLFS revamp: monthly &amp; quarterly (rural+urban) estimates</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="572.093977" y="760.629387" transform="rotate(-0 572.093977 760.629387)">IP19 Jobs survey: monthly and quarterly results</text>
    </g>
    <g id="text_83">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="569.809769" y="770.846134" transform="rotate(-0 569.809769 770.846134)">IE04 NASSCOM restatement of the industry base to include GCCs</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="574.884704" y="770.809143" transform="rotate(-0 574.884704 770.809143)">IE04 NASSCOM starts counting GCCs</text>
    </g>
    <g id="text_84">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="599.602708" y="781.020285" transform="rotate(-0 599.602708 781.020285)">IP20 New GDP series, base year 2022-23</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="604.952542" y="780.988899" transform="rotate(-0 604.952542 780.988899)">IP20 New GDP series</text>
    </g>
    <g id="text_85">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="599.602708" y="791.194436" transform="rotate(-0 599.602708 791.194436)">IP21 CPI new base 2024=100</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="604.952542" y="791.168655" transform="rotate(-0 604.952542 791.168655)">IP21 New price index</text>
    </g>
    <g id="text_86">
-    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="22.565213" y="801.68006" transform="rotate(-0 22.565213 801.68006)">FORECAST-PERIOD ASSUMPTIONS</text>
+    <text style="font-weight: 700; font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="22.590728" y="801.659884" transform="rotate(-0 22.590728 801.659884)">ASSUMED FOR 2027</text>
    </g>
    <g id="text_87">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="632.16086" y="811.542739" transform="rotate(-0 632.16086 811.542739)">F01 Projected Fed hikes in 2027 (median end-2027 4.6%)</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="637.811108" y="811.528167" transform="rotate(-0 637.811108 811.528167)">F01 US central bank expects higher rates</text>
    </g>
    <g id="text_88">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="637.423684" y="821.71689" transform="rotate(-0 637.423684 821.71689)">F03 IMF baseline: Strait of Hormuz reopening</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="643.122493" y="821.707923" transform="rotate(-0 643.122493 821.707923)">F03 Strait of Hormuz reopens (IMF's assumption)</text>
    </g>
    <g id="text_89">
-    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="643.935315" y="831.891042" transform="rotate(-0 643.935315 831.891042)">F02 DPDP full obligations take effect</text>
+    <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="649.694206" y="831.887679" transform="rotate(-0 649.694206 831.887679)">F02 Privacy law fully in force</text>
    </g>
    <g id="text_90">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="640.545699" y="37.68788" transform="rotate(-0 640.545699 37.68788)">Projected period</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="646.273314" y="37.247921" transform="rotate(-0 646.273314 37.247921)">Forecast</text>
    </g>
    <g id="legend_1">
     <g id="text_91">
-     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="104.285625" y="907.71068" transform="rotate(-0 104.285625 907.71068)">Confidence in the employment link</text>
+     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="89.291953" y="907.760166" transform="rotate(-0 89.291953 907.760166)">How sure we are that it affected jobs</text>
     </g>
     <g id="line2d_101">
      <defs>
@@ -920,11 +920,11 @@ z
 " style="stroke: #1757ac"/>
      </defs>
      <g>
-      <use xlink:href="#mc5ea683ff4" x="33.1" y="915.761227" style="fill: #1757ac; stroke: #1757ac"/>
+      <use xlink:href="#mc5ea683ff4" x="33.1" y="915.810713" style="fill: #1757ac; stroke: #1757ac"/>
      </g>
     </g>
     <g id="text_92">
-     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="45.7" y="918.211227" transform="rotate(-0 45.7 918.211227)">HIGH</text>
+     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="45.7" y="918.260713" transform="rotate(-0 45.7 918.260713)">high</text>
     </g>
     <g id="line2d_102">
      <defs>
@@ -941,11 +941,11 @@ z
 " style="stroke: #338ced"/>
      </defs>
      <g>
-      <use xlink:href="#mefeddc4e0d" x="84.717344" y="915.761227" style="fill: #338ced; stroke: #338ced"/>
+      <use xlink:href="#mefeddc4e0d" x="81.961094" y="915.810713" style="fill: #338ced; stroke: #338ced"/>
      </g>
     </g>
     <g id="text_93">
-     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="97.317344" y="918.211227" transform="rotate(-0 97.317344 918.211227)">MODERATE</text>
+     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="94.561094" y="918.260713" transform="rotate(-0 94.561094 918.260713)">moderate</text>
     </g>
     <g id="line2d_103">
      <defs>
@@ -962,11 +962,11 @@ z
 " style="stroke: #84b9f3"/>
      </defs>
      <g>
-      <use xlink:href="#mb426d0fce5" x="157.204531" y="915.761227" style="fill: #84b9f3; stroke: #84b9f3"/>
+      <use xlink:href="#mb426d0fce5" x="149.6325" y="915.810713" style="fill: #84b9f3; stroke: #84b9f3"/>
      </g>
     </g>
     <g id="text_94">
-     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="169.804531" y="918.211227" transform="rotate(-0 169.804531 918.211227)">LOW</text>
+     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="162.2325" y="918.260713" transform="rotate(-0 162.2325 918.260713)">low</text>
     </g>
     <g id="line2d_104">
      <defs>
@@ -983,26 +983,26 @@ z
 " style="stroke: #666666"/>
      </defs>
      <g>
-      <use xlink:href="#m5a5280257d" x="206.887031" y="915.761227" style="fill: #d0d0d0; stroke: #666666"/>
+      <use xlink:href="#m5a5280257d" x="195.185" y="915.810713" style="fill: #d0d0d0; stroke: #666666"/>
      </g>
     </g>
     <g id="text_95">
-     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="219.487031" y="918.211227" transform="rotate(-0 219.487031 918.211227)">INSUFFICIENT EVIDENCE</text>
+     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="207.785" y="918.260713" transform="rotate(-0 207.785 918.260713)">not enough evidence</text>
     </g>
    </g>
   </g>
   <g id="text_96">
-   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="7.2" y="13.438125" transform="rotate(-0 7.2 13.438125)">Timeline of global events, Indian policy and data breaks, 2008-2027</text>
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="7.2" y="13.438125" transform="rotate(-0 7.2 13.438125)">World events, Indian policy and changes in the data, 2008-2027</text>
   </g>
   <g id="text_97">
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 934.174023)">Source: data/processed/event_impact_matrix.csv (global_events.csv, india_policy_timeline.csv, research notes).</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 942.335883)">Note: Points mark event start dates. Colour = confidence that the event affected CS-graduate employment (not whether it happened). Indian policies whose dates or effects</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 950.497742)">are unverified are omitted here but listed in the matrix. IE12 (the fall in AI share prices) is INSUFFICIENT EVIDENCE.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 942.335883)">Note: Each dot marks when an event started. The colour shows how sure we are that it affected jobs for CS graduates, not whether it happened. Indian policies with</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.2 950.497742)">unverified dates or effects are left out here. Look up the code of any event in the data file for its full name, evidence and source.</text>
   </g>
  </g>
  <defs>
-  <clipPath id="p02bb8a45e1">
-   <rect x="19.8" y="34.635635" width="684.167195" height="801.723128"/>
+  <clipPath id="p9bc7d172ff">
+   <rect x="19.8" y="34.193994" width="690.48" height="802.164769"/>
   </clipPath>
  </defs>
 </svg>

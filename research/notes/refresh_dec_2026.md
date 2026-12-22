@@ -28,6 +28,8 @@ A second research pass, made to fill gaps and correct mistakes in the first. Gra
 
 **What this does and does not show.** AI is now linked to fewer entry-level job *ads* in mostly Indian data. It is not shown to have caused the fall in Indian fresher *hiring*, which started in 2022-23, before ChatGPT was widely used at work. Ads are not hires, and the study cannot separate jobs lost from jobs never created.
 
+**US job ads, added later on 22 December. Correction.** Our timeline page said the steepest fall in US software job ads began in November 2022. It did not. On Indeed's index (February 2020 = 100) ads peaked at 229 in February 2022, were at 217.9 in June and 147 in November, touched 62 in March 2025 and stood at 82 in December 2026. ChatGPT came out on 30 November 2022, when ads were already 36% below the peak. — [Indeed Hiring Lab](https://github.com/hiring-lab/job_postings_tracker) (B)
+
 ## 2. How long the first job takes, and what a degree is worth
 
 - **State of Working India 2026 (B).** Household panel, men aged 17 to 24, all degrees, not CS only. — [Azim Premji University](https://publications.azimpremjiuniversity.edu.in/6848/1/SWI%202026%20-%20Web.pdf), table 6.5
@@ -147,3 +149,10 @@ Each IIT filled in its own row for a Rajya Sabha question due on 17 December 202
 - Results by category at the IITs as a share of those who registered.
 - Fresher pay at startups. Every figure we found came from salary blogs.
 - Whether bootcamps work. Masai's own blog says it has seen no independent audit of such claims. — [Masai](https://www.masaischool.com/blog/is-masai-school-worth-it-in-2026/)
+
+## 13. What other forecasters expect for FY27
+
+- **HAN Digital, October 2026 (B, method not published):** 4 lakh freshers at IT firms and GCCs in FY22, 1.75 lakh in FY26, up to 2.1 lakh in FY27. — [Economic Times](https://m.economictimes.com/jobs/fresher/ai-skills-redraw-entry-level-jobs-map-as-it-bpm-fresher-hiring-rebounds/articleshow/134934219.cms)
+- **Recruitment firms, October 2026 (B, method not published):** a record low of about 110,000 IT freshers in FY26, and 115,000 to 135,000 in FY27. — [Economic Times](https://m.economictimes.com/tech/information-tech/it-firms-reboot-fresher-hiring-but-experienced-pros-hold-upper-hand/articleshow/134630020.cms)
+- **TeamLease Digital and Apna, December 2026 (B, method not published):** 1.2 to 1.3 lakh freshers at IT services firms in FY27, described as flat, and 1.5 to 1.7 lakh at GCCs. — [Times of India](https://timesofindia.indiatimes.com/business/india-business/fresher-hiring-shifts-towards-gccs-as-it-cos-hiring-stays-flat/articleshow/136768996.cms)
+- Our own middle forecast for IT freshers is 114,000 against about 120,000 in FY26. It is lower than all three. [The comparison](../../reports/forecast_report_2027.md#2c-what-others-expect-added-22-december-2026).

@@ -324,6 +324,28 @@ To be credible, the "observed" backbone should come from PLFS unit data (for exa
 - **Optionally**, build an India-proxy "canaries" chart from PLFS: young vs older workers in IT occupations, 2018-2025. No one appears to have published one.
 
 ### Gaps
-- No exhaustive Kaggle search was possible, because the pages are JS-rendered and were not fetched. A Kaggle dataset compiling Indian IT fresher hiring could exist and have been missed. Low likelihood, given the empty Hugging Face, GitHub and web results.
+- (Closed on 22 December, see the re-check below.) No exhaustive Kaggle search was possible, because the pages are JS-rendered and were not fetched. A Kaggle dataset compiling Indian IT fresher hiring could exist and have been missed. Low likelihood, given the empty Hugging Face, GitHub and web results.
 - Paywalled CMIE, CEIC, Indeed and LinkedIn Economic Graph research for India was not assessed in depth. LinkedIn's "+168%" figure was not traced to a primary source.
 - Grey literature was not searched: academic theses, or IIM/IIT working papers on Indian IT entry-level hiring 2023-2026.
+
+---
+
+## Re-check on 22 December 2026
+
+We searched again before writing on the front page how this project differs: 12 searches on Kaggle, 6 on GitHub, 8 on Hugging Face and 2 on the web. The words were combinations of India, fresher, IT hiring, campus placement, engineering graduates, headcount, layoffs, NIRF, IIT, naukri and job market.
+
+**The closest projects found**
+
+| Project | What it holds | Why it is not the same |
+|---|---|---|
+| [indian-tech-job-panel](https://github.com/Rohit-209/indian-tech-job-panel) | Job ads from 13 employers, collected every day for 12 weeks from September 2026 | Ads, mostly at the India offices of global firms. No hiring, pay or graduate numbers over the years |
+| [jobspiq-public](https://github.com/jobspiq/jobspiq-public) (CC BY 4.0) | Dated snapshots of skills asked for, and pay stated, in Indian tech job ads | Covers the last 30 to 90 days of ads |
+| [bharat-jobs-engine](https://github.com/DevPratyush/bharat-jobs-engine) (CC BY 4.0) | Totals from Naukri ads: skills, roles, pay | First snapshot in August 2026, from 1,375 ads |
+| [India Salary Data 2026](https://huggingface.co/datasets/HarshitKZ/india-salary-benchmarks-2026) (CC BY-NC 4.0) | 49,355 job ads that state pay, January 2024 to June 2026, all industries | Ads, not hires. Not only tech or freshers |
+| [India Tech Career Intelligence](https://huggingface.co/datasets/ShaikFayaz042/indian-tech-career-intelligence-2026) (MIT) | One million job records | Its page does not name the sources |
+| [NIRF placement data 2017-2025](https://www.kaggle.com/datasets/thearkknight/nirf-placement-data-2017-2025) | Ranking data for the top 100 institutes | One source |
+| [PICT placements](https://www.kaggle.com/datasets/parthabnave/pict-placements-2017-2024-raw), [IIT ISM placements](https://www.kaggle.com/datasets/harrykesh/iit-ism-2020-2025-placement-reports) | Several years of results from a single college | One college each |
+
+Several Kaggle datasets about Indian freshers say in their own description that they are synthetic, meaning made by a computer for practice.
+
+**What we conclude.** We still found no open dataset that follows fresher hiring, pay and graduate numbers in India year by year, with a source and a grade on every number. A search can miss things, so the front page says "we did not find", not "first". If you know of one, please [tell us](../../CONTRIBUTING.md) and we will link to it.

@@ -34,6 +34,7 @@ It wasn't the first slump. Fresher hiring was cut in [2009](https://www.business
 **Partly. And not first.**
 
 - The fall in fresher hiring began in **2022–23**, before companies were using AI widely. The likelier first causes are too much hiring in the boom and clients spending less. Interest rates rose at the same time, but the data can't show they caused it.
+- The US shows the same order. Software job ads there peaked in February 2022 and were already **36% lower** when ChatGPT came out at the end of November ([Indeed](https://github.com/hiring-lab/job_postings_tracker)).
 - In the US, firms that adopted AI ended up with about **9%** fewer juniors than similar firms ([Hosseini and Lichtinger](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf)). They hired fewer people instead of firing them. Senior jobs were not affected.
 - For India, the best evidence is a [World Bank study](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf) of 28 million job ads, most of them Indian. After ChatGPT came out, entry-level ads for work AI can do a lot of, such as software development, grew **21% more slowly** than ads for work it barely touches, such as an electrician's. Senior roles saw no change. These are ads, not hires. (Until December 2026 this page said no such study existed. That was our mistake.)
 - Job ads in IT services are flat, while **AI and machine learning ads grew 29% in 2026** ([Naukri via ANI](https://www.newkerala.com/news/a/ai-hiring-india-rises-29-2026-despite-flat-705.htm)). Most of those want experience.
@@ -61,6 +62,8 @@ The market has **split in two**. A few people at the top are paid world prices. 
 | Freshers at the six largest IT firms, FY27 (91,000 in FY26) | 64,000 | **80,000** | 92,000 | [our forecast](data/forecasts/firm_fresher_forecast.csv) |
 | Starting pay after inflation | −6% | **−4%** | +2% | [our forecast](data/forecasts/scenarios_2027.csv) |
 
+Some recruiters are more hopeful than we are. They expect 5 to 23% more freshers at IT firms in FY27 ([who expects what](reports/forecast_report_2027.md#2c-what-others-expect-added-22-december-2026)).
+
 **What decides which one we get:**
 
 - whether money keeps flowing into AI;
@@ -87,7 +90,7 @@ This part follows from the evidence above. For our own opinions, see [what we th
 
 ## 7. How sure are we?
 
-- **Sure (HIGH):** revenue kept growing, staff numbers fell in FY24, startup funding collapsed, and US job ads for juniors fell.
+- **Sure (HIGH):** revenue kept growing, staff numbers fell in FY24, startup funding collapsed, and US software job ads collapsed.
 - **Fairly sure (MODERATE):** how far fresher hiring and real pay fell, and that GCCs lean towards experienced people.
 - **Not sure (LOW):** the exact 2027 numbers.
 - **Nobody knows yet (INSUFFICIENT EVIDENCE):** whether AI or interest rates *caused* the fall in India.

@@ -54,7 +54,7 @@ Families spend months choosing between CSE, IT and AI. We would spend that time 
 | "Fresher hiring fell from 600,000 to 120,000" | One staffing firm's number, with no method published. The four biggest firms' own figures show a fall of 63% from FY22. ([README](README.md)) |
 | "38% of IIT students got no job in 2024" | That was counted before the season ended. The IITs' own reply to Parliament works out to about 29%. ([answer](Questions/college-and-tier.md#q049)) |
 | "IT added 135,000 jobs, so 135,000 freshers got in" | That is people hired minus people who left, at every level. ([answer](Questions/ai-and-jobs.md#q137)) |
-| "AI killed fresher jobs" | Fresher hiring began falling in 2022-23, before firms used AI much. AI now seems to be adding to it. ([answer](Questions/ai-and-jobs.md#q015)) |
+| "AI killed fresher jobs" | Fresher hiring began falling in 2022-23, before firms used AI much. Even in the US, software job ads were already down 36% from their peak when ChatGPT came out. AI now seems to be adding to the fall. ([answer](Questions/ai-and-jobs.md#q015), [timeline](docs/TIMELINE_AND_BREAKS.md)) |
 | "Every job now needs AI skills" | In one 2026 survey, 85% of employers prefer freshers who have them and 12% require it. ([notes](research/notes/refresh_dec_2026.md)) |
 
 ## 6. Questions students rarely ask, and should
@@ -98,6 +98,6 @@ Anyone can sound wise afterwards. So here is what we expect, with a number on ea
 | 8 | A study measures what AI did to actual hiring in India, not only to job ads | 50% | Published papers | December 2027 |
 <!-- bets:end -->
 
-Bets 1 to 3 start from [our forecast](reports/forecast_report_2027.md). We lowered them a little, because forecasts tend to be too sure of themselves. The rest are judgement. The list, with a column for results, is in [bets_2027.csv](data/forecasts/bets_2027.csv).
+Bets 1 to 3 start from [our forecast](reports/forecast_report_2027.md). We lowered them a little, because forecasts tend to be too sure of themselves. The rest are judgement. Not everyone agrees with bet 1: HAN Digital, a staffing firm, expects up to 20% more freshers this year at IT firms and GCCs together ([who expects what](reports/forecast_report_2027.md#2c-what-others-expect-added-22-december-2026)). The list, with a column for results, is in [bets_2027.csv](data/forecasts/bets_2027.csv).
 
 Think we have something wrong? [Tell us](CONTRIBUTING.md).

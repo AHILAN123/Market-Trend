@@ -130,7 +130,7 @@ It's not all bad, I mean it.
 
 Partly. And not first.
 
-Fresher hiring started falling in 2022-23, before companies were using AI widely. But it is eating the routine junior work now. In the US, firms that adopted AI ended up with about **9% fewer juniors** than similar firms, while senior jobs didn't change [13].
+Fresher hiring started falling in 2022-23, before companies were using AI widely. Even in the US, software job ads were already down **36%** from their peak when ChatGPT came out [21]. But it is eating the routine junior work now. In the US, firms that adopted AI ended up with about **9% fewer juniors** than similar firms, while senior jobs didn't change [13].
 
 For India, the World Bank went through 28 million job ads, mostly Indian [20]. After ChatGPT came out, entry-level ads for work AI can do a lot of, like software development, grew **21% slower** than ads for work it barely touches, like an electrician's. Senior roles didn't change. But those are ads, not hires, so anyone who tells you exactly how many jobs AI took here is guessing.
 
@@ -258,4 +258,5 @@ It's all open: **[github.com/AHILAN123/Market-Trend](https://github.com/AHILAN12
 | 18 | Unemployment, India and the US | [ILO](https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_A&ref_area=IND+USA+CHN+GBR+DEU+JPN+KOR+BRA+IDN+VNM+PHL&timefrom=2010&format=.csv&sex=SEX_T) |
 | 19 | Canadian study permits | [Tribune](https://www.tribuneindia.com/news/diaspora/indian-students-see-50-per-cent-drop-in-canadian-study-permits-in-2025/) |
 | 20 | AI and job ads in South Asia, mostly India | [World Bank, October 2025](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf) |
+| 21 | US software job ads, month by month | [Indeed Hiring Lab](https://github.com/hiring-lab/job_postings_tracker) |
 | | Everything else | [Full source list](research/source_registry/source_registry.csv), [credible sources by topic](docs/SOURCES.md) |

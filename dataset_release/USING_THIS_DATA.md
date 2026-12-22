@@ -8,6 +8,9 @@ behind it. This page shows you how.
 ones to start with are [iit_placements.csv](iit_placements.csv), [jobs_per_100_graduates.csv](jobs_per_100_graduates.csv)
 and [questions_answered.csv](questions_answered.csv). They are small, so GitHub also shows them as a table you can search.
 
+**Nothing installed?** [Open the notebook in Google Colab](https://colab.research.google.com/github/AHILAN123/Market-Trend/blob/main/notebooks/start_here.ipynb). It loads the files, draws charts and lets you
+search, all in your browser. You need a Google account to run it.
+
 **With Python** you need pandas (and matplotlib if you want charts). Every example below runs from inside this
 folder.
 

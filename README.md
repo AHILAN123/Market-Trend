@@ -1,12 +1,35 @@
-# Market-Trend: jobs for CS graduates in India, 2010 to 2027
+<div align="center">
 
-**India's tech industry kept growing, but it stopped hiring at the bottom.** The money went up. Jobs for new graduates went down. Starting pay has barely moved in 18 years, and far more CS students are on the way.
+# Market-Trend
 
-This is an open study of what happened, why, and what 2027 is likely to look like. Every number links to its source, and the data is free for anyone to use.
+**India's tech industry kept growing, but it stopped hiring at the bottom.**<br>
+An open study of computer science jobs in India, from 2010 to 2027.
+
+[![Tests](https://github.com/AHILAN123/Market-Trend/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AHILAN123/Market-Trend/actions/workflows/ci.yml)
+[![code license: MIT](https://img.shields.io/badge/code_license-MIT-257de0)](LICENSE)
+[![data license: CC BY 4.0](https://img.shields.io/badge/data_license-CC_BY_4.0-257de0?logo=creativecommons&logoColor=white)](LICENSE-DATA.md)
+[![python: 3.11+](https://img.shields.io/badge/python-3.11%2B-257de0?logo=python&logoColor=white)](pyproject.toml)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AHILAN123/Market-Trend/blob/main/notebooks/start_here.ipynb)
+
+[![data points: 16,230](https://img.shields.io/badge/data_points-16%2C230-0b7a53)](dataset_release/)
+[![sources: 998](https://img.shields.io/badge/sources-998-0b7a53)](docs/SOURCES.md)
+[![questions answered: 189](https://img.shields.io/badge/questions_answered-189-0b7a53)](Questions/)
+[![data up to: 22 Dec 2026](https://img.shields.io/badge/data_up_to-22_Dec_2026-0b7a53)](CHANGELOG.md)
+
+[**Questions**](Questions/) &nbsp;|&nbsp; [**Student tool**](https://htmlpreview.github.io/?https://github.com/AHILAN123/Market-Trend/blob/main/tool/index.html) &nbsp;|&nbsp; [**5-minute version**](explanation.md) &nbsp;|&nbsp; [**2027 forecast**](#what-2027-could-look-like-forecast) &nbsp;|&nbsp; [**Open data**](#the-open-dataset) &nbsp;|&nbsp; [**License**](#license)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="visualizations/summary/hero_dark.png">
+  <img src="visualizations/summary/hero_light.png" width="880" alt="For every 100 new computer engineers in India, the four biggest IT firms had 110 fresher jobs in 2021-22, 27 in 2025-26 and, on our forecast, 20 in 2026-27">
+</picture>
+
+</div>
+
+The money went up. Jobs for new graduates went down. Starting pay has barely moved in 18 years, and far more CS students are on the way. This project shows what happened, why, and what 2027 is likely to look like. Every number links to its source, and the data is free for anyone to use.
 
 | If you are | Start here |
 |---|---|
-| **A student or a parent** | [189 questions people ask online](Questions/), each with a short answer, or the [student tool](tool/) for options that fit your college and branch |
+| **A student or a parent** | [189 questions people ask online](Questions/), each with a short answer, or the [student tool](https://htmlpreview.github.io/?https://github.com/AHILAN123/Market-Trend/blob/main/tool/index.html) for options that fit your college and branch |
 | **In a hurry** | [The 5-minute version](explanation.md) |
 | **Here for the story** | [The blog post](blog.md), about 10 minutes |
 | **After an opinion** | [What we think](thinking.md), with eight dated predictions you can hold us to |
@@ -19,7 +42,24 @@ This is an open study of what happened, why, and what 2027 is likely to look lik
 
 ---
 
-## The story in one picture
+## Try it with your own college
+
+[![The student tool: pick a college, a branch and sectors, and see typical pay](docs/images/student_tool.png)](https://htmlpreview.github.io/?https://github.com/AHILAN123/Market-Trend/blob/main/tool/index.html)
+
+Pick your type of college, your branch and the sectors you like. It shows where freshers get in, what they are paid and what 2027 may bring. It won't guess your chances, because no data can do that honestly. **[Open the tool](https://htmlpreview.github.io/?https://github.com/AHILAN123/Market-Trend/blob/main/tool/index.html)**, or [run the notebook](https://colab.research.google.com/github/AHILAN123/Market-Trend/blob/main/notebooks/start_here.ipynb) if you know a little Python. Nothing to install.
+
+## What's different here
+
+In December 2026 we searched GitHub, Kaggle, Hugging Face and the wider web. We did not find another open dataset that follows fresher hiring, pay and graduate numbers in India year by year, with a source and a grade on every number. The closest is the education data from [Avanti Fellows](https://github.com/avantifellows/India-education-data), whose work we use and credit. [What else we found](research/notes/prior_art_and_existing_data.md).
+
+- **A grade on every number**, from A (official) to D (could not be checked). 717 of our 998 sources are graded A or B.
+- **Jobs counted against graduates**, as in the picture at the top. Hiring numbers alone hide the crowding.
+- **All 23 IITs in one table**, from what each of them told Parliament about placements.
+- **189 questions people really ask online**, answered in a line or two. When nobody knows, we say so.
+- **Predictions you can check.** [Eight of them, with odds](thinking.md#9-our-bets-for-2027), written down before the results.
+- **The awkward parts left in:** 23 conflicts between sources, forecasters who disagree with us, and [our own mistakes](logs/trace.md).
+
+## The story in four charts
 
 ![Four charts: industry revenue is up, fresher hiring at the biggest firms is down, more computer engineers graduate, and starting pay buys less than half as much as in 2010](visualizations/summary/readme_dashboard.png)
 
@@ -36,15 +76,11 @@ This is an open study of what happened, why, and what 2027 is likely to look lik
 | Starting pay at the big recruiters | ₹3.6 lakh (Infosys) | ₹3.0–3.4 lakh | Flat for 18 years, so worth **less than half of 2010** after inflation | [People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362), [World Bank prices](https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=IN) |
 | Computer engineering graduates a year | 2.17 lakh (2021-22) | 2.62 lakh (2023-24, latest official) | **+21%**, and rising fast | [AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf) |
 
-FY22 was a record year: the same four firms hired about 82,000 in FY21. Their counts cover everyone they hired, in India and abroad, from all degrees. NASSCOM changed how it counts the industry around FY25, so treat the 39% and 70% as approximate.
-
-You may have seen "fresher hiring fell from 600,000 to 120,000". That comes from [one staffing firm](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21) that has not published its method. The 63% above comes from the companies' own figures.
+FY22 was a record year: the same four firms hired about 82,000 in FY21. Their counts cover all degrees, in India and abroad. NASSCOM changed how it counts the industry around FY25, so treat the 39% and 70% as approximate.
 
 ## More graduates for each job
 
-![Fresher jobs at the four biggest IT firms for every 100 new computer engineers](visualizations/india/jobs_per_100_graduates.png)
-
-Since FY25 the biggest firms have hired about a third as many freshers a year as in FY22, while the number of graduates keeps growing. Students enrolled in computer engineering nearly doubled in four years, from 9.4 lakh to 17.9 lakh ([AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf)), and most of them have not graduated yet. On past patterns, about **4.4 lakh will graduate in 2026-27** (range 3.7 to 4.5 lakh). [See the graduate numbers](visualizations/india/cs_supply_wave.png).
+Since FY25 the biggest firms have hired about a third as many freshers a year as in FY22, while the number of graduates keeps growing. Students enrolled in computer engineering nearly doubled in four years, from 9.4 lakh to 17.9 lakh ([AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf)), and most of them have not graduated yet. On past patterns, about **4.4 lakh will graduate in 2026-27** (range 3.7 to 4.5 lakh). See [the graduates](visualizations/india/cs_supply_wave.png) and [the jobs for every 100 of them](visualizations/india/jobs_per_100_graduates.png), year by year.
 
 ## How students are affected
 
@@ -55,7 +91,7 @@ Since FY25 the biggest firms have hired about a third as many freshers a year as
 - **Crowded openings.** Tech ads on Naukri open to people with no experience drew a typical 1,788 applicants each in December 2026, against 279 for the rest ([notes](research/notes/refresh_dec_2026.md)).
 - **Fewer exits abroad.** Indian enrolment in US master's programmes fell 34% in 2025-26 ([Telangana Today, from Open Doors](https://telanganatoday.com/indian-enrolment-in-us-masters-programmes-drops-34-4)), and Canadian study permits for Indians halved in 2025 ([Tribune](https://www.tribuneindia.com/news/diaspora/indian-students-see-50-per-cent-drop-in-canadian-study-permits-in-2025/)).
 
-Even the IITs feel it. More of their students sign up for placement every year, and about 5,000 of those who signed up in 2024-25 did not get a job through campus.
+Even the IITs feel it. About 5,000 of their students who signed up for placement in 2024-25 did not get a job through campus.
 
 ![IIT students who signed up for placement and those who got a job](visualizations/india/iit_registered_vs_placed.png)
 
@@ -70,7 +106,7 @@ Even the IITs feel it. More of their students sign up for placement every year, 
 
 The best evidence with Indian data is a World Bank study of 28 million job ads. After ChatGPT came out, entry-level ads for work AI can do a lot of, such as software development, grew 21% more slowly than ads for work it barely touches, such as an electrician's. Senior roles saw no change ([World Bank](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)).
 
-**That is the order of events, not proof of cause.** India's fall in fresher hiring began before companies used AI widely. Job ads are not hires, and nobody has measured hires. Nor can the data blame US interest rates: across nine years they barely move with Indian startup funding (correlation −0.20, [calculated](analysis/outputs/econometrics_summary.md) from Inc42 and US Federal Reserve data).
+**That is the order of events, not proof of cause.** India's fall in fresher hiring began before companies used AI widely. Even in the US, software job ads were already down 36% from their peak when ChatGPT came out ([Indeed](https://github.com/hiring-lab/job_postings_tracker)). Job ads are not hires, and nobody has measured hires. Nor can the data blame US interest rates: across nine years they barely move with Indian startup funding (correlation −0.20, [calculated](analysis/outputs/econometrics_summary.md) from Inc42 and US Federal Reserve data).
 
 ## What 2027 could look like (forecast)
 
@@ -86,6 +122,8 @@ The best evidence with Indian data is a World Bank study of 28 million job ads. 
 
 **No scenario brings back 2022.** The firm-by-firm forecast (first row) is the gloomier of the two. Both can be right only if smaller employers hire about 18% more freshers than last year. We rate our confidence in these numbers LOW to MODERATE.
 
+**Others are more hopeful.** Recruitment firms expect IT companies to hire 5 to 23% more freshers in FY27 ([Economic Times](https://m.economictimes.com/tech/information-tech/it-firms-reboot-fresher-hiring-but-experienced-pros-hold-upper-hand/articleshow/134630020.cms)), and HAN Digital expects up to 20% more, counting GCCs too ([Economic Times](https://m.economictimes.com/jobs/fresher/ai-skills-redraw-entry-level-jobs-map-as-it-bpm-fresher-hiring-rebounds/articleshow/134934219.cms)). TeamLease expects IT services to stay flat ([Times of India](https://timesofindia.indiatimes.com/business/india-business/fresher-hiring-shifts-towards-gccs-as-it-cos-hiring-stays-flat/articleshow/136768996.cms)). Our forecast is the lowest of the four. [Who expects what, and why we differ](reports/forecast_report_2027.md#2c-what-others-expect-added-22-december-2026).
+
 ![Freshers hired by the largest firms, and three scenarios for FY27](visualizations/india/top_firms_fresher_hiring.png)
 
 [Full forecast, with triggers and dates to watch](reports/forecast_report_2027.md). [Our eight predictions, with odds](thinking.md#9-our-bets-for-2027).
@@ -100,7 +138,7 @@ GCCs hire somewhere between 0.6 and 1.5 lakh freshers a year, depending on who c
 
 ![India and the world](visualizations/global/india_vs_world_unemployment.png)
 
-In most countries a degree lowers your chance of being unemployed. In India it raises it: **13.5%** of people with advanced education are unemployed, against 4.2% of everyone. In the US it is 2.6% against 4.0%. These are all degrees, not only CS, for 2024 ([ILO](https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_A&ref_area=IND+USA+CHN+GBR+DEU+JPN+KOR+BRA+IDN+VNM+PHL&timefrom=2010&format=.csv&sex=SEX_T)).
+In the rich countries we compared, people with a degree are less likely than average to be out of work. In India it is the other way round, by a wide margin: **13.5%** of people with advanced education are unemployed, against 4.2% of everyone. In the US it is 2.6% against 4.0%. This covers all degrees and diplomas, not only CS, for 2024 ([ILO](https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_A&ref_area=IND+USA+CHN+GBR+DEU+JPN+KOR+BRA+IDN+VNM+PHL&timefrom=2010&format=.csv&sex=SEX_T)).
 
 ## When the timeline broke
 
@@ -110,7 +148,7 @@ Fresher hiring has been cut three times: in 2009, in 2017–18 and from 2022. It
 
 ## The open dataset
 
-**15,574 published numbers about CS jobs in India and the world, in plain CSV files.** One row is one number, with its source, its date, and a grade from A (official) to D (unverified). You can use it, change it and share it, even commercially, as long as you give credit ([CC BY 4.0](LICENSE-DATA.md)).
+**15,574 published numbers about CS jobs in India and the world, in plain CSV files.** One row is one number, with its source, its date and its grade. Use it, change it and share it, even commercially, as long as you give credit ([CC BY 4.0](LICENSE-DATA.md)).
 
 | Open this file | To find out |
 |---|---|
@@ -123,7 +161,7 @@ Fresher hiring has been cut three times: in 2009, in 2017–18 and from 2022. It
 | [observations.csv](dataset_release/observations.csv) | Everything, one number per row |
 | [source_registry.csv](dataset_release/source_registry.csv) | Every source and its grade |
 
-Download the [dataset_release](dataset_release/) folder, or load it in Python:
+[Download everything as a ZIP](https://github.com/AHILAN123/Market-Trend/archive/refs/heads/main.zip) (10 MB) and open the `dataset_release` folder, [try it in your browser](https://colab.research.google.com/github/AHILAN123/Market-Trend/blob/main/notebooks/start_here.ipynb), or load it in Python:
 
 ```bash
 pip install "git+https://github.com/AHILAN123/Market-Trend"
@@ -134,11 +172,7 @@ from market_trend import load
 good = load("observations", grades="A,B")   # only the stronger sources
 ```
 
-- [What the dataset contains, in plain words](dataset_release/README.md#what-this-dataset-is-in-plain-words)
-- [How to use it, with worked examples](dataset_release/USING_THIS_DATA.md). No coding needed: every file opens in Excel or Google Sheets.
-- [How to cite it](CITATION.cff). A few outside series can't be shared again, so they are [listed but left out](dataset_release/excluded_series.csv).
-
-**What we need most is your college's placement numbers**, as totals with no names. [How to add them](CONTRIBUTING.md).
+No coding needed: every file opens in Excel or Google Sheets. See [what each file contains](dataset_release/README.md#what-this-dataset-is-in-plain-words) and [worked examples](dataset_release/USING_THIS_DATA.md). A few outside series can't be shared again, so they are [listed but left out](dataset_release/excluded_series.csv).
 
 ## Can you trust this?
 
@@ -147,15 +181,23 @@ good = load("observations", grades="A,B")   # only the stronger sources
 - We score ourselves **3.1 out of 5** ([the scorecard](visualizations/evals/research_quality_scorecard.png)). The sourcing and labelling are good. The evidence on fresher hiring is patchy, because nobody publishes an official count.
 - Trust the **direction** of the trends more than exact figures.
 - 23 conflicts between sources are [written down](evaluations/contradictory_evidence_register.csv), with how each was handled.
-- Our own mistakes are written down too, in the [running log](logs/trace.md).
 - The research, the writing and the code were produced with AI agents, so every figure links to its source for you to check. [Here is how, in four steps](evaluations/README.md).
 
-## What's in the repo
+## Help make it better
+
+- **Add your college's placement numbers.** This is what we need most: totals only, no names. [Fill in this form](https://github.com/AHILAN123/Market-Trend/issues/new?template=college_placement_outcome.yml).
+- **Found a wrong number?** [Tell us which one](https://github.com/AHILAN123/Market-Trend/issues/new?template=dispute_figure.yml). Corrections are logged in public.
+- **Want to do more?** Read [how to contribute](CONTRIBUTING.md).
+
+<details>
+<summary><b>What's in the repo</b></summary>
 
 | Folder | Contents |
 |---|---|
 | [Questions/](Questions/) | 189 real questions in 19 topics, short answers, and links to where each was asked |
 | [dataset_release/](dataset_release/) | The open dataset |
+| [notebooks/](notebooks/start_here.ipynb) | A notebook to try the data in your browser |
+| [tool/](tool/) | The student tool, one page that also works offline |
 | [reports/](reports/) | [One-page summary](reports/executive_synthesis.md), [full report](reports/full_report_2010_2027.md), history, present, 2027 forecast, global context |
 | [sectors/](sectors/README.md) | One page for each of 21 sectors |
 | [evaluations/](evaluations/README.md) | Quality scores, forecast tests, conflicts, limitations |
@@ -165,6 +207,49 @@ good = load("observations", grades="A,B")   # only the stronger sources
 | [docs/](docs/) | [Events and breaks](docs/TIMELINE_AND_BREAKS.md), [credible sources used](docs/SOURCES.md), [answers to the 50 research questions](docs/COVERAGE_50_QUESTIONS.md), original brief, package guide |
 | [logs/trace.md](logs/trace.md) | A running record of how this was made, including mistakes and corrections |
 
-Rebuild everything (about a minute): `python3 -m venv .venv && .venv/bin/pip install ".[analysis,dev]" && .venv/bin/python analysis/python/run_all.py --test`
+</details>
 
-Code is MIT. Data and text are CC BY 4.0. Releases are versioned: see [CHANGELOG.md](CHANGELOG.md).
+<details>
+<summary><b>Rebuild it yourself (about a minute)</b></summary>
+
+```bash
+git clone https://github.com/AHILAN123/Market-Trend && cd Market-Trend
+python3 -m venv .venv && .venv/bin/pip install ".[analysis,dev]"
+.venv/bin/python analysis/python/run_all.py --test
+```
+
+You need Python 3.11 or newer. The same steps run on GitHub after every change.
+
+</details>
+
+## License
+
+| What | License | What you may do |
+|---|---|---|
+| The code | [MIT](LICENSE) | Use it for anything. Keep the copyright notice |
+| The data, charts and text | [CC BY 4.0](LICENSE-DATA.md) | Share it, change it, even sell it, as long as you give credit |
+| Single figures quoted from others | Belong to whoever published them | Follow the link next to the number and check their terms |
+
+To give credit, this line is enough:
+
+> Market-Trend: the Indian CS graduate job market, 2010–2027. https://github.com/AHILAN123/Market-Trend (CC BY 4.0)
+
+<details>
+<summary><b>BibTeX, for papers</b></summary>
+
+```bibtex
+@misc{market_trend_2026,
+  title        = {Market-Trend: the Indian {CS} graduate job market, 2010--2027},
+  author       = {Bhattacharya, Ahilan and {Market-Trend contributors}},
+  year         = {2026},
+  version      = {1.0.0},
+  howpublished = {\url{https://github.com/AHILAN123/Market-Trend}},
+  note         = {Data licensed under CC BY 4.0}
+}
+```
+
+GitHub's "Cite this repository" button gives the same in other styles, from [CITATION.cff](CITATION.cff).
+
+</details>
+
+Releases are numbered, and each one says how recent its data is: [CHANGELOG.md](CHANGELOG.md).

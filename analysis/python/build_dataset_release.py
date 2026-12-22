@@ -766,7 +766,7 @@ and how they affected jobs, forecasts for 2027, {len(pd.read_csv(ROOT / "Questio
 | Where the sources contradict each other | `contradictory_evidence_register.csv` |
 | Everything | `observations.csv` |
 
-New to this? [USING_THIS_DATA.md](USING_THIS_DATA.md) has examples you can copy.
+New to this? [USING_THIS_DATA.md](USING_THIS_DATA.md) has examples you can copy, or [try the data in your browser](https://colab.research.google.com/github/AHILAN123/Market-Trend/blob/main/notebooks/start_here.ipynb).
 """
 
 

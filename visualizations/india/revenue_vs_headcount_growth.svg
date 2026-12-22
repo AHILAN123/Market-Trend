@@ -230,7 +230,7 @@ L 602.28 53.747056
      </g>
     </g>
     <g id="text_13">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="17.8275" y="145.681406" transform="rotate(-90 17.8275 145.681406)">% growth</text>
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="17.8275" y="145.681406" transform="rotate(-90 17.8275 145.681406)">Growth in the year, %</text>
     </g>
    </g>
    <g id="patch_3">
@@ -321,36 +321,36 @@ L 602.28 259.68
    </g>
    <g id="legend_1">
     <g id="patch_13">
-     <path d="M 498.8125 44.961563 
-L 514.8125 44.961563 
-L 514.8125 39.361563 
-L 498.8125 39.361563 
+     <path d="M 507.46 44.961563 
+L 523.46 44.961563 
+L 523.46 39.361563 
+L 507.46 39.361563 
 z
 " style="fill: #257de0; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
     </g>
     <g id="text_18">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="521.2125" y="44.961563" transform="rotate(-0 521.2125 44.961563)">Revenue growth</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="529.86" y="44.961563" transform="rotate(-0 529.86 44.961563)">Revenue growth</text>
     </g>
     <g id="patch_14">
-     <path d="M 498.8125 56.962188 
-L 514.8125 56.962188 
-L 514.8125 51.362188 
-L 498.8125 51.362188 
+     <path d="M 507.46 56.962188 
+L 523.46 56.962188 
+L 523.46 51.362188 
+L 507.46 51.362188 
 z
 " style="fill: #f47230; stroke: #ffffff; stroke-width: 1.5; stroke-linejoin: miter"/>
     </g>
     <g id="text_19">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="521.2125" y="56.962188" transform="rotate(-0 521.2125 56.962188)">Headcount growth</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="529.86" y="56.962188" transform="rotate(-0 529.86 56.962188)">Staff growth</text>
     </g>
    </g>
   </g>
   <g id="text_20">
-   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">Indian tech industry: revenue growth vs headcount growth</text>
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">Indian tech: revenue grows faster than staff</text>
   </g>
   <g id="text_21">
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 296.578023)">Source: NASSCOM via Business Standard, YourStory, Kotak Neo, Business Insider (B). Computed in econometrics.py (E5b).</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 304.739883)">Note: Headcount growth = net additions / prior-year employment. FY25 omitted (GCC restatement); FY26 on the restated base and revised revenue. The ratio = headcount</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 312.901742)">growth / revenue growth.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 304.739883)">Note: Ratio = staff growth divided by revenue growth: 0.38 means that 1% more revenue came with 0.38% more staff. FY25 is left out because NASSCOM changed how it counts</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 312.901742)">that year.</text>
   </g>
  </g>
  <defs>

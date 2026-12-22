@@ -56,6 +56,19 @@ Calendar 2027 unless a row says otherwise. In the data files the three cases are
 - This is weaker than the sector estimate (about 114,000 against 120,000, or −5%). Both hold only if other employers hire about 18% more freshers.
 - Company plans are a useful guide, not a promise. In eight past cases, firms hired between 68% and 340% of plan.
 
+## 2c. What others expect (added 22 December 2026)
+
+| Who says it | Which freshers they count | FY26 | FY27 |
+|---|---|---|---|
+| [HAN Digital](https://m.economictimes.com/jobs/fresher/ai-skills-redraw-entry-level-jobs-map-as-it-bpm-fresher-hiring-rebounds/articleshow/134934219.cms), October 2026 | IT firms and GCCs together | 1.75 lakh | up to 2.1 lakh (up to +20%) |
+| [Recruitment firms, in the Economic Times](https://m.economictimes.com/tech/information-tech/it-firms-reboot-fresher-hiring-but-experienced-pros-hold-upper-hand/articleshow/134630020.cms), October 2026 | IT firms | about 1.1 lakh | 1.15–1.35 lakh (+5% to +23%) |
+| [TeamLease Digital](https://timesofindia.indiatimes.com/business/india-business/fresher-hiring-shifts-towards-gccs-as-it-cos-hiring-stays-flat/articleshow/136768996.cms), December 2026 | IT services firms | about the same as FY27 | 1.2–1.3 lakh |
+| **This report**, December 2026 | IT firms | about 1.2 lakh | **1.14 lakh** (−5%). Bad case 0.96, good case 1.31 |
+
+**Ours is the lowest.** We started from the offers and targets of TCS, Infosys and HCLTech for FY27, which add up to less than they hired last year. The others have not published how they got their numbers, and staffing firms earn more when companies hire. They could still be right: our good case is close to their numbers. Everyone counts differently, so compare the direction, not the totals.
+
+The percentages are our arithmetic. None of our own numbers was changed after this comparison.
+
 ## 3. Supply side (forecast)
 *Updated 19 December 2026 with AISHE 2023-24. The earlier estimate of 2.5–3.2 lakh was too low.*
 

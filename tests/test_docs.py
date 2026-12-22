@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import warnings
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -15,12 +16,18 @@ sys.path[:0] = [str(ROOT / "analysis" / "python"), str(ROOT / "scripts")]  # the
 DOCS = [p for p in ROOT.rglob("*.md")
         if not {".venv", ".git", "archive", "node_modules", "cache_india_world"} & set(p.relative_to(ROOT).parts)]
 LINK = re.compile(r"\]\(([^()\s]+(?:\([^()]*\)[^()\s]*)*)\)")
+HTML_LINK = re.compile(r'<(?:a|img|source)\b[^>]*?\b(?:href|src|srcset)="([^"]+)"')
+
+
+def links(doc: Path) -> list[str]:
+    text = doc.read_text(encoding="utf-8")
+    return LINK.findall(text) + HTML_LINK.findall(text)
 
 
 @pytest.mark.parametrize("doc", DOCS, ids=lambda p: str(p.relative_to(ROOT)))
 def test_internal_links_exist(doc):
     missing = []
-    for target in LINK.findall(doc.read_text(encoding="utf-8")):
+    for target in links(doc):
         if re.match(r"(https?:|mailto:|#)", target):
             continue
         if not (doc.parent / unquote(target.split("#")[0])).exists():
@@ -45,7 +52,7 @@ def anchors(doc: Path) -> set[str]:
 @pytest.mark.parametrize("doc", DOCS, ids=lambda p: str(p.relative_to(ROOT)))
 def test_links_to_a_heading_land_on_one(doc):
     missing = []
-    for target in LINK.findall(doc.read_text(encoding="utf-8")):
+    for target in links(doc):
         path, _, anchor = unquote(target).partition("#")
         page = doc.parent / path if path else doc
         if anchor and not re.match(r"(https?:|mailto:)", target) and page.suffix == ".md" and anchor not in anchors(page):
@@ -68,6 +75,52 @@ def test_readme_counts_match_the_data():
         t = (ROOT / name).read_text(encoding="utf-8")
         assert f"{score:.1f} out of 5" in t, (name, round(score, 1))
         assert re.search(rf"\b{conflicts}\b (conflicts|such cases)", t), (name, conflicts)
+
+
+def test_readme_badges_tell_the_truth():
+    text = (ROOT / "README.md").read_text(encoding="utf-8")
+    badges = {left: (right, unquote(url)) for left, right, url in re.findall(r"!\[([\w ]+): ([^\]]+)\]\(https://img\.shields\.io/badge/([^)?]+)", text)}
+    for left, (right, url) in badges.items():
+        assert url.rsplit("-", 1)[0].replace("_", " ") == f"{left}-{right}", f"the picture and the words differ: {left}"
+    registry = pd.read_csv(ROOT / "research/source_registry/source_registry.csv")
+    pyproject, ci = (ROOT / "pyproject.toml").read_text(encoding="utf-8"), (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+    python = re.search(r'requires-python = ">=([\d.]+)"', pyproject)[1]
+    assert f'python-version: ["{python}"' in ci, "the oldest supported Python must be tested"
+    from common import CUTOFF
+    assert {left: right for left, (right, _) in badges.items()} == {
+        "code license": "MIT", "data license": "CC BY 4.0", "python": f"{python}+", "sources": f"{len(registry):,}",
+        "data points": f"{len(pd.read_csv(ROOT / 'data/processed/observations_long.csv', low_memory=False)):,}",
+        "questions answered": str(len(pd.read_csv(ROOT / "Questions/questions.csv"))),
+        "data up to": f"{pd.Timestamp(CUTOFF):%d %b %Y}"}
+    assert (ROOT / "LICENSE").read_text(encoding="utf-8").startswith("MIT License") and "CC BY 4.0" in (ROOT / "LICENSE-DATA.md").read_text(encoding="utf-8")
+    assert f"{registry['grade'].isin(['A', 'B']).sum()} of our {len(registry)} sources are graded A or B" in text
+    assert f"version      = {{{(ROOT / 'VERSION').read_text(encoding='utf-8').strip()}}}" in text
+
+
+def test_what_others_expect_matches_the_data():
+    obs = pd.read_csv(ROOT / "data/processed/observations_long.csv", low_memory=False)
+    v = lambda sid, period: float(obs.loc[(obs["series_id"] == sid) & (obs["period"] == period), "value"].iloc[0])
+    low, high = (round((v(f"ET_IT_FRESHERS_{x}", "FY27") / v("ET_IT_FRESHERS", "FY26") - 1) * 100) for x in ("LOW", "HIGH"))
+    han = round((v("HAN_ITBPM_FRESHERS", "FY27") / v("HAN_ITBPM_FRESHERS", "FY26") - 1) * 100)
+    ads = {m: v("US_INDEED_SWDEV_IDX", m) for m in ("2022-02", "2022-11")}
+    fall = round((1 - ads["2022-11"] / ads["2022-02"]) * 100)
+    for name in ("README.md", "explanation.md"):
+        text = (ROOT / name).read_text(encoding="utf-8")
+        assert f"{low} to {high}% more freshers" in text and re.search(rf"\b{fall}% (lower|from their peak)", text), name
+    assert f"up to {han}% more" in (ROOT / "README.md").read_text(encoding="utf-8")
+
+
+def test_notebook_runs_on_this_copy_of_the_data(capsys):
+    import matplotlib
+    matplotlib.use("Agg")
+    cells = json.loads((ROOT / "notebooks/start_here.ipynb").read_text(encoding="utf-8"))["cells"]
+    code = "\n\n".join("".join(c["source"]) for c in cells if c["cell_type"] == "code")
+    public = "https://raw.githubusercontent.com/AHILAN123/Market-Trend/main/dataset_release/"
+    assert code.count(public) == 1
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        exec(compile(code.replace(public, (ROOT / "dataset_release").as_posix() + "/"), "start_here.ipynb", "exec"), {})  # noqa: S102 - our own notebook
+    assert "less." in capsys.readouterr().out
 
 
 def test_every_row_with_a_source_column_is_cited():

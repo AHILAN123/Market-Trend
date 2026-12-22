@@ -114,11 +114,11 @@ L 564.078519 31.682812
       </g>
      </g>
      <g id="text_5">
-      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="564.078519" y="224.434766" transform="rotate(-0 564.078519 224.434766)">5 meets brief</text>
+      <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #666666" x="564.078519" y="224.434766" transform="rotate(-0 564.078519 224.434766)">5 fully met</text>
      </g>
     </g>
     <g id="text_6">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="344.42" y="237.195234" transform="rotate(-0 344.42 237.195234)">Mean score (bar); individual criteria (dots)</text>
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="344.42" y="237.195234" transform="rotate(-0 344.42 237.195234)">Average score (bar) and the score for each question (dots)</text>
     </g>
    </g>
    <g id="matplotlib.axis_2">
@@ -311,11 +311,11 @@ L 602.28 211.356016
    </g>
   </g>
   <g id="text_15">
-   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">Research quality scorecard: overall 3.08 / 5</text>
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">How good is this research? We give it 3.08 out of 5</text>
   </g>
   <g id="text_16">
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 261.755883)">Source: evaluations/research_quality/research_quality_scorecard.md (scorecard_scores.csv).</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 269.917742)">Note: Self-assessed and deliberately conservative; scores 38 criteria from brief section 51. Reporting discipline scores higher than the evidence base.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 269.917742)">Note: We scored ourselves on 38 questions and tried to be strict. How we report things scores higher than the evidence behind them.</text>
   </g>
  </g>
  <defs>

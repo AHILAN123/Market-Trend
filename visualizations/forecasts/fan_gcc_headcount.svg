@@ -253,7 +253,7 @@ L 592.2 42.047128
      </g>
     </g>
     <g id="text_14">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="17.8775" y="145.681406" transform="rotate(-90 17.8775 145.681406)">Million persons</text>
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="17.8775" y="145.681406" transform="rotate(-90 17.8775 145.681406)">Million people</text>
     </g>
    </g>
    <g id="FillBetweenPolyCollection_1">
@@ -369,16 +369,16 @@ z
     </g>
    </g>
    <g id="text_15">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="502.455618" y="67.959825" transform="rotate(-0 502.455618 67.959825)">conservative</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="502.455618" y="67.959825" transform="rotate(-0 502.455618 67.959825)">bad case</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="502.455618" y="57.421899" transform="rotate(-0 502.455618 57.421899)">base</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="502.455618" y="57.421899" transform="rotate(-0 502.455618 57.421899)">most likely</text>
    </g>
    <g id="text_17">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="502.455618" y="46.615529" transform="rotate(-0 502.455618 46.615529)">optimistic</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="502.455618" y="46.615529" transform="rotate(-0 502.455618 46.615529)">good case</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="322.966854" y="37.001719" transform="rotate(-0 322.966854 37.001719)"> Projected (not observed)</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="322.966854" y="37.001172" transform="rotate(-0 322.966854 37.001172)"> Forecast</text>
    </g>
    <g id="legend_1">
     <g id="line2d_34">
@@ -400,7 +400,7 @@ z
      </g>
     </g>
     <g id="text_19">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="73.362109" y="44.961563" transform="rotate(-0 73.362109 44.961563)">observed</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="73.362109" y="44.961563" transform="rotate(-0 73.362109 44.961563)">measured</text>
     </g>
     <g id="line2d_35">
      <defs>
@@ -430,17 +430,17 @@ L 66.962109 66.162813
 " style="fill: none; stroke-dasharray: 7.4,3.2; stroke-dashoffset: 0; stroke: #666666; stroke-width: 2"/>
     </g>
     <g id="text_21">
-     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="73.362109" y="68.962813" transform="rotate(-0 73.362109 68.962813)">projected</text>
+     <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="73.362109" y="68.962813" transform="rotate(-0 73.362109 68.962813)">forecast</text>
     </g>
    </g>
   </g>
   <g id="text_22">
-   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">GCC headcount in India: FY27-FY28 scenarios (PROJECTED)</text>
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">People working in global companies' India offices (GCCs), and our forecast</text>
   </g>
   <g id="text_23">
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 296.578023)">Source: Zinnov-NASSCOM via Business Today (B). Scenarios: data/forecasts/scenarios_2027.csv.</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 304.739883)">Note: Bands = 10th-90th percentile within each scenario (assumption spread, not probability). No scenario weights. Solid/filled = observed; hollow = estimated;</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 312.901742)">dashed/shaded = projected (not observed).</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 296.578023)">Source: Zinnov-NASSCOM via Business Today (B). Forecast: data/forecasts/scenarios_2027.csv.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 304.739883)">Note: Each band shows the middle 80% of our model runs for that case: how much our assumptions matter, not how likely the case is. Filled = measured; hollow = estimated;</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 312.901742)">dashed or shaded = forecast.</text>
   </g>
  </g>
  <defs>

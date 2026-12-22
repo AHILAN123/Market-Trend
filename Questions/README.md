@@ -49,7 +49,7 @@ Only if the college gets people well-paid jobs. Rs 18 lakh at 10% over 10 years 
 Only if you could pay the penalty. In May 2025 the Supreme Court upheld a Rs 2 lakh penalty for leaving a public bank before three years. Whether that covers private IT firms isn't settled, and nobody counts how often bonds are enforced.
 
 **[What will the job market look like for the 2027 batch?](is-cs-worth-it.md#q130)**<br>
-Our forecast: about the same as 2026, with more people competing. We expect the six largest IT firms to hire about 80,000 freshers in FY27 (range 64,000 to 92,000), against 90,894 in FY26.
+Our forecast: about the same as 2026, with more people competing. We expect the six largest IT firms to hire about 80,000 freshers in FY27 (range 64,000 to 92,000), against 90,894 in FY26. Some recruiters expect 5 to 23% more.
 
 ## All questions by topic
 

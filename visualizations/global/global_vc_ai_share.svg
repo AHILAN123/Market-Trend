@@ -200,7 +200,7 @@ L 602.28 56.386259
      </g>
     </g>
     <g id="text_11">
-     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="17.49" y="157.561406" transform="rotate(-90 17.49 157.561406)">USD billion</text>
+     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #191919" x="17.49" y="157.561406" transform="rotate(-90 17.49 157.561406)">Billion US dollars</text>
     </g>
    </g>
    <g id="patch_3">
@@ -319,11 +319,11 @@ z
    </g>
   </g>
   <g id="text_18">
-   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">Global venture funding and the AI share, 2022-2025</text>
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">Startup funding worldwide, and how much of it went to AI, 2022-2025</text>
   </g>
   <g id="text_19">
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 319.067883)">Source: Crunchbase News (B). 2026 Q1-Q3: $679bn, 64% AI in Q3 (not shown; partial year).</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 327.229742)">Note: Crunchbase totals are revised over time. Indian startup funding did not follow the 2024-25 global recovery (see india/startup_funding_vs_fed).</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 327.229742)">Note: Crunchbase updates its totals over time. Indian startup funding did not join the worldwide recovery of 2024-25 (see the chart startup_funding_vs_fed).</text>
   </g>
  </g>
  <defs>
