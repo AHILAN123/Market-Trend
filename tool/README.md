@@ -1,58 +1,41 @@
-# Fresher market explainer
+# The student tool
 
-A single-page tool for Indian CS-family students graduating into 2027. It is an **explainer, not a predictor**.
+One page for students who will look for a first tech job in India in 2027. Open [`index.html`](index.html) in any browser: download the file and double-click it. It works offline and sends nothing anywhere.
 
-A student picks:
-- a college tier: IIT or top NIT; other NIT, IIIT or top private; tier-2 private or state; or tier-3;
-- a branch: CSE/IT, AI/ML/DS, ECE, other engineering, or BCA/BSc;
-- the sectors they are interested in.
+You pick your college type, your branch and the sectors you like. The page then shows:
 
-The page then shows, from this repo's research only:
-
-| Section | What it shows | Where the data comes from |
+| Part | What you see | Where it comes from |
 |---|---|---|
-| Pay readout | The median pay band for colleges like yours, on a log-scale ladder from mass-recruiter offers (₹3–3.6 lakh) to quant/HFT outliers (₹1–2.4 crore, flagged as under 3% of offers even at IIT Kharagpur) | `research/notes/graduate_supply_outcomes.md`, `research/notes/india_it_gcc_startups.md`, `reports/full_report_2010_2027.md` |
-| Limits of the data | Why there are no placement odds, plus the five biggest evidence gaps | `reports/`, `sectors/`, `evaluations/research_limitations.md` |
-| Sectors | Fresher accessibility rating (analyst judgement), a one-line reason, the 2026 direction, the 2027 base case and confidence for each sector, with campus-tier notes where the sector file gives one | `sectors/README.md` and `sectors/<name>/README.md` |
-| Pay | Median salary by NIRF rank band, and mass-recruiter pay in nominal and real (2025-price) terms | `research/notes/graduate_supply_outcomes.md`, `data/processed/fresher_salary_real.csv` |
-| 2027 forecast | Conservative, base and optimistic scenarios, read for your tier and your sectors, with P10–P90 model intervals | `reports/forecast_report_2027.md`, `data/forecasts/scenarios_2027.csv`, sector files |
-| What helps | Evidence-backed levers (proof of real work, AI fluency, internships and PPOs, GCC, BFSI and cyber routes, location, mass recruiters as a fallback, the narrowing of routes abroad), each with sources and an evidence-strength label | research notes and reports |
+| Your pay | What people from colleges like yours are typically offered, next to other groups | `research/notes/graduate_supply_outcomes.md`, `research/notes/india_it_gcc_startups.md` |
+| Sectors | How easily a fresher gets in, what happened in 2026, what is most likely in 2027, and how sure we are | [`sectors/`](../sectors/README.md) |
+| More on pay | Pay by college rank, and the first salary at big IT firms before and after inflation | `data/processed/fresher_salary_real.csv` |
+| 2027 | A bad case, the most likely case and a good case, written for your college type and your sectors | [`reports/forecast_report_2027.md`](../reports/forecast_report_2027.md), `data/forecasts/scenarios_2027.csv` |
+| What helps | Nine things worth doing, each with its proof and how strong that proof is | research notes and reports |
+| What nobody knows | Why the page does not give you your chances, and the biggest gaps in the evidence | [`evaluations/research_limitations.md`](../evaluations/research_limitations.md) |
 
-Every figure links to its original source (where one exists), to the repo file it was taken from, and to its source grade (A–D).
+Every number links to its source and says how good that source is (A to D).
 
-## What it deliberately does not do
+## What it will not do
 
-- **No placement probabilities.** No dataset links individual students to outcomes, college "placed" figures are self-reported, and sector-wide fresher levels are uncertain by about ±50%. The page shows bands and ratings only.
-- **No invented numbers.** The build script checks every quoted figure against a verbatim snippet in its repo file and fails if one is missing.
-- **No network requests.** The page is self-contained: inline CSS and JS, with the data embedded as JSON. It uses system fonts.
+- **It does not tell you your chance of getting a job.** No public data follows students from college into jobs, and colleges report their own placement figures.
+- **It does not make up numbers.** A script checks every figure against the file it came from and stops if the figure is gone.
 
-## Files
+## Before you rely on it
 
-| File | Role |
+- **College types are matched to the government ranking (NIRF) by hand:** ranks 1–25, 26–100 and 101–200. It is a rough match. Tier-3 colleges are mostly not in the ranking: only 263 of 2,897 engineering colleges publish results. For them the page shows what the big IT firms pay.
+- **Colleges report those salaries themselves.** Nobody audits them.
+- **The ratings are our judgement,** made for a new BTech CS graduate. For other branches, and for BCA and BSc, read them as the best case.
+- **The 2027 cases were written on 18 December 2026.** Their chances (30, 55 and 15%) are our judgement about the economy, not about you.
+
+## For contributors
+
+| File | What it is |
 |---|---|
-| `tool/template.html` | Page source: layout, styles and rendering code. Edit this, not `index.html`. |
-| `tool/tool_data.json` | The extracted data (generated). |
-| `tool/index.html` | The finished page: the template with the JSON inlined (generated). Open it in any browser. |
-| `analysis/python/build_tool_data.py` | Generator: parses the repo files, verifies every snippet, and writes the two generated files. |
+| `tool/template.html` | The page. Edit this one, not `index.html` |
+| `analysis/python/build_tool_data.py` | Collects the numbers, checks them, and writes the two files below |
+| `tool/tool_data.json` | The collected data (generated) |
+| `tool/index.html` | The finished page (generated) |
 
-## Rebuild
+Rebuild it from the main folder with `.venv/bin/python analysis/python/build_tool_data.py`. If a figure has changed or moved, the script stops and says which one. Fix the text in the script so that it matches the source.
 
-From the repo root:
-
-```bash
-.venv/bin/python analysis/python/build_tool_data.py
-```
-
-The script uses only the Python standard library. Rebuild after any change to the sector files, research notes, reports, `data/processed/fresher_salary_real.csv` or `data/forecasts/scenarios_2027.csv`. If a quoted figure has changed or moved, the build stops and lists the missing snippet. Update the claim in `build_tool_data.py` to match the source, rather than editing the page.
-
-To add a lever or a figure, add an entry in `build_tool_data.py` with `src(label, url, repo_file, verbatim_snippet, grade)`. The snippet must appear word for word in the repo file.
-
-## Limitations
-
-- **Tier mapping is an approximation.** The four college tiers are matched to NIRF rank bands (1–25, 26–100 and 101–200). Tier-3 colleges are not in NIRF data at all: only 263 of 2,897 AICTE engineering colleges publish outcomes. For them the page uses mass-recruiter pay and the PLFS median.
-- **NIRF salaries are self-reported** CTC medians of institute medians, not audited outcomes.
-- **Ratings are for a median fresh BTech CS graduate.** The repo has no ratings or outcome data for BCA/BSc or non-CS branches. The branch notes say so, and BCA/BSc students should read every rating as an upper bound.
-- **Sector ratings and most sector scenarios are analyst judgement** from cited evidence, and are labelled that way on the page. The six-step meter only orders the rating words; it is not a measurement.
-- **Forecasts were made on 18 December 2026.** Scenario weights (about 30/55/15%) are analyst judgement about the economy, not anyone's chance of a job. The base case for starting pay is a fall of about 4–5% after inflation in both the report and the model.
-- **Known evidence gaps:** there is no CS-specific PLFS data, no GCC fresher counts, and no verified tier-2/3 outcomes for the 2026-27 season. Fresher-hiring totals are disputed (Xpheno's 600k to 120k against a bottom-up 83–88k for five firms). The one study that measures AI's effect in India covers job ads, not fresher hires.
-- Choices are remembered only in the viewer's own browser (localStorage). Nothing is sent anywhere.
+To add a figure, add an entry with `src(label, url, file, exact words, grade)`. The exact words must appear in that file.

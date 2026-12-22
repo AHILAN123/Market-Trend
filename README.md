@@ -74,7 +74,7 @@ The best evidence with Indian data is a World Bank study of 28 million job ads. 
 
 ## What 2027 could look like (forecast)
 
-| | Conservative | **Most likely** | Optimistic | FY26 actual | Source |
+| | Bad case | **Most likely** | Good case | FY26 actual | Source |
 |---|---|---|---|---|---|
 | Freshers hired by the six largest IT firms, FY27 | 64,000 | **80,000** | 92,000 | 90,894 | [our forecast](data/forecasts/firm_fresher_forecast.csv); FY26: [TCS](https://www.businesstoday.in/technology/story/tcs-sees-23000-drop-in-staff-hr-clarifies-reasons-behind-the-decline-525764-2026-04-15), [Infosys](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w05.htm), [others](research/notes/firms_it_services.md) |
 | IT fresher hiring, whole sector, FY27 | 96,000 | **114,000** | 131,000 | about 120,000 | [our forecast](data/forecasts/scenarios_2027.csv); FY26: [Xpheno](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21) |

@@ -37,17 +37,17 @@ Political job claims (e.g. Andhra Pradesh's 1.8 lakh for Vizag) are not used.
 - Quantum needs MTech/PhD.
 - No employment data for any of these areas.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement.*
-- **Conservative:** AI valuation repricing turns into capex delays; DC hiring stalls.
-- **Base:** capacity keeps rising toward 3 GW+ by 2028 (CBRE); a small number of cloud/SRE roles.
-- **Optimistic:** hyperscaler campuses ramp with India-based cloud operations teams.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** AI shares fall, building is delayed, and data-centre hiring stalls.
+- **Most likely:** data-centre capacity keeps rising towards 3 GW or more by 2028 (CBRE), with a small number of cloud jobs.
+- **Good case:** the big cloud companies' sites grow, with cloud operations teams based in India.
 
 ## Fresher accessibility
 **Low.** Data centres: low (construction/electrical). Climate tech: low to moderate. Quantum: very low. Others: not assessed.
 
 ## Confidence
-**LOW** for data centres and climate; **INSUFFICIENT EVIDENCE** for quantum, geospatial, legal tech and proptech employment.
+**LOW.** There are few figures for data centres and climate tech, and there is **INSUFFICIENT EVIDENCE** on jobs in quantum, mapping, legal tech and property tech.
 
 ## Data gaps
 - No India DC employment multipliers from a transparent method; Moody's/The Ken views not read.

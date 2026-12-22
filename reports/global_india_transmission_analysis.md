@@ -2,7 +2,7 @@
 
 *This is a detailed report. For the short version, read the [5-minute explanation](../explanation.md) or the [one-page summary](executive_synthesis.md).*
 
-*How global events reached Indian CS graduates. Each row runs event → mechanism → Indian response → CS-graduate effect, with a confidence grade. **No econometric estimate exists in the evidence base**: grades rest on timing and co-movement across about six annual data points.*
+*How global events reached Indian CS graduates. Each row runs event → mechanism → Indian response → CS-graduate effect, with a confidence grade. **Our own simple tests have too few years to prove any of these links** ([results](../analysis/outputs/econometrics_summary.md)), so the grades rest on timing.*
 
 ## Bottom line
 - Transmission is **conditional and asymmetric**. Tightening from near-zero rates (2022–23) coincided with large falls in capital and hiring, with a **lag of about 12–18 months**.

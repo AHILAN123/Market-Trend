@@ -35,17 +35,17 @@ Computing demand has moved from venture-funded health-tech startups to **multina
 - Bioinformatics usually needs biology or MSc/PhD background.
 - ABDM work flows to NHA contractors and vendors, not direct hiring; no official jobs figure.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement.*
-- **Conservative:** GCC hiring slows with the wider GCC band (~5%); health-tech funding stays weak; demand stays ~93% experienced.
-- **Base:** GCCs keep growing in the 8–12% band; freshers enter mainly via IT vendors serving pharma or GCC graduate programmes.
-- **Optimistic:** Lilly/Sanofi reach announced headcounts; DPDP (May 2027) lifts health-data privacy and security work.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** growth at these offices slows to about 5%, like other GCCs. Health startups stay short of money, and about 93% of openings still ask for experience.
+- **Most likely:** these offices grow 8–12%. Freshers mostly come in through IT firms that serve drug companies, or through graduate programmes.
+- **Good case:** Lilly and Sanofi hire as many people as they announced, and the privacy law (May 2027) adds privacy and security work on health data.
 
 ## Fresher accessibility
 **Moderate to low.** Big pool of computing jobs, but GCC demand is overwhelmingly experienced; best route is via IT vendors or GCC graduate programmes.
 
 ## Confidence
-**MODERATE** on GCC scale and experience skew (Quess, B/C); **low** on fresher numbers (none published).
+**MODERATE.** The size of these offices and their demand for experience are fairly well sourced (Quess, B/C). Nobody publishes fresher numbers, so that part is **low**.
 
 ## Data gaps
 - No fresher salary data for pharma GCCs.

@@ -40,17 +40,17 @@ SEBI's F&O curbs and the July 2025 Jane Street order cut derivatives volumes (F&
 - "AI-driven workforce cuts" framing at global banks.
 - Quant cohorts are tiny (likely low hundreds nationally; inference) and IIT-only.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement consistent with the main report.*
-- **Conservative:** rising US rates squeeze BFSI client budgets; BFSI GCC growth slows toward the ~5% GCC floor; fintech funding stays near $2bn.
-- **Base:** BFSI GCCs keep growing within the 8–12% GCC band; fintech flat; quant offers stay high but cohorts tiny.
-- **Optimistic:** new BFSI GCC entries accelerate; DPDP (May 2027) adds compliance engineering demand.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** higher US interest rates squeeze banks' budgets. Their India offices grow only about 5%, and money for payment startups stays near $2bn.
+- **Most likely:** banks' India offices keep growing by 8–12%, like other GCCs. Payment startups stay flat. Trading firms keep paying a lot to very few people.
+- **Good case:** more banks open offices in India, and the privacy law (May 2027) adds engineering work.
 
 ## Fresher accessibility
 **Medium-high** for BFSI GCCs (tier-1/2 campuses); **low** for PSU banks; **very low** for quant/HFT (IIT-centric).
 
 ## Confidence
-**MODERATE.** GCC and funding figures are B-grade and conflict on levels (400k vs 540k vs 755k BFSI GCC staff).
+**MODERATE.** Sources disagree on how many people work at banks' tech offices: 400,000, 540,000 or 755,000. The funding figures are solid (B).
 
 ## Data gaps
 - No in-house tech headcount for HDFC, ICICI, PhonePe, Razorpay.

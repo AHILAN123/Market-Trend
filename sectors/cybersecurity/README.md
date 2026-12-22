@@ -36,17 +36,17 @@ Workforce size estimates (60k to 3.8 lakh) are not comparable and not used here.
 - L1 SOC work is being automated (77% using or testing AI security tools).
 - "Million-person gap" narrative not supported for entry-level hiring.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement; DPDP is the main dated trigger.*
-- **Conservative:** compliance spend deferred; SOC automation limits L1 intake.
-- **Base:** DPDP build-out in H1 2027 lifts privacy, SOC and security-engineering hiring, mostly experienced, with some L1 fresher intake at MSSPs and IT-services SOCs.
-- **Optimistic:** DPDP enforcement plus AI-security demand open more graduate programmes.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement. The privacy law is the main event.*
+- **Bad case:** companies put off spending on the privacy law, and automation limits junior monitoring jobs.
+- **Most likely:** getting ready for the privacy law in the first half of 2027 adds jobs in privacy, monitoring and security engineering. Most are for experienced people, with some junior monitoring jobs at security companies and IT firms.
+- **Good case:** enforcement of the law and demand for AI security open more graduate programmes.
 
 ## Fresher accessibility
 **Moderate.** Main route is L1 SOC analyst at managed security providers and IT-services SOCs; home-lab/CTF experience and a certification help.
 
 ## Confidence
-**MODERATE.** Incident and survey data are A-grade; hiring and workforce estimates are C-grade and conflict.
+**MODERATE.** The counts of attacks are official (A). Estimates of hiring and staff are weaker (C) and disagree.
 
 ## Data gaps
 - No credible SOC-analyst or fresher salary survey.

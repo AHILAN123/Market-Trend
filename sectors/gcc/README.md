@@ -38,19 +38,17 @@ Quess counts 2,500 GCCs and 3.025M staff on a different method ([CXOToday](https
 - Concentrated in Bengaluru (34–39%), Hyderabad (~20%), Pune (15–20%).
 - Demand dipped in Q2 FY27.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, from the main report.*
-| | Conservative | Base | Optimistic |
-|---|---|---|---|
-| GCC headcount growth | ~5% | 8–12% | 12–15% |
-| Fresher share | stays low | slowly rising via graduate programmes | rising, AI/data/cyber cohorts |
-| Trigger | AI capex cuts, US client budget squeeze | consensus macro | AI services take-off; trade deal in force |
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026, from the [forecast report](../../reports/forecast_report_2027.md).*
+- **Bad case:** staff grow about 5% and the share of freshers stays low, because AI spending is cut and US budgets are squeezed.
+- **Most likely:** staff grow 8–12%, and the share of freshers rises slowly through graduate programmes. The world economy does what most forecasters expect.
+- **Good case:** staff grow 12–15% and the share of freshers rises, with new batches in AI, data and security. This needs AI services to take off and the India–US trade deal to be in force.
 
 ## Fresher accessibility
 **Medium.** Real graduate programmes exist, mostly at tier-1/2 campuses, but demand is weighted to 4–12 years' experience.
 
 ## Confidence
-**MODERATE.** Headcount and revenue are well sourced (NASSCOM-Zinnov); fresher intake has no agreed figure: estimates run from about 0.6 lakh ([HAN Digital](https://businessnewsweek.in/technology/ai-skills-could-nearly-double-fresher-pay-in-some-tech-roles-han-digital-study/), FY27 forecast) to 1.5 lakh a year ([TeamLease](https://gigantum.net/article/news/business/a047922cc9e888), FY26), all degrees.
+**MODERATE.** Staff numbers and revenue are well sourced (NASSCOM-Zinnov). There is no agreed count of the freshers hired: estimates run from about 0.6 lakh ([HAN Digital](https://businessnewsweek.in/technology/ai-skills-could-nearly-double-fresher-pay-in-some-tech-roles-han-digital-study/), FY27 forecast) to 1.5 lakh a year ([TeamLease](https://gigantum.net/article/news/business/a047922cc9e888), FY26), all degrees.
 
 ## Data gaps
 - No official fresher share of GCC hiring. The shares above come from a staffing firm and an ad count.

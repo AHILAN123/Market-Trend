@@ -33,17 +33,17 @@ Among the largest absorbers of CS graduates outside the Indian IT majors, and st
 - Big 4 hire laterally from one another.
 - Fresher pay in the ₹3–4 lakh range at Accenture-type mass tracks ([Business Today](https://www.businesstoday.in/latest/trends/story/rs-316-lpa-in-2007-rs-336-lpa-in-2026-indias-it-fresher-pay-freezes-even-as-revenues-double-515211-2026-02-09)).
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement; follows the IT-services bands.*
-- **Conservative:** Accenture at the bottom of 3–6% guidance; campus intake cut.
-- **Base:** campus intake roughly flat; mix tilts to AI, cyber and DPDP work.
-- **Optimistic:** DPDP and AI-transformation demand lift entry-level hiring.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement, in line with IT services.*
+- **Bad case:** Accenture grows at the bottom of its 3–6% target, and campus hiring is cut.
+- **Most likely:** campus hiring stays about the same, with more of the work in AI, security and privacy.
+- **Good case:** the privacy law and AI projects lift entry-level hiring.
 
 ## Fresher accessibility
 **Medium-high** relative to other sectors: mass campus programmes still run, though volumes are shrinking.
 
 ## Confidence
-**LOW.** India-only figures are secondary (C-grade) or dated; no 2025–26 fresher intake data for the Big 4.
+**LOW.** Figures for India alone are second-hand or old (C), and the Big 4 have published no fresher numbers for 2025–26.
 
 ## Data gaps
 - No official India-only headcounts for Accenture, PwC, KPMG, EY, Deloitte.

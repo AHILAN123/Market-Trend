@@ -33,17 +33,17 @@ Real-money gaming (RMG) was a well-paying product-engineering employer of CS gra
 - Global studio retrenchment continues (Ubisoft 2026).
 - Core game dev wants specialised C++/Unity/Unreal portfolios.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement.*
-- **Conservative:** further RMG wind-downs; studios stay small.
-- **Base:** casual gaming grows slowly; engineering hiring small and portfolio-based.
-- **Optimistic:** litigation softens the Act or new ventures scale; AVGC incentives attract studios.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** more real-money game companies close, and studios stay small.
+- **Most likely:** casual games grow slowly. Studios hire a few engineers, based on what they have built.
+- **Good case:** court cases soften the law or new companies grow, and government support for animation and games attracts studios.
 
 ## Fresher accessibility
 **Low**, and lower than in 2020–24.
 
 ## Confidence
-**MODERATE** for the RMG shock (multiple B-grade reports); **low** for media/OTT, which was not researched.
+**MODERATE.** The ban on real-money games is well reported (B). We did not research film, TV and streaming, so that part is **low**.
 
 ## Data gaps
 - No official count of RMG jobs lost.

@@ -41,7 +41,7 @@
     "11–25"
    ],
    "group": "top",
-   "mapping": "Closest NIRF bands: ranks 1–25. Our approximation."
+   "mapping": "We matched your college type to these ranks. It is a rough match."
   },
   {
    "id": "t2",
@@ -51,7 +51,7 @@
     "51–100"
    ],
    "group": "mid",
-   "mapping": "Closest NIRF bands: ranks 26–100. Our approximation."
+   "mapping": "We matched your college type to these ranks. It is a rough match."
   },
   {
    "id": "t3",
@@ -61,14 +61,14 @@
     "151–200"
    ],
    "group": "mass",
-   "mapping": "Closest NIRF bands: ranks 101–200. Our approximation."
+   "mapping": "We matched your college type to these ranks. It is a rough match."
   },
   {
    "id": "t4",
    "label": "Tier-3 college",
    "nirf": [],
    "group": "mass",
-   "mapping": "Not in NIRF data: only 263 of 2,897 AICTE engineering colleges publish outcomes. Mass-recruiter pay and the PLFS median are the closest anchors.",
+   "mapping": "Only 263 of 2,897 engineering colleges publish results in the government ranking, and yours is probably not one of them.",
    "src": {
     "label": "Avanti Fellows",
     "url": "https://docs.avantifellows.org/analyses/employability/",
@@ -90,9 +90,9 @@
    ],
    "points": [
     {
-     "text": "The sector ratings on this page were made for a median fresh BTech CS graduate, so they apply most directly to you.",
+     "text": "The ratings on this page were made for a new BTech CS graduate, so they fit you best.",
      "src": {
-      "label": "Sector index",
+      "label": "Our sector list",
       "url": null,
       "repo": "sectors/README.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/README.md",
@@ -100,9 +100,9 @@
      }
     },
     {
-     "text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and computer engineering graduates are heading for about 4.4 lakh in 2026-27, up from 2.62 lakh in 2023-24 (forecast).",
+     "text": "There is a lot of competition. Of the 12.53 lakh students who started a BTech in 2024-25, 3,90,245 chose CS or a related branch. About 4.4 lakh computer engineers should graduate in 2026-27, up from 2.62 lakh in 2023-24 (forecast).",
      "src": {
-      "label": "EducationPost; AISHE; project estimate",
+      "label": "EducationPost; AISHE; our estimate",
       "url": "https://educationpost.in/news/education/aicte-data-shows-btech-seat-enrolment-hits-eightyear-high-as-computer-science-drives-growth",
       "repo": "reports/full_report_2010_2027.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/full_report_2010_2027.md",
@@ -124,7 +124,7 @@
    ],
    "points": [
     {
-     "text": "AI/ML hiring rose 29% in 2026 (81% since 2024), but demand is heavily skewed towards experienced professionals.",
+     "text": "Job ads for AI rose 29% in 2026 and 81% since 2024, but most of them ask for experience.",
      "src": {
       "label": "Naukri via NewKerala/ANI",
       "url": "https://www.newkerala.com/news/a/ai-hiring-india-rises-29-2026-despite-flat-705.htm",
@@ -134,9 +134,9 @@
      }
     },
     {
-     "text": "The real fresher channel is AI-augmented software engineering across all sectors, not the AI sector itself. Entry AI/ML roles pay ₹6–12 lakh.",
+     "text": "For a fresher the real opening is a normal software job where you work with AI, not a job at an AI company. First jobs in AI pay ₹6–12 lakh.",
      "src": {
-      "label": "AI sector file",
+      "label": "Our AI page",
       "url": null,
       "repo": "sectors/artificial_intelligence/README.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/artificial_intelligence/README.md",
@@ -144,9 +144,9 @@
      }
     },
     {
-     "text": "AI and data science branches took their first students around 2020-21, so the first large cohorts graduate from 2024-25 to 2026. The repo has no outcome data for these branches yet.",
+     "text": "These branches are new. They took their first students around 2020-21, so the first big batches are only graduating now, and we found no data on how they are doing.",
      "src": {
-      "label": "AICTE/AISHE notes",
+      "label": "Our notes on graduates",
       "url": null,
       "repo": "research/notes/graduate_supply_outcomes.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -166,7 +166,7 @@
    ],
    "points": [
     {
-     "text": "Core chip design (RTL, physical design) is ECE-dominated. Design-GCC hiring fell 22% year on year; about 35% of design-GCC recruitment is software-type work.",
+     "text": "Chip design itself is mostly for electronics students. Openings at chip design offices fell 22% in a year, and about 35% of their hiring is for software-type work.",
      "src": {
       "label": "Analytics India Magazine",
       "url": "https://analyticsindiamag.com/ai-hirings/indias-electronics-engineers-face-new-hiring-realities",
@@ -176,7 +176,7 @@
      }
     },
     {
-     "text": "ISRO's 2026 notice listed 99 electronics posts against 21 computer science posts.",
+     "text": "ISRO's 2026 notice had 99 posts for electronics and 21 for computer science.",
      "src": {
       "label": "ISRO recruitment notice",
       "url": "https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/Bilingual_Advertisement_27082026.pdf",
@@ -186,9 +186,9 @@
      }
     },
     {
-     "text": "Software routes stay open too: about half of formally employed engineering graduates of all branches work in software and IT.",
+     "text": "Software is open to you too. About half of all engineering graduates with a formal job, from every branch, work in software and IT.",
      "src": {
-      "label": "Avanti Fellows, PLFS 2025",
+      "label": "Avanti Fellows, from the national job survey (PLFS) 2025",
       "url": "https://docs.avantifellows.org/analyses/plfs/rungs/07-degree-engineering/",
       "repo": "research/notes/graduate_supply_outcomes.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -208,9 +208,9 @@
    ],
    "points": [
     {
-     "text": "51.6% of formally employed engineering graduates of all branches work in software and IT, so many mechanical, civil and electrical graduates compete for the same software roles.",
+     "text": "Of all engineering graduates with a formal job, 51.6% work in software and IT. So many mechanical, civil and electrical graduates go for the same software jobs.",
      "src": {
-      "label": "Avanti Fellows, PLFS 2025",
+      "label": "Avanti Fellows, from the national job survey (PLFS) 2025",
       "url": "https://docs.avantifellows.org/analyses/plfs/rungs/07-degree-engineering/",
       "repo": "research/notes/graduate_supply_outcomes.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -218,9 +218,9 @@
      }
     },
     {
-     "text": "Automotive ER&D drives are branch-mixed. The repo has no sector ratings made specifically for non-CS branches.",
+     "text": "Engineering firms that work for car makers often hire several branches in one drive. We have no ratings made for branches other than CS.",
      "src": {
-      "label": "Automotive sector file",
+      "label": "Our page on cars",
       "url": null,
       "repo": "sectors/automotive_ev/README.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/automotive_ev/README.md",
@@ -239,7 +239,7 @@
    ],
    "points": [
     {
-     "text": "IT services formally opened entry hiring to BCA and BSc graduates; TCS Smart Hiring (2021) is the clearest example. No volumes or salaries were disclosed.",
+     "text": "IT firms do hire BCA and BSc graduates for first jobs. TCS Smart Hiring, started in 2021, is the clearest example. TCS gave no numbers and no pay when it announced it.",
      "src": {
       "label": "Careers360, Oct 2021",
       "url": "https://news.careers360.com/tcs-skips-campus-placement-adopts-smart-hiring-program-for-bca-bsc-math-statistics-electronics/amp",
@@ -249,7 +249,7 @@
      }
     },
     {
-     "text": "About 1.46 lakh BCA graduates a year (AISHE 2021-22) compete in the same entry pool as CS BTech graduates.",
+     "text": "About 1.46 lakh people finished a BCA in 2021-22, and they apply for the same first jobs as BTech CS graduates.",
      "src": {
       "label": "AISHE 2021-22",
       "url": "https://educationforallinindia.com/wp-content/uploads/2024/04/AISHE_Report_2021-22_Ministry_of_Education.pdf",
@@ -259,9 +259,9 @@
      }
     },
     {
-     "text": "The sector ratings were made for BTech CS graduates. The repo has no BCA or BSc outcome data, so read every rating here as an upper bound for you.",
+     "text": "The ratings were made for BTech CS graduates, and we have no job results for BCA or BSc. Read every rating here as the best case for you.",
      "src": {
-      "label": "Graduate supply notes",
+      "label": "Our notes on graduates",
       "url": null,
       "repo": "research/notes/graduate_supply_outcomes.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -275,219 +275,179 @@
   {
    "key": "it_services",
    "name": "IT services",
-   "title": "IT services (TCS, Infosys, Wipro, HCLTech, Tech Mahindra and mid-tier)",
    "rating_text": "High: most seats by far, low pay",
    "level": 6,
    "level_word": "High",
-   "accessibility_detail": "High in volume, low in pay. Mass campus programmes still exist, but at roughly a third or less of FY22 intake.",
    "reason": "More seats than anywhere else, with low pay and sometimes a long wait to join.",
    "direction_2026": "Flat, 60–80% below FY22",
    "base_2027": "The top five firms take 60,000–85,000 freshers. Pay flat",
-   "confidence": "HIGH",
-   "confidence_text": "HIGH (direction)",
-   "confidence_detail": "on direction (company filings and NASSCOM agree); levels uncertain by about ±50%.",
-   "overview": "Still the largest single entry route for CS freshers, but it no longer turns revenue into fresher seats.",
+   "confidence": "High",
+   "confidence_detail": "Company filings and NASSCOM agree on where hiring is going. The exact numbers could be off by about ±50%.",
    "scenarios_2027": {
-    "basis": "Forecast, from the main report's scenario table.",
-    "conservative": "IT revenue growth (CC): 0–2%; Top-five net headcount, 2027: −20k to +10k; Top-five fresher intake (annualised): <55k, deferrals; Mass-recruiter pay: flat nominal",
-    "base": "IT revenue growth (CC): 2–5%; Top-five net headcount, 2027: +15k to +45k; Top-five fresher intake (annualised): 60k–85k; Mass-recruiter pay: flat ₹3–3.6 lakh",
-    "optimistic": "IT revenue growth (CC): 5–7%; Top-five net headcount, 2027: +50k to +90k; Top-five fresher intake (annualised): >90k; Mass-recruiter pay: premium tracks up only"
+    "basis": "Forecast made on 18 December 2026, from the forecast report.",
+    "conservative": "Growth in sales, not counting currency changes: 0–2%. Change in staff at the top five firms, 2027: −20,000 to +10,000. Freshers hired by the top five in a year: under 55,000, offers delayed. First salary: no change.",
+    "base": "Growth in sales, not counting currency changes: 2–5%. Change in staff at the top five firms, 2027: +15,000 to +45,000. Freshers hired by the top five in a year: 60,000–85,000. First salary: no change, ₹3–3.6 lakh.",
+    "optimistic": "Growth in sales, not counting currency changes: 5–7%. Change in staff at the top five firms, 2027: +50,000 to +90,000. Freshers hired by the top five in a year: over 90,000. First salary: rises only on the better-paid tracks."
    },
    "repo": "sectors/it_services/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/it_services/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "consulting",
    "name": "Consulting (Accenture, Big 4)",
-   "title": "Consulting and professional services (Accenture, Big 4)",
    "rating_text": "Medium-high: big campus drives still run",
    "level": 5,
    "level_word": "Medium-high",
-   "accessibility_detail": "Medium-high relative to other sectors: mass campus programmes still run, though volumes are shrinking.",
    "reason": "Big campus drives still run. Pay on the mass tracks is about ₹3–4 lakh.",
    "direction_2026": "Mixed. Accenture cut staff, campus drives went on",
    "base_2027": "About as many freshers as now. More AI, security and privacy work",
-   "confidence": "LOW",
-   "confidence_text": "LOW",
-   "confidence_detail": "India-only figures are secondary (C-grade) or dated; no 2025–26 fresher intake data for the Big 4.",
-   "overview": "Among the largest absorbers of CS graduates outside the Indian IT majors, and still running mass campus programmes.",
+   "confidence": "Low",
+   "confidence_detail": "Figures for India alone are second-hand or old, and the Big 4 have published no fresher numbers for 2025–26.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement; follows the IT-services bands.",
-    "conservative": "Accenture at the bottom of 3–6% guidance; campus intake cut.",
-    "base": "campus intake roughly flat; mix tilts to AI, cyber and DPDP work.",
-    "optimistic": "DPDP and AI-transformation demand lift entry-level hiring."
+    "basis": "Forecast made on 18 December 2026. Our judgement, in line with IT services.",
+    "conservative": "Accenture grows at the bottom of its 3–6% target, and campus hiring is cut.",
+    "base": "Campus hiring stays about the same, with more of the work in AI, security and privacy.",
+    "optimistic": "The privacy law and AI projects lift entry-level hiring."
    },
    "repo": "sectors/consulting/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/consulting/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "banking_fintech",
    "name": "Banking, payments, trading firms",
-   "title": "Banking, financial services, fintech and quant/HFT",
    "rating_text": "Medium-high: at banks, rarely at trading firms",
    "level": 5,
    "level_word": "Medium-high",
-   "accessibility_detail": "Medium-high for BFSI GCCs (tier-1/2 campuses); low for PSU banks; very low for quant/HFT (IIT-centric).",
    "reason": "Medium-high at the tech offices of global banks, mostly for well-known colleges. Low at government banks. Very low at trading firms.",
    "direction_2026": "Banks' offices grew, payment startups were flat",
    "base_2027": "The same again",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "GCC and funding figures are B-grade and conflict on levels (400k vs 540k vs 755k BFSI GCC staff).",
-   "overview": "BFSI is probably the most important non-IT-services employer of CS freshers by volume, mainly through BFSI GCCs (the largest GCC segment).",
+   "confidence": "Medium",
+   "confidence_detail": "Sources disagree on how many people work at banks' tech offices: 400,000, 540,000 or 755,000. The funding figures are solid.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement consistent with the main report.",
-    "conservative": "rising US rates squeeze BFSI client budgets; BFSI GCC growth slows toward the ~5% GCC floor; fintech funding stays near $2bn.",
-    "base": "BFSI GCCs keep growing within the 8–12% GCC band; fintech flat; quant offers stay high but cohorts tiny.",
-    "optimistic": "new BFSI GCC entries accelerate; DPDP (May 2027) adds compliance engineering demand."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "Higher US interest rates squeeze banks' budgets. Their India offices grow only about 5%, and money for payment startups stays near $2bn.",
+    "base": "Banks' India offices keep growing by 8–12%, like other GCCs. Payment startups stay flat. Trading firms keep paying a lot to very few people.",
+    "optimistic": "More banks open offices in India, and the privacy law (May 2027) adds engineering work."
    },
    "repo": "sectors/banking_fintech/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/banking_fintech/README.md",
-   "judgement": true,
    "tier_skew": "tier12",
-   "tier_note": "Medium-high for BFSI GCCs (tier-1/2 campuses)",
+   "tier_note": "global banks hire mostly at tier-1 and tier-2 colleges",
    "sub_note": "Trading firms inside this sector are rated very low: they hire almost only at IITs."
   },
   {
    "key": "gcc",
    "name": "Global companies' India offices (GCCs)",
-   "title": "Global Capability Centres (GCCs)",
    "rating_text": "Medium: mostly want experience",
    "level": 4,
    "level_word": "Medium",
-   "accessibility_detail": "Medium. Real graduate programmes exist, mostly at tier-1/2 campuses, but demand is weighted to 4–12 years' experience.",
    "reason": "Some run real graduate programmes, mostly at better-known colleges. Freshers were 15% of their hiring in 2025, by one staffing firm's count.",
    "direction_2026": "Grew, but demand dipped 3.5% in July to September",
    "base_2027": "Staff up 8–12%",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "Headcount and revenue are well sourced (NASSCOM-Zinnov); fresher intake has no agreed figure: estimates run from about 0.6 lakh (HAN Digital, FY27 forecast) to 1.5 lakh a year (TeamLease, FY26), all degrees.",
-   "overview": "The fastest-growing part of Indian tech employment: 2.36M staff in 2,117 GCCs (FY26).",
+   "confidence": "Medium",
+   "confidence_detail": "Staff numbers and revenue are well sourced (NASSCOM-Zinnov). There is no agreed count of the freshers hired: estimates run from about 0.6 lakh (HAN Digital, FY27 forecast) to 1.5 lakh a year (TeamLease, FY26), all degrees.",
    "scenarios_2027": {
-    "basis": "Forecast, from the main report.",
-    "conservative": "GCC headcount growth: ~5%; Fresher share: stays low; Trigger: AI capex cuts, US client budget squeeze",
-    "base": "GCC headcount growth: 8–12%; Fresher share: slowly rising via graduate programmes; Trigger: consensus macro",
-    "optimistic": "GCC headcount growth: 12–15%; Fresher share: rising, AI/data/cyber cohorts; Trigger: AI services take-off; trade deal in force"
+    "basis": "Forecast made on 18 December 2026, from the forecast report.",
+    "conservative": "Staff grow about 5% and the share of freshers stays low, because AI spending is cut and US budgets are squeezed.",
+    "base": "Staff grow 8–12%, and the share of freshers rises slowly through graduate programmes. The world economy does what most forecasters expect.",
+    "optimistic": "Staff grow 12–15% and the share of freshers rises, with new batches in AI, data and security. This needs AI services to take off and the India–US trade deal to be in force."
    },
    "repo": "sectors/gcc/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/gcc/README.md",
-   "judgement": true,
    "tier_skew": "tier12",
-   "tier_note": "Real graduate programmes exist, mostly at tier-1/2 campuses"
+   "tier_note": "the graduate programmes are mostly at tier-1 and tier-2 colleges"
   },
   {
    "key": "cybersecurity",
    "name": "Cybersecurity",
-   "title": "Cybersecurity (industry and occupation)",
    "rating_text": "Medium: start in security monitoring",
    "level": 4,
    "level_word": "Medium",
-   "accessibility_detail": "Moderate. Main route is L1 SOC analyst at managed security providers and IT-services SOCs; home-lab/CTF experience and a certification help.",
    "reason": "The usual way in is a junior security monitoring job (SOC) at a security company or an IT firm. Some of that work is being automated.",
    "direction_2026": "Grew, while the shortage of people eased",
    "base_2027": "The privacy law of 13 May 2027 adds jobs, mostly for experienced people",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "Incident and survey data are A-grade; hiring and workforce estimates are C-grade and conflict.",
-   "overview": "Threat pressure is rising fast (CERT-In incidents 11.6 lakh in 2020 → 29.4 lakh in 2025) and DPDP core obligations start 13 May 2027.",
+   "confidence": "Medium",
+   "confidence_detail": "The counts of attacks are official. Estimates of hiring and staff are weaker and disagree.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement; DPDP is the main dated trigger.",
-    "conservative": "compliance spend deferred; SOC automation limits L1 intake.",
-    "base": "DPDP build-out in H1 2027 lifts privacy, SOC and security-engineering hiring, mostly experienced, with some L1 fresher intake at MSSPs and IT-services SOCs.",
-    "optimistic": "DPDP enforcement plus AI-security demand open more graduate programmes."
+    "basis": "Forecast made on 18 December 2026. Our judgement. The privacy law is the main event.",
+    "conservative": "Companies put off spending on the privacy law, and automation limits junior monitoring jobs.",
+    "base": "Getting ready for the privacy law in the first half of 2027 adds jobs in privacy, monitoring and security engineering. Most are for experienced people, with some junior monitoring jobs at security companies and IT firms.",
+    "optimistic": "Enforcement of the law and demand for AI security open more graduate programmes."
    },
    "repo": "sectors/cybersecurity/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/cybersecurity/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "automotive_ev",
    "name": "Cars and electric vehicles",
-   "title": "Automotive, EV and auto ER&D (embedded, ADAS, software-defined vehicles)",
    "rating_text": "Medium: drives are shared with other branches",
    "level": 4,
    "level_word": "Medium",
-   "accessibility_detail": "Medium. Most CS-relevant industrial sector, but drives are branch-mixed and OEM GCCs favour tier-1 campuses.",
    "reason": "Campus drives are often open to CS, electronics and mechanical students together, and car makers' own offices prefer top colleges.",
    "direction_2026": "Mixed. Job ads up 16% in October and November, engineering firms cautious",
    "base_2027": "Modest growth at car makers' own offices",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "ER&D revenue is B-grade; auto GCC figures are C-grade; no EV-specific hiring data.",
-   "overview": "The most CS-friendly industrial sector: software-defined vehicles turn automotive engineering into software work.",
+   "confidence": "Medium",
+   "confidence_detail": "Sales of the engineering firms are well sourced. Figures on car makers' offices are weaker, and nobody publishes hiring numbers for electric vehicles.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement; no sourced sector forecast for 2027.",
-    "conservative": "European OEM cost cuts reduce programmes; ER&D firms freeze fresher intake.",
-    "base": "modest growth via OEM GCCs; ER&D services stay cautious on headcount.",
-    "optimistic": "cost pressure moves more SDV work to India; KPIT/LTTS raise fresher intake."
+    "basis": "Forecast made on 18 December 2026. Our judgement: we found no published forecast for this sector.",
+    "conservative": "European car makers cut costs and projects, and Indian engineering firms freeze fresher hiring.",
+    "base": "Modest growth at car makers' own offices in India. The engineering firms stay careful about adding people.",
+    "optimistic": "Cost pressure moves more car-software work to India, and KPIT and LTTS hire more freshers."
    },
    "repo": "sectors/automotive_ev/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/automotive_ev/README.md",
-   "judgement": true,
    "tier_skew": "tier1",
-   "tier_note": "OEM GCCs favour tier-1 campuses"
+   "tier_note": "car makers' own offices prefer tier-1 colleges"
   },
   {
    "key": "logistics",
    "name": "Logistics",
-   "title": "Logistics and transportation",
    "rating_text": "Medium: small, growing slowly",
    "level": 4,
    "level_word": "Medium",
-   "accessibility_detail": "Moderate. GCCs such as Maersk, DHL ITS and FedEx reportedly run graduate programmes (not verified in-session), but much hiring is lateral.",
    "reason": "Some of these offices are said to run graduate programmes, which we could not confirm. Much of the hiring is of experienced people.",
    "direction_2026": "Grew modestly",
    "base_2027": "Steady growth",
-   "confidence": "LOW",
-   "confidence_text": "LOW",
-   "confidence_detail": "Company announcements only; no sector-level tech headcount or fresher data.",
-   "overview": "Computing demand comes from two places: domestic logistics-tech firms (large total headcount, mostly operations) and, increasingly, global logistics GCCs (Maersk, FedEx, DHL, UPS).",
+   "confidence": "Low",
+   "confidence_detail": "We only have company announcements. Nobody counts tech staff or freshers for the sector.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement; tracks the GCC bands in the main report.",
-    "conservative": "global trade disruption (Hormuz, tariffs) slows GCC expansion; domestic firms flat.",
-    "base": "steady GCC growth; UPS Phase 3 and further openings add modest roles.",
-    "optimistic": "more tier-2 centres and graduate programmes; trade deal lifts logistics IT budgets."
+    "basis": "Forecast made on 18 December 2026. Our judgement, in line with other GCCs.",
+    "conservative": "Trouble in world trade (Hormuz, tariffs) slows the growth of these offices, and Indian firms stay flat.",
+    "base": "Steady growth. Phase 3 of the UPS office and other openings add a modest number of jobs.",
+    "optimistic": "More centres in smaller (tier-2) cities, more graduate programmes, and bigger IT budgets thanks to the trade deal."
    },
    "repo": "sectors/logistics/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/logistics/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "retail_ecommerce",
    "name": "Online shopping",
-   "title": "Retail and e-commerce (including quick commerce)",
    "rating_text": "Medium: top colleges only",
    "level": 4,
    "level_word": "Medium",
-   "accessibility_detail": "Moderate for tier-1 campus graduates, low for others. Small SDE-1 cohorts, mainly from top campuses.",
    "reason": "Medium at top colleges, low everywhere else. Batches are small.",
    "direction_2026": "Lean, with more staff cuts",
    "base_2027": "Small batches from top colleges. Flat",
-   "confidence": "LOW",
-   "confidence_text": "LOW",
-   "confidence_detail": "Layoff and permanent-staff numbers are sourced, but no filing gives tech or engineering headcount.",
-   "overview": "E-commerce was the biggest non-IT-services employer of CS graduates in the 2014–16 and 2020–22 booms.",
+   "confidence": "Low",
+   "confidence_detail": "Staff cuts and permanent staff numbers are sourced, but no company reports how many engineers it has.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement.",
-    "conservative": "IPOs delayed; another cut cycle in Q1 2027; minimal campus intake.",
-    "base": "small SDE-1 cohorts from tier-1 campuses; headcount roughly flat.",
-    "optimistic": "successful Flipkart/Zepto listings fund modest engineering expansion."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "Share listings are delayed, another round of staff cuts comes early in 2027, and there is hardly any campus hiring.",
+    "base": "Small batches of junior engineers from top colleges. Staff numbers stay about the same.",
+    "optimistic": "Flipkart and Zepto list their shares successfully and use some of the money to hire engineers."
    },
    "repo": "sectors/retail_ecommerce/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/retail_ecommerce/README.md",
-   "judgement": true,
    "tier_skew": "tier1",
-   "tier_note": "Moderate for tier-1 campus graduates, low for others.",
+   "tier_note": "chances are medium at tier-1 colleges and low at the rest",
    "level_by_tier": {
     "t1": 4,
     "t2": 2,
@@ -498,351 +458,286 @@
   {
    "key": "artificial_intelligence",
    "name": "Artificial intelligence",
-   "title": "Artificial intelligence (AI roles, AI startups, IndiaAI, model labs)",
    "rating_text": "Low-medium: most ads want experience",
    "level": 3,
    "level_word": "Low-medium",
-   "accessibility_detail": "Low to moderate. Applied-AI roles in IT services, GCCs and product firms are open to strong freshers with projects; model labs are research-track.",
    "reason": "The real opening is a normal software job where you work with AI.",
    "direction_2026": "Grew fast. Job ads up 29%",
    "base_2027": "Ads up another 15–30%, still mostly for experienced people",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "Portal data (B/C) agree on direction.",
-   "overview": "AI/ML is the fastest-growing job family in India (Naukri AI/ML hiring +29% in 2026, +81% since 2024), but demand is \"heavily skewed towards experienced professionals\".",
+   "confidence": "Medium",
+   "confidence_detail": "Job sites agree on the direction. A World Bank study links AI to fewer ads for first jobs, in mostly Indian data (October 2025); no study covers actual hires.",
    "scenarios_2027": {
-    "basis": "Forecast, from the main report (Naukri AI/ML YoY).",
-    "conservative": "under +10%; AI-startup hiring hit first if valuations reprice into capex cuts",
-    "base": "+15–30%, still experience-weighted",
-    "optimistic": "above +30%; AI-services revenue takes off"
+    "basis": "Forecast made on 18 December 2026, from the forecast report, which follows AI job ads on Naukri.",
+    "conservative": "Job ads grow less than 10%. AI startups cut hiring first if investors lose faith in AI and spending falls.",
+    "base": "Job ads grow 15–30%, still mostly for experienced people.",
+    "optimistic": "Job ads grow more than 30%, as companies earn real money from AI services."
    },
    "repo": "sectors/artificial_intelligence/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/artificial_intelligence/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "startups",
    "name": "Startups",
-   "title": "Startups and product companies",
    "rating_text": "Low-medium: fewer deals, choosy hiring",
    "level": 3,
    "level_word": "Low-medium",
-   "accessibility_detail": "Medium-low. Small cohorts, mostly from tier-1 campuses; the large EdTech and gaming entry routes are gone.",
    "reason": "Small batches, mostly from top colleges. The big education and gaming employers have largely gone.",
    "direction_2026": "Money up 7%, number of deals down 38%",
    "base_2027": "$10–13bn raised. Careful hiring",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "Funding and layoff data are consistent across trackers in direction; no payroll-based measure of startup tech employment exists.",
-   "overview": "The most volatile entry route.",
+   "confidence": "Medium",
+   "confidence_detail": "All trackers agree on the direction of funding and layoffs. Nobody measures startup tech jobs from payrolls.",
    "scenarios_2027": {
-    "basis": "Forecast, from the main report.",
-    "conservative": "Indian startup funding, 2027: $7–9bn; Fresher hiring via startups: falls; AI-startup hiring hit first if AI valuations reprice",
-    "base": "Indian startup funding, 2027: $10–13bn, deal counts still falling; Fresher hiring via startups: flat, selective",
-    "optimistic": "Indian startup funding, 2027: $14bn+; Fresher hiring via startups: modest rise in product/AI firms"
+    "basis": "Forecast made on 18 December 2026, from the forecast report.",
+    "conservative": "Money raised by Indian startups in 2027: $7–9bn. Freshers hired by startups: fewer. AI startups cut hiring first if investors lose faith in AI.",
+    "base": "Money raised by Indian startups in 2027: $10–13bn, still in fewer deals. Freshers hired by startups: about the same, and choosy.",
+    "optimistic": "Money raised by Indian startups in 2027: $14bn or more. Freshers hired by startups: a few more, at product and AI firms."
    },
    "repo": "sectors/startups/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/startups/README.md",
-   "judgement": true,
    "tier_skew": "tier1",
-   "tier_note": "Small cohorts, mostly from tier-1 campuses"
+   "tier_note": "startups hire small batches, mostly at tier-1 colleges"
   },
   {
    "key": "healthcare",
    "name": "Healthcare and pharma",
-   "title": "Healthcare, pharma and biotech (health-tech, ABDM, pharma/health GCCs)",
    "rating_text": "Low-medium: mostly want experience",
    "level": 3,
    "level_word": "Low-medium",
-   "accessibility_detail": "Moderate to low. Big pool of computing jobs, but GCC demand is overwhelmingly experienced; best route is via IT vendors or GCC graduate programmes.",
    "reason": "The usual way in is an IT firm that works for drug companies, or one of the few graduate programmes.",
    "direction_2026": "Grew, with 93% of demand for experienced people",
    "base_2027": "More growth. Freshers come in through IT firms",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "on GCC scale and experience skew (Quess, B/C); low on fresher numbers (none published).",
-   "overview": "Computing demand has moved from venture-funded health-tech startups to multinational pharma and health GCCs and to government digital-health infrastructure (ABDM).",
+   "confidence": "Medium",
+   "confidence_detail": "The size of these offices and their demand for experience are fairly well sourced (Quess). Nobody publishes fresher numbers, so that part is low.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement.",
-    "conservative": "GCC hiring slows with the wider GCC band (~5%); health-tech funding stays weak; demand stays ~93% experienced.",
-    "base": "GCCs keep growing in the 8–12% band; freshers enter mainly via IT vendors serving pharma or GCC graduate programmes.",
-    "optimistic": "Lilly/Sanofi reach announced headcounts; DPDP (May 2027) lifts health-data privacy and security work."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "Growth at these offices slows to about 5%, like other GCCs. Health startups stay short of money, and about 93% of openings still ask for experience.",
+    "base": "These offices grow 8–12%. Freshers mostly come in through IT firms that serve drug companies, or through graduate programmes.",
+    "optimistic": "Lilly and Sanofi hire as many people as they announced, and the privacy law (May 2027) adds privacy and security work on health data."
    },
    "repo": "sectors/healthcare/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/healthcare/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "semiconductors",
    "name": "Chips (semiconductors)",
-   "title": "Semiconductors and electronics (VLSI design, verification, EDA, fabs, OSAT)",
    "rating_text": "Low-medium: mostly for electronics students",
    "level": 3,
    "level_word": "Low-medium",
-   "accessibility_detail": "Low-medium. Core RTL/physical design is ECE-dominated; CS fits verification, EDA software, firmware and post-silicon tools.",
    "reason": "About 35% of design-office hiring is for software: testing tools, firmware and design software.",
    "direction_2026": "Money poured in. Design openings had fallen 22% by mid-2025",
    "base_2027": "Openings stop falling. Few are for freshers",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "Policy and demand-trend data are reasonable (A/C); workforce size estimates conflict widely.",
-   "overview": "Huge policy capital and the first \"made in India\" chips, but design-GCC hiring fell 22% year on year and fab/OSAT jobs are mostly for technicians and ECE/EEE graduates.",
+   "confidence": "Medium",
+   "confidence_detail": "Policy and the trend in openings are reasonably well sourced. Estimates of how many people work in chips disagree widely.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement.",
-    "conservative": "Section 232 tariff and weak design demand; software-type openings stay at trough levels.",
-    "base": "design demand stabilises; roughly 1,000 software-type openings a month across top-50 design GCCs (inference), mostly non-fresher.",
-    "optimistic": "design-GCC demand recovers; Semicon 2.0 startups add verification/EDA/firmware roles."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "US tariffs on chips (Section 232) and weak demand keep software-type openings at their low point.",
+    "base": "Demand for design work settles. About 1,000 software-type openings a month at the 50 largest design offices (our estimate), mostly not for freshers.",
+    "optimistic": "Design offices recover, and startups backed by the Semicon 2.0 scheme add jobs in testing tools, design software and firmware."
    },
    "repo": "sectors/semiconductors/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/semiconductors/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "telecommunications",
    "name": "Telecom",
-   "title": "Telecommunications (4G/5G, network software, 6G)",
    "rating_text": "Low-medium: small, mostly field work",
    "level": 3,
    "level_word": "Low-medium",
-   "accessibility_detail": "Low-medium. Operator tech arms and telecom-equipment R&D are the CS slice; campus volumes are opaque and small relative to IT services.",
    "reason": "There are a few roles in AI, cloud, security and network software.",
    "direction_2026": "Shrank. Jio's digital staff down 21% in FY26",
    "base_2027": "Flat, with a few AI and cloud roles",
-   "confidence": "LOW",
-   "confidence_text": "LOW",
-   "confidence_detail": "The key 2026 headcount figures come from one C-grade article and need checking against company BRSR filings.",
-   "overview": "Telecom hiring is cyclical and mostly blue-collar or field work.",
+   "confidence": "Low",
+   "confidence_detail": "The main 2026 staff figures come from one news article and still need checking against company filings (BRSR).",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement.",
-    "conservative": "operator headcount keeps falling; AI roles are lateral hires only.",
-    "base": "flat overall; small growth in AI/cloud/data-centre roles at operators.",
-    "optimistic": "Vi's ₹45,000 crore capex and 6G spectrum allocation lift network-software demand; Reliance Intelligence opens campus hiring."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "Telecom companies keep cutting staff, and AI jobs go only to experienced people.",
+    "base": "Flat overall, with a few more jobs in AI, cloud and data centres.",
+    "optimistic": "Vi's ₹45,000 crore investment and the sale of 6G airwaves raise demand for network software, and Reliance's AI company starts hiring on campus."
    },
    "repo": "sectors/telecommunications/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/telecommunications/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "government_digital",
    "name": "Government tech",
-   "title": "Government and digital public infrastructure (Aadhaar, UPI, DigiLocker, ONDC, NIC, GeM)",
    "rating_text": "Low: a few hundred posts, by exam",
    "level": 2,
    "level_word": "Low",
-   "accessibility_detail": "Low for direct government roles (a few hundred exam-based posts); moderate through the private DPI ecosystem.",
    "reason": "Low for government posts, which come through exams. Medium at the private firms around them.",
    "direction_2026": "Flat. The main IT agency advertised 153 posts",
    "base_2027": "A few hundred posts",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "Post counts and transaction volumes are official (A-grade); indirect employment is unmeasured.",
-   "overview": "India's DPI runs at enormous scale (UPI ~228bn transactions in 2025), yet direct government tech hiring is tiny: NIC advertised 153 scientist posts in 2026.",
+   "confidence": "Medium",
+   "confidence_detail": "Post counts and payment volumes are official. Jobs at the firms around them are not measured.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement.",
-    "conservative": "NIC/C-DAC drives delayed; indirect DPI hiring follows weak fintech funding.",
-    "base": "a few hundred direct posts; indirect demand steady via banks and IT vendors; DPDP compliance work from May 2027.",
-    "optimistic": "completed NIC 2026 drive plus DPDP and AI-in-governance projects lift vendor hiring."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "Hiring by NIC and C-DAC is delayed, and the private jobs around these systems suffer because payment startups are short of money.",
+    "base": "A few hundred government posts. Banks and IT firms keep hiring steadily for this work, and the privacy law adds more from May 2027.",
+    "optimistic": "NIC completes its 2026 drive, and the privacy law and government AI projects lift hiring at IT firms."
    },
    "repo": "sectors/government_digital/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/government_digital/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "manufacturing",
    "name": "Factories (manufacturing)",
-   "title": "Manufacturing and industrial automation (PLI electronics, Apple supply chain, Industry 4.0)",
    "rating_text": "Low: work comes through IT firms",
    "level": 2,
    "level_word": "Low",
-   "accessibility_detail": "Low. Direct openings are few; the realistic route is an IT-services or industrial-software vendor serving manufacturers.",
    "reason": "The realistic way in is an IT or industrial software company that serves manufacturers.",
    "direction_2026": "Factory jobs up, CS jobs flat",
    "base_2027": "Slow growth, through IT firms",
-   "confidence": "LOW",
-   "confidence_text": "LOW",
-   "confidence_detail": "Job totals are official, but no source splits computing from assembly roles.",
-   "overview": "PLI-driven electronics manufacturing created large blue-collar job growth, but computing roles (MES, IIoT, automation, data) are a small, unmeasured share.",
+   "confidence": "Low",
+   "confidence_detail": "Job totals are official, but no source separates computing jobs from assembly work. Computing is probably a low single-digit percent of the jobs under the incentive scheme (our guess, not measured).",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement; no sourced CS-specific numbers exist.",
-    "conservative": "PLI not extended; tariff uncertainty hits exporters' IT budgets; CS demand flat.",
-    "base": "component PLI ramps; CS demand grows slowly, mostly via vendors and ER&D firms.",
-    "optimistic": "US–India trade deal in force and PLI extended; more in-house digital/automation teams at large manufacturers."
+    "basis": "Forecast made on 18 December 2026. Our judgement: nobody publishes CS job numbers for this sector.",
+    "conservative": "The government's factory incentives (PLI) are not extended, tariffs hurt exporters' IT budgets, and CS hiring stays flat.",
+    "base": "The incentives for making components grow. CS hiring rises slowly, mostly at IT and engineering firms that serve factories.",
+    "optimistic": "The US–India trade deal is in force, the incentives are extended, and large manufacturers build more tech teams of their own."
    },
    "repo": "sectors/manufacturing/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/manufacturing/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "energy",
    "name": "Energy",
-   "title": "Energy and renewables (smart meters, grid digitalisation, renewable analytics)",
    "rating_text": "Low: work comes through IT firms",
    "level": 2,
    "level_word": "Low",
-   "accessibility_detail": "Low. CS-relevant roles (MDM/HES, billing, analytics, OT security) mostly sit at IT services firms and metering vendors.",
    "reason": "Software jobs sit with a few meter companies and IT firms, and nobody counts them.",
    "direction_2026": "More meters and solar. CS jobs are not counted",
    "base_2027": "Small growth at meter companies and IT firms",
-   "confidence": "LOW",
-   "confidence_text": "LOW",
-   "confidence_detail": "Physical rollout is well documented; CS employment within it is not measured at all.",
-   "overview": "Grid digitalisation is large in physical terms (about 5.4 crore smart meters installed by January 2026), and renewables added about 6.5 lakh FTE jobs in FY23–FY26.",
+   "confidence": "Low",
+   "confidence_detail": "The spread of meters and solar is well documented. Nobody measures the CS jobs in it.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement; no CS-specific numbers exist.",
-    "conservative": "RDSS rollout slows; CS demand stays a vendor niche.",
-    "base": "meter installs continue toward the 2028 target; small, steady growth in MDM/billing/analytics roles at vendors and IT firms.",
-    "optimistic": "prepaid adoption and energy-trading growth expand analytics and OT-security hiring."
+    "basis": "Forecast made on 18 December 2026. Our judgement: nobody publishes CS job numbers for this sector.",
+    "conservative": "The government's meter programme slows, and CS work stays a small niche at meter companies.",
+    "base": "Meters keep being installed towards the 2028 target. Small, steady growth in data, billing and analytics jobs at meter companies and IT firms.",
+    "optimistic": "Prepaid meters and energy trading grow, which adds analytics and security jobs."
    },
    "repo": "sectors/energy/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/energy/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "education_edtech",
    "name": "Education startups (EdTech)",
-   "title": "Education and EdTech",
    "rating_text": "Low: shrinking",
    "level": 2,
    "level_word": "Low",
-   "accessibility_detail": "Low for engineering roles; the 2020–21 sales/ops route has largely gone.",
    "reason": "The sales and operations jobs that took many graduates in 2020–21 have largely gone too.",
    "direction_2026": "Shrank. Funding is far below its 2021 peak",
    "base_2027": "Small tech teams at the survivors",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "The funding collapse and layoffs are well documented (B-grade); tech headcount is not.",
-   "overview": "The clearest boom-and-bust.",
+   "confidence": "Medium",
+   "confidence_detail": "The fall in funding and the staff cuts are well documented. The number of tech staff is not.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement.",
-    "conservative": "funding stays near 2026 levels; further consolidation; negligible engineering intake.",
-    "base": "small tech teams at hybrid/offline survivors; AI-tutoring niches.",
-    "optimistic": "post-IPO PW expands tech; AI-learning products attract renewed funding."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "Funding stays near its 2026 level, more companies merge, and almost no engineers are hired.",
+    "base": "Small tech teams at the survivors, which mostly teach offline or in a mix. A few jobs in AI tutoring.",
+    "optimistic": "PW (PhysicsWallah) expands its tech team after its share listing, and AI learning products attract money again."
    },
    "repo": "sectors/education_edtech/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/education_edtech/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "media_gaming",
    "name": "Media and games",
-   "title": "Media, gaming and entertainment",
    "rating_text": "Low: studios want to see games you made",
    "level": 2,
    "level_word": "Low",
-   "accessibility_detail": "Low, and lower than in 2020–24.",
    "reason": "Studios want to see games you have already made.",
    "direction_2026": "Shrank, after real-money games were banned in August 2025",
    "base_2027": "Small hiring, based on what you have built",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "for the RMG shock (multiple B-grade reports); low for media/OTT, which was not researched.",
-   "overview": "Real-money gaming (RMG) was a well-paying product-engineering employer of CS graduates until the August 2025 online gaming law banned it.",
+   "confidence": "Medium",
+   "confidence_detail": "The ban on real-money games is well reported. We did not research film, TV and streaming, so that part is low.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement.",
-    "conservative": "further RMG wind-downs; studios stay small.",
-    "base": "casual gaming grows slowly; engineering hiring small and portfolio-based.",
-    "optimistic": "litigation softens the Act or new ventures scale; AVGC incentives attract studios."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "More real-money game companies close, and studios stay small.",
+    "base": "Casual games grow slowly. Studios hire a few engineers, based on what they have built.",
+    "optimistic": "Court cases soften the law or new companies grow, and government support for animation and games attracts studios."
    },
    "repo": "sectors/media_gaming/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/media_gaming/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "agriculture",
    "name": "Farm tech",
-   "title": "Agriculture and agritech",
    "rating_text": "Low: very few openings",
    "level": 2,
    "level_word": "Low",
-   "accessibility_detail": "Low. Absolute openings are tiny; CS freshers more often meet agriculture through IT-services contracts for state agri-portals or fintech/agri-credit platforms.",
    "reason": "CS graduates mostly meet farming through an IT firm's government projects.",
    "direction_2026": "Shrank, with some talk of a revival",
    "base_2027": "Flat",
-   "confidence": "LOW",
-   "confidence_text": "LOW",
-   "confidence_detail": "Funding direction is consistent, but levels conflict and there is no tech-headcount series.",
-   "overview": "A small and shrinking source of computing jobs.",
+   "confidence": "Low",
+   "confidence_detail": "Sources agree that funding is falling, but not on how much, and nobody counts the tech jobs.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement.",
-    "conservative": "funding stays near 2025 lows amid RBI tightening; tech teams shrink further.",
-    "base": "flat; a few profitable firms hire small product teams.",
-    "optimistic": "funding revival and IPO filings (DeHaat, Ninjacart) lift small-scale tech hiring."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "Funding stays near its 2025 low while the RBI keeps money tight, and tech teams shrink further.",
+    "base": "Flat. A few profitable firms hire small tech teams.",
+    "optimistic": "Funding comes back, and share listings (DeHaat, Ninjacart) lead to a little more tech hiring."
    },
    "repo": "sectors/agriculture/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/agriculture/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "emerging",
    "name": "Data centres, climate tech, quantum",
-   "title": "Emerging areas (data centres, climate tech, quantum; geospatial, legal tech, proptech)",
    "rating_text": "Low: big money, few jobs",
    "level": 2,
    "level_word": "Low",
-   "accessibility_detail": "Low. Data centres: low (construction/electrical). Climate tech: low to moderate. Quantum: very low. Others: not assessed.",
    "reason": "There is a small number of cloud jobs at the largest companies.",
    "direction_2026": "More money and more buildings, few jobs",
    "base_2027": "More data centres, few CS jobs",
-   "confidence": "LOW",
-   "confidence_text": "LOW / INSUFFICIENT",
-   "confidence_detail": "for data centres and climate; INSUFFICIENT EVIDENCE for quantum, geospatial, legal tech and proptech employment.",
-   "overview": "Large capital headlines, few CS-fresher jobs.",
+   "confidence": "Low",
+   "confidence_detail": "There are few figures for data centres and climate tech, and there is INSUFFICIENT EVIDENCE on jobs in quantum, mapping, legal tech and property tech.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement.",
-    "conservative": "AI valuation repricing turns into capex delays; DC hiring stalls.",
-    "base": "capacity keeps rising toward 3 GW+ by 2028 (CBRE); a small number of cloud/SRE roles.",
-    "optimistic": "hyperscaler campuses ramp with India-based cloud operations teams."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "AI shares fall, building is delayed, and data-centre hiring stalls.",
+    "base": "Data-centre capacity keeps rising towards 3 GW or more by 2028 (CBRE), with a small number of cloud jobs.",
+    "optimistic": "The big cloud companies' sites grow, with cloud operations teams based in India."
    },
    "repo": "sectors/emerging/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/emerging/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   },
   {
    "key": "defence_aerospace_space",
    "name": "Defence and space",
-   "title": "Defence, aerospace and space (ISRO, IN-SPACe startups, DRDO, iDEX)",
    "rating_text": "Very low: very few posts",
    "level": 1,
    "level_word": "Very low",
-   "accessibility_detail": "Very low by volume, though roles that exist are high-signal niches.",
    "reason": "A few posts, mostly through exams.",
    "direction_2026": "Grew from a small base. CS posts at ISRO fell from 44 to 21",
    "base_2027": "Well under a few thousand jobs for CS freshers in the whole country",
-   "confidence": "MODERATE",
-   "confidence_text": "MODERATE",
-   "confidence_detail": "ISRO posts and startup counts are A-grade; total sector software employment is not measured.",
-   "overview": "Fast growth from a small base: space startups went from ~1 (2014) to ~440 (Aug 2026) and defence production hit a record ₹1.78 lakh crore in FY26.",
+   "confidence": "Medium",
+   "confidence_detail": "ISRO's posts and the count of startups are official. Nobody counts software jobs across the sector.",
    "scenarios_2027": {
-    "basis": "Forecast, analyst judgement.",
-    "conservative": "ISRO CS posts stay ~20; startup funding tight under RBI tightening.",
-    "base": "well under a few thousand CS-fresher roles nationally across ISRO, space and defence startups (notes' inference).",
-    "optimistic": "space VC fund and new iDEX/DRDO tranches expand flight/ground-software and EO-analytics hiring."
+    "basis": "Forecast made on 18 December 2026. Our judgement.",
+    "conservative": "ISRO's CS posts stay around 20, and money for startups is tight as the RBI tightens.",
+    "base": "Well under a few thousand jobs for CS freshers in the whole country, across ISRO and space and defence startups (our estimate).",
+    "optimistic": "A venture fund for space startups and new defence grants (iDEX, DRDO) add jobs in flight software, ground software and satellite-image analysis."
    },
    "repo": "sectors/defence_aerospace_space/README.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/defence_aerospace_space/README.md",
-   "judgement": true,
    "tier_skew": null,
    "tier_note": null
   }
@@ -887,7 +782,7 @@
    }
   ],
   "nirf_src": {
-   "label": "Avanti Fellows, NIRF x PLFS (self-reported CTC, median of institute medians)",
+   "label": "Avanti Fellows, from what colleges report to the NIRF ranking",
    "url": "https://docs.avantifellows.org/analyses/employability/",
    "repo": "research/notes/graduate_supply_outcomes.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -896,7 +791,7 @@
   "ladder": [
    {
     "id": "plfs",
-    "label": "PLFS median take-home, engineering grads under 1 year in a formal job",
+    "label": "Money in hand in the first year of a formal job, all engineers",
     "lo": 3.0,
     "hi": 3.0,
     "kind": "mass",
@@ -904,9 +799,9 @@
      "t3",
      "t4"
     ],
-    "note": "₹25,000 a month take-home, annualised by the project; not CTC, so not comparable with offers.",
+    "note": "₹25,000 a month in hand, times 12. An offer (CTC) also counts things you never see in hand, so don't compare the two directly.",
     "src": {
-     "label": "Avanti Fellows, PLFS 2025",
+     "label": "Avanti Fellows, from the national job survey (PLFS) 2025",
      "url": "https://docs.avantifellows.org/analyses/plfs/entry/engineering/",
      "repo": "research/notes/graduate_supply_outcomes.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -915,7 +810,7 @@
    },
    {
     "id": "mass",
-    "label": "Mass-recruiter fresher CTC (TCS, Infosys, Wipro and peers)",
+    "label": "First offer at big IT firms (TCS, Infosys, Wipro and others)",
     "lo": 3.0,
     "hi": 3.6,
     "kind": "mass",
@@ -924,7 +819,7 @@
      "t3",
      "t4"
     ],
-    "note": "Roughly flat in nominal terms since 2007–08.",
+    "note": "About the same number of rupees since 2007–08.",
     "src": {
      "label": "People Matters; Business Today, Feb 2026",
      "url": "https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362",
@@ -935,16 +830,16 @@
    },
    {
     "id": "nirf1",
-    "label": "NIRF rank 1–10: median salary",
+    "label": "Colleges ranked 1–10, typical salary",
     "lo": 19.5,
     "hi": 19.5,
     "kind": "band",
     "tiers": [
      "t1"
     ],
-    "note": "Self-reported by colleges; median of institute medians.",
+    "note": "Reported by the colleges themselves to the government ranking (NIRF). Typical means the middle one: half report more, half less.",
     "src": {
-     "label": "Avanti Fellows, NIRF x PLFS (self-reported CTC, median of institute medians)",
+     "label": "Avanti Fellows, from what colleges report to the NIRF ranking",
      "url": "https://docs.avantifellows.org/analyses/employability/",
      "repo": "research/notes/graduate_supply_outcomes.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -953,16 +848,16 @@
    },
    {
     "id": "nirf11",
-    "label": "NIRF rank 11–25: median salary",
+    "label": "Colleges ranked 11–25, typical salary",
     "lo": 13.8,
     "hi": 13.8,
     "kind": "band",
     "tiers": [
      "t1"
     ],
-    "note": "Self-reported by colleges; median of institute medians.",
+    "note": "Reported by the colleges themselves to the government ranking (NIRF). Typical means the middle one: half report more, half less.",
     "src": {
-     "label": "Avanti Fellows, NIRF x PLFS (self-reported CTC, median of institute medians)",
+     "label": "Avanti Fellows, from what colleges report to the NIRF ranking",
      "url": "https://docs.avantifellows.org/analyses/employability/",
      "repo": "research/notes/graduate_supply_outcomes.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -971,16 +866,16 @@
    },
    {
     "id": "nirf26",
-    "label": "NIRF rank 26–50: median salary",
+    "label": "Colleges ranked 26–50, typical salary",
     "lo": 9.0,
     "hi": 9.0,
     "kind": "band",
     "tiers": [
      "t2"
     ],
-    "note": "Self-reported by colleges; median of institute medians.",
+    "note": "Reported by the colleges themselves to the government ranking (NIRF). Typical means the middle one: half report more, half less.",
     "src": {
-     "label": "Avanti Fellows, NIRF x PLFS (self-reported CTC, median of institute medians)",
+     "label": "Avanti Fellows, from what colleges report to the NIRF ranking",
      "url": "https://docs.avantifellows.org/analyses/employability/",
      "repo": "research/notes/graduate_supply_outcomes.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -989,16 +884,16 @@
    },
    {
     "id": "nirf51",
-    "label": "NIRF rank 51–100: median salary",
+    "label": "Colleges ranked 51–100, typical salary",
     "lo": 8.1,
     "hi": 8.1,
     "kind": "band",
     "tiers": [
      "t2"
     ],
-    "note": "Self-reported by colleges; median of institute medians.",
+    "note": "Reported by the colleges themselves to the government ranking (NIRF). Typical means the middle one: half report more, half less.",
     "src": {
-     "label": "Avanti Fellows, NIRF x PLFS (self-reported CTC, median of institute medians)",
+     "label": "Avanti Fellows, from what colleges report to the NIRF ranking",
      "url": "https://docs.avantifellows.org/analyses/employability/",
      "repo": "research/notes/graduate_supply_outcomes.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -1007,16 +902,16 @@
    },
    {
     "id": "nirf101",
-    "label": "NIRF rank 101–150: median salary",
+    "label": "Colleges ranked 101–150, typical salary",
     "lo": 4.5,
     "hi": 4.5,
     "kind": "band",
     "tiers": [
      "t3"
     ],
-    "note": "Self-reported by colleges; median of institute medians.",
+    "note": "Reported by the colleges themselves to the government ranking (NIRF). Typical means the middle one: half report more, half less.",
     "src": {
-     "label": "Avanti Fellows, NIRF x PLFS (self-reported CTC, median of institute medians)",
+     "label": "Avanti Fellows, from what colleges report to the NIRF ranking",
      "url": "https://docs.avantifellows.org/analyses/employability/",
      "repo": "research/notes/graduate_supply_outcomes.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -1025,16 +920,16 @@
    },
    {
     "id": "nirf151",
-    "label": "NIRF rank 151–200: median salary",
+    "label": "Colleges ranked 151–200, typical salary",
     "lo": 4.0,
     "hi": 4.0,
     "kind": "band",
     "tiers": [
      "t3"
     ],
-    "note": "Self-reported by colleges; median of institute medians.",
+    "note": "Reported by the colleges themselves to the government ranking (NIRF). Typical means the middle one: half report more, half less.",
     "src": {
-     "label": "Avanti Fellows, NIRF x PLFS (self-reported CTC, median of institute medians)",
+     "label": "Avanti Fellows, from what colleges report to the NIRF ranking",
      "url": "https://docs.avantifellows.org/analyses/employability/",
      "repo": "research/notes/graduate_supply_outcomes.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -1043,7 +938,7 @@
    },
    {
     "id": "aiml",
-    "label": "Entry-level AI/ML roles",
+    "label": "First jobs in AI",
     "lo": 6.0,
     "hi": 12.0,
     "kind": "premium",
@@ -1053,7 +948,7 @@
      "t3",
      "t4"
     ],
-    "note": "Niche GenAI roles pay more than ₹22 lakh. Entry AI, cloud and cyber roles pay 30–60% more than commodity roles.",
+    "note": "Rare generative-AI jobs pay more than ₹22 lakh. First jobs in AI, cloud and security pay 30–60% more than ordinary ones.",
     "src": {
      "label": "TeamLease Digital via People Matters",
      "url": "https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362",
@@ -1064,14 +959,14 @@
    },
    {
     "id": "banks",
-    "label": "Banks, fresh IIT hires",
+    "label": "Banks, students hired at IITs",
     "lo": 10.0,
     "hi": 25.0,
     "kind": "premium",
     "tiers": [
      "t1"
     ],
-    "note": "Engineering and risk-modelling roles.",
+    "note": "Engineering and risk jobs.",
     "src": {
      "label": "Business Today/Bloomberg, Dec 2026",
      "url": "https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07",
@@ -1082,7 +977,7 @@
    },
    {
     "id": "gccmed",
-    "label": "GCC software engineer median, Bengaluru (all experience levels)",
+    "label": "Software engineers at GCCs in Bengaluru, all levels of experience",
     "lo": 15.7,
     "hi": 15.7,
     "kind": "premium",
@@ -1090,7 +985,7 @@
      "t1",
      "t2"
     ],
-    "note": "All experience levels, so a fresher figure would be lower. Chennai median is ₹7.6 lakh.",
+    "note": "This includes people with years of experience, so a fresher gets less. In Chennai it is ₹7.6 lakh.",
     "src": {
      "label": "Flexiple",
      "url": "https://flexiple.com/gcc/statistics",
@@ -1101,14 +996,14 @@
    },
    {
     "id": "iitb",
-    "label": "IIT Bombay median, 2024-25 season",
+    "label": "IIT Bombay, typical offer in 2024-25",
     "lo": 20.0,
     "hi": 20.0,
     "kind": "band",
     "tiers": [
      "t1"
     ],
-    "note": "Average ₹26.45 lakh.",
+    "note": "The average is ₹26.45 lakh, because a few very big offers pull it up.",
     "src": {
      "label": "NewsX",
      "url": "https://www.newsx.com/education/iit-bombay-placement-report-2025-placement-rate-declines-to-70-percent-but-average-salary-rises-to-rs-2645-lakh-222564/",
@@ -1119,14 +1014,14 @@
    },
    {
     "id": "quant",
-    "label": "Quant/HFT offers at IITs (outlier)",
+    "label": "Trading firms at IITs",
     "lo": 100.0,
     "hi": 240.0,
     "kind": "outlier",
     "tiers": [
      "t1"
     ],
-    "note": "Up to ₹2.4 crore for about 40 IIT students at one firm; mid-tier quant ₹1–1.5 crore; base pay inside crore-plus CTCs is reported at ₹50–70 lakh. Crore-plus packages were under 3% of IIT Kharagpur's offers.",
+    "note": "Up to ₹2.4 crore for about 40 IIT students at one firm, and ₹1–1.5 crore at others. The fixed salary inside such offers is reported at ₹50–70 lakh. Offers above ₹1 crore were under 3% of all offers at IIT Kharagpur.",
     "src": {
      "label": "Business Today, 7 Dec 2026",
      "url": "https://www.businesstoday.in/india/story/quant-giants-bypass-ai-hiring-slump-with-rs2-crore-packages-in-campus-placements-for-iit-engineers-571578-2026-12-07",
@@ -1135,14 +1030,14 @@
      "grade": "C"
     },
     "src2": {
-     "label": "Business Today, 9 Dec 2026 (under 3% of IIT Kharagpur offers)",
+     "label": "Business Today, 9 Dec 2026 (share of offers)",
      "url": "https://www.businesstoday.in/latest/trends/photo/iit-placements-2026-a-rs9-crore-offer-but-crore-plus-packages-are-under-3-of-kharagpurs-offers-572006-2026-12-09",
      "repo": "reports/full_report_2010_2027.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/full_report_2010_2027.md",
      "grade": "B"
     },
     "src3": {
-     "label": "Business Today, 2 Dec 2026 (base pay ₹50–70 lakh)",
+     "label": "Business Today, 2 Dec 2026 (fixed salary)",
      "url": "https://www.businesstoday.in/education/story/iit-placements-students-get-crore-plus-packages-as-nk-securities-offers-rs2-6-crore-quadeye-rs2-3-crore-570812-2026-12-02",
      "repo": "research/notes/graduate_supply_outcomes.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -1192,7 +1087,7 @@
     "real_2025": 7.57,
     "grade": "C",
     "url": "https://engineering.careers360.com/articles/btech-graduates-in-wipro-infosys-tcs-earning-less-plumbers-electricians-brutal-reality",
-    "org": "Careers360 - via search snippet (410 on fetch)",
+    "org": "Careers360 (page since removed)",
     "cpi_status": "observed (World Bank CPI, 2010=100)"
    },
    {
@@ -1203,7 +1098,7 @@
     "real_2025": 4.09,
     "grade": "C",
     "url": "https://engineering.careers360.com/articles/btech-graduates-in-wipro-infosys-tcs-earning-less-plumbers-electricians-brutal-reality",
-    "org": "Careers360 - via search snippet (410 on fetch)",
+    "org": "Careers360 (page since removed)",
     "cpi_status": "observed (World Bank CPI, 2010=100)"
    },
    {
@@ -1234,9 +1129,9 @@
   ],
   "context": [
    {
-    "text": "Pay is bimodal: a mass mode around ₹3–4.5 lakh and a thin elite tail.",
+    "text": "Most freshers start at around ₹3–4.5 lakh. A small group at the top earns many times more.",
     "src": {
-     "label": "Main report",
+     "label": "Our main report",
      "url": null,
      "repo": "reports/full_report_2010_2027.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/full_report_2010_2027.md",
@@ -1244,9 +1139,9 @@
     }
    },
    {
-    "text": "Real entry pay at mass recruiters fell about 55% from 2010 to 2025 (₹3.2 lakh to ₹3.36 lakh nominal; central estimate, CPI-deflated by the project).",
+    "text": "At the big IT firms the first salary went from ₹3.2 lakh in 2010 to ₹3.36 lakh in 2025. After inflation, that is about 55% less.",
     "src": {
-     "label": "Project calculation, World Bank CPI",
+     "label": "Our calculation, with World Bank inflation data",
      "url": null,
      "repo": "research/notes/graduate_supply_outcomes.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -1254,9 +1149,9 @@
     }
    },
    {
-    "text": "Only about 4.4% of 22–24-year-old engineering graduates nationally hold formal jobs paying ₹6 lakh a year or more (PLFS 2025, all branches; small sample).",
+    "text": "Only about 4.4% of engineering graduates aged 22–24 have a formal job that pays ₹6 lakh a year or more (2025, all branches, a small sample).",
     "src": {
-     "label": "Avanti Fellows, PLFS 2025",
+     "label": "Avanti Fellows, from the national job survey (PLFS) 2025",
      "url": "https://docs.avantifellows.org/analyses/plfs/entry/engineering/",
      "repo": "research/notes/graduate_supply_outcomes.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/graduate_supply_outcomes.md",
@@ -1264,9 +1159,9 @@
     }
    },
    {
-    "text": "College tier moves pay far more than placement: NIRF medians fall about five times from the top band to ranks 151–200.",
+    "text": "Your college changes pay far more than it changes whether you get placed. Typical pay at the top 10 is about five times that at colleges ranked 151–200.",
     "src": {
-     "label": "Main report",
+     "label": "Avanti Fellows, from what colleges report to the NIRF ranking",
      "url": "https://docs.avantifellows.org/analyses/employability/",
      "repo": "reports/full_report_2010_2027.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/full_report_2010_2027.md",
@@ -1276,7 +1171,7 @@
   ]
  },
  "scenarios": {
-  "made_on": "2026-12-18",
+  "made_on": "18 December 2026",
   "names": [
    "conservative",
    "base",
@@ -1287,18 +1182,17 @@
    "base": "55",
    "optimistic": "15"
   },
-  "weights_note": "Scenario weights are analyst judgement about the economy, not your chance of a job.",
   "table": [
    {
-    "indicator": "Assumptions",
+    "indicator": "What has to happen",
     "values": {
-     "conservative": "AI repricing → capex cuts; Fed hikes ≥2; Hormuz past mid-2027; trade deal stalls",
-     "base": "Consensus macro (India ~7%, US 2.3–2.5%); Hormuz reopens on IMF timing; slower AI capex growth; deal partly operational",
-     "optimistic": "Oil normalises fast; Fed pauses; AI services revenue takes off; deal in force; H-1B fee struck down for good"
+     "conservative": "AI shares fall and companies cut spending; the US raises interest rates at least 2 more times; oil shipping through Hormuz stays blocked past mid-2027; the India–US trade deal stalls",
+     "base": "the world economy does what most forecasters expect (India grows ~7%, the US 2.3–2.5%); Hormuz reopens when the IMF expects; AI spending grows more slowly; the trade deal partly starts",
+     "optimistic": "oil prices settle quickly; the US stops raising rates; companies earn real money from AI services; the trade deal starts; the extra fee on US work visas (H-1B) is struck down for good"
     }
    },
    {
-    "indicator": "Indian IT revenue growth (CC)",
+    "indicator": "Growth in sales of Indian IT firms, not counting currency changes",
     "values": {
      "conservative": "0–2%",
      "base": "2–5%",
@@ -1306,23 +1200,23 @@
     }
    },
    {
-    "indicator": "Top-five net headcount change",
+    "indicator": "Change in staff at the top five IT firms",
     "values": {
-     "conservative": "−20k to +10k",
-     "base": "+15k to +45k",
-     "optimistic": "+50k to +90k"
+     "conservative": "−20,000 to +10,000",
+     "base": "+15,000 to +45,000",
+     "optimistic": "+50,000 to +90,000"
     }
    },
    {
-    "indicator": "Top-five fresher intake, annualised (FY27 run-rate ~60–85k, our estimate)",
+    "indicator": "Freshers hired by the top five in a year (FY27 so far points to about 60,000–85,000, our estimate)",
     "values": {
-     "conservative": "<55k, offers deferred",
-     "base": "60k–85k",
-     "optimistic": ">90k, FY28 offers raised"
+     "conservative": "under 55,000, offers delayed",
+     "base": "60,000–85,000",
+     "optimistic": "over 90,000, and more offers for FY28"
     }
    },
    {
-    "indicator": "All-employer engineering fresher hiring (FY25 base 1.2–1.6 lakh)",
+    "indicator": "Engineering freshers hired by all employers (1.2–1.6 lakh in FY25)",
     "values": {
      "conservative": "1.0–1.3 lakh",
      "base": "1.3–1.8 lakh",
@@ -1330,31 +1224,39 @@
     }
    },
    {
-    "indicator": "GCC headcount growth (FY24–26 trend ~11%/yr)",
+    "indicator": "Growth in staff at GCCs (about 11% a year in FY24–26)",
     "values": {
-     "conservative": "~5%",
+     "conservative": "about 5%",
      "base": "8–12%",
      "optimistic": "12–15%"
     }
    },
    {
-    "indicator": "Naukri YoY: IT services / AI-ML",
+    "indicator": "Naukri job ads for IT services",
     "values": {
-     "conservative": "−5 to −10% / under +10%",
-     "base": "±5% / +15–30%",
-     "optimistic": "+10% or more / above +30%"
+     "conservative": "down 5–10%",
+     "base": "between −5% and +5%",
+     "optimistic": "up 10% or more"
     }
    },
    {
-    "indicator": "Indian startup funding",
+    "indicator": "Naukri job ads for AI",
+    "values": {
+     "conservative": "up less than 10%",
+     "base": "up 15–30%",
+     "optimistic": "up more than 30%"
+    }
+   },
+   {
+    "indicator": "Money raised by Indian startups",
     "values": {
      "conservative": "$7–9bn",
-     "base": "$10–13bn, deal counts still falling",
-     "optimistic": "$14bn+"
+     "base": "$10–13bn, still in fewer deals",
+     "optimistic": "$14bn or more"
     }
    },
    {
-    "indicator": "Urban youth unemployment (PLFS CWS)",
+    "indicator": "Unemployment among young people in cities (PLFS, weekly status)",
     "values": {
      "conservative": "above 18%",
      "base": "15–18%",
@@ -1362,19 +1264,23 @@
     }
    },
    {
-    "indicator": "Mass-recruiter fresher pay",
+    "indicator": "First salary at big IT firms",
     "values": {
-     "conservative": "flat nominal; premium tracks frozen",
-     "base": "flat ₹3–3.6 lakh, ~4–5% real fall",
-     "optimistic": "modest rise in premium tracks only"
+     "conservative": "no change; better-paid tracks frozen",
+     "base": "no change at ₹3–3.6 lakh, about 4–5% less after inflation",
+     "optimistic": "a small rise, only on the better-paid tracks"
     }
    }
   ],
   "model": {
    "xpheno": {
-    "label": "IT-sector fresher hiring, Xpheno definition, FY2027",
-    "unit": "freshers",
+    "label": "Freshers hired by IT firms in FY27, as the staffing firm Xpheno counts them",
     "confidence": "LOW",
+    "ranges": {
+     "conservative": "89,000 to 103,000",
+     "base": "107,000 to 121,000",
+     "optimistic": "125,000 to 138,000"
+    },
     "values": {
      "conservative": [
       89000.0,
@@ -1394,9 +1300,13 @@
     }
    },
    "gcc": {
-    "label": "GCC headcount in India, FY2027",
-    "unit": "million people",
+    "label": "People working at GCCs by March 2027",
     "confidence": "LOW",
+    "ranges": {
+     "conservative": "2.48 to 2.53 million",
+     "base": "2.55 to 2.6 million",
+     "optimistic": "2.62 to 2.67 million"
+    },
     "values": {
      "conservative": [
       2.48,
@@ -1416,9 +1326,13 @@
     }
    },
    "funding": {
-    "label": "Indian startup funding, 2027",
-    "unit": "US$ bn",
+    "label": "Money raised by Indian startups in 2027",
     "confidence": "LOW",
+    "ranges": {
+     "conservative": "$8.4bn to $10bn",
+     "base": "$10.6bn to $11.9bn",
+     "optimistic": "$12.4bn to $14.3bn"
+    },
     "values": {
      "conservative": [
       8.4,
@@ -1438,9 +1352,13 @@
     }
    },
    "ctc_nominal": {
-    "label": "Mass-recruiter fresher CTC, nominal, 2027",
-    "unit": "₹ lakh a year",
+    "label": "First salary at big IT firms in 2027",
     "confidence": "LOW",
+    "ranges": {
+     "conservative": "₹3.03 to ₹3.35 lakh",
+     "base": "₹3.06 to ₹3.38 lakh",
+     "optimistic": "₹3.23 to ₹3.58 lakh"
+    },
     "values": {
      "conservative": [
       3.03,
@@ -1460,9 +1378,13 @@
     }
    },
    "ctc_real_change": {
-    "label": "Mass-recruiter CTC, real change 2026 to 2027",
-    "unit": "%",
+    "label": "The same salary after inflation, change from 2026",
     "confidence": "LOW",
+    "ranges": {
+     "conservative": "−6.7% to −4.9%",
+     "base": "−4.8% to −3.5%",
+     "optimistic": "0% to +3.8%"
+    },
     "values": {
      "conservative": [
       -6.7,
@@ -1482,21 +1404,21 @@
     }
    }
   },
-  "interval_note": "P10–P90 = 80% interval of a Monte Carlo over each scenario's stated assumption ranges. It is the spread inside one scenario, not a probability of the scenario.",
+  "interval_note": "We ran each case many times on a computer, each time with slightly different assumptions. Eight out of ten runs fell inside these ranges. They do not say how likely the case itself is.",
   "reading": {
    "conservative": {
     "mass": {
-     "text": "Mass-recruiter intake is the line to watch: the top five would take under 55k freshers with offers deferred, and pay stays flat in nominal terms, which is a fall in real terms.",
+     "text": "Watch the big IT firms. The top five would take fewer than 55,000 freshers, and some offers would be delayed. The first salary would not move, so after inflation it would be worth less.",
      "src": [
       {
-       "label": "Forecast report 2027",
+       "label": "Our 2027 forecast",
        "url": null,
        "repo": "reports/forecast_report_2027.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
        "grade": null
       },
       {
-       "label": "IT services sector file",
+       "label": "Our IT services page",
        "url": null,
        "repo": "sectors/it_services/README.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/it_services/README.md",
@@ -1505,17 +1427,17 @@
      ]
     },
     "mid": {
-     "text": "GCC growth slows to about 5% and AI-ML postings grow under 10%, so the better-paid routes your campus feeds narrow, and mass-recruiter offers become the fallback.",
+     "text": "GCCs would grow only about 5%, and job ads for AI less than 10%. The better-paid ways in get narrower, and offers from the big IT firms become the backup.",
      "src": [
       {
-       "label": "Forecast report 2027",
+       "label": "Our 2027 forecast",
        "url": null,
        "repo": "reports/forecast_report_2027.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
        "grade": null
       },
       {
-       "label": "GCC sector file",
+       "label": "Our GCC page",
        "url": null,
        "repo": "sectors/gcc/README.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/gcc/README.md",
@@ -1524,17 +1446,17 @@
      ]
     },
     "top": {
-     "text": "The top tier is not immune: AI-startup hiring is hit first if AI valuations reprice, and GCC growth slows to about 5%.",
+     "text": "Top colleges would feel it too. AI startups cut hiring first if investors lose faith in AI, and GCCs would grow only about 5%.",
      "src": [
       {
-       "label": "Forecast report 2027",
+       "label": "Our 2027 forecast",
        "url": null,
        "repo": "reports/forecast_report_2027.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
        "grade": null
       },
       {
-       "label": "Startups sector file",
+       "label": "Our startups page",
        "url": null,
        "repo": "sectors/startups/README.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/startups/README.md",
@@ -1545,17 +1467,17 @@
    },
    "base": {
     "mass": {
-     "text": "Volumes stay about where FY26 left them: top-five intake of 60k–85k and pay flat at ₹3–3.6 lakh, about a 5% real fall. Not a collapse, and not a recovery.",
+     "text": "Much like this year. The top five IT firms take 60,000–85,000 freshers, and the first salary stays at ₹3–3.6 lakh, about 4–5% less after inflation. No collapse, and no recovery.",
      "src": [
       {
-       "label": "Forecast report 2027",
+       "label": "Our 2027 forecast",
        "url": null,
        "repo": "reports/forecast_report_2027.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
        "grade": null
       },
       {
-       "label": "IT services sector file",
+       "label": "Our IT services page",
        "url": null,
        "repo": "sectors/it_services/README.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/it_services/README.md",
@@ -1564,17 +1486,17 @@
      ]
     },
     "mid": {
-     "text": "GCCs grow 8–12% and AI-ML postings 15–30%, but both stay experience-weighted. Graduate programmes, mostly at tier-1/2 campuses, are the realistic entry point.",
+     "text": "GCCs grow 8–12% and job ads for AI 15–30%, but both still want mostly experienced people. Graduate programmes, mostly at tier-1 and tier-2 colleges, are the realistic way in.",
      "src": [
       {
-       "label": "Forecast report 2027",
+       "label": "Our 2027 forecast",
        "url": null,
        "repo": "reports/forecast_report_2027.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
        "grade": null
       },
       {
-       "label": "GCC sector file",
+       "label": "Our GCC page",
        "url": null,
        "repo": "sectors/gcc/README.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/gcc/README.md",
@@ -1583,10 +1505,10 @@
      ]
     },
     "top": {
-     "text": "The gap between a small, well-paid top tier and a large, stagnant median keeps widening, in your favour on pay.",
+     "text": "The gap between a small, well-paid group at the top and everyone else keeps growing. On pay, that works in your favour.",
      "src": [
       {
-       "label": "Forecast report 2027",
+       "label": "Our 2027 forecast",
        "url": null,
        "repo": "reports/forecast_report_2027.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
@@ -1597,17 +1519,17 @@
    },
    "optimistic": {
     "mass": {
-     "text": "Top-five intake rises above 90k and FY28 offers go up. Even this case does not restore FY22-style mass hiring, and pay rises only in premium tracks.",
+     "text": "The top five IT firms take more than 90,000 freshers and make more offers for the year after. Even then the mass hiring of FY22 does not come back, and pay rises only on the better-paid tracks.",
      "src": [
       {
-       "label": "Forecast report 2027",
+       "label": "Our 2027 forecast",
        "url": null,
        "repo": "reports/forecast_report_2027.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
        "grade": null
       },
       {
-       "label": "IT services sector file",
+       "label": "Our IT services page",
        "url": null,
        "repo": "sectors/it_services/README.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/it_services/README.md",
@@ -1616,17 +1538,17 @@
      ]
     },
     "mid": {
-     "text": "GCC growth of 12–15% and AI-ML postings above +30% open more AI, data and cyber graduate cohorts.",
+     "text": "GCCs grow 12–15% and job ads for AI more than 30%, so more graduate batches open up in AI, data and security.",
      "src": [
       {
-       "label": "Forecast report 2027",
+       "label": "Our 2027 forecast",
        "url": null,
        "repo": "reports/forecast_report_2027.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
        "grade": null
       },
       {
-       "label": "GCC sector file",
+       "label": "Our GCC page",
        "url": null,
        "repo": "sectors/gcc/README.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/gcc/README.md",
@@ -1635,17 +1557,17 @@
      ]
     },
     "top": {
-     "text": "AI services revenue takes off and GCCs add AI, data and cyber cohorts. FY22-style mass hiring still does not return.",
+     "text": "Companies earn real money from AI services, and GCCs add batches in AI, data and security. The mass hiring of FY22 still does not come back.",
      "src": [
       {
-       "label": "Forecast report 2027",
+       "label": "Our 2027 forecast",
        "url": null,
        "repo": "reports/forecast_report_2027.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
        "grade": null
       },
       {
-       "label": "GCC sector file",
+       "label": "Our GCC page",
        "url": null,
        "repo": "sectors/gcc/README.md",
        "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/gcc/README.md",
@@ -1656,20 +1578,36 @@
    }
   },
   "triggers": [
-   "TCS + Infosys FY28 fresher offers (single most important number): conservative if below FY27 offers; optimistic if clearly above FY27",
-   "Q3/Q4 FY27 results: conservative if net adds turn negative; guidance cut again; optimistic if guidance raised; Infosys mega-deal revenue ramps",
-   "Hyperscaler capex: conservative if cuts after AI repricing; optimistic if \"rise significantly\" (Alphabet) holds"
+   {
+    "what": "How many offers TCS and Infosys make for FY28 (the most important number)",
+    "bad": "fewer than for FY27",
+    "good": "clearly more than for FY27"
+   },
+   {
+    "what": "Results of the IT firms for Q3 and Q4 of FY27",
+    "bad": "staff numbers fall, and sales targets are cut again",
+    "good": "sales targets go up, and Infosys's mega-deal starts to earn"
+   },
+   {
+    "what": "Spending by the big cloud companies",
+    "bad": "cuts after AI shares fall",
+    "good": "keeps rising \"significantly\", as Alphabet has said"
+   },
+   {
+    "what": "Oil and Hormuz",
+    "bad": "trouble past mid-2027",
+    "good": "reopening from March, as the IMF assumes"
+   }
   ],
-  "conflict_note": "The report's base case says starting pay falls about 4–5% after inflation, and the model in data/forecasts/scenarios_2027.csv gives about 4% (range 3–5%).",
   "src": {
-   "label": "Forecast report 2027",
+   "label": "Our 2027 forecast",
    "url": null,
    "repo": "reports/forecast_report_2027.md",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
    "grade": null
   },
   "csv_src": {
-   "label": "data/forecasts/scenarios_2027.csv",
+   "label": "Data file",
    "url": null,
    "repo": "data/forecasts/scenarios_2027.csv",
    "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/data/forecasts/scenarios_2027.csv"
@@ -1678,9 +1616,9 @@
  "levers": [
   {
    "id": "proof",
-   "title": "Show work that AI does not automate",
-   "claim": "Employers have stopped hiring juniors to learn on the job, so evidence of real work counts: debugging and reviewing AI-generated code, systems and security work, domain knowledge.",
-   "strength": "Moderate",
+   "title": "Show work that AI can't do alone",
+   "claim": "Employers hire fewer juniors just to train them, so proof of real work counts: finding bugs in AI-written code, systems and security work, knowing one industry well.",
+   "strength": "Medium",
    "tiers": [
     "t1",
     "t2",
@@ -1691,9 +1629,9 @@
    "sectors": [],
    "evidence": [
     {
-     "text": "In entry-level computing postings, mentions of problem-solving, communication and collaboration rose 18% in three years; named tools fell 11% (US data).",
+     "text": "In US job ads for first jobs in computing, mentions of problem-solving, communication and teamwork rose 18% in three years. Mentions of named tools fell 11%.",
      "src": {
-      "label": "Fortune / Burning Glass, Dec 2026",
+      "label": "Fortune, with Burning Glass data, Dec 2026",
       "url": "https://fortune.com/2026/12/08/young-workers-ai-entry-level-software-jobs-bar-going-up-burning-glass-girls-who-code/",
       "repo": "research/notes/ai_automation_entry_level.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/ai_automation_entry_level.md",
@@ -1701,9 +1639,9 @@
      }
     },
     {
-     "text": "Classic fresher tasks (maintenance, manual testing, L1 support) are the most AI-exposed.",
+     "text": "The usual fresher tasks (maintenance, manual testing, basic support) are the ones AI can take over most easily.",
      "src": {
-      "label": "IT services sector file",
+      "label": "Our IT services page",
       "url": null,
       "repo": "sectors/it_services/README.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/it_services/README.md",
@@ -1711,9 +1649,9 @@
      }
     },
     {
-     "text": "The report's conclusion names the scarce asset as evidence of debugging and reviewing AI-generated code, systems and security work, and domain knowledge (our inference from mostly US evidence).",
+     "text": "Our own conclusion: what is rare, and so valuable, is proof that you can check AI-written code, do systems or security work, and understand an industry. Most of the evidence is from the US.",
      "src": {
-      "label": "Main report, conclusion",
+      "label": "Our main report",
       "url": null,
       "repo": "reports/full_report_2010_2027.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/full_report_2010_2027.md",
@@ -1724,9 +1662,9 @@
   },
   {
    "id": "ai",
-   "title": "Become fluent with AI tools, on top of fundamentals",
-   "claim": "AI/ML is the fastest-growing job family and AI-skilled entry roles pay a premium, but most AI demand is for experienced people.",
-   "strength": "Moderate",
+   "title": "Get good with AI tools, and keep the basics strong",
+   "claim": "Job ads for AI grow faster than any others, and first jobs that need AI skills pay more. But most AI jobs are for experienced people.",
+   "strength": "Medium",
    "tiers": [
     "t1",
     "t2",
@@ -1743,7 +1681,7 @@
    ],
    "evidence": [
     {
-     "text": "Naukri AI/ML hiring +29% in 2026 (+81% since 2024) while IT-software services hiring was flat.",
+     "text": "On Naukri, AI hiring rose 29% in 2026 and 81% since 2024, while hiring in IT services was flat.",
      "src": {
       "label": "NewKerala/ANI, Naukri year-end",
       "url": "https://www.newkerala.com/news/a/ai-hiring-india-rises-29-2026-despite-flat-705.htm",
@@ -1753,7 +1691,7 @@
      }
     },
     {
-     "text": "Entry-level AI, cloud and cybersecurity roles pay 30–60% more than commodity roles.",
+     "text": "First jobs in AI, cloud and security pay 30–60% more than ordinary ones.",
      "src": {
       "label": "TeamLease Digital via People Matters",
       "url": "https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362",
@@ -1763,7 +1701,7 @@
      }
     },
     {
-     "text": "Front-end engineer share fell about 25% since ChatGPT; AI/ML rose 39% and cybersecurity 3% (US data).",
+     "text": "In the US, the share of front-end engineers has fallen about 25% since ChatGPT. AI rose 39% and security 3%.",
      "src": {
       "label": "SignalFire 2026",
       "url": "https://www.signalfire.com/blog/signalfire-state-of-talent-report-2026",
@@ -1776,9 +1714,9 @@
   },
   {
    "id": "intern",
-   "title": "Turn an internship into a pre-placement offer",
-   "claim": "PPOs are a large and growing channel at top campuses; internships are still a minority experience, which makes them a differentiator. There is no data on PPOs at tier-2/3 colleges.",
-   "strength": "Indicative",
+   "title": "Turn an internship into a job offer",
+   "claim": "At top colleges more and more students get their job through an internship (a pre-placement offer, or PPO). Many students never do an internship, so one sets you apart. There is no data on PPOs at tier-2 and tier-3 colleges.",
+   "strength": "Thin",
    "tiers": [
     "t1",
     "t2",
@@ -1789,7 +1727,7 @@
    "sectors": [],
    "evidence": [
     {
-     "text": "IIT Kanpur, Dec 2026: 313 PPOs extended and 271 accepted, alongside a record 817 Day 1 offers.",
+     "text": "IIT Kanpur, December 2026: 313 PPOs made and 271 accepted, next to a record 817 offers on Day 1.",
      "src": {
       "label": "IIT Kanpur official release",
       "url": "https://www.iitk.ac.in/placement-day-1-2026-27",
@@ -1799,7 +1737,7 @@
      }
     },
     {
-     "text": "IIT Delhi had 1,275 offers by December 2025, with PPOs up 33%.",
+     "text": "IIT Delhi had 1,275 offers by December 2025, and PPOs were up 33%.",
      "src": {
       "label": "Careers360",
       "url": "https://news.careers360.com/iit-delhi-placements-2025-2026-1275-job-offers-33-pc-ppo-rise-record-international-japan-united-kingdom",
@@ -1809,7 +1747,7 @@
      }
     },
     {
-     "text": "In 2019 only 40% of engineering students had done an internship, 7% more than one, and 36% had projects beyond coursework.",
+     "text": "In 2019 only 40% of engineering students had done an internship, 7% had done more than one, and 36% had built projects outside their courses.",
      "src": {
       "label": "Aspiring Minds 2019 via DT Next",
       "url": "https://www.dtnext.in/national/2019/03/21/employability-for-newage-jobs-on-average-is-mere-17-percent-report",
@@ -1822,9 +1760,9 @@
   },
   {
    "id": "gcc",
-   "title": "Target GCC graduate programmes",
-   "claim": "GCCs are the fastest-growing employer and pay better, but most of their demand is for experienced engineers and their graduate programmes recruit mostly at tier-1/2 campuses.",
-   "strength": "Moderate",
+   "title": "Apply to the graduate programmes of global companies (GCCs)",
+   "claim": "GCCs are the fastest-growing part of Indian tech and pay better. But they mostly want experienced engineers, and their graduate programmes hire mostly at tier-1 and tier-2 colleges.",
+   "strength": "Medium",
    "tiers": [
     "t1",
     "t2"
@@ -1839,7 +1777,7 @@
    ],
    "evidence": [
     {
-     "text": "GCCs were 18% of active tech openings by June 2026, up 31% year on year.",
+     "text": "In June 2026 GCCs had 18% of all open tech jobs. Their openings grew 31% in a year.",
      "src": {
       "label": "Business Today, Jun 2026",
       "url": "https://www.businesstoday.in/technology/story/it-hiring-falls-to-28-month-low-but-demand-for-ai-talent-remains-strong-535469-2026-06-08",
@@ -1849,7 +1787,7 @@
      }
     },
     {
-     "text": "Engineers with 4–12 years' experience were about 56% of GCC demand in Q1 FY27.",
+     "text": "Engineers with 4–12 years of experience were about 56% of what GCCs asked for in Q1 FY27.",
      "src": {
       "label": "CXOToday/Quess",
       "url": "https://cxotoday.com/media-coverage/india-gccs-shift-from-hiring-to-role-adjacent-reskilling-to-build-ai-talent-quess-corp/",
@@ -1859,7 +1797,7 @@
      }
     },
     {
-     "text": "The most optimistic projection is about 1 lakh entry-level GCC jobs over roughly two years to 2026, from a staffing firm.",
+     "text": "The most hopeful estimate, from a staffing firm, is about 1 lakh first jobs at GCCs over roughly two years to 2026.",
      "src": {
       "label": "Careers360/PTI (FirstMeridian)",
       "url": "https://news.careers360.com/indias-gcc-workforce-expected-create-4-lakh-jobs-for-freshers-2030-firstmeridian/amp",
@@ -1872,9 +1810,9 @@
   },
   {
    "id": "bfsi",
-   "title": "Look at BFSI technology, not only quant",
-   "claim": "BFSI GCCs are probably the largest non-IT-services employer of CS freshers by volume. Quant/HFT pays the most but hires tens per firm, almost all at IITs.",
-   "strength": "Moderate",
+   "title": "Look at banks' tech jobs, not only trading firms",
+   "claim": "The tech offices of global banks are probably the largest employer of CS freshers after the IT firms. Trading firms pay the most, but each hires only tens of people, almost all at IITs.",
+   "strength": "Medium",
    "tiers": [
     "t1",
     "t2",
@@ -1890,9 +1828,9 @@
    ],
    "evidence": [
     {
-     "text": "BFSI is probably the most important non-IT-services employer of CS freshers by volume, mainly through BFSI GCCs.",
+     "text": "Outside IT services, banking and finance probably hire the most CS freshers, mainly at the tech offices of global banks.",
      "src": {
-      "label": "Banking sector file",
+      "label": "Our banking page",
       "url": null,
       "repo": "sectors/banking_fintech/README.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/banking_fintech/README.md",
@@ -1900,7 +1838,7 @@
      }
     },
     {
-     "text": "Crore-plus packages were under 3% of IIT Kharagpur's offers in Dec 2026.",
+     "text": "Offers above ₹1 crore were under 3% of all offers at IIT Kharagpur in December 2026.",
      "src": {
       "label": "Business Today, 9 Dec 2026",
       "url": "https://www.businesstoday.in/latest/trends/photo/iit-placements-2026-a-rs9-crore-offer-but-crore-plus-packages-are-under-3-of-kharagpurs-offers-572006-2026-12-09",
@@ -1913,9 +1851,9 @@
   },
   {
    "id": "cyber",
-   "title": "Use the cybersecurity and data-protection route",
-   "claim": "L1 SOC analyst roles at managed security providers and IT-services SOCs are a real fresher route, and India's data-protection law adds compliance work from May 2027. Hands-on practice matters more than headcount gaps suggest.",
-   "strength": "Moderate",
+   "title": "Consider security and data privacy",
+   "claim": "Junior monitoring jobs at security companies and IT firms are a real way in, and India's privacy law adds work from May 2027. Employers want people who have practised, so build something you can show.",
+   "strength": "Medium",
    "tiers": [
     "t2",
     "t3",
@@ -1933,9 +1871,9 @@
    ],
    "evidence": [
     {
-     "text": "Main route is L1 SOC analyst; home-lab or CTF experience and a certification help (analyst judgement).",
+     "text": "The main way in is a junior security monitoring job (SOC analyst). A home lab, hacking contests (CTFs) and a certificate help. This is our judgement.",
      "src": {
-      "label": "Cybersecurity sector file",
+      "label": "Our security page",
       "url": null,
       "repo": "sectors/cybersecurity/README.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/cybersecurity/README.md",
@@ -1943,9 +1881,9 @@
      }
     },
     {
-     "text": "DPDP core obligations take effect on 13 May 2027, a likely boost to privacy, security and compliance engineering (forecast).",
+     "text": "The main duties under the privacy law (DPDP) start on 13 May 2027. That should add privacy and security work (forecast).",
      "src": {
-      "label": "PIB",
+      "label": "Government notice (PIB)",
       "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf",
       "repo": "reports/forecast_report_2027.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
@@ -1953,9 +1891,9 @@
      }
     },
     {
-     "text": "The talent gap is now a skills gap, not a headcount gap: shortages eased in 2025 and employers want hands-on experience.",
+     "text": "Companies are short of skills, not of people. Shortages eased in 2025, and employers want hands-on experience.",
      "src": {
-      "label": "Cybersecurity sector file",
+      "label": "Our security page",
       "url": null,
       "repo": "sectors/cybersecurity/README.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/cybersecurity/README.md",
@@ -1966,8 +1904,8 @@
   },
   {
    "id": "mass",
-   "title": "Keep mass recruiters in the plan",
-   "claim": "IT services is still the largest single entry route, at roughly a third of FY22 intake. For most colleges it remains the volume option, at flat pay.",
+   "title": "Keep the big IT firms in your plan",
+   "claim": "IT services still has more first jobs than any other sector, even at roughly a third of FY22 hiring. For most colleges it is the option with the most seats, at pay that does not move.",
    "strength": "Strong",
    "tiers": [
     "t3",
@@ -1985,9 +1923,9 @@
    ],
    "evidence": [
     {
-     "text": "Infosys about 20k and HCLTech 10–11k planned for FY27; TCS made about 25,000 FY27 offers versus more than 40,000 a year before.",
+     "text": "For FY27 Infosys plans about 20,000 freshers and HCLTech 10,000–11,000. TCS made about 25,000 offers, against more than 40,000 a year before.",
      "src": {
-      "label": "IT services sector file",
+      "label": "Our IT services page",
       "url": null,
       "repo": "sectors/it_services/README.md",
       "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/it_services/README.md",
@@ -1995,7 +1933,7 @@
      }
     },
     {
-     "text": "Wipro: \"We don't have any target for fresher hiring\" for FY27.",
+     "text": "Wipro on FY27: \"We don't have any target for fresher hiring.\"",
      "src": {
       "label": "Business Today, Apr 2026",
       "url": "https://www.businesstoday.in/technology/story/wipro-hits-pause-on-campus-hiring-as-ai-shift-forces-526096-2026-04-17",
@@ -2008,9 +1946,9 @@
   },
   {
    "id": "city",
-   "title": "Be ready to move to the GCC cities",
-   "claim": "Better-paid entry routes (GCCs, AI roles) are more concentrated in Bengaluru, Hyderabad and Pune than mass IT-services hiring is.",
-   "strength": "Indicative",
+   "title": "Be ready to move",
+   "claim": "The better-paid first jobs, at GCCs and in AI, are mostly in Bengaluru, Hyderabad and Pune. The big IT firms are more spread out.",
+   "strength": "Thin",
    "tiers": [
     "t2",
     "t3",
@@ -2023,7 +1961,7 @@
    ],
    "evidence": [
     {
-     "text": "GCC shares: Bengaluru about 34–39%, Hyderabad about 20%, Pune 15–20%.",
+     "text": "Bengaluru has about 34–39% of GCCs, Hyderabad about 20% and Pune 15–20%.",
      "src": {
       "label": "Flexiple (citing JLL and state governments)",
       "url": "https://flexiple.com/gcc/statistics",
@@ -2033,7 +1971,7 @@
      }
     },
     {
-     "text": "Median software-engineer pay is ₹15.7 lakh in Bengaluru against ₹7.6 lakh in Chennai (all experience levels).",
+     "text": "A typical software engineer earns ₹15.7 lakh in Bengaluru and ₹7.6 lakh in Chennai, counting all levels of experience.",
      "src": {
       "label": "Flexiple",
       "url": "https://flexiple.com/gcc/statistics",
@@ -2046,9 +1984,9 @@
   },
   {
    "id": "abroad",
-   "title": "Do not count on going abroad as a fallback",
-   "claim": "The outward routes narrowed in 2026, so going abroad is not an easy exit from a weak domestic market.",
-   "strength": "Moderate",
+   "title": "Don't count on going abroad as plan B",
+   "claim": "The ways out got narrower in 2026, so going abroad is not an easy escape from a weak market at home.",
+   "strength": "Medium",
    "tiers": [
     "t1",
     "t2",
@@ -2059,7 +1997,7 @@
    "sectors": [],
    "evidence": [
     {
-     "text": "H-1B registrations from the six largest Indian IT firms fell 92%, from 21,919 to 1,763, for FY2027.",
+     "text": "The six largest Indian IT firms signed up 1,763 people for US work visas (H-1B) for FY2027, down 92% from 21,919 the year before.",
      "src": {
       "label": "Business Today, Sep 2026",
       "url": "https://businesstoday.in/nri/visa/story/h-1b-visa-registrations-plunge-92-percent-as-top-six-indian-it-firms-cut-down-filing-report-558420-2026-09-29",
@@ -2069,7 +2007,7 @@
      }
     },
     {
-     "text": "Indian graduate enrolment in the US fell 34% in 2025/26.",
+     "text": "The number of Indians enrolled in graduate courses in the US fell 34% in 2025/26.",
      "src": {
       "label": "ICEF Monitor",
       "url": "https://monitor.icef.com/2026/11/new-international-enrolments-in-us-fell-18-in-2025-26-new-data-says-trend-is-continuing",
@@ -2084,9 +2022,9 @@
  "honesty": {
   "why": [
    {
-    "text": "No dataset links individual students to outcomes, so nothing here can be turned into your personal odds.",
+    "text": "No public data follows individual students into jobs. So nothing here can be turned into your personal chances.",
     "src": {
-     "label": "Research limitations",
+     "label": "Our limitations page",
      "url": null,
      "repo": "evaluations/research_limitations.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/evaluations/research_limitations.md",
@@ -2094,9 +2032,9 @@
     }
    },
    {
-    "text": "College placement figures are self-reported. NIRF colleges report 67–81% placed in every rank band, and AICTE's \"placed\" counts exceed the number of graduates in several states.",
+    "text": "Colleges report their own placement numbers. In every group of ranks they say 67–81% were placed, and in several states the count of \"placed\" students is higher than the number who graduated.",
     "src": {
-     "label": "Main report",
+     "label": "Our main report",
      "url": "https://news.careers360.com/btech-engineering-college-aicte-data-course-placement-admission-graduation-aishe-vacant-seats",
      "repo": "reports/full_report_2010_2027.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/full_report_2010_2027.md",
@@ -2104,9 +2042,9 @@
     }
    },
    {
-    "text": "Sector-wide fresher levels are uncertain by about ±50%. Read every band as a range, and the direction (flat volumes, sharper sorting) as the most reliable finding.",
+    "text": "The count of freshers hired across the whole sector could be off by about 50% either way. Trust the direction (flat hiring, a growing gap) more than the exact numbers.",
     "src": {
-     "label": "Forecast report",
+     "label": "Our 2027 forecast",
      "url": null,
      "repo": "reports/forecast_report_2027.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/forecast_report_2027.md",
@@ -2116,10 +2054,10 @@
   ],
   "gaps": [
    {
-    "title": "No CS-specific PLFS data",
-    "text": "National labour surveys report engineering graduates as one group, so CS outcomes cannot be separated from other branches.",
+    "title": "How CS graduates as a group are doing",
+    "text": "The national job survey counts all engineers together, so CS graduates cannot be told apart from other branches.",
     "src": {
-     "label": "Main report, conclusion",
+     "label": "Our main report",
      "url": null,
      "repo": "reports/full_report_2010_2027.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/full_report_2010_2027.md",
@@ -2127,10 +2065,10 @@
     }
    },
    {
-    "title": "No agreed GCC fresher count",
-    "text": "GCC headcount is well sourced, but estimates of freshers hired run from about 0.6 to 1.5 lakh a year, all degrees, depending on who counts as a fresher.",
+    "title": "How many freshers GCCs hire",
+    "text": "We know how many people work at GCCs. But estimates of the freshers they hire run from about 0.6 to 1.5 lakh a year, all degrees, depending on who counts as a fresher.",
     "src": {
-     "label": "GCC sector file",
+     "label": "Our GCC page",
      "url": null,
      "repo": "sectors/gcc/README.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/gcc/README.md",
@@ -2138,10 +2076,10 @@
     }
    },
    {
-    "title": "Disputed fresher-hiring totals",
-    "text": "Xpheno's 600k (FY22) to 120k (FY25) has no published method. A bottom-up count of five firms alone gives about 83–88k for FY25, which leaves little room for everyone else. Figures from TCS, Infosys, Wipro and HCLTech show a 63% fall from FY22 to FY26.",
+    "title": "How far fresher hiring really fell",
+    "text": "The most quoted figure, a fall from 600,000 (FY22) to 120,000 (FY25), comes from the staffing firm Xpheno, which does not say how it counted. Five firms alone add up to about 83,000–88,000 in FY25, which leaves little room for everyone else. At TCS, Infosys, Wipro and HCLTech together the fall from FY22 to FY26 was 63%.",
     "src": {
-     "label": "Business Today (Xpheno); IT services sector file",
+     "label": "Business Today; our IT services page",
      "url": "https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21",
      "repo": "sectors/it_services/README.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/sectors/it_services/README.md",
@@ -2152,10 +2090,10 @@
     }
    },
    {
-    "title": "Few tier-2 and tier-3 outcomes",
-    "text": "Only 263 of 2,897 AICTE engineering colleges publish NIRF outcomes, and there is no verified tier-2/3 data for the 2026-27 season.",
+    "title": "What happens at tier-2 and tier-3 colleges",
+    "text": "Only 263 of 2,897 engineering colleges publish results in the government ranking. For the 2026-27 season there is no checked data on these colleges at all.",
     "src": {
-     "label": "Current outlook notes",
+     "label": "Our notes on 2026",
      "url": null,
      "repo": "research/notes/current_2026_outlook_2027_structural_breaks.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/research/notes/current_2026_outlook_2027_structural_breaks.md",
@@ -2166,10 +2104,10 @@
     }
    },
    {
-    "title": "No study of AI and actual hires in India",
-    "text": "For India there is a World Bank study of job ads: entry-level ads exposed to AI grew 21% more slowly. Nobody has followed actual fresher hires.",
+    "title": "What AI has done to fresher hiring in India",
+    "text": "The World Bank studied job ads: ads for first jobs that AI can affect grew 21% more slowly. Nobody has followed the freshers who were actually hired.",
     "src": {
-     "label": "World Bank, via the main report",
+     "label": "World Bank, October 2025",
      "url": "https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf",
      "repo": "reports/full_report_2010_2027.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/full_report_2010_2027.md",

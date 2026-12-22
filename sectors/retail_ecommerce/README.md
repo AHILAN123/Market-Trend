@@ -35,17 +35,17 @@ E-commerce was the biggest non-IT-services employer of CS graduates in the 2014â
 - Incremental quick-commerce jobs are gig and dark-store work.
 - Combined tech headcount across the big six is likely in the low tens of thousands vs lakhs of graduates (inference; no source gives a total).
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement.*
-- **Conservative:** IPOs delayed; another cut cycle in Q1 2027; minimal campus intake.
-- **Base:** small SDE-1 cohorts from tier-1 campuses; headcount roughly flat.
-- **Optimistic:** successful Flipkart/Zepto listings fund modest engineering expansion.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** share listings are delayed, another round of staff cuts comes early in 2027, and there is hardly any campus hiring.
+- **Most likely:** small batches of junior engineers from top colleges. Staff numbers stay about the same.
+- **Good case:** Flipkart and Zepto list their shares successfully and use some of the money to hire engineers.
 
 ## Fresher accessibility
 **Moderate for tier-1 campus graduates, low for others.** Small SDE-1 cohorts, mainly from top campuses.
 
 ## Confidence
-**LOW.** Layoff and permanent-staff numbers are sourced, but no filing gives tech or engineering headcount.
+**LOW.** Staff cuts and permanent staff numbers are sourced, but no company reports how many engineers it has.
 
 ## Data gaps
 - No tech headcount for Flipkart, Amazon India, Meesho, Zepto, Swiggy or Eternal; DRHPs not opened.

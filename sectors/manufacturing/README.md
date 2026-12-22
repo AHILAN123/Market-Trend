@@ -36,17 +36,17 @@ PLI-driven electronics manufacturing created **large blue-collar job growth**, b
 - Industry 4.0 work is often outsourced to TCS, Infosys, LTTS, Siemens rather than hired in-house.
 - "Questions linger" over PLI's future ([Business Standard](https://orgecsnew.business-standard.com/industry/news/pli-scheme-shines-for-electronics-but-questions-linger-over-its-future-126031801430_1.html)).
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement; no sourced CS-specific numbers exist.*
-- **Conservative:** PLI not extended; tariff uncertainty hits exporters' IT budgets; CS demand flat.
-- **Base:** component PLI ramps; CS demand grows slowly, mostly via vendors and ER&D firms.
-- **Optimistic:** US–India trade deal in force and PLI extended; more in-house digital/automation teams at large manufacturers.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement: nobody publishes CS job numbers for this sector.*
+- **Bad case:** the government's factory incentives (PLI) are not extended, tariffs hurt exporters' IT budgets, and CS hiring stays flat.
+- **Most likely:** the incentives for making components grow. CS hiring rises slowly, mostly at IT and engineering firms that serve factories.
+- **Good case:** the US–India trade deal is in force, the incentives are extended, and large manufacturers build more tech teams of their own.
 
 ## Fresher accessibility
 **Low.** Direct openings are few; the realistic route is an IT-services or industrial-software vendor serving manufacturers.
 
 ## Confidence
-**LOW.** Job totals are official, but no source splits computing from assembly roles. The computing share of PLI jobs is likely low single-digit percent (inference, not measured).
+**LOW.** Job totals are official, but no source separates computing jobs from assembly work. Computing is probably a low single-digit percent of the jobs under the incentive scheme (our guess, not measured).
 
 ## Data gaps
 - No split of computing vs assembly roles in PLI or Apple-chain employment.

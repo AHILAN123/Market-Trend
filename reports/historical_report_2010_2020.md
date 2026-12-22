@@ -8,7 +8,7 @@
 - 2010–2020 was a **steady-expansion regime**: Indian IT added about **200,000 net jobs a year** and grew headcount from ~2.5M to ~4.1M.
 - Fresher pay at mass recruiters stayed at roughly **₹3–3.6 lakh nominal**, so real entry pay was already falling.
 - Supply over-expanded early (engineering seats peaked ~2014-15) and was cut hard in 2019–20.
-- No verified structural break in hiring volume occurred in this decade; the 2014–17 period was a **slowdown, not a break**.
+- Export growth slowed in 2014–17, and hiring slumped in 2017–18: net additions at the four largest IT firms fell by more than three-quarters. The industry has no unbroken hiring series, so we cannot test either as a lasting break.
 
 ## 1. Macro backdrop
 | Indicator | 2010 | 2015 | 2019 | 2020 |
@@ -83,5 +83,5 @@ No unbroken hiring series exists for 2010–2020, so hiring breaks could not be 
 
 ## Data gaps
 - No verified NASSCOM employment for FY10, FY17, FY18, FY20; no fresher totals by company before FY22.
-- No Indian VC series 2014–2020; no GCC series before ~FY2019.
+- Startup funding is known for 2014, 2017, 2018 and 2020 only (Inc42). No GCC series before ~FY2019.
 - No sector-level 2010/2015 baselines outside IT services, e-commerce and pharma GCCs.

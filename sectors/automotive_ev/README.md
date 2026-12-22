@@ -36,17 +36,17 @@ The **most CS-friendly industrial sector**: software-defined vehicles turn autom
 - Revenue-up/headcount-down at ER&D firms: fewer fresher seats per dollar than 2015–22 (inference).
 - Many campus drives are open to CS, ECE, EEE and Mechanical together; embedded roles often favour ECE.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement; no sourced sector forecast for 2027.*
-- **Conservative:** European OEM cost cuts reduce programmes; ER&D firms freeze fresher intake.
-- **Base:** modest growth via OEM GCCs; ER&D services stay cautious on headcount.
-- **Optimistic:** cost pressure moves more SDV work to India; KPIT/LTTS raise fresher intake.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement: we found no published forecast for this sector.*
+- **Bad case:** European car makers cut costs and projects, and Indian engineering firms freeze fresher hiring.
+- **Most likely:** modest growth at car makers' own offices in India. The engineering firms stay careful about adding people.
+- **Good case:** cost pressure moves more car-software work to India, and KPIT and LTTS hire more freshers.
 
 ## Fresher accessibility
 **Medium.** Most CS-relevant industrial sector, but drives are branch-mixed and OEM GCCs favour tier-1 campuses.
 
 ## Confidence
-**MODERATE.** ER&D revenue is B-grade; auto GCC figures are C-grade; no EV-specific hiring data.
+**MODERATE.** Sales of the engineering firms are well sourced (B). Figures on car makers' offices are weaker (C), and nobody publishes hiring numbers for electric vehicles.
 
 ## Data gaps
 - No NASSCOM-Zinnov 2025/26 ER&D employment figure (circulating 515k / 700k / 3M figures unverified).

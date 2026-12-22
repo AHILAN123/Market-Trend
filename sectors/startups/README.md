@@ -36,18 +36,18 @@ DPIIT job counts are declarations at recognition, not tech payroll, and do not n
 - EdTech and real-money gaming routes have largely closed (see those sectors).
 - RBI hiking (repo 6.00%) raises domestic cost of capital into 2027.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, from the main report.*
-| | Conservative | Base | Optimistic |
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026, from the [forecast report](../../reports/forecast_report_2027.md).*
+| | Bad case | Most likely | Good case |
 |---|---|---|---|
-| Indian startup funding, 2027 | $7–9bn | $10–13bn, deal counts still falling | $14bn+ |
-| Fresher hiring via startups | falls; AI-startup hiring hit first if AI valuations reprice | flat, selective | modest rise in product/AI firms |
+| Money raised by Indian startups in 2027 | $7–9bn | $10–13bn, still in fewer deals | $14bn or more |
+| Freshers hired by startups | fewer. AI startups cut hiring first if investors lose faith in AI | about the same, and choosy | a few more, at product and AI firms |
 
 ## Fresher accessibility
 **Medium-low.** Small cohorts, mostly from tier-1 campuses; the large EdTech and gaming entry routes are gone.
 
 ## Confidence
-**MODERATE.** Funding and layoff data are consistent across trackers in direction; no payroll-based measure of startup tech employment exists.
+**MODERATE.** All trackers agree on the direction of funding and layoffs. Nobody measures startup tech jobs from payrolls.
 
 ## Data gaps
 - No independent startup tech-employment series (e.g. EPFO by sector).

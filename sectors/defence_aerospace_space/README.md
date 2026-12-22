@@ -36,17 +36,17 @@ Fast growth from a small base: space startups went from ~1 (2014) to ~440 (Aug 2
 - DPSUs (76% of production) recruit mostly via exams/GATE; security and citizenship constraints.
 - Startup counts are self-registrations, not active firms.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement.*
-- **Conservative:** ISRO CS posts stay ~20; startup funding tight under RBI tightening.
-- **Base:** well under a few thousand CS-fresher roles nationally across ISRO, space and defence startups (notes' inference).
-- **Optimistic:** space VC fund and new iDEX/DRDO tranches expand flight/ground-software and EO-analytics hiring.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** ISRO's CS posts stay around 20, and money for startups is tight as the RBI tightens.
+- **Most likely:** well under a few thousand jobs for CS freshers in the whole country, across ISRO and space and defence startups (our estimate).
+- **Good case:** a venture fund for space startups and new defence grants (iDEX, DRDO) add jobs in flight software, ground software and satellite-image analysis.
 
 ## Fresher accessibility
 **Very low by volume**, though roles that exist are high-signal niches.
 
 ## Confidence
-**MODERATE.** ISRO posts and startup counts are A-grade; total sector software employment is not measured.
+**MODERATE.** ISRO's posts and the count of startups are official (A). Nobody counts software jobs across the sector.
 
 ## Data gaps
 - No space or defence software employment totals; no Skyroot/Agnikul/Pixxel headcounts.

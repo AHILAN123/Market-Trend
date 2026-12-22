@@ -35,17 +35,17 @@ The clearest boom-and-bust. EdTech funding went from **$4.7bn (2021) to ~$283M (
 - Remaining headcount is mostly faculty and sales.
 - A large non-engineering entry route for graduates has closed.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement.*
-- **Conservative:** funding stays near 2026 levels; further consolidation; negligible engineering intake.
-- **Base:** small tech teams at hybrid/offline survivors; AI-tutoring niches.
-- **Optimistic:** post-IPO PW expands tech; AI-learning products attract renewed funding.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** funding stays near its 2026 level, more companies merge, and almost no engineers are hired.
+- **Most likely:** small tech teams at the survivors, which mostly teach offline or in a mix. A few jobs in AI tutoring.
+- **Good case:** PW (PhysicsWallah) expands its tech team after its share listing, and AI learning products attract money again.
 
 ## Fresher accessibility
 **Low** for engineering roles; the 2020–21 sales/ops route has largely gone.
 
 ## Confidence
-**MODERATE.** The funding collapse and layoffs are well documented (B-grade); tech headcount is not.
+**MODERATE.** The fall in funding and the staff cuts are well documented (B). The number of tech staff is not.
 
 ## Data gaps
 - No tech/engineering breakdown for Byju's at peak or PW today.

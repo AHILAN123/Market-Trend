@@ -2,16 +2,16 @@
 
 *This is a detailed report. For the short version, read the [5-minute explanation](../explanation.md) or the [one-page summary](executive_synthesis.md).*
 
-> **Everything in this report is a FORECAST made on 18 December 2026.** Scenario bands are this project's own construction from cited inputs; probability weights are analyst judgement, not model outputs. Numbers match the main report (`reports/full_report_2010_2027.md`).
+> **Everything on this page is a FORECAST made on 18 December 2026.** We built the ranges ourselves from the sources cited below. The chances (30, 55 and 15%) are our judgement, not the output of a model. The numbers match the [main report](full_report_2010_2027.md). On 22 December 2026 the wording was made simpler; no number was changed.
 
-## Bottom line (forecast)
-- **Base case (~55%):** fresher volumes stay roughly where FY26 left them. There is no repeat of the FY24 collapse and no return to FY22 levels.
-- Growth comes from GCCs, BFSI tech, AI/ML, data and cyber, and it favours graduates with projects, AI fluency and tier-1/2 credentials.
-- The gap between a small, well-paid top tier and a large, stagnant median **keeps widening**.
-- **Even the optimistic case does not restore FY22-style mass hiring**, because revenue–headcount decoupling and AI substitution for junior tasks are structural.
+## In short (forecast)
+- **Most likely (~55%):** fresher hiring stays roughly where FY26 left it. No repeat of the FY24 collapse, and no return to FY22 levels.
+- The growth is at global companies' offices in India (GCCs), in banks' tech teams, and in AI, data and security. It favours graduates with projects, AI skills and a tier-1 or tier-2 college.
+- The gap between a small, well-paid group at the top and everyone else **keeps growing**.
+- **Even the good case does not bring back the mass hiring of FY22.** IT firms have learned to grow without adding many people, and AI does part of the junior work. We expect both to last.
 
-## 1. Starting conditions (observed, Dec 2026)
-- **Tightening, not easing:**
+## 1. Where things stood (December 2026)
+- **Interest rates are going up, not down:**
   - The Fed is at 4.00–4.25%, with a median projection of **4.6% at end-2027** ([Federal Reserve SEP](https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf)).
   - The RBI repo is 6.00% with "calibrated tightening" ([RBI](https://www.rbi.org.in/scripts/FS_PressRelease.aspx?fn=2752&prid=64116)).
   - Indian CPI is 6.17%.
@@ -24,22 +24,25 @@
 - **Trade:** the US–India interim deal was "substantially concluded" on 14 Dec 2026. It is not in force and gives no services or H-1B relief ([Al Jazeera](https://aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here)).
 - **AI risk:** the RBI lists a "repricing of AI stock valuations" as a global risk. This is the basis of the conservative case's AI branch. (A November 2026 Nvidia leadership-change claim is **excluded** as single-source.)
 
-## 2. Scenario table (calendar 2027 unless stated)
-| Indicator | Conservative (~30%) | Base (~55%) | Optimistic (~15%) |
+## 2. Three ways 2027 could go
+Calendar 2027 unless a row says otherwise. In the data files the three cases are called conservative, base and optimistic.
+
+| | Bad case (~30%) | Most likely (~55%) | Good case (~15%) |
 |---|---|---|---|
-| **Assumptions** | AI repricing → capex cuts; Fed hikes ≥2; Hormuz past mid-2027; trade deal stalls | Consensus macro (India ~7%, US 2.3–2.5%); Hormuz reopens on IMF timing; slower AI capex growth; deal partly operational | Oil normalises fast; Fed pauses; AI services revenue takes off; deal in force; H-1B fee struck down for good |
-| Indian IT revenue growth (CC) | 0–2% | 2–5% | 5–7% |
-| Top-five net headcount change | −20k to +10k | +15k to +45k | +50k to +90k |
-| Top-five fresher intake, annualised (FY27 run-rate ~60–85k, our estimate) | <55k, offers deferred | 60k–85k | >90k, FY28 offers raised |
-| All-employer engineering fresher hiring (FY25 base 1.2–1.6 lakh) | 1.0–1.3 lakh | 1.3–1.8 lakh | 1.8–2.1 lakh |
-| GCC headcount growth (FY24–26 trend ~11%/yr) | ~5% | 8–12% | 12–15% |
-| Naukri YoY: IT services / AI-ML | −5 to −10% / under +10% | ±5% / +15–30% | +10% or more / above +30% |
-| Indian startup funding | $7–9bn | $10–13bn, deal counts still falling | $14bn+ |
-| Urban youth unemployment (PLFS CWS) | above 18% | 15–18% | below 15% |
-| Mass-recruiter fresher pay | flat nominal; premium tracks frozen | flat ₹3–3.6 lakh, ~4–5% real fall | modest rise in premium tracks only |
+| **What has to happen** | AI shares fall and companies cut spending; the US raises interest rates at least 2 more times; oil shipping through Hormuz stays blocked past mid-2027; the India–US trade deal stalls | the world economy does what most forecasters expect (India grows ~7%, the US 2.3–2.5%); Hormuz reopens when the IMF expects; AI spending grows more slowly; the trade deal partly starts | oil prices settle quickly; the US stops raising rates; companies earn real money from AI services; the trade deal starts; the extra fee on US work visas (H-1B) is struck down for good |
+| Growth in sales of Indian IT firms, not counting currency changes | 0–2% | 2–5% | 5–7% |
+| Change in staff at the top five IT firms | −20,000 to +10,000 | +15,000 to +45,000 | +50,000 to +90,000 |
+| Freshers hired by the top five in a year (FY27 so far points to about 60,000–85,000, our estimate) | under 55,000, offers delayed | 60,000–85,000 | over 90,000, and more offers for FY28 |
+| Engineering freshers hired by all employers (1.2–1.6 lakh in FY25) | 1.0–1.3 lakh | 1.3–1.8 lakh | 1.8–2.1 lakh |
+| Growth in staff at GCCs (about 11% a year in FY24–26) | about 5% | 8–12% | 12–15% |
+| Naukri job ads for IT services | down 5–10% | between −5% and +5% | up 10% or more |
+| Naukri job ads for AI | up less than 10% | up 15–30% | up more than 30% |
+| Money raised by Indian startups | $7–9bn | $10–13bn, still in fewer deals | $14bn or more |
+| Unemployment among young people in cities (PLFS, weekly status) | above 18% | 15–18% | below 15% |
+| First salary at big IT firms | no change; better-paid tracks frozen | no change at ₹3–3.6 lakh, about 4–5% less after inflation | a small rise, only on the better-paid tracks |
 
 ## 2b. Firm by firm (added 19 December 2026)
-| Firm | FY26 joined | Joined by Sep 2026 | FY27 conservative | **FY27 base** | FY27 optimistic |
+| Firm | Joined in FY26 | Joined by Sep 2026 | FY27 bad case | **FY27 most likely** | FY27 good case |
 |---|---|---|---|---|---|
 | TCS | 44,000 | 24,000 | 29,000 | **37,000** | 42,000 |
 | Infosys | 20,000 | 12,000 | 18,000 | **20,000** | 22,000 |
@@ -65,20 +68,20 @@
 
 - Method: enrolment three years earlier times the recent graduation ratio. On past years it missed by 11% on average, against 21% for assuming no change (5 tests).
 - IT engineering (about 44,000 in 2023-24) and BCA/B.Sc. graduates come on top.
-- In the base case, the share of CS graduates who find a formal computing job stays **at or below about half**.
+- In the most likely case, the share of CS graduates who find a formal computing job stays **at or below about half**.
 
-## 4. Triggers: what would move us between scenarios
-| Signal | Points to conservative | Points to optimistic |
+## 4. What to watch: signs of the bad case and the good case
+| What to watch | Sign of the bad case | Sign of the good case |
 |---|---|---|
-| **TCS + Infosys FY28 fresher offers** (single most important number) | below FY27 offers | clearly above FY27 |
-| Q3/Q4 FY27 results | net adds turn negative; guidance cut again | guidance raised; Infosys mega-deal revenue ramps |
-| Hyperscaler capex | cuts after AI repricing | "rise significantly" (Alphabet) holds |
-| Oil / Hormuz | disruption past mid-2027 | reopening from March as IMF assumes |
-| Fed and RBI | further hikes | pause |
-| Trade / visas | deal stalls; H-1B fee reinstated | deal in force; fee struck down |
-| Naukri IT index | negative for consecutive months | positive (as in Feb 2026) |
+| **How many offers TCS and Infosys make for FY28** (the most important number) | fewer than for FY27 | clearly more than for FY27 |
+| Results of the IT firms for Q3 and Q4 of FY27 | staff numbers fall, and sales targets are cut again | sales targets go up, and Infosys's mega-deal starts to earn |
+| Spending by the big cloud companies | cuts after AI shares fall | keeps rising "significantly", as Alphabet has said |
+| Oil and Hormuz | trouble past mid-2027 | reopening from March, as the IMF assumes |
+| Interest rates in the US and India | more rises | a pause |
+| Trade and visas | the deal stalls; the H-1B fee comes back | the deal is in force; the fee is struck down |
+| Naukri's index for IT jobs | falls several months in a row | rises, as in Feb 2026 |
 
-## 5. Watch-list: dated events in 2027
+## 5. Dates to know in 2027
 | Date | Event | Why it matters |
 |---|---|---|
 | 1 Jan 2027 | UK Graduate Route cut to 18 months ([PIE News](https://thepienews.com/breaking-uk-graduate-route-reduced-to-18-months-under-immigration-white-paper/)) | outward route |
@@ -94,7 +97,7 @@
 | Through the year | Mass recruiters announce FY28 campus plans | volume signal |
 | December | IIT placement season | top-tier signal; closes the window |
 
-## 6. What the forecast does not claim
-- No econometric model: the bands rest on company plans, guidance (1–6%) and Naukri/GCC trends, over about six annual data points.
-- No estimate of AI's effect on Indian fresher hiring. The one study that measures an effect in India covers job ads, not hires ([World Bank, October 2025](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)).
-- Sector-wide fresher levels are uncertain by about ±50%. Treat bands as ranges and the **direction** (flat volumes, sharper sorting) as the most reliable finding.
+## 6. What this forecast does not claim
+- It is not the output of a statistical model. The ranges rest on company plans, their sales targets (1–6%) and trends on Naukri and at GCCs, with only about six yearly data points.
+- It does not estimate what AI does to fresher hiring in India. The one study that measures an effect here covers job ads, not hires ([World Bank, October 2025](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)).
+- The count of freshers across the whole sector could be off by about ±50%. Trust the **direction** (flat hiring, a growing gap) more than the exact numbers.

@@ -37,17 +37,17 @@ Huge policy capital and the first "made in India" chips, but **design-GCC hiring
 - Exposure to a possible US Section 232 chip tariff; timelines slipped (Micron).
 - 85,000 trainees is a **supply** target: more competition if demand stays weak.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement.*
-- **Conservative:** Section 232 tariff and weak design demand; software-type openings stay at trough levels.
-- **Base:** design demand stabilises; roughly 1,000 software-type openings a month across top-50 design GCCs (inference), mostly non-fresher.
-- **Optimistic:** design-GCC demand recovers; Semicon 2.0 startups add verification/EDA/firmware roles.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** US tariffs on chips (Section 232) and weak demand keep software-type openings at their low point.
+- **Most likely:** demand for design work settles. About 1,000 software-type openings a month at the 50 largest design offices (our estimate), mostly not for freshers.
+- **Good case:** design offices recover, and startups backed by the Semicon 2.0 scheme add jobs in testing tools, design software and firmware.
 
 ## Fresher accessibility
 **Low-medium.** Core RTL/physical design is ECE-dominated; CS fits verification, EDA software, firmware and post-silicon tools.
 
 ## Confidence
-**MODERATE.** Policy and demand-trend data are reasonable (A/C); workforce size estimates conflict widely.
+**MODERATE.** Policy and the trend in openings are reasonably well sourced (A/C). Estimates of how many people work in chips disagree widely.
 
 ## Data gaps
 - No IESA historical workforce series.

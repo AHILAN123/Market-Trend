@@ -32,17 +32,17 @@ Computing demand comes from two places: domestic logistics-tech firms (large tot
 - New GCC roles skew toward experienced engineers.
 - Logistics computing employment is small next to the sector's operational workforce.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement; tracks the GCC bands in the main report.*
-- **Conservative:** global trade disruption (Hormuz, tariffs) slows GCC expansion; domestic firms flat.
-- **Base:** steady GCC growth; UPS Phase 3 and further openings add modest roles.
-- **Optimistic:** more tier-2 centres and graduate programmes; trade deal lifts logistics IT budgets.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement, in line with other GCCs.*
+- **Bad case:** trouble in world trade (Hormuz, tariffs) slows the growth of these offices, and Indian firms stay flat.
+- **Most likely:** steady growth. Phase 3 of the UPS office and other openings add a modest number of jobs.
+- **Good case:** more centres in smaller (tier-2) cities, more graduate programmes, and bigger IT budgets thanks to the trade deal.
 
 ## Fresher accessibility
 **Moderate.** GCCs such as Maersk, DHL ITS and FedEx reportedly run graduate programmes (not verified in-session), but much hiring is lateral.
 
 ## Confidence
-**LOW.** Company announcements only; no sector-level tech headcount or fresher data.
+**LOW.** We only have company announcements. Nobody counts tech staff or freshers for the sector.
 
 ## Data gaps
 - No tech-team counts for Delhivery, Ecom Express, Porter; no Shadowfax DRHP data.

@@ -36,17 +36,17 @@ Telecom hiring is cyclical and mostly blue-collar or field work. The 5G build-ou
 - AI tools aimed at field workforces.
 - PLI jobs are mostly assembly.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement.*
-- **Conservative:** operator headcount keeps falling; AI roles are lateral hires only.
-- **Base:** flat overall; small growth in AI/cloud/data-centre roles at operators.
-- **Optimistic:** Vi's ₹45,000 crore capex and 6G spectrum allocation lift network-software demand; Reliance Intelligence opens campus hiring.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** telecom companies keep cutting staff, and AI jobs go only to experienced people.
+- **Most likely:** flat overall, with a few more jobs in AI, cloud and data centres.
+- **Good case:** Vi's ₹45,000 crore investment and the sale of 6G airwaves raise demand for network software, and Reliance's AI company starts hiring on campus.
 
 ## Fresher accessibility
 **Low-medium.** Operator tech arms and telecom-equipment R&D are the CS slice; campus volumes are opaque and small relative to IT services.
 
 ## Confidence
-**LOW.** The key 2026 headcount figures come from one C-grade article and need checking against company BRSR filings.
+**LOW.** The main 2026 staff figures come from one news article (C) and still need checking against company filings (BRSR).
 
 ## Data gaps
 - No 2010/2015 baseline.

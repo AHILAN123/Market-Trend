@@ -1,6 +1,7 @@
 """Docs must not drift from the repo: internal links work, and the counts quoted in the README match the data."""
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -152,6 +153,26 @@ def test_sector_pages_open_in_plain_words(page):
     row = next(l for l in index.splitlines() if f"({page.parent.name}/README.md)" in l)
     assert rating_level(box.group(2)) == rating_level(row.split("|")[2].strip())
     assert not JARGON.search(row), JARGON.search(row)
+
+
+def test_student_tool_uses_plain_words():
+    """Nothing a student reads in the tool may use the trade's own terms."""
+    hard = re.compile(JARGON.pattern + r"|\b(bimodal|nominal|median|P10|P90|run-rate|annualised|YoY|capex|bottom-up|analyst judgement|repo file|tier-1/2)\b", re.I)
+
+    def words(x, key=""):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                yield from words(v, k)
+        elif isinstance(x, list):
+            for v in x:
+                yield from words(v, key)
+        elif isinstance(x, str) and key not in ("id", "key", "url", "repo", "repo_url", "also", "blob", "generator", "cpi_status"):
+            yield x
+    data = json.loads((ROOT / "tool" / "tool_data.json").read_text(encoding="utf-8"))
+    page = re.sub(r"(?s)<(script|style).*?</\1>|<[^>]+>", " ", (ROOT / "tool" / "template.html").read_text(encoding="utf-8"))
+    # An abbreviation in brackets after the plain words is fine: "the privacy law (DPDP)".
+    found = [t[:120] for t in [*words(data), page] if hard.search(re.sub(r"\([A-Z&]+\)", "", t))]
+    assert not found, found
 
 
 def test_thinking_page_is_labelled_and_adds_up():

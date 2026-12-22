@@ -39,17 +39,17 @@ AI/ML is the fastest-growing job family in India (**Naukri AI/ML hiring +29% in 
 - IndiaAI allocation cut to ₹1,000 crore in Budget 2026-27 ([ThePrint](https://theprint.in/economy/budget-2026-allocates-rs-1000-crore-for-indiaai-mission-pushes-data-centres-and-ai-upskilling/2842947)).
 - RBI flags "repricing of AI stock valuations" as a global risk.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, from the main report (Naukri AI/ML YoY).*
-| Conservative | Base | Optimistic |
-|---|---|---|
-| under +10%; AI-startup hiring hit first if valuations reprice into capex cuts | +15–30%, still experience-weighted | above +30%; AI-services revenue takes off |
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026, from the [forecast report](../../reports/forecast_report_2027.md), which follows AI job ads on Naukri.*
+- **Bad case:** job ads grow less than 10%. AI startups cut hiring first if investors lose faith in AI and spending falls.
+- **Most likely:** job ads grow 15–30%, still mostly for experienced people.
+- **Good case:** job ads grow more than 30%, as companies earn real money from AI services.
 
 ## Fresher accessibility
 **Low to moderate.** Applied-AI roles in IT services, GCCs and product firms are open to strong freshers with projects; model labs are research-track.
 
 ## Confidence
-**MODERATE.** Portal data (B/C) agree on direction. A World Bank study links AI to fewer entry-level job *ads* in mostly Indian data ([October 2025](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)); no study covers actual hires.
+**MODERATE.** Job sites (B/C) agree on the direction. A World Bank study links AI to fewer *ads* for first jobs, in mostly Indian data ([October 2025](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)); no study covers actual hires.
 
 ## Data gaps
 - No share of AI postings open to people with 0–1 years. The closest: AI jobs were 4% of all fresher hiring in July 2026, up from about 1% in 2025, by one job portal's count ([notes](../../research/notes/refresh_dec_2026.md)).

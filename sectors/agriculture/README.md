@@ -33,17 +33,17 @@ A **small and shrinking** source of computing jobs. Agritech funding fell from a
 - Contradictory financials at the largest player.
 - Most sector headcount is field and supply-chain staff, not tech.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement.*
-- **Conservative:** funding stays near 2025 lows amid RBI tightening; tech teams shrink further.
-- **Base:** flat; a few profitable firms hire small product teams.
-- **Optimistic:** funding revival and IPO filings (DeHaat, Ninjacart) lift small-scale tech hiring.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** funding stays near its 2025 low while the RBI keeps money tight, and tech teams shrink further.
+- **Most likely:** flat. A few profitable firms hire small tech teams.
+- **Good case:** funding comes back, and share listings (DeHaat, Ninjacart) lead to a little more tech hiring.
 
 ## Fresher accessibility
 **Low.** Absolute openings are tiny; CS freshers more often meet agriculture through IT-services contracts for state agri-portals or fintech/agri-credit platforms.
 
 ## Confidence
-**LOW.** Funding direction is consistent, but levels conflict and there is no tech-headcount series.
+**LOW.** Sources agree that funding is falling, but not on how much, and nobody counts the tech jobs.
 
 ## Data gaps
 - No agritech tech-headcount series or fresher salary data.

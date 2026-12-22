@@ -94,7 +94,7 @@ Unemployment drops to 10.5% by age 26: the squeeze is a **longer transition**, n
 |---|---|
 | 2021–22 boom | Cyclical spike that did not last |
 | FY23–24 | Clear in company figures; does not pass a strict statistical test |
-| FY25–26 | **Verified break in composition**; permanence unproven (<2 years of data) |
+| FY25–26 | Visible in the mix of jobs (AI up, IT services flat); too few years of data to call it permanent |
 | 2026 | Macro regime shift; labour effect not yet observed |
 
 ## Data gaps

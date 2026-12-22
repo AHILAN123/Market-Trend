@@ -35,17 +35,17 @@ India's DPI runs at enormous scale (UPI ~228bn transactions in 2025), yet **dire
 - GeM GMV fell in FY26; ONDC disclosure is weak.
 - "Jobs created by UPI/ONDC" cannot be quantified from official sources; treat such headlines as advocacy.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement.*
-- **Conservative:** NIC/C-DAC drives delayed; indirect DPI hiring follows weak fintech funding.
-- **Base:** a few hundred direct posts; indirect demand steady via banks and IT vendors; DPDP compliance work from May 2027.
-- **Optimistic:** completed NIC 2026 drive plus DPDP and AI-in-governance projects lift vendor hiring.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement.*
+- **Bad case:** hiring by NIC and C-DAC is delayed, and the private jobs around these systems suffer because payment startups are short of money.
+- **Most likely:** a few hundred government posts. Banks and IT firms keep hiring steadily for this work, and the privacy law adds more from May 2027.
+- **Good case:** NIC completes its 2026 drive, and the privacy law and government AI projects lift hiring at IT firms.
 
 ## Fresher accessibility
 **Low** for direct government roles (a few hundred exam-based posts); **moderate** through the private DPI ecosystem.
 
 ## Confidence
-**MODERATE.** Post counts and transaction volumes are official (A-grade); indirect employment is unmeasured.
+**MODERATE.** Post counts and payment volumes are official (A). Jobs at the firms around them are not measured.
 
 ## Data gaps
 - No NPCI headcount; no NIC total employees/contractors.

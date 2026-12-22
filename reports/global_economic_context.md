@@ -5,7 +5,7 @@
 *2027 figures and IMF 2026 figures are **projections**. Sources are linked inline; the full panel is in `data/raw/collection/global_macro_finance.csv`.*
 
 ## Bottom line
-- Global finance swung far more than India's real economy. Indian tech hiring followed the **finance**, not Indian GDP.
+- Global finance swung far more than India's real economy. Indian tech hiring rose and fell at about the same time as the **finance**, not with Indian GDP. That is timing, not proof: over nine years, US interest rates and Indian startup funding barely moved together (correlation −0.20).
 - Three monetary regimes: **cheap money (2009–21)**, the **sharpest synchronised tightening in decades (2022–23)**, and **easing (Sep 2024–Dec 2025)**.
 - That was followed by an **unexpected 2026 re-tightening** after the Strait of Hormuz oil shock.
 - Since 2024, capital has concentrated in AI and the US, so lower rates did not bring money back to Indian startups.
@@ -84,4 +84,4 @@ Sources: [IMF WEO Oct 2026 (DataMapper)](https://www.imf.org/external/datamapper
 ## Data gaps
 - RBI repo history 2010–2024 not retrieved (FRED Bank Rate proxy only).
 - Global VC 2010–2021 and layoffs.fyi annual totals not verified.
-- No econometric estimate linking global rates to Indian hiring.
+- No reliable estimate of how global rates affect Indian hiring. Our own tests have too few years ([results](../analysis/outputs/econometrics_summary.md)).

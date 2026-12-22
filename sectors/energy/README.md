@@ -35,17 +35,17 @@ Grid digitalisation is large in physical terms (about **5.4 crore smart meters**
 - Uneven state rollout.
 - Discoms recruit EE graduates through exams; engineers lack SCADA/digital-substation exposure.
 
-## 5. Projected scenario to Dec 2027 (conservative / base / optimistic)
-*Forecast, analyst judgement; no CS-specific numbers exist.*
-- **Conservative:** RDSS rollout slows; CS demand stays a vendor niche.
-- **Base:** meter installs continue toward the 2028 target; small, steady growth in MDM/billing/analytics roles at vendors and IT firms.
-- **Optimistic:** prepaid adoption and energy-trading growth expand analytics and OT-security hiring.
+## 5. What 2027 may bring
+*Forecast made on 18 December 2026. Our judgement: nobody publishes CS job numbers for this sector.*
+- **Bad case:** the government's meter programme slows, and CS work stays a small niche at meter companies.
+- **Most likely:** meters keep being installed towards the 2028 target. Small, steady growth in data, billing and analytics jobs at meter companies and IT firms.
+- **Good case:** prepaid meters and energy trading grow, which adds analytics and security jobs.
 
 ## Fresher accessibility
 **Low.** CS-relevant roles (MDM/HES, billing, analytics, OT security) mostly sit at IT services firms and metering vendors.
 
 ## Confidence
-**LOW.** Physical rollout is well documented; CS employment within it is not measured at all.
+**LOW.** The spread of meters and solar is well documented. Nobody measures the CS jobs in it.
 
 ## Data gaps
 - No software headcount at AMISPs (Intellismart, Adani Energy Solutions, Genus) or grid-software vendors.

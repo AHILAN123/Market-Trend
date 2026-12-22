@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the data for the student decision explainer (tool/).
+"""Build the data for the student tool (tool/).
 
 Reads the repo's sector files, research notes, reports and processed CSVs and writes
   tool/tool_data.json   the data the page uses
@@ -63,8 +63,12 @@ _also: dict[str, list[str]] = {}  # repo file -> further repo files that back nu
 def numbers(text: str) -> set[str]:
     """Figures in a text, with separators removed. Years and fiscal-year labels are not figures."""
     t = re.sub(r"\b(?:FY|Q[1-4] ?FY|H[12] ?FY)\d{2,4}\b|\b(?:19|20)\d{2}(?:[-–/]\d{2,4})?\b|\bL\d\b", " ", plain(text))
+    num = r"\d[\d,]*(?:\.\d+)?"
+    full = lambda n: f"{float(n.replace(',', '')) * 1000:.0f}"  # 60k and 60,000 are the same figure
+    t = re.sub(rf"({num})[–-]({num})k\b", lambda m: f"{full(m[1])} {full(m[2])}", t)
+    t = re.sub(rf"({num})k\b", lambda m: full(m[1]), t)
     found = set()
-    for n in re.findall(r"\d[\d,]*(?:\.\d+)?", t):
+    for n in re.findall(num, t):
         n = n.replace(",", "").rstrip(".")
         found.add(n.rstrip("0").rstrip(".") if "." in n else n)
     return found
@@ -118,11 +122,6 @@ def plain(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
-def first_sentence(s: str) -> str:
-    m = re.match(r"(.+?[.!?])(\s|$)", s)
-    return m.group(1) if m else s
-
-
 # ---------------------------------------------------------------- sectors
 RATING_SCALE = [  # ordered: first match wins; the number only orders the repo's words
     (r"^very low", 1, "Very low"),
@@ -133,14 +132,15 @@ RATING_SCALE = [  # ordered: first match wins; the number only orders the repo's
     (r"^low", 2, "Low"),
 ]
 
-# Where a sector file says the route depends on campus tier. Each note quotes the file.
+# Where a sector file says the college matters: who it favours, the words in the file, and the note we show.
 TIER_NOTES = {
-    "gcc": ("tier12", "Real graduate programmes exist, mostly at tier-1/2 campuses"),
-    "banking_fintech": ("tier12", "**Medium-high** for BFSI GCCs (tier-1/2 campuses)"),
-    "retail_ecommerce": ("tier1", "**Moderate for tier-1 campus graduates, low for others.**"),
-    "startups": ("tier1", "Small cohorts, mostly from tier-1 campuses"),
-    "automotive_ev": ("tier1", "OEM GCCs favour tier-1 campuses"),
+    "gcc": ("tier12", "Real graduate programmes exist, mostly at tier-1/2 campuses", "the graduate programmes are mostly at tier-1 and tier-2 colleges"),
+    "banking_fintech": ("tier12", "**Medium-high** for BFSI GCCs (tier-1/2 campuses)", "global banks hire mostly at tier-1 and tier-2 colleges"),
+    "retail_ecommerce": ("tier1", "**Moderate for tier-1 campus graduates, low for others.**", "chances are medium at tier-1 colleges and low at the rest"),
+    "startups": ("tier1", "Small cohorts, mostly from tier-1 campuses", "startups hire small batches, mostly at tier-1 colleges"),
+    "automotive_ev": ("tier1", "OEM GCCs favour tier-1 campuses", "car makers' own offices prefer tier-1 colleges"),
 }
+CONFIDENCE_WORDS = {"HIGH": "High", "MODERATE": "Medium", "LOW": "Low"}
 RETAIL_LOW_FOR_OTHERS = "retail_ecommerce"
 
 
@@ -153,36 +153,25 @@ def rating_level(text: str) -> tuple[int, str]:
     return 0, "Unrated"
 
 
+CASES = {"Bad case": "conservative", "Most likely": "base", "Good case": "optimistic"}
+
+
 def sector_scenarios(body: str) -> dict:
+    """The three 2027 cases on a sector page: a list ("- **Bad case:** ...") or a table with one column per case."""
     sec = section(body, r"5\.")
-    basis_m = re.search(r"^\*(Forecast[^*]*)\*", sec, re.M)
-    basis = basis_m.group(1).strip() if basis_m else "Forecast"
-    out = {"basis": basis, "conservative": "", "base": "", "optimistic": ""}
-    bullets = dict(re.findall(r"^- \*\*(Conservative|Base|Optimistic):\*\*\s*(.+)$", sec, re.M))
-    if bullets:
-        for k, v in bullets.items():
-            out[k.lower()] = plain(v)
-        return out
+    basis_m = re.search(r"^\*(Forecast.*)\*$", sec, re.M)
+    out = {"basis": plain(basis_m.group(1)) if basis_m else "Forecast", **{k: "" for k in CASES.values()}}
+    for name, text in re.findall(r"^- \*\*(Bad case|Most likely|Good case):\*\*\s*(.+)$", sec, re.M):
+        text = plain(text)
+        out[CASES[name]] = text[0].upper() + text[1:]
     rows = md_table(sec)
     if rows:
-        head = [h.lower() for h in rows[0]]
-        idx = {}
-        for i, h in enumerate(head):
-            for k in ("conservative", "base", "optimistic"):
-                if h.startswith(k):
-                    idx[k] = i
-        label_col = 0 if head[0] == "" or not any(head[0].startswith(k) for k in idx) else None
-        for k, i in idx.items():
-            parts = []
-            for r in rows[1:]:
-                cell = plain(r[i]) if i < len(r) else ""
-                if label_col is not None and len(idx) < len(head):
-                    parts.append(f"{plain(r[0])}: {cell}")
-                else:
-                    parts.append(cell)
-            out[k] = "; ".join(p for p in parts if p)
-    if not out["base"]:
-        _errors.append(f"no 2027 scenario parsed for sector body starting {body[:40]!r}")
+        for i, h in enumerate(rows[0]):
+            for name, k in CASES.items():
+                if h.startswith(name):
+                    out[k] = ". ".join(f"{plain(r[0])}: {plain(r[i])}" for r in rows[1:]) + "."
+    if not all(out[k] for k in CASES.values()):
+        _errors.append(f"a 2027 case is missing for the sector page starting {body[:40]!r}")
     return out
 
 
@@ -196,45 +185,37 @@ def build_sectors() -> list[dict]:
         key = re.search(r"\(([^)/]+)/README\.md\)", link).group(1)
         rel = f"sectors/{key}/README.md"
         body = read(rel)
-        title = plain(body.splitlines()[0].lstrip("# "))
-        overview = plain(section(body, r"Executive overview"))
-        fa = section(body, r"Fresher accessibility")
         # The one-line reason is the page's own plain-words answer, without its rating word.
         box = re.search(r"^> \*\*Can a fresher get in\?\*\* (.+)$", body, re.M)
         if not box:
             _errors.append(f"no 'Can a fresher get in?' line in {rel}")
         # Drop the leading bold rating word (e.g. "**MODERATE.**"); the index table already gives it.
         conf_detail = plain(re.sub(r"^\*\*[^*]+\*\*\s*", "", section(body, r"Confidence")))
+        conf_detail = re.sub(r",? ?\(?\b[A-D](?:/[A-D])?\)", lambda m: ")" if m[0].startswith(",") else "", conf_detail)  # no letter grades here
         level, word = rating_level(access)
-        fa_plain = plain(fa)
-        reason = plain(box.group(1)).split(". ", 1)[-1] if box and re.match(r"[\w-]+( \w+)?\. ", box.group(1)) else plain(box.group(1)) if box else fa_plain
+        reason = re.sub(r"^[\w-]+( \w+)?\. ", "", plain(box.group(1))) if box else ""
         item = {
             "key": key,
             "name": name,
-            "title": title,
             "rating_text": access,
             "level": level,
             "level_word": word,
-            "accessibility_detail": fa_plain,
             "reason": reason,
             "direction_2026": direction,
             "base_2027": base27,
-            "confidence": plain(conf).split(" ")[0].strip("()"),
-            "confidence_text": plain(conf),
-            "confidence_detail": first_sentence(conf_detail),
-            "overview": first_sentence(overview),
+            "confidence": CONFIDENCE_WORDS[plain(conf).split(" ")[0]],
+            "confidence_detail": conf_detail,
             "scenarios_2027": sector_scenarios(body),
             "repo": rel,
             "repo_url": BLOB + rel,
-            "judgement": True,
             "tier_skew": None,
             "tier_note": None,
         }
         if key in TIER_NOTES:
-            skew, snippet = TIER_NOTES[key]
+            skew, snippet, note = TIER_NOTES[key]
             verify(rel, snippet)
             item["tier_skew"] = skew
-            item["tier_note"] = plain(snippet)
+            item["tier_note"] = note
         if key == RETAIL_LOW_FOR_OTHERS:
             item["level_by_tier"] = {"t1": 4, "t2": 2, "t3": 2, "t4": 2}
         if key == "banking_fintech":
@@ -269,50 +250,50 @@ def build_pay() -> dict:
             "but-average-salary-rises-to-rs-2645-lakh-222564/")
     flex = "https://flexiple.com/gcc/statistics"
 
-    nirf_src = src("Avanti Fellows, NIRF x PLFS (self-reported CTC, median of institute medians)", avanti_emp,
+    nirf_src = src("Avanti Fellows, from what colleges report to the NIRF ranking", avanti_emp,
                    NOTES_GRAD, "Placed share and median salary (median of institute medians):", "B")
 
     # Ladder rows: lo/hi in lakh per year. Kind: mass | band | premium | outlier
     ladder = [
-        {"id": "plfs", "label": "PLFS median take-home, engineering grads under 1 year in a formal job",
+        {"id": "plfs", "label": "Money in hand in the first year of a formal job, all engineers",
          "lo": 3.0, "hi": 3.0, "kind": "mass", "tiers": ["t3", "t4"],
-         "note": "₹25,000 a month take-home, annualised by the project; not CTC, so not comparable with offers.",
-         "src": src("Avanti Fellows, PLFS 2025", avanti_plfs, NOTES_GRAD,
+         "note": "₹25,000 a month in hand, times 12. An offer (CTC) also counts things you never see in hand, so don't compare the two directly.",
+         "src": src("Avanti Fellows, from the national job survey (PLFS) 2025", avanti_plfs, NOTES_GRAD,
                     "Formal wage at under one year of tenure: median ₹25,000 a month, p75 ₹35,000, p90 ₹50,000", "B")},
-        {"id": "mass", "label": "Mass-recruiter fresher CTC (TCS, Infosys, Wipro and peers)",
+        {"id": "mass", "label": "First offer at big IT firms (TCS, Infosys, Wipro and others)",
          "lo": 3.0, "hi": 3.6, "kind": "mass", "tiers": ["t2", "t3", "t4"],
-         "note": "Roughly flat in nominal terms since 2007–08.",
+         "note": "About the same number of rupees since 2007–08.",
          "src": src("People Matters; Business Today, Feb 2026", pm, NOTES_IT,
                     "Mass-recruiter fresher pay has stayed at roughly ₹3–3.6 LPA in nominal terms from 2007–08 to 2026", "B/C")},
     ]
     tier_of_band = {1: "t1", 11: "t1", 26: "t2", 51: "t2", 101: "t3", 151: "t3"}
     for b in nirf:
-        ladder.append({"id": f"nirf{b['lo']}", "label": f"NIRF rank {b['band']}: median salary",
+        ladder.append({"id": f"nirf{b['lo']}", "label": f"Colleges ranked {b['band']}, typical salary",
                        "lo": b["median_lakh"], "hi": b["median_lakh"], "kind": "band",
                        "tiers": [tier_of_band[b["lo"]]],
-                       "note": "Self-reported by colleges; median of institute medians.", "src": nirf_src})
+                       "note": "Reported by the colleges themselves to the government ranking (NIRF). Typical means the middle one: half report more, half less.", "src": nirf_src})
     ladder += [
-        {"id": "aiml", "label": "Entry-level AI/ML roles", "lo": 6.0, "hi": 12.0, "kind": "premium",
+        {"id": "aiml", "label": "First jobs in AI", "lo": 6.0, "hi": 12.0, "kind": "premium",
          "tiers": ["t1", "t2", "t3", "t4"],
-         "note": "Niche GenAI roles pay more than ₹22 lakh. Entry AI, cloud and cyber roles pay 30–60% more than commodity roles.",
+         "note": "Rare generative-AI jobs pay more than ₹22 lakh. First jobs in AI, cloud and security pay 30–60% more than ordinary ones.",
          "src": src("TeamLease Digital via People Matters", pm, NOTES_IT,
                     "entry-level AI/ML roles pay ₹6–12 lakh, and niche GenAI roles pay more than ₹22 lakh", "B/C")},
-        {"id": "banks", "label": "Banks, fresh IIT hires", "lo": 10.0, "hi": 25.0, "kind": "premium", "tiers": ["t1"],
-         "note": "Engineering and risk-modelling roles.",
+        {"id": "banks", "label": "Banks, students hired at IITs", "lo": 10.0, "hi": 25.0, "kind": "premium", "tiers": ["t1"],
+         "note": "Engineering and risk jobs.",
          "src": src("Business Today/Bloomberg, Dec 2026", bt_quant, NOTES_GRAD, "Banks pay fresh IIT hires ₹10–25 lakh.", "C")},
-        {"id": "gccmed", "label": "GCC software engineer median, Bengaluru (all experience levels)",
+        {"id": "gccmed", "label": "Software engineers at GCCs in Bengaluru, all levels of experience",
          "lo": 15.7, "hi": 15.7, "kind": "premium", "tiers": ["t1", "t2"],
-         "note": "All experience levels, so a fresher figure would be lower. Chennai median is ₹7.6 lakh.",
+         "note": "This includes people with years of experience, so a fresher gets less. In Chennai it is ₹7.6 lakh.",
          "src": src("Flexiple", flex, FULL, "median software engineer salary of about **₹15.7 lakh in Bengaluru** across all experience levels", "C")},
-        {"id": "iitb", "label": "IIT Bombay median, 2024-25 season", "lo": 20.0, "hi": 20.0, "kind": "band", "tiers": ["t1"],
-         "note": "Average ₹26.45 lakh.",
+        {"id": "iitb", "label": "IIT Bombay, typical offer in 2024-25", "lo": 20.0, "hi": 20.0, "kind": "band", "tiers": ["t1"],
+         "note": "The average is ₹26.45 lakh, because a few very big offers pull it up.",
          "src": src("NewsX", iitb, NOTES_GRAD, "Median ₹20 lakh; average ₹26.45 lakh.", "C")},
-        {"id": "quant", "label": "Quant/HFT offers at IITs (outlier)", "lo": 100.0, "hi": 240.0, "kind": "outlier", "tiers": ["t1"],
-         "note": "Up to ₹2.4 crore for about 40 IIT students at one firm; mid-tier quant ₹1–1.5 crore; base pay inside crore-plus CTCs is reported at ₹50–70 lakh. Crore-plus packages were under 3% of IIT Kharagpur's offers.",
+        {"id": "quant", "label": "Trading firms at IITs", "lo": 100.0, "hi": 240.0, "kind": "outlier", "tiers": ["t1"],
+         "note": "Up to ₹2.4 crore for about 40 IIT students at one firm, and ₹1–1.5 crore at others. The fixed salary inside such offers is reported at ₹50–70 lakh. Offers above ₹1 crore were under 3% of all offers at IIT Kharagpur.",
          "src": src("Business Today, 7 Dec 2026", bt_quant, NOTES_GRAD, "QuadEye: up to ₹2.4 crore for 40 IIT students", "C"),
-         "src2": src("Business Today, 9 Dec 2026 (under 3% of IIT Kharagpur offers)", bt_kgp, FULL,
+         "src2": src("Business Today, 9 Dec 2026 (share of offers)", bt_kgp, FULL,
                      "crore-plus packages were under 3% of IIT Kharagpur's offers", "B"),
-         "src3": src("Business Today, 2 Dec 2026 (base pay ₹50–70 lakh)", bt_quant2, NOTES_GRAD,
+         "src3": src("Business Today, 2 Dec 2026 (fixed salary)", bt_quant2, NOTES_GRAD,
                      "Base pay within such packages is reported at only ₹50–70 lakh.", "C")},
     ]
 
@@ -330,20 +311,22 @@ def build_pay() -> dict:
                 "nominal_range": None if nom else [lo, hi],
                 "real_2025": round(float(r["real_lpa_2025_prices"]), 2) if nom else
                 round((float(r["real_lpa_2025_prices"]) + float(r["real_lpa_2025_prices_high"])) / 2, 2),
-                "grade": r["source_grade"], "url": r["source_url"], "org": r["source_org"],
+                "grade": r["source_grade"], "url": r["source_url"],
+                # Two Careers360 pages have been taken down since; say so in words a reader understands.
+                "org": re.sub(r" - via search snippet \(410 on fetch\)", " (page since removed)", r["source_org"]),
                 "cpi_status": r["cpi_status"],
             })
     real.sort(key=lambda x: (x["year"], x["employer"]))
 
     context = [
-        {"text": "Pay is bimodal: a mass mode around ₹3–4.5 lakh and a thin elite tail.",
-         "src": src("Main report", None, FULL, "Pay is now bimodal: a mass mode around ₹3–4.5 lakh and a thin elite tail.")},
-        {"text": "Real entry pay at mass recruiters fell about 55% from 2010 to 2025 (₹3.2 lakh to ₹3.36 lakh nominal; central estimate, CPI-deflated by the project).",
-         "src": src("Project calculation, World Bank CPI", None, NOTES_GRAD, "| ₹3.2 LPA (2010) → ₹3.36 LPA (2025), central | −55% |")},
-        {"text": "Only about 4.4% of 22–24-year-old engineering graduates nationally hold formal jobs paying ₹6 lakh a year or more (PLFS 2025, all branches; small sample).",
-         "src": src("Avanti Fellows, PLFS 2025", avanti_plfs, NOTES_GRAD, "Only 4.42% of the 22–24 cohort (range 3.6–4.4%) hold formal jobs at ₹6 LPA or more.", "B")},
-        {"text": "College tier moves pay far more than placement: NIRF medians fall about five times from the top band to ranks 151–200.",
-         "src": src("Main report", avanti_emp, FULL, "a gap of about five times", "B")},
+        {"text": "Most freshers start at around ₹3–4.5 lakh. A small group at the top earns many times more.",
+         "src": src("Our main report", None, FULL, "Pay is now bimodal: a mass mode around ₹3–4.5 lakh and a thin elite tail.")},
+        {"text": "At the big IT firms the first salary went from ₹3.2 lakh in 2010 to ₹3.36 lakh in 2025. After inflation, that is about 55% less.",
+         "src": src("Our calculation, with World Bank inflation data", None, NOTES_GRAD, "| ₹3.2 LPA (2010) → ₹3.36 LPA (2025), central | −55% |")},
+        {"text": "Only about 4.4% of engineering graduates aged 22–24 have a formal job that pays ₹6 lakh a year or more (2025, all branches, a small sample).",
+         "src": src("Avanti Fellows, from the national job survey (PLFS) 2025", avanti_plfs, NOTES_GRAD, "Only 4.42% of the 22–24 cohort (range 3.6–4.4%) hold formal jobs at ₹6 LPA or more.", "B")},
+        {"text": "Your college changes pay far more than it changes whether you get placed. Typical pay at the top 10 is about five times that at colleges ranked 151–200.",
+         "src": src("Avanti Fellows, from what colleges report to the NIRF ranking", avanti_emp, FULL, "a gap of about five times", "B")},
     ]
     return {"nirf": nirf, "nirf_src": nirf_src, "ladder": ladder, "real": real, "context": context}
 
@@ -355,13 +338,13 @@ def build_tiers() -> list[dict]:
               "Only 263 of 2,897 AICTE engineering colleges (9.1%, covering 27% of graduates) publish NIRF outcomes.", "B")
     return [
         {"id": "t1", "label": "IIT or top NIT", "nirf": ["1–10", "11–25"], "group": "top",
-         "mapping": "Closest NIRF bands: ranks 1–25. Our approximation."},
+         "mapping": "We matched your college type to these ranks. It is a rough match."},
         {"id": "t2", "label": "Other NIT, IIIT or top private", "nirf": ["26–50", "51–100"], "group": "mid",
-         "mapping": "Closest NIRF bands: ranks 26–100. Our approximation."},
+         "mapping": "We matched your college type to these ranks. It is a rough match."},
         {"id": "t3", "label": "Tier-2 private or state college", "nirf": ["101–150", "151–200"], "group": "mass",
-         "mapping": "Closest NIRF bands: ranks 101–200. Our approximation."},
+         "mapping": "We matched your college type to these ranks. It is a rough match."},
         {"id": "t4", "label": "Tier-3 college", "nirf": [], "group": "mass",
-         "mapping": "Not in NIRF data: only 263 of 2,897 AICTE engineering colleges publish outcomes. Mass-recruiter pay and the PLFS median are the closest anchors.",
+         "mapping": "Only 263 of 2,897 engineering colleges publish results in the government ranking, and yours is probably not one of them.",
          "src": cov},
     ]
 
@@ -377,44 +360,44 @@ def build_branches() -> list[dict]:
     return [
         {"id": "cse", "label": "CSE or IT", "related": ["it_services", "gcc", "banking_fintech", "consulting"],
          "points": [
-             {"text": "The sector ratings on this page were made for a median fresh BTech CS graduate, so they apply most directly to you.",
-              "src": src("Sector index", None, "sectors/README.md", "for a typical new BTech computer science graduate")},
-             {"text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and computer engineering graduates are heading for about 4.4 lakh in 2026-27, up from 2.62 lakh in 2023-24 (forecast).",
-              "src": src("EducationPost; AISHE; project estimate", edp, FULL, "3,90,245 of 12.53 lakh BTech entrants (about 31%)", "C", also=(FCST,))},
+             {"text": "The ratings on this page were made for a new BTech CS graduate, so they fit you best.",
+              "src": src("Our sector list", None, "sectors/README.md", "for a typical new BTech computer science graduate")},
+             {"text": "There is a lot of competition. Of the 12.53 lakh students who started a BTech in 2024-25, 3,90,245 chose CS or a related branch. About 4.4 lakh computer engineers should graduate in 2026-27, up from 2.62 lakh in 2023-24 (forecast).",
+              "src": src("EducationPost; AISHE; our estimate", edp, FULL, "3,90,245 of 12.53 lakh BTech entrants (about 31%)", "C", also=(FCST,))},
          ]},
         {"id": "aiml", "label": "AI, ML or data science", "related": ["artificial_intelligence", "gcc", "banking_fintech"],
          "points": [
-             {"text": "AI/ML hiring rose 29% in 2026 (81% since 2024), but demand is heavily skewed towards experienced professionals.",
+             {"text": "Job ads for AI rose 29% in 2026 and 81% since 2024, but most of them ask for experience.",
               "src": src("Naukri via NewKerala/ANI", nk, "sectors/artificial_intelligence/README.md", "heavily skewed towards experienced professionals", "C")},
-             {"text": "The real fresher channel is AI-augmented software engineering across all sectors, not the AI sector itself. Entry AI/ML roles pay ₹6–12 lakh.",
-              "src": src("AI sector file", None, "sectors/artificial_intelligence/README.md", "AI-augmented software engineering across all sectors")},
-             {"text": "AI and data science branches took their first students around 2020-21, so the first large cohorts graduate from 2024-25 to 2026. The repo has no outcome data for these branches yet.",
-              "src": src("AICTE/AISHE notes", None, NOTES_GRAD, "Their first large graduating cohorts would arrive in 2024-25 to 2026.")},
+             {"text": "For a fresher the real opening is a normal software job where you work with AI, not a job at an AI company. First jobs in AI pay ₹6–12 lakh.",
+              "src": src("Our AI page", None, "sectors/artificial_intelligence/README.md", "AI-augmented software engineering across all sectors")},
+             {"text": "These branches are new. They took their first students around 2020-21, so the first big batches are only graduating now, and we found no data on how they are doing.",
+              "src": src("Our notes on graduates", None, NOTES_GRAD, "Their first large graduating cohorts would arrive in 2024-25 to 2026.")},
          ]},
         {"id": "ece", "label": "ECE", "related": ["semiconductors", "automotive_ev", "telecommunications", "defence_aerospace_space"],
          "points": [
-             {"text": "Core chip design (RTL, physical design) is ECE-dominated. Design-GCC hiring fell 22% year on year; about 35% of design-GCC recruitment is software-type work.",
+             {"text": "Chip design itself is mostly for electronics students. Openings at chip design offices fell 22% in a year, and about 35% of their hiring is for software-type work.",
               "src": src("Analytics India Magazine", aim_semi, "sectors/semiconductors/README.md", "Core RTL/physical design is ECE-dominated", "C")},
-             {"text": "ISRO's 2026 notice listed 99 electronics posts against 21 computer science posts.",
+             {"text": "ISRO's 2026 notice had 99 posts for electronics and 21 for computer science.",
               "src": src("ISRO recruitment notice", isro, "sectors/defence_aerospace_space/README.md", "21 CS posts vs 99 electronics", "A")},
-             {"text": "Software routes stay open too: about half of formally employed engineering graduates of all branches work in software and IT.",
-              "src": src("Avanti Fellows, PLFS 2025", rung, NOTES_GRAD, "51.6% of all formally employed engineering graduates (all branches) work in Software & IT", "B")},
+             {"text": "Software is open to you too. About half of all engineering graduates with a formal job, from every branch, work in software and IT.",
+              "src": src("Avanti Fellows, from the national job survey (PLFS) 2025", rung, NOTES_GRAD, "51.6% of all formally employed engineering graduates (all branches) work in Software & IT", "B")},
          ]},
         {"id": "oth", "label": "Other engineering", "related": ["it_services", "automotive_ev", "manufacturing", "energy"],
          "points": [
-             {"text": "51.6% of formally employed engineering graduates of all branches work in software and IT, so many mechanical, civil and electrical graduates compete for the same software roles.",
-              "src": src("Avanti Fellows, PLFS 2025", rung, NOTES_GRAD, "That implies many mechanical, civil, ECE and EE graduates compete for the same software roles.", "B")},
-             {"text": "Automotive ER&D drives are branch-mixed. The repo has no sector ratings made specifically for non-CS branches.",
-              "src": src("Automotive sector file", None, "sectors/automotive_ev/README.md", "drives are branch-mixed")},
+             {"text": "Of all engineering graduates with a formal job, 51.6% work in software and IT. So many mechanical, civil and electrical graduates go for the same software jobs.",
+              "src": src("Avanti Fellows, from the national job survey (PLFS) 2025", rung, NOTES_GRAD, "That implies many mechanical, civil, ECE and EE graduates compete for the same software roles.", "B")},
+             {"text": "Engineering firms that work for car makers often hire several branches in one drive. We have no ratings made for branches other than CS.",
+              "src": src("Our page on cars", None, "sectors/automotive_ev/README.md", "drives are branch-mixed")},
          ]},
         {"id": "bca", "label": "BCA or BSc", "related": ["it_services", "consulting", "cybersecurity"],
          "points": [
-             {"text": "IT services formally opened entry hiring to BCA and BSc graduates; TCS Smart Hiring (2021) is the clearest example. No volumes or salaries were disclosed.",
+             {"text": "IT firms do hire BCA and BSc graduates for first jobs. TCS Smart Hiring, started in 2021, is the clearest example. TCS gave no numbers and no pay when it announced it.",
               "src": src("Careers360, Oct 2021", smart, NOTES_GRAD, "No volumes or salaries were disclosed.", "C")},
-             {"text": "About 1.46 lakh BCA graduates a year (AISHE 2021-22) compete in the same entry pool as CS BTech graduates.",
+             {"text": "About 1.46 lakh people finished a BCA in 2021-22, and they apply for the same first jobs as BTech CS graduates.",
               "src": src("AISHE 2021-22", aishe, FULL, "about **1.46 lakh BCA graduates** a year", "A")},
-             {"text": "The sector ratings were made for BTech CS graduates. The repo has no BCA or BSc outcome data, so read every rating here as an upper bound for you.",
-              "src": src("Graduate supply notes", None, NOTES_GRAD, "No figures were found on Infosys's hiring of BCA/BSc graduates")},
+             {"text": "The ratings were made for BTech CS graduates, and we have no job results for BCA or BSc. Read every rating here as the best case for you.",
+              "src": src("Our notes on graduates", None, NOTES_GRAD, "No figures were found on Infosys's hiring of BCA/BSc graduates")},
          ]},
     ]
 
@@ -422,14 +405,11 @@ def build_branches() -> list[dict]:
 # ---------------------------------------------------------------- 2027 scenarios
 def build_scenarios() -> dict:
     fr = read(FCST)
-    rows = md_table(section(fr, r"2\. Scenario table"))
-    head = rows[0]
-    names = ["conservative", "base", "optimistic"]
-    weights = [re.search(r"~(\d+)%", h).group(1) for h in head[1:4]]
-    table = []
-    for r in rows[1:]:
-        table.append({"indicator": plain(r[0]), "values": {n: plain(r[i + 1]) for i, n in enumerate(names)}})
-    verify(FCST, "probability weights are analyst judgement, not model outputs")
+    rows = md_table(section(fr, r"2\. Three ways"))
+    names = ["conservative", "base", "optimistic"]  # the names used in the data files
+    weights = [re.search(r"~(\d+)%", h).group(1) for h in rows[0][1:4]]
+    table = [{"indicator": plain(r[0]), "values": {n: plain(r[i + 1]) for i, n in enumerate(names)}} for r in rows[1:]]
+    verify(FCST, "are our judgement, not the output of a model")
 
     model = {}
     with (ROOT / "data/forecasts/scenarios_2027.csv").open(encoding="utf-8") as fh:
@@ -437,63 +417,65 @@ def build_scenarios() -> dict:
             ind, per = r["indicator"], r["period"]
             pick = None
             if ind == "Mass-recruiter fresher CTC, nominal":
-                pick = ("ctc_nominal", "Mass-recruiter fresher CTC, nominal, 2027", "₹ lakh a year", 2)
+                pick = ("ctc_nominal", "First salary at big IT firms in 2027", "₹{} to ₹{} lakh", 2)
             elif ind == "Mass-recruiter fresher CTC, real change 2026->2027":
-                pick = ("ctc_real_change", "Mass-recruiter CTC, real change 2026 to 2027", "%", 1)
+                pick = ("ctc_real_change", "The same salary after inflation, change from 2026", "{}% to {}%", 1)
             elif ind == "GCC headcount in India" and per == "FY2027":
-                pick = ("gcc", "GCC headcount in India, FY2027", "million people", 2)
+                pick = ("gcc", "People working at GCCs by March 2027", "{} to {} million", 2)
             elif ind.startswith("IT-sector fresher hiring - Xpheno") and per == "FY2027":
-                pick = ("xpheno", "IT-sector fresher hiring, Xpheno definition, FY2027", "freshers", -3)
+                pick = ("xpheno", "Freshers hired by IT firms in FY27, as the staffing firm Xpheno counts them", "{} to {}", -3)
             elif ind == "Indian startup funding (Tracxn basis)" and per == "CY2027":
-                pick = ("funding", "Indian startup funding, 2027", "US$ bn", 1)
+                pick = ("funding", "Money raised by Indian startups in 2027", "${}bn to ${}bn", 1)
             if not pick:
                 continue
-            key, label, unit, nd = pick
-            m = model.setdefault(key, {"label": label, "unit": unit, "confidence": r["confidence"], "values": {}})
-            m["values"][r["scenario"]] = [round(float(r["p10"]), nd), round(float(r["p50"]), nd), round(float(r["p90"]), nd)]
-    interval_note = ("P10–P90 = 80% interval of a Monte Carlo over each scenario's stated assumption ranges. "
-                     "It is the spread inside one scenario, not a probability of the scenario.")
+            key, label, form, nd = pick
+            m = model.setdefault(key, {"label": label, "confidence": r["confidence"], "ranges": {}, "values": {}})
+            vals = [round(float(r[p]), nd) for p in ("p10", "p50", "p90")]
+            m["values"][r["scenario"]] = vals
+            show = [f"{v:+g}" if key == "ctc_real_change" and v else f"{v:,.0f}" if key == "xpheno" else f"{v:g}" for v in vals]
+            m["ranges"][r["scenario"]] = form.format(show[0], show[2]).replace("-", "−")
+    interval_note = ("We ran each case many times on a computer, each time with slightly different assumptions. Eight out of ten runs "
+                     "fell inside these ranges. They do not say how likely the case itself is.")
     verify("data/forecasts/scenarios_2027.csv", "not a probability of the scenario")
 
-    fr_src = src("Forecast report 2027", None, FCST, "## 2. Scenario table (calendar 2027 unless stated)")
-    it_src = src("IT services sector file", None, "sectors/it_services/README.md", "Top-five fresher intake (annualised)")
-    gcc_src = src("GCC sector file", None, "sectors/gcc/README.md", "GCC headcount growth")
-    st_src = src("Startups sector file", None, "sectors/startups/README.md", "AI-startup hiring hit first if AI valuations reprice")
+    fr_src = src("Our 2027 forecast", None, FCST, "## 2. Three ways 2027 could go")
+    it_src = src("Our IT services page", None, "sectors/it_services/README.md", "| Freshers hired by the top five in a year |")
+    gcc_src = src("Our GCC page", None, "sectors/gcc/README.md", "- **Most likely:** staff grow 8–12%")
+    st_src = src("Our startups page", None, "sectors/startups/README.md", "AI startups cut hiring first if investors lose faith in AI")
     reading = {
         "conservative": {
-            "mass": ["Mass-recruiter intake is the line to watch: the top five would take under 55k freshers with offers deferred, and pay stays flat in nominal terms, which is a fall in real terms.", [fr_src, it_src]],
-            "mid": ["GCC growth slows to about 5% and AI-ML postings grow under 10%, so the better-paid routes your campus feeds narrow, and mass-recruiter offers become the fallback.", [fr_src, gcc_src]],
-            "top": ["The top tier is not immune: AI-startup hiring is hit first if AI valuations reprice, and GCC growth slows to about 5%.", [fr_src, st_src]],
+            "mass": ["Watch the big IT firms. The top five would take fewer than 55,000 freshers, and some offers would be delayed. The first salary would not move, so after inflation it would be worth less.", [fr_src, it_src]],
+            "mid": ["GCCs would grow only about 5%, and job ads for AI less than 10%. The better-paid ways in get narrower, and offers from the big IT firms become the backup.", [fr_src, gcc_src]],
+            "top": ["Top colleges would feel it too. AI startups cut hiring first if investors lose faith in AI, and GCCs would grow only about 5%.", [fr_src, st_src]],
         },
         "base": {
-            "mass": ["Volumes stay about where FY26 left them: top-five intake of 60k–85k and pay flat at ₹3–3.6 lakh, about a 5% real fall. Not a collapse, and not a recovery.", [fr_src, it_src]],
-            "mid": ["GCCs grow 8–12% and AI-ML postings 15–30%, but both stay experience-weighted. Graduate programmes, mostly at tier-1/2 campuses, are the realistic entry point.", [fr_src, gcc_src]],
-            "top": ["The gap between a small, well-paid top tier and a large, stagnant median keeps widening, in your favour on pay.", [fr_src]],
+            "mass": ["Much like this year. The top five IT firms take 60,000–85,000 freshers, and the first salary stays at ₹3–3.6 lakh, about 4–5% less after inflation. No collapse, and no recovery.", [fr_src, it_src]],
+            "mid": ["GCCs grow 8–12% and job ads for AI 15–30%, but both still want mostly experienced people. Graduate programmes, mostly at tier-1 and tier-2 colleges, are the realistic way in.", [fr_src, gcc_src]],
+            "top": ["The gap between a small, well-paid group at the top and everyone else keeps growing. On pay, that works in your favour.", [fr_src]],
         },
         "optimistic": {
-            "mass": ["Top-five intake rises above 90k and FY28 offers go up. Even this case does not restore FY22-style mass hiring, and pay rises only in premium tracks.", [fr_src, it_src]],
-            "mid": ["GCC growth of 12–15% and AI-ML postings above +30% open more AI, data and cyber graduate cohorts.", [fr_src, gcc_src]],
-            "top": ["AI services revenue takes off and GCCs add AI, data and cyber cohorts. FY22-style mass hiring still does not return.", [fr_src, gcc_src]],
+            "mass": ["The top five IT firms take more than 90,000 freshers and make more offers for the year after. Even then the mass hiring of FY22 does not come back, and pay rises only on the better-paid tracks.", [fr_src, it_src]],
+            "mid": ["GCCs grow 12–15% and job ads for AI more than 30%, so more graduate batches open up in AI, data and security.", [fr_src, gcc_src]],
+            "top": ["Companies earn real money from AI services, and GCCs add batches in AI, data and security. The mass hiring of FY22 still does not come back.", [fr_src, gcc_src]],
         },
     }
-    verify(FCST, "**Even the optimistic case does not restore FY22-style mass hiring**")
-    verify(FCST, "The gap between a small, well-paid top tier and a large, stagnant median **keeps widening**.")
+    verify(FCST, "**Even the good case does not bring back the mass hiring of FY22.**")
+    verify(FCST, "The gap between a small, well-paid group at the top and everyone else **keeps growing**.")
     for n in names:
         for g in reading[n]:
-            t, s = reading[n][g]
-            reading[n][g] = {"text": t, "src": s}
-    triggers = [plain(r[0]) + ": conservative if " + plain(r[1]) + "; optimistic if " + plain(r[2])
-                for r in md_table(section(fr, r"4\. Triggers"))[1:]]
+            t, refs = reading[n][g]
+            reading[n][g] = {"text": t, "src": refs}
+    triggers = [{"what": plain(r[0]), "bad": plain(r[1]), "good": plain(r[2])} for r in md_table(section(fr, r"4\. What to watch"))[1:]]
+    if len(triggers) < 3 or len(table) < 8:
+        _errors.append("the 2027 tables in the forecast report were not found")
+    y, mo, d = FORECAST_DATE.split("-")
     return {
-        "made_on": FORECAST_DATE,
+        "made_on": f"{int(d)} {['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'][int(mo) - 1]} {y}",
         "names": names, "weights": dict(zip(names, weights)),
-        "weights_note": "Scenario weights are analyst judgement about the economy, not your chance of a job.",
         "table": table, "model": model, "interval_note": interval_note,
-        "reading": reading, "triggers": triggers[:3],
-        "conflict_note": ("The report's base case says starting pay falls about 4–5% after inflation, and the model in "
-                          "data/forecasts/scenarios_2027.csv gives about 4% (range 3–5%)."),
+        "reading": reading, "triggers": triggers[:4],
         "src": fr_src,
-        "csv_src": {"label": "data/forecasts/scenarios_2027.csv", "url": None,
+        "csv_src": {"label": "Data file", "url": None,
                     "repo": "data/forecasts/scenarios_2027.csv", "repo_url": BLOB + "data/forecasts/scenarios_2027.csv"},
     }
 
@@ -516,97 +498,97 @@ def build_levers() -> list[dict]:
     h1b = "https://businesstoday.in/nri/visa/story/h-1b-visa-registrations-plunge-92-percent-as-top-six-indian-it-firms-cut-down-filing-report-558420-2026-09-29"
     icef = "https://monitor.icef.com/2026/11/new-international-enrolments-in-us-fell-18-in-2025-26-new-data-says-trend-is-continuing"
     return [
-        {"id": "proof", "title": "Show work that AI does not automate",
-         "claim": "Employers have stopped hiring juniors to learn on the job, so evidence of real work counts: debugging and reviewing AI-generated code, systems and security work, domain knowledge.",
-         "strength": "Moderate", "tiers": ["t1", "t2", "t3", "t4"], "branches": [], "sectors": [],
+        {"id": "proof", "title": "Show work that AI can't do alone",
+         "claim": "Employers hire fewer juniors just to train them, so proof of real work counts: finding bugs in AI-written code, systems and security work, knowing one industry well.",
+         "strength": "Medium", "tiers": ["t1", "t2", "t3", "t4"], "branches": [], "sectors": [],
          "evidence": [
-             {"text": "In entry-level computing postings, mentions of problem-solving, communication and collaboration rose 18% in three years; named tools fell 11% (US data).",
-              "src": src("Fortune / Burning Glass, Dec 2026", fortune, NOTES_AI, "mentions of problem-solving, communication and collaboration rose **18%**", "C")},
-             {"text": "Classic fresher tasks (maintenance, manual testing, L1 support) are the most AI-exposed.",
-              "src": src("IT services sector file", None, "sectors/it_services/README.md", "Classic fresher tasks (maintenance, manual testing, L1 support) are the most AI-exposed.")},
-             {"text": "The report's conclusion names the scarce asset as evidence of debugging and reviewing AI-generated code, systems and security work, and domain knowledge (our inference from mostly US evidence).",
-              "src": src("Main report, conclusion", None, FULL, "debugging and reviewing AI-generated code, systems and security work, domain knowledge")},
+             {"text": "In US job ads for first jobs in computing, mentions of problem-solving, communication and teamwork rose 18% in three years. Mentions of named tools fell 11%.",
+              "src": src("Fortune, with Burning Glass data, Dec 2026", fortune, NOTES_AI, "mentions of problem-solving, communication and collaboration rose **18%**", "C")},
+             {"text": "The usual fresher tasks (maintenance, manual testing, basic support) are the ones AI can take over most easily.",
+              "src": src("Our IT services page", None, "sectors/it_services/README.md", "Classic fresher tasks (maintenance, manual testing, L1 support) are the most AI-exposed.")},
+             {"text": "Our own conclusion: what is rare, and so valuable, is proof that you can check AI-written code, do systems or security work, and understand an industry. Most of the evidence is from the US.",
+              "src": src("Our main report", None, FULL, "debugging and reviewing AI-generated code, systems and security work, domain knowledge")},
          ]},
-        {"id": "ai", "title": "Become fluent with AI tools, on top of fundamentals",
-         "claim": "AI/ML is the fastest-growing job family and AI-skilled entry roles pay a premium, but most AI demand is for experienced people.",
-         "strength": "Moderate", "tiers": ["t1", "t2", "t3", "t4"], "branches": ["aiml", "cse"], "sectors": ["artificial_intelligence", "gcc"],
+        {"id": "ai", "title": "Get good with AI tools, and keep the basics strong",
+         "claim": "Job ads for AI grow faster than any others, and first jobs that need AI skills pay more. But most AI jobs are for experienced people.",
+         "strength": "Medium", "tiers": ["t1", "t2", "t3", "t4"], "branches": ["aiml", "cse"], "sectors": ["artificial_intelligence", "gcc"],
          "evidence": [
-             {"text": "Naukri AI/ML hiring +29% in 2026 (+81% since 2024) while IT-software services hiring was flat.",
+             {"text": "On Naukri, AI hiring rose 29% in 2026 and 81% since 2024, while hiring in IT services was flat.",
               "src": src("NewKerala/ANI, Naukri year-end", nk, FULL, "Naukri's 2026 year-end review shows **AI/ML hiring +29%**", "C")},
-             {"text": "Entry-level AI, cloud and cybersecurity roles pay 30–60% more than commodity roles.",
+             {"text": "First jobs in AI, cloud and security pay 30–60% more than ordinary ones.",
               "src": src("TeamLease Digital via People Matters", pm, NOTES_IT, "Entry-level AI, cloud and cybersecurity roles pay 30–60% more than commodity roles", "B/C")},
-             {"text": "Front-end engineer share fell about 25% since ChatGPT; AI/ML rose 39% and cybersecurity 3% (US data).",
+             {"text": "In the US, the share of front-end engineers has fallen about 25% since ChatGPT. AI rose 39% and security 3%.",
               "src": src("SignalFire 2026", signal, NOTES_AI, "**Front-end engineer share** fell about 25% since ChatGPT, while cybersecurity rose 3% and AI/ML 39%.", "C")},
          ]},
-        {"id": "intern", "title": "Turn an internship into a pre-placement offer",
-         "claim": "PPOs are a large and growing channel at top campuses; internships are still a minority experience, which makes them a differentiator. There is no data on PPOs at tier-2/3 colleges.",
-         "strength": "Indicative", "tiers": ["t1", "t2", "t3", "t4"], "branches": [], "sectors": [],
+        {"id": "intern", "title": "Turn an internship into a job offer",
+         "claim": "At top colleges more and more students get their job through an internship (a pre-placement offer, or PPO). Many students never do an internship, so one sets you apart. There is no data on PPOs at tier-2 and tier-3 colleges.",
+         "strength": "Thin", "tiers": ["t1", "t2", "t3", "t4"], "branches": [], "sectors": [],
          "evidence": [
-             {"text": "IIT Kanpur, Dec 2026: 313 PPOs extended and 271 accepted, alongside a record 817 Day 1 offers.",
+             {"text": "IIT Kanpur, December 2026: 313 PPOs made and 271 accepted, next to a record 817 offers on Day 1.",
               "src": src("IIT Kanpur official release", iitk, NOTES_NOW, "313 PPOs extended and 271 accepted", "A")},
-             {"text": "IIT Delhi had 1,275 offers by December 2025, with PPOs up 33%.",
+             {"text": "IIT Delhi had 1,275 offers by December 2025, and PPOs were up 33%.",
               "src": src("Careers360", iitd, NOTES_NOW, "IIT Delhi had 1,275 offers by December 2025, with PPOs up 33%.", "B")},
-             {"text": "In 2019 only 40% of engineering students had done an internship, 7% more than one, and 36% had projects beyond coursework.",
+             {"text": "In 2019 only 40% of engineering students had done an internship, 7% had done more than one, and 36% had built projects outside their courses.",
               "src": src("Aspiring Minds 2019 via DT Next", dtn, NOTES_GRAD, "40% of engineering students had internships, 7% had multiple internships, 36% had done projects beyond coursework", "C")},
          ]},
-        {"id": "gcc", "title": "Target GCC graduate programmes",
-         "claim": "GCCs are the fastest-growing employer and pay better, but most of their demand is for experienced engineers and their graduate programmes recruit mostly at tier-1/2 campuses.",
-         "strength": "Moderate", "tiers": ["t1", "t2"], "branches": [], "sectors": ["gcc", "banking_fintech", "healthcare", "logistics", "automotive_ev"],
+        {"id": "gcc", "title": "Apply to the graduate programmes of global companies (GCCs)",
+         "claim": "GCCs are the fastest-growing part of Indian tech and pay better. But they mostly want experienced engineers, and their graduate programmes hire mostly at tier-1 and tier-2 colleges.",
+         "strength": "Medium", "tiers": ["t1", "t2"], "branches": [], "sectors": ["gcc", "banking_fintech", "healthcare", "logistics", "automotive_ev"],
          "evidence": [
-             {"text": "GCCs were 18% of active tech openings by June 2026, up 31% year on year.",
+             {"text": "In June 2026 GCCs had 18% of all open tech jobs. Their openings grew 31% in a year.",
               "src": src("Business Today, Jun 2026", bt_jun, FULL, "By June 2026 they accounted for 18% of active tech openings, up 31% year on year", "B")},
-             {"text": "Engineers with 4–12 years' experience were about 56% of GCC demand in Q1 FY27.",
+             {"text": "Engineers with 4–12 years of experience were about 56% of what GCCs asked for in Q1 FY27.",
               "src": src("CXOToday/Quess", quess, FULL, "about **56% of GCC demand**", "C")},
-             {"text": "The most optimistic projection is about 1 lakh entry-level GCC jobs over roughly two years to 2026, from a staffing firm.",
+             {"text": "The most hopeful estimate, from a staffing firm, is about 1 lakh first jobs at GCCs over roughly two years to 2026.",
               "src": src("Careers360/PTI (FirstMeridian)", fm, FULL, "about 1 lakh entry-level GCC jobs over roughly two years to 2026", "D")},
          ]},
-        {"id": "bfsi", "title": "Look at BFSI technology, not only quant",
-         "claim": "BFSI GCCs are probably the largest non-IT-services employer of CS freshers by volume. Quant/HFT pays the most but hires tens per firm, almost all at IITs.",
-         "strength": "Moderate", "tiers": ["t1", "t2", "t3"], "branches": ["cse", "aiml"], "sectors": ["banking_fintech", "gcc"],
+        {"id": "bfsi", "title": "Look at banks' tech jobs, not only trading firms",
+         "claim": "The tech offices of global banks are probably the largest employer of CS freshers after the IT firms. Trading firms pay the most, but each hires only tens of people, almost all at IITs.",
+         "strength": "Medium", "tiers": ["t1", "t2", "t3"], "branches": ["cse", "aiml"], "sectors": ["banking_fintech", "gcc"],
          "evidence": [
-             {"text": "BFSI is probably the most important non-IT-services employer of CS freshers by volume, mainly through BFSI GCCs.",
-              "src": src("Banking sector file", None, "sectors/banking_fintech/README.md", "**most important non-IT-services employer of CS freshers by volume**", "B/C")},
-             {"text": "Crore-plus packages were under 3% of IIT Kharagpur's offers in Dec 2026.",
+             {"text": "Outside IT services, banking and finance probably hire the most CS freshers, mainly at the tech offices of global banks.",
+              "src": src("Our banking page", None, "sectors/banking_fintech/README.md", "**most important non-IT-services employer of CS freshers by volume**", "B/C")},
+             {"text": "Offers above ₹1 crore were under 3% of all offers at IIT Kharagpur in December 2026.",
               "src": src("Business Today, 9 Dec 2026", "https://www.businesstoday.in/latest/trends/photo/iit-placements-2026-a-rs9-crore-offer-but-crore-plus-packages-are-under-3-of-kharagpurs-offers-572006-2026-12-09",
                          FULL, "crore-plus packages were under 3% of IIT Kharagpur's offers", "B")},
          ]},
-        {"id": "cyber", "title": "Use the cybersecurity and data-protection route",
-         "claim": "L1 SOC analyst roles at managed security providers and IT-services SOCs are a real fresher route, and India's data-protection law adds compliance work from May 2027. Hands-on practice matters more than headcount gaps suggest.",
-         "strength": "Moderate", "tiers": ["t2", "t3", "t4"], "branches": ["cse", "bca", "ece"], "sectors": ["cybersecurity", "consulting", "government_digital"],
+        {"id": "cyber", "title": "Consider security and data privacy",
+         "claim": "Junior monitoring jobs at security companies and IT firms are a real way in, and India's privacy law adds work from May 2027. Employers want people who have practised, so build something you can show.",
+         "strength": "Medium", "tiers": ["t2", "t3", "t4"], "branches": ["cse", "bca", "ece"], "sectors": ["cybersecurity", "consulting", "government_digital"],
          "evidence": [
-             {"text": "Main route is L1 SOC analyst; home-lab or CTF experience and a certification help (analyst judgement).",
-              "src": src("Cybersecurity sector file", None, "sectors/cybersecurity/README.md", "home-lab/CTF experience and a certification help")},
-             {"text": "DPDP core obligations take effect on 13 May 2027, a likely boost to privacy, security and compliance engineering (forecast).",
-              "src": src("PIB", pib, FCST, "DPDP core obligations in force", "A")},
-             {"text": "The talent gap is now a skills gap, not a headcount gap: shortages eased in 2025 and employers want hands-on experience.",
-              "src": src("Cybersecurity sector file", None, "sectors/cybersecurity/README.md", "**skills gap, not a headcount gap**")},
+             {"text": "The main way in is a junior security monitoring job (SOC analyst). A home lab, hacking contests (CTFs) and a certificate help. This is our judgement.",
+              "src": src("Our security page", None, "sectors/cybersecurity/README.md", "home-lab/CTF experience and a certification help")},
+             {"text": "The main duties under the privacy law (DPDP) start on 13 May 2027. That should add privacy and security work (forecast).",
+              "src": src("Government notice (PIB)", pib, FCST, "DPDP core obligations in force", "A")},
+             {"text": "Companies are short of skills, not of people. Shortages eased in 2025, and employers want hands-on experience.",
+              "src": src("Our security page", None, "sectors/cybersecurity/README.md", "**skills gap, not a headcount gap**")},
          ]},
-        {"id": "mass", "title": "Keep mass recruiters in the plan",
-         "claim": "IT services is still the largest single entry route, at roughly a third of FY22 intake. For most colleges it remains the volume option, at flat pay.",
+        {"id": "mass", "title": "Keep the big IT firms in your plan",
+         "claim": "IT services still has more first jobs than any other sector, even at roughly a third of FY22 hiring. For most colleges it is the option with the most seats, at pay that does not move.",
          "strength": "Strong", "tiers": ["t3", "t4"], "branches": ["cse", "bca", "oth", "ece"], "sectors": ["it_services", "consulting"],
          "evidence": [
-             {"text": "Infosys about 20k and HCLTech 10–11k planned for FY27; TCS made about 25,000 FY27 offers versus more than 40,000 a year before.",
-              "src": src("IT services sector file", None, "sectors/it_services/README.md", "Infosys ~20k and HCLTech 10–11k planned for FY27", "B")},
-             {"text": "Wipro: \"We don't have any target for fresher hiring\" for FY27.",
+             {"text": "For FY27 Infosys plans about 20,000 freshers and HCLTech 10,000–11,000. TCS made about 25,000 offers, against more than 40,000 a year before.",
+              "src": src("Our IT services page", None, "sectors/it_services/README.md", "Infosys plans about 20,000 freshers for FY27 and HCLTech 10,000–11,000", "B")},
+             {"text": "Wipro on FY27: \"We don't have any target for fresher hiring.\"",
               "src": src("Business Today, Apr 2026", "https://www.businesstoday.in/technology/story/wipro-hits-pause-on-campus-hiring-as-ai-shift-forces-526096-2026-04-17",
                          "sectors/it_services/README.md", "\"We don't have any target for fresher hiring\"", "B")},
          ]},
-        {"id": "city", "title": "Be ready to move to the GCC cities",
-         "claim": "Better-paid entry routes (GCCs, AI roles) are more concentrated in Bengaluru, Hyderabad and Pune than mass IT-services hiring is.",
-         "strength": "Indicative", "tiers": ["t2", "t3", "t4"], "branches": [], "sectors": ["gcc", "artificial_intelligence"],
+        {"id": "city", "title": "Be ready to move",
+         "claim": "The better-paid first jobs, at GCCs and in AI, are mostly in Bengaluru, Hyderabad and Pune. The big IT firms are more spread out.",
+         "strength": "Thin", "tiers": ["t2", "t3", "t4"], "branches": [], "sectors": ["gcc", "artificial_intelligence"],
          "evidence": [
-             {"text": "GCC shares: Bengaluru about 34–39%, Hyderabad about 20%, Pune 15–20%.",
+             {"text": "Bengaluru has about 34–39% of GCCs, Hyderabad about 20% and Pune 15–20%.",
               "src": src("Flexiple (citing JLL and state governments)", flex, NOTES_IT, "For GCCs, Bengaluru (about 34–39%), Hyderabad (about 20%) and Pune (15–20%) dominate.", "C")},
-             {"text": "Median software-engineer pay is ₹15.7 lakh in Bengaluru against ₹7.6 lakh in Chennai (all experience levels).",
+             {"text": "A typical software engineer earns ₹15.7 lakh in Bengaluru and ₹7.6 lakh in Chennai, counting all levels of experience.",
               "src": src("Flexiple", flex, NOTES_IT, "median software-engineer pay is ₹15.7L in Bengaluru, against ₹7.6L in Chennai", "C")},
          ]},
-        {"id": "abroad", "title": "Do not count on going abroad as a fallback",
-         "claim": "The outward routes narrowed in 2026, so going abroad is not an easy exit from a weak domestic market.",
-         "strength": "Moderate", "tiers": ["t1", "t2", "t3", "t4"], "branches": [], "sectors": [],
+        {"id": "abroad", "title": "Don't count on going abroad as plan B",
+         "claim": "The ways out got narrower in 2026, so going abroad is not an easy escape from a weak market at home.",
+         "strength": "Medium", "tiers": ["t1", "t2", "t3", "t4"], "branches": [], "sectors": [],
          "evidence": [
-             {"text": "H-1B registrations from the six largest Indian IT firms fell 92%, from 21,919 to 1,763, for FY2027.",
+             {"text": "The six largest Indian IT firms signed up 1,763 people for US work visas (H-1B) for FY2027, down 92% from 21,919 the year before.",
               "src": src("Business Today, Sep 2026", h1b, FULL, "fell **92%, from 21,919 to 1,763**", "B")},
-             {"text": "Indian graduate enrolment in the US fell 34% in 2025/26.",
+             {"text": "The number of Indians enrolled in graduate courses in the US fell 34% in 2025/26.",
               "src": src("ICEF Monitor", icef, FULL, "Indian graduate enrolment in the US fell **34% in 2025/26**", "B")},
          ]},
     ]
@@ -618,29 +600,29 @@ def build_honesty() -> dict:
     careers = "https://news.careers360.com/btech-engineering-college-aicte-data-course-placement-admission-graduation-aishe-vacant-seats"
     return {
         "why": [
-            {"text": "No dataset links individual students to outcomes, so nothing here can be turned into your personal odds.",
-             "src": src("Research limitations", None, LIMITS, "No official fresher-hiring series exists for India.")},
-            {"text": "College placement figures are self-reported. NIRF colleges report 67–81% placed in every rank band, and AICTE's \"placed\" counts exceed the number of graduates in several states.",
-             "src": src("Main report", careers, FULL, "self-reported placement rates are 67–81% in every rank band", "B")},
-            {"text": "Sector-wide fresher levels are uncertain by about ±50%. Read every band as a range, and the direction (flat volumes, sharper sorting) as the most reliable finding.",
-             "src": src("Forecast report", None, FCST, "Sector-wide fresher levels are uncertain by about ±50%.")},
+            {"text": "No public data follows individual students into jobs. So nothing here can be turned into your personal chances.",
+             "src": src("Our limitations page", None, LIMITS, "No official fresher-hiring series exists for India.")},
+            {"text": "Colleges report their own placement numbers. In every group of ranks they say 67–81% were placed, and in several states the count of \"placed\" students is higher than the number who graduated.",
+             "src": src("Our main report", careers, FULL, "self-reported placement rates are 67–81% in every rank band", "B")},
+            {"text": "The count of freshers hired across the whole sector could be off by about 50% either way. Trust the direction (flat hiring, a growing gap) more than the exact numbers.",
+             "src": src("Our 2027 forecast", None, FCST, "The count of freshers across the whole sector could be off by about ±50%.")},
         ],
         "gaps": [
-            {"title": "No CS-specific PLFS data",
-             "text": "National labour surveys report engineering graduates as one group, so CS outcomes cannot be separated from other branches.",
-             "src": src("Main report, conclusion", None, FULL, "CS-specific outcomes in PLFS")},
-            {"title": "No agreed GCC fresher count",
-             "text": "GCC headcount is well sourced, but estimates of freshers hired run from about 0.6 to 1.5 lakh a year, all degrees, depending on who counts as a fresher.",
-             "src": src("GCC sector file", None, "sectors/gcc/README.md", "fresher intake has no agreed figure")},
-            {"title": "Disputed fresher-hiring totals",
-             "text": "Xpheno's 600k (FY22) to 120k (FY25) has no published method. A bottom-up count of five firms alone gives about 83–88k for FY25, which leaves little room for everyone else. Figures from TCS, Infosys, Wipro and HCLTech show a 63% fall from FY22 to FY26.",
-             "src": src("Business Today (Xpheno); IT services sector file", xph, "sectors/it_services/README.md", "The Xpheno \"600k → 120k\" fresher claim is **disputed** (no method published)", "B", also=(FULL,))},
-            {"title": "Few tier-2 and tier-3 outcomes",
-             "text": "Only 263 of 2,897 AICTE engineering colleges publish NIRF outcomes, and there is no verified tier-2/3 data for the 2026-27 season.",
-             "src": src("Current outlook notes", None, NOTES_NOW, "There is no verified data on salaries or on tier-2/3 colleges.", also=(NOTES_GRAD,))},
-            {"title": "No study of AI and actual hires in India",
-             "text": "For India there is a World Bank study of job ads: entry-level ads exposed to AI grew 21% more slowly. Nobody has followed actual fresher hires.",
-             "src": src("World Bank, via the main report", "https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf", FULL, "**No study follows actual fresher hires in India by how exposed the job is to AI.**", "A")},
+            {"title": "How CS graduates as a group are doing",
+             "text": "The national job survey counts all engineers together, so CS graduates cannot be told apart from other branches.",
+             "src": src("Our main report", None, FULL, "CS-specific outcomes in PLFS")},
+            {"title": "How many freshers GCCs hire",
+             "text": "We know how many people work at GCCs. But estimates of the freshers they hire run from about 0.6 to 1.5 lakh a year, all degrees, depending on who counts as a fresher.",
+             "src": src("Our GCC page", None, "sectors/gcc/README.md", "There is no agreed count of the freshers hired")},
+            {"title": "How far fresher hiring really fell",
+             "text": "The most quoted figure, a fall from 600,000 (FY22) to 120,000 (FY25), comes from the staffing firm Xpheno, which does not say how it counted. Five firms alone add up to about 83,000–88,000 in FY25, which leaves little room for everyone else. At TCS, Infosys, Wipro and HCLTech together the fall from FY22 to FY26 was 63%.",
+             "src": src("Business Today; our IT services page", xph, "sectors/it_services/README.md", "The Xpheno \"600k → 120k\" fresher claim is **disputed** (no method published)", "B", also=(FULL,))},
+            {"title": "What happens at tier-2 and tier-3 colleges",
+             "text": "Only 263 of 2,897 engineering colleges publish results in the government ranking. For the 2026-27 season there is no checked data on these colleges at all.",
+             "src": src("Our notes on 2026", None, NOTES_NOW, "There is no verified data on salaries or on tier-2/3 colleges.", also=(NOTES_GRAD,))},
+            {"title": "What AI has done to fresher hiring in India",
+             "text": "The World Bank studied job ads: ads for first jobs that AI can affect grew 21% more slowly. Nobody has followed the freshers who were actually hired.",
+             "src": src("World Bank, October 2025", "https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf", FULL, "**No study follows actual fresher hires in India by how exposed the job is to AI.**", "A")},
         ],
     }
 
@@ -676,7 +658,7 @@ def main() -> int:
 
     template = (TOOL / "template.html").read_text(encoding="utf-8")
     marker = "/*__TOOL_DATA__*/null"
-    template = template.replace("{{CUTOFF}}", CUTOFF_TEXT)
+    template = template.replace("{{CUTOFF}}", CUTOFF_TEXT).replace("{{FORECAST_DATE}}", data["scenarios"]["made_on"])
     if template.count(marker) != 1:
         print(f"template must contain {marker!r} exactly once", file=sys.stderr)
         return 1
