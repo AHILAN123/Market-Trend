@@ -152,14 +152,14 @@ These ratings are judgement based on evidence, not a measurement. [All 21 sector
 
 ## So what happens in 2027?
 
-I added up what each big IT firm has said and already done. The six largest hired about 91,000 freshers in FY26. For FY27, I get about **80,000**.
+I added up what each big IT firm has said and already done. The six largest Indian ones hired about 91,000 freshers in FY26. For FY27, I get about **80,000**.
 
-[![Freshers at the six largest IT firms: FY26 actual and three FY27 forecasts](visualizations/blog/forecast.png)](visualizations/india/top_firms_fresher_hiring.png)
+[![Freshers at the six largest Indian IT firms: FY26 actual and three FY27 forecasts](visualizations/blog/forecast.png)](visualizations/india/top_firms_fresher_hiring.png)
 *My forecast for April 2026 to March 2027. Click for the firm-by-firm version.*
 
 | In 2027 | If it goes badly | Most likely | If it goes well |
 |---|---|---|---|
-| Freshers at the six largest firms | 64,000 | **80,000** | 92,000 |
+| Freshers at the six largest Indian IT firms | 64,000 | **80,000** | 92,000 |
 | Jobs added by the whole industry | 31,000 | **93,000** | 179,000 |
 | Starting pay after inflation | down 6% | **down 4%** | up 2% |
 

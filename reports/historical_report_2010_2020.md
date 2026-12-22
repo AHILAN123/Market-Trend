@@ -8,7 +8,7 @@
 - 2010–2020 was a **steady-expansion regime**: Indian IT added about **200,000 net jobs a year** and grew headcount from ~2.5M to ~4.1M.
 - Fresher pay at mass recruiters stayed at roughly **₹3–3.6 lakh nominal**, so real entry pay was already falling.
 - Supply over-expanded early (engineering seats peaked ~2014-15) and was cut hard in 2019–20.
-- Export growth slowed in 2014–17, and hiring slumped in 2017–18: net additions at the four largest IT firms fell by more than three-quarters. The industry has no unbroken hiring series, so we cannot test either as a lasting break.
+- Export growth slowed in 2014–17, and hiring slumped in 2017–18: net additions at the four largest Indian IT firms fell by more than three-quarters. The industry has no unbroken hiring series, so we cannot test either as a lasting break.
 
 ## 1. Macro backdrop
 | Indicator | 2010 | 2015 | 2019 | 2020 |
@@ -79,7 +79,7 @@ Sources: [World Bank WDI GDP](https://api.worldbank.org/v2/country/IND/indicator
 | 2014–17 | Digital and startup shift | Slowdown in export growth; **no verified volume break** |
 | 2019–20 | Seat cuts and COVID | Short shock, not a regime change |
 
-No unbroken hiring series exists for 2010–2020, so hiring breaks could not be tested. One is visible in company figures: net additions at the four largest IT firms fell by more than three-quarters in 2017–18 ([The Wire](https://thewire.in/economy/employee-addition-by-indian-information-technologys-big-4-drops-over-76)). See [Events and breaks](../docs/TIMELINE_AND_BREAKS.md).
+No unbroken hiring series exists for 2010–2020, so hiring breaks could not be tested. One is visible in company figures: net additions at the four largest Indian IT firms fell by more than three-quarters in 2017–18 ([The Wire](https://thewire.in/economy/employee-addition-by-indian-information-technologys-big-4-drops-over-76)). See [Events and breaks](../docs/TIMELINE_AND_BREAKS.md).
 
 ## Data gaps
 - No verified NASSCOM employment for FY10, FY17, FY18, FY20; no fresher totals by company before FY22.

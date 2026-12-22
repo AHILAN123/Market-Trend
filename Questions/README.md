@@ -16,7 +16,7 @@ New words: a *lakh* is 100,000. *LPA* is lakhs of rupees a year. *Fresher* means
 The twelve that come up most, or matter most.
 
 **[Is BTech in computer science still worth it in India?](is-cs-worth-it.md#q001)**<br>
-On average, yes. A 2026 study puts an engineering degree's lifetime gain at about Rs 16.8 lakh after its cost, using older pay data. But the four biggest IT firms cut yearly fresher hiring by 63% between FY22 and FY26.
+On average, yes. A 2026 study puts an engineering degree's lifetime gain at about Rs 16.8 lakh after its cost, using older pay data. But the four biggest Indian IT firms cut yearly fresher hiring by 63% between FY22 and FY26.
 
 **[Will AI replace software engineers?](ai-and-jobs.md#q012)**<br>
 Not all of them, so far. In mostly Indian data, ads for the office jobs most exposed to AI fell about 20% after ChatGPT. The clear fall was in jobs asking for 0 to 5 years of experience. More senior jobs showed no clear change.
@@ -49,7 +49,7 @@ Only if the college gets people well-paid jobs. Rs 18 lakh at 10% over 10 years 
 Only if you could pay the penalty. In May 2025 the Supreme Court upheld a Rs 2 lakh penalty for leaving a public bank before three years. Whether that covers private IT firms isn't settled, and nobody counts how often bonds are enforced.
 
 **[What will the job market look like for the 2027 batch?](is-cs-worth-it.md#q130)**<br>
-Our forecast: about the same as 2026, with more people competing. We expect the six largest IT firms to hire about 80,000 freshers in FY27 (range 64,000 to 92,000), against 90,894 in FY26. Some recruiters expect 5 to 23% more.
+Our forecast: about the same as 2026, with more people competing. We expect the six largest Indian IT firms to hire about 80,000 freshers in FY27 (range 64,000 to 92,000), against 90,894 in FY26. Some recruiters expect 5 to 23% more.
 
 ## All questions by topic
 

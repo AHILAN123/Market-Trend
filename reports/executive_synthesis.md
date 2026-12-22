@@ -30,7 +30,7 @@
 |---|---|---|---|
 | Growth in IT revenue | 0–2% | **2–5%** | 5–7% |
 | Engineering freshers hired by all employers | 1.0–1.3 lakh | **1.3–1.8 lakh** | 1.8–2.1 lakh |
-| Freshers at the six largest IT firms, FY27 (FY26: 90,894) | 64,000 | **80,000** | 92,000 |
+| Freshers at the six largest Indian IT firms, FY27 (FY26: 90,894) | 64,000 | **80,000** | 92,000 |
 | Growth in GCC staff | about 5% | **8–12%** | 12–15% |
 
 - 2027 starts with rising interest rates in the US and India, and with dear oil until the Strait of Hormuz reopens.

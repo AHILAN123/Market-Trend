@@ -1005,7 +1005,7 @@ def ch_dashboard_detailed(df):
     six = pd.read_csv(FORECASTS / "firm_fresher_forecast.csv").drop_duplicates("firm")["fy26_joined"].sum() / 1000
     bars = [(f"CS engineering graduates\n{now['academic_year']}", now["graduates"] / 1000, now["graduates"] / 1000, S[0]),
             (f"CS engineering graduates\n{nxt['academic_year']} (forecast)", nxt["low"] / 1000, nxt["high"] / 1000, S[0]),
-            ("Freshers hired by IT, FY26\n(two counts)", 120, 175, S[1]), ("At the six largest\nIT firms, FY26", six, six, S[1])]
+            ("Freshers hired by IT, FY26\n(two counts)", 120, 175, S[1]), ("At the six largest\nIndian IT firms, FY26", six, six, S[1])]
     for i, (lab, lo, hi, c) in enumerate(bars):
         ax.barh(i, lo, color=c, height=0.55)
         if hi > lo:
@@ -1055,7 +1055,7 @@ def hero():
         card = name == "social_card"  # 1280 x 640, the size GitHub asks for
         fig = plt.figure(figsize=(12.8, 6.4), facecolor=bg)
         fig.text(0.035, 0.93, "For every 100 new computer engineers in India,", fontsize=21, color=soft, va="center")
-        fig.text(0.035, 0.862, "jobs for freshers at the four biggest IT firms", fontsize=27, color=ink, va="center", fontweight="bold")
+        fig.text(0.035, 0.862, "fresher jobs at the four biggest Indian IT firms", fontsize=27, color=ink, va="center", fontweight="bold")
         for k, (fy, what) in enumerate((("FY2022", "in 2021-22, the boom"), ("FY2026", "in 2025-26"), ("FY2027", "in 2026-27, our forecast"))):
             ax = fig.add_axes((0.03 + k * 0.327, 0.125, 0.3, 0.5), facecolor=bg)
             n, guess = d[fy], fy == "FY2027"
@@ -1356,7 +1356,7 @@ def ch_ai_by_experience(df):
 
 
 def ch_jobs_per_100(df):
-    """Freshers hired by the four biggest IT firms for every 100 new computer engineering graduates."""
+    """Freshers hired by the four biggest Indian IT firms for every 100 new computer engineering graduates."""
     val = lambda sid, per: df[(df["series_id"] == sid) & (df["period"] == per) & df["value_num"].notna()]["value_num"].iloc[0]
     four = ["tcs_freshers_hired_fy", "infy_freshers_hired_fy", "hcl_freshers_hired_fy", "wipro_freshers_hired_fy"]
     hired = {2021: val("top4_freshers_hired_fy", "FY2021"), 2022: val("top4_freshers_hired_fy", "FY2022"),
@@ -1379,7 +1379,7 @@ def ch_jobs_per_100(df):
     ax.set_xlim(2020.4, 2027.6001)
     ax.set_ylim(0, 128)
     ax.set_ylabel("Jobs per 100 graduates")
-    finish(fig, "india", "jobs_per_100_graduates", "Fresher jobs at the four biggest IT firms for every 100 new computer engineers",
+    finish(fig, "india", "jobs_per_100_graduates", "Fresher jobs at the four biggest Indian IT firms for every 100 new computer engineers",
            "Company filings and press (A-C); AISHE, Ministry of Education (A); our forecast.",
            "TCS, Infosys, Wipro and HCLTech. This measures crowding, not your chance of a job: these firms also hire from other branches and degrees, and there are other employers. "
            "Striped = uses our forecast: of graduates for FY26, and of both graduates and jobs for FY27.", "")

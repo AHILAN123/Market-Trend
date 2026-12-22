@@ -15,7 +15,7 @@ First public release: an open record of computer science jobs in India from 2010
 
 | File | What it tells you |
 |---|---|
-| `jobs_per_100_graduates.csv` | Fresher jobs at the four biggest IT firms for every 100 new computer engineers |
+| `jobs_per_100_graduates.csv` | Fresher jobs at the four biggest Indian IT firms for every 100 new computer engineers |
 | `iit_placements.csv` | How many students each of the 23 IITs placed, year by year |
 | `fresher_salary_real.csv` | Starting pay since 2008, before and after inflation |
 | `questions_answered.csv` | 189 questions people ask online, with short answers |
@@ -35,7 +35,7 @@ First public release: an open record of computer science jobs in India from 2010
 
 | | Bad case | Most likely | Good case |
 |---|---|---|---|
-| Freshers hired by the six largest IT firms, FY27 | 64,000 | 80,000 | 92,000 |
+| Freshers hired by the six largest Indian IT firms, FY27 | 64,000 | 80,000 | 92,000 |
 | IT fresher hiring, whole sector, FY27 | 96,000 | 114,000 | 131,000 |
 | Net jobs added by the tech industry, FY27 | 31,000 | 93,000 | 179,000 |
 | Starting pay after inflation, 2027 | −5.7% | −4.2% | +1.8% |

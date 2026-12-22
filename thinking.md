@@ -4,16 +4,16 @@
 
 **In short**
 
-- The biggest IT firms have hired about the same number of freshers each year since FY25. The number of graduates keeps climbing. The crowd is now the bigger problem, not the cuts.
+- The biggest Indian IT firms have hired about the same number of freshers each year since FY25. The number of graduates keeps climbing. The crowd is now the bigger problem, not the cuts.
 - Even if every fresher job in IT and in global companies' India offices went to a computer engineer, there would not be enough.
 - Firms will come back to freshers, because they will run short of people with a few years behind them. We don't expect that before 2028.
 - What a degree costs now matters more than which branch it is.
 
 ## 1. It is the crowd now, not the cuts
 
-![Fresher jobs at the four biggest IT firms for every 100 new computer engineers](visualizations/india/jobs_per_100_graduates.png)
+![Fresher jobs at the four biggest Indian IT firms for every 100 new computer engineers](visualizations/india/jobs_per_100_graduates.png)
 
-In FY22 the four biggest IT firms took in 110 freshers for every 100 new computer engineers. In FY26 it was 27. We expect about 20 in FY27.
+In FY22 the four biggest Indian IT firms took in 110 freshers for every 100 new computer engineers. In FY26 it was 27. We expect about 20 in FY27.
 
 Look at which side moved. The firms' hiring goes from about 75,000 in FY25 to 83,000 in FY26 and, we expect, 73,000 in FY27. That is close to flat. The graduates go from 2.6 lakh to 3.7 lakh. For the class of 2027, the same amount of hiring would mean about 17 jobs per 100.
 
@@ -51,7 +51,7 @@ Families spend months choosing between CSE, IT and AI. We would spend that time 
 |---|---|
 | "15 lakh engineers graduate every year" | About 8.5 lakh earned a BTech or BE in 2021-22. The bigger number often mixes in diplomas or counts seats. ([notes](research/notes/graduate_supply_outcomes.md)) |
 | "Over 80% of engineers can't be employed" | That was one 2019 report from a company that sells tests. A 2026 report says 70% can. Both are test scores, not jobs. ([answer](Questions/is-cs-worth-it.md#q008)) |
-| "Fresher hiring fell from 600,000 to 120,000" | One staffing firm's number, with no method published. The four biggest firms' own figures show a fall of 63% from FY22. ([README](README.md)) |
+| "Fresher hiring fell from 600,000 to 120,000" | One staffing firm's number, with no method published. The four biggest Indian IT firms' own figures show a fall of 63% from FY22. ([README](README.md)) |
 | "38% of IIT students got no job in 2024" | That was counted before the season ended. The IITs' own reply to Parliament works out to about 29%. ([answer](Questions/college-and-tier.md#q049)) |
 | "IT added 135,000 jobs, so 135,000 freshers got in" | That is people hired minus people who left, at every level. ([answer](Questions/ai-and-jobs.md#q137)) |
 | "AI killed fresher jobs" | Fresher hiring began falling in 2022-23, before firms used AI much. Even in the US, software job ads were already down 36% from their peak when ChatGPT came out. AI now seems to be adding to the fall. ([answer](Questions/ai-and-jobs.md#q015), [timeline](docs/TIMELINE_AND_BREAKS.md)) |
@@ -88,7 +88,7 @@ Anyone can sound wise afterwards. So here is what we expect, with a number on ea
 <!-- bets:start -->
 | # | What we expect | How likely | Where we will check | When |
 |---|---|---|---|---|
-| 1 | The six largest IT firms hire fewer freshers in FY27 than in FY26 (90,894) | 85% | Company results | April to May 2027 |
+| 1 | The six largest Indian IT firms hire fewer freshers in FY27 than in FY26 (90,894) | 85% | Company results | April to May 2027 |
 | 2 | NASSCOM reports fewer than 135,000 net new tech jobs for FY27 | 80% | NASSCOM annual review | February 2027 |
 | 3 | GCCs in India employ at least 25 lakh people at the end of FY27 | 80% | NASSCOM-Zinnov report | Mid-2027 |
 | 4 | TCS still starts BTech graduates on its standard track below Rs 3.75 lakh a year at the end of 2027 | 90% | TCS careers page | December 2027 |

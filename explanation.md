@@ -22,7 +22,7 @@ For years, a CS degree in India worked like a conveyor belt. You graduated, a bi
 |---|---|---|---|
 | **2010–2019: the steady belt** | Foreign companies sent work to India. TCS, Infosys and Wipro hired tens of thousands of freshers a year | Jobs were easy to get, but the pay was low and flat | [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) |
 | **2020–2022: the boom** | Cheap loans, everyone moving online during COVID, and a rush of startup money ($42bn in 2021) | Record hiring, with about 450,000 net jobs in FY22. Firms fought over people | [NASSCOM, FY22](https://business-standard.com/article/companies/indian-it-crosses-200-bn-revenue-mark-hits-227-bn-in-fy22-nasscom-122021500828_1.html), [Inc42](https://inc42.com/features/indian-startup-funding-decline-8-yoy-to-11-bn-in-2025/) |
-| **2022–2024: the bust** | Clients cut budgets, and firms had hired too many. US interest rates rose. Startup funding fell by about three quarters, back to its 2017–2020 level | In FY24 the biggest IT firms shrank for the first time in about 20 years. Joining dates slipped by months | [Entrepreneur India](https://india.entrepreneur.com/news-and-trends/indian-it-majors-lost-over-63000-employees-in-fy24/473004) |
+| **2022–2024: the bust** | Clients cut budgets, and firms had hired too many. US interest rates rose. Startup funding fell by about three quarters, back to its 2017–2020 level | In FY24 the biggest Indian IT firms shrank for the first time in about 20 years. Joining dates slipped by months | [Entrepreneur India](https://india.entrepreneur.com/news-and-trends/indian-it-majors-lost-over-63000-employees-in-fy24/473004) |
 | **2025–2026: growth without hiring** | Firms earn more without adding many people. AI does routine coding and testing. GCCs expand, but want experience | Revenue grows 2.5 to 3 times faster than staff numbers. Fresher hiring stays low | [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) |
 
 2026 brought another shock. A war in the Middle East closed the Strait of Hormuz, oil and prices jumped, and central banks in the US, Europe and India **raised interest rates again**. That makes 2027 harder.
@@ -35,7 +35,7 @@ It wasn't the first slump. Fresher hiring was cut in [2009](https://www.business
 
 - The fall in fresher hiring began in **2022–23**, before companies were using AI widely. The likelier first causes are too much hiring in the boom and clients spending less. Interest rates rose at the same time, but the data can't show they caused it.
 - The US shows the same order. Software job ads there peaked in February 2022 and were already **36% lower** when ChatGPT came out at the end of November ([Indeed](https://github.com/hiring-lab/job_postings_tracker)).
-- In the US, firms that adopted AI ended up with about **9%** fewer juniors than similar firms ([Hosseini and Lichtinger](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf)). They hired fewer people instead of firing them. Senior jobs were not affected.
+- Later, US firms that adopted AI ended up with about **9%** fewer juniors than similar firms ([Hosseini and Lichtinger](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf)). They hired fewer people instead of firing them. Senior jobs were not affected.
 - For India, the best evidence is a [World Bank study](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf) of 28 million job ads, most of them Indian. After ChatGPT came out, entry-level ads for work AI can do a lot of, such as software development, grew **21% more slowly** than ads for work it barely touches, such as an electrician's. Senior roles saw no change. These are ads, not hires. (Until December 2026 this page said no such study existed. That was our mistake.)
 - Job ads in IT services are flat, while **AI and machine learning ads grew 29% in 2026** ([Naukri via ANI](https://www.newkerala.com/news/a/ai-hiring-india-rises-29-2026-despite-flat-705.htm)). Most of those want experience.
 
@@ -59,7 +59,7 @@ The market has **split in two**. A few people at the top are paid world prices. 
 |---|---|---|---|---|
 | Fresher hiring compared with 2026 | falls about 20% | **about flat (−5%)** | up about 10% | [our forecast](data/forecasts/scenarios_2027.csv) |
 | Net jobs added by the industry, FY27 | about 30,000 | **about 90,000** | about 180,000 | [our forecast](data/forecasts/scenarios_2027.csv) |
-| Freshers at the six largest IT firms, FY27 (91,000 in FY26) | 64,000 | **80,000** | 92,000 | [our forecast](data/forecasts/firm_fresher_forecast.csv) |
+| Freshers at the six largest Indian IT firms, FY27 (91,000 in FY26) | 64,000 | **80,000** | 92,000 | [our forecast](data/forecasts/firm_fresher_forecast.csv) |
 | Starting pay after inflation | −6% | **−4%** | +2% | [our forecast](data/forecasts/scenarios_2027.csv) |
 
 Some recruiters are more hopeful than we are. They expect 5 to 23% more freshers at IT firms in FY27 ([who expects what](reports/forecast_report_2027.md#2c-what-others-expect-added-22-december-2026)).
@@ -90,7 +90,7 @@ This part follows from the evidence above. For our own opinions, see [what we th
 
 ## 7. How sure are we?
 
-- **Sure (HIGH):** revenue kept growing, staff numbers fell in FY24, startup funding collapsed, and US software job ads collapsed.
+- **Sure (HIGH):** revenue kept growing, staff numbers fell in FY24, and both startup funding and US software job ads collapsed.
 - **Fairly sure (MODERATE):** how far fresher hiring and real pay fell, and that GCCs lean towards experienced people.
 - **Not sure (LOW):** the exact 2027 numbers.
 - **Nobody knows yet (INSUFFICIENT EVIDENCE):** whether AI or interest rates *caused* the fall in India.

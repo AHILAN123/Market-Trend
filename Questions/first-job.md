@@ -60,7 +60,7 @@ Yes: in FY26 TCS took 44,000 freshers, Infosys about 20,000 and HCLTech 11,744. 
 
 ### When will IT companies start hiring freshers in big numbers again?
 
-Not soon: even our best-case forecast for FY27 is 92,000 freshers at the six largest IT firms. In FY22, just four of them hired 227,000.
+Not soon: even our best-case forecast for FY27 is 92,000 freshers at the six largest Indian IT firms. In FY22, just four of them hired 227,000.
 
 > **Our view:** Don't plan around a comeback. FY22 was a freak year, not a normal one.
 

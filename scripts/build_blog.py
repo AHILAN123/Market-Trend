@@ -138,7 +138,7 @@ def charts(f: dict) -> None:
     chart("pay", "A big recruiter's starting pay, in lakh a year", "Source: press reports (Infosys 2010, TCS 2026), World Bank and IMF prices. Blue: in 2025 rupees.",
           [("2010, on paper", p10["nominal_lpa"], grey, None, None), ("2026, on paper", p26["nominal_lpa"], grey, None, None),
            ("2010, real value", p10["real_lpa_2025_prices"], blue, None, None), ("2026, real value", p26["real_lpa_2025_prices"], blue, None, None)], 8.6)
-    chart("forecast", "Freshers at the six largest IT firms, in thousands", "Source: company figures; my forecast for FY27 (striped).",
+    chart("forecast", "Freshers at the six largest Indian IT firms, in thousands", "Source: company figures; my forecast for FY27 (striped).",
           [("FY26, actual", f["six26"] / 1000, blue, None, None)] + [(n, v / 1000, blue, v / 1000, v / 1000) for n, v in zip(("FY27, bad", "FY27, likely", "FY27, good"), f["six"])], 104)
 
 

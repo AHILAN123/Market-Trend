@@ -10,7 +10,7 @@ The answers come from data. "Our view" is opinion.
 
 ### Is BTech in computer science still worth it in India?
 
-On average, yes. A 2026 study puts an engineering degree's lifetime gain at about Rs 16.8 lakh after its cost, using older pay data. But the four biggest IT firms cut yearly fresher hiring by 63% between FY22 and FY26.
+On average, yes. A 2026 study puts an engineering degree's lifetime gain at about Rs 16.8 lakh after its cost, using older pay data. But the four biggest Indian IT firms cut yearly fresher hiring by 63% between FY22 and FY26.
 
 > **Our view:** Worth it at a fair price. The degree gets you into the queue, and projects and internships move you up it. Be careful above Rs 19 lakh in total cost.
 
@@ -120,7 +120,7 @@ The most realistic ones in our data are the India tech offices of banks and othe
 
 ### What will the job market look like for the 2027 batch?
 
-Our forecast: about the same as 2026, with more people competing. We expect the six largest IT firms to hire about 80,000 freshers in FY27 (range 64,000 to 92,000), against 90,894 in FY26. Some recruiters expect 5 to 23% more.
+Our forecast: about the same as 2026, with more people competing. We expect the six largest Indian IT firms to hire about 80,000 freshers in FY27 (range 64,000 to 92,000), against 90,894 in FY26. Some recruiters expect 5 to 23% more.
 
 > **Our view:** Don't wait for a boom to save you. Start early, apply wide, and treat anything above our range as a bonus.
 

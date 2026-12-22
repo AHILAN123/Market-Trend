@@ -20,7 +20,7 @@ An open study of computer science jobs in India, from 2010 to 2027.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="visualizations/summary/hero_dark.png">
-  <img src="visualizations/summary/hero_light.png" width="880" alt="For every 100 new computer engineers in India, the four biggest IT firms had 110 fresher jobs in 2021-22, 27 in 2025-26 and, on our forecast, 20 in 2026-27">
+  <img src="visualizations/summary/hero_light.png" width="880" alt="For every 100 new computer engineers in India, the four biggest Indian IT firms had 110 fresher jobs in 2021-22, 27 in 2025-26 and, on our forecast, 20 in 2026-27">
 </picture>
 
 </div>
@@ -80,7 +80,7 @@ FY22 was a record year: the same four firms hired about 82,000 in FY21. Their co
 
 ## More graduates for each job
 
-Since FY25 the biggest firms have hired about a third as many freshers a year as in FY22, while the number of graduates keeps growing. Students enrolled in computer engineering nearly doubled in four years, from 9.4 lakh to 17.9 lakh ([AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf)), and most of them have not graduated yet. On past patterns, about **4.4 lakh will graduate in 2026-27** (range 3.7 to 4.5 lakh). See [the graduates](visualizations/india/cs_supply_wave.png) and [the jobs for every 100 of them](visualizations/india/jobs_per_100_graduates.png), year by year.
+Since FY25 the same four firms have hired about a third as many freshers a year as in FY22, while the number of graduates keeps growing. Students enrolled in computer engineering nearly doubled in four years, from 9.4 lakh to 17.9 lakh ([AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf)), and most of them have not graduated yet. On past patterns, about **4.4 lakh will graduate in 2026-27** (range 3.7 to 4.5 lakh). See [the graduates](visualizations/india/cs_supply_wave.png) and [the jobs for every 100 of them](visualizations/india/jobs_per_100_graduates.png), year by year.
 
 ## How students are affected
 
@@ -112,7 +112,7 @@ The best evidence with Indian data is a World Bank study of 28 million job ads. 
 
 | | Bad case | **Most likely** | Good case | FY26 actual | Source |
 |---|---|---|---|---|---|
-| Freshers hired by the six largest IT firms, FY27 | 64,000 | **80,000** | 92,000 | 90,894 | [our forecast](data/forecasts/firm_fresher_forecast.csv); FY26: [TCS](https://www.businesstoday.in/technology/story/tcs-sees-23000-drop-in-staff-hr-clarifies-reasons-behind-the-decline-525764-2026-04-15), [Infosys](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w05.htm), [others](research/notes/firms_it_services.md) |
+| Freshers hired by the six largest Indian IT firms, FY27 | 64,000 | **80,000** | 92,000 | 90,894 | [our forecast](data/forecasts/firm_fresher_forecast.csv); FY26: [TCS](https://www.businesstoday.in/technology/story/tcs-sees-23000-drop-in-staff-hr-clarifies-reasons-behind-the-decline-525764-2026-04-15), [Infosys](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w05.htm), [others](research/notes/firms_it_services.md) |
 | IT fresher hiring, whole sector, FY27 | 96,000 | **114,000** | 131,000 | about 120,000 | [our forecast](data/forecasts/scenarios_2027.csv); FY26: [Xpheno](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21) |
 | Net jobs added by the tech industry, FY27 | 31,000 | **93,000** | 179,000 | 135,000 | [our forecast](data/forecasts/scenarios_2027.csv); FY26: [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) |
 | People working in GCCs, FY27 | 2.50M | **2.57M** | 2.64M | 2.36M | [our forecast](data/forecasts/scenarios_2027.csv); FY26: [NASSCOM-Zinnov via Business Today](https://www.businesstoday.in/technology/news/story/the-big-boom-how-indias-gcc-story-hits-2030-target-4-years-early-530265-2026-05-07) |

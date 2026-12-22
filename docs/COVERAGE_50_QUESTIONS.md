@@ -64,7 +64,7 @@ Each link opens a page that cites the original sources. The most credible ones a
 | 37 | Will the workforce become more specialised? | Probably. Firms run small premium tracks at ₹7–22 lakh beside flat mass tracks. | LOW | [Firm notes](../research/notes/firms_it_services.md) |
 | 38 | How will global AI investment affect Indian jobs? | It brings data centres, which need few staff, and pulls client budgets away from services. | LOW | [AI sector notes](../research/notes/sectors_consumer_public_ai.md) |
 | 39 | Which sectors could open up? | Data protection and security (new law from 13 May 2027), bank technology, applied AI. | LOW | [Forecast](../reports/forecast_report_2027.md) |
-| 40 | What are the realistic 2027 scenarios? | Six largest IT firms hire 64,000, 80,000 or 92,000 freshers (FY26: 90,894). | LOW to MODERATE | [Forecast](../reports/forecast_report_2027.md) |
+| 40 | What are the realistic 2027 scenarios? | The six largest Indian IT firms hire 64,000, 80,000 or 92,000 freshers (FY26: 90,894). | LOW to MODERATE | [Forecast](../reports/forecast_report_2027.md) |
 
 ## Putting it together
 
@@ -74,7 +74,7 @@ Each link opens a page that cites the original sources. The most credible ones a
 | 42 | Which world events mattered most? | The 2020–22 digital and funding boom, and the client budget cuts that followed. | MODERATE | [Transmission](../reports/global_india_transmission_analysis.md) |
 | 43 | Which Indian developments mattered most? | Firms growing without hiring, the expansion of CS seats, and GCC growth. | MODERATE | [Summary](../reports/executive_synthesis.md) |
 | 44 | Which sectors became more important? | GCCs, above all in banking. | MODERATE | [Banking page](../sectors/banking_fintech/README.md) |
-| 45 | What are the biggest risks for graduates? | More graduates for each job (27 fresher jobs at the four biggest firms per 100 new computer engineers in FY26, against 110 in FY22), automation of junior work, and delayed or withdrawn offers. | MODERATE | [Forecast](../reports/forecast_report_2027.md) |
+| 45 | What are the biggest risks for graduates? | More graduates for each job (27 fresher jobs at the four biggest Indian IT firms per 100 new computer engineers in FY26, against 110 in FY22), automation of junior work, and delayed or withdrawn offers. | MODERATE | [Forecast](../reports/forecast_report_2027.md) |
 | 46 | What are the strongest opportunities? | Bank and other GCCs, security and privacy, and roles that check or build on AI. | MODERATE | [Explanation](../explanation.md) |
 | 47 | What is strongly supported? | Export growth, the FY24 headcount fall, the startup funding spike and reversal, the enrolment surge, and high unemployment among educated Indians. | HIGH | [Confidence list](../evaluations/research_quality/key_findings_confidence.csv) |
 | 48 | What remains uncertain? | Total fresher hiring, GCC fresher hiring, CS-only outcomes, tier-3 colleges, and what causes what. | n/a | [Open questions](../evaluations/unresolved_questions.md) |
