@@ -42,7 +42,7 @@ The money went up. Jobs for new graduates went down. Starting pay has barely mov
 
 ---
 
-## Try it with your own college
+## Try it for your type of college
 
 [![The student tool: pick a college, a branch and sectors, and see typical pay](docs/images/student_tool.png)](https://htmlpreview.github.io/?https://github.com/AHILAN123/Market-Trend/blob/main/tool/index.html)
 
@@ -120,7 +120,7 @@ The best evidence with Indian data is a World Bank study of 28 million job ads. 
 | Starting pay after inflation, 2027 | −5.7% | **−4.2%** | +1.8% | | [our forecast](data/forecasts/scenarios_2027.csv) |
 | Computer engineering graduates, 2026-27 | | **4.4 lakh** | | 2.6 lakh (2023-24) | [our forecast](data/forecasts/cs_graduate_supply_forecast.csv); 2023-24: [AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf) |
 
-**No scenario brings back 2022.** The firm-by-firm forecast (first row) is the gloomier of the two. Both can be right only if smaller employers hire about 18% more freshers than last year. We rate our confidence in these numbers LOW to MODERATE.
+**No scenario brings back 2022.** The firm-by-firm forecast (first row) is the gloomier of the two. Both can be right only if all other employers together hire about 18% more freshers than last year. We rate our confidence in these numbers LOW to MODERATE.
 
 **Others are more hopeful.** Recruitment firms expect IT companies to hire 5 to 23% more freshers in FY27 ([Economic Times](https://m.economictimes.com/tech/information-tech/it-firms-reboot-fresher-hiring-but-experienced-pros-hold-upper-hand/articleshow/134630020.cms)), and HAN Digital expects up to 20% more, counting GCCs too ([Economic Times](https://m.economictimes.com/jobs/fresher/ai-skills-redraw-entry-level-jobs-map-as-it-bpm-fresher-hiring-rebounds/articleshow/134934219.cms)). TeamLease expects IT services to stay flat ([Times of India](https://timesofindia.indiatimes.com/business/india-business/fresher-hiring-shifts-towards-gccs-as-it-cos-hiring-stays-flat/articleshow/136768996.cms)). Our forecast is the lowest of the four. [Who expects what, and why we differ](reports/forecast_report_2027.md#2c-what-others-expect-added-22-december-2026).
 
