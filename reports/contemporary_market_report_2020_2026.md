@@ -1,5 +1,7 @@
 # Contemporary market report: 2020 to 22 December 2026
 
+*This is a detailed report. For the short version, read the [5-minute explanation](../explanation.md) or the [one-page summary](executive_synthesis.md).*
+
 *Companion to the main report, `reports/full_report_2010_2027.md`. FY = April–March (FY27 = Apr 2026–Mar 2027). "Our estimate" = arithmetic on cited figures.*
 
 ## Bottom line

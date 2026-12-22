@@ -1,5 +1,11 @@
 # Global Capability Centres (GCCs)
 
+> **In plain words.** A GCC is a global company's own office in India, such as a bank's or a car maker's. Together they employ 2.36 million people and are still growing. Most of their openings ask for 4–12 years of experience.
+>
+> **Can a fresher get in?** Medium. Some run real graduate programmes, mostly at better-known colleges. Freshers were 15% of their hiring in 2025, by one staffing firm's count.
+>
+> **Our view.** The best second job in Indian tech. If you can't get in as a fresher, plan for it after two or three years elsewhere.
+
 ## Executive overview
 The fastest-growing part of Indian tech employment: **2.36M staff in 2,117 GCCs (FY26)**. GCCs pay better than IT services but hire mostly experienced engineers, so they fill only part of the fresher gap. GCC headcount is **already inside** NASSCOM's 5.95M total; never add the two.
 

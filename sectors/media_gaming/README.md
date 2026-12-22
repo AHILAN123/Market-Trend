@@ -1,5 +1,11 @@
 # Media, gaming and entertainment
 
+> **In plain words.** Games played for real money used to pay engineers well. A law banned them in August 2025, and Dream Sports lost about 95% of its revenue. Ordinary games are growing, but the studios are small.
+>
+> **Can a fresher get in?** Low. Studios want to see games you have already made.
+>
+> **Our view.** Make games because you love it, and keep a normal software job as the plan.
+
 ## Executive overview
 Real-money gaming (RMG) was a well-paying product-engineering employer of CS graduates until the **August 2025 online gaming law banned it**. Dream Sports lost ~95% of revenue and MPL cut ~300 of 500 India staff. The hoped-for shift of talent into casual and core game studios "has not materialized".
 

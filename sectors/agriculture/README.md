@@ -1,5 +1,11 @@
 # Agriculture and agritech
 
+> **In plain words.** Farm-tech startups raised about $498M in 2023 and $160–240M in 2025. Most people in this sector work in the field or in supply chains, not in tech.
+>
+> **Can a fresher get in?** Low. CS graduates mostly meet farming through an IT firm's government projects.
+>
+> **Our view.** Interesting problems, very few seats. Treat it as a project, not yet as a career.
+
 ## Executive overview
 A **small and shrinking** source of computing jobs. Agritech funding fell from about $498M (2023) to roughly $160–240M (2025), depending on the tracker. CS fresher hiring is marginal and concentrated in a few scaled firms and in government agri-DPI contracts.
 

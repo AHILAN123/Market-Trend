@@ -1,5 +1,11 @@
 # Automotive, EV and auto ER&D (embedded, ADAS, software-defined vehicles)
 
+> **In plain words.** Cars now run on software, so car makers need programmers. Global car companies have 60+ offices in India with about 1.1 lakh engineers. The Indian firms that do engineering work for them are careful about adding people.
+>
+> **Can a fresher get in?** Medium. Campus drives are often open to CS, electronics and mechanical students together, and car makers' own offices prefer top colleges.
+>
+> **Our view.** A good choice if you like C++ and want your code to move something real.
+
 ## Executive overview
 The **most CS-friendly industrial sector**: software-defined vehicles turn automotive engineering into software work. But ER&D grew slower than forecast, and listed ER&D service firms (KPIT, LTTS) held or cut headcount while revenue grew.
 

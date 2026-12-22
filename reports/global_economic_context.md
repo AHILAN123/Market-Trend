@@ -1,5 +1,7 @@
 # Global economic context, 2010–2026 (with 2027 projections)
 
+*This is a detailed report. For the short version, read the [5-minute explanation](../explanation.md) or the [one-page summary](executive_synthesis.md).*
+
 *2027 figures and IMF 2026 figures are **projections**. Sources are linked inline; the full panel is in `data/raw/collection/global_macro_finance.csv`.*
 
 ## Bottom line

@@ -1,5 +1,11 @@
 # Emerging areas (data centres, climate tech, quantum; geospatial, legal tech, proptech)
 
+> **In plain words.** Data centres, climate tech and quantum get big headlines and big money, but few CS jobs. A data centre needs only about 3 people per megawatt, mostly electrical staff. Quantum work needs a master's degree or a PhD.
+>
+> **Can a fresher get in?** Low. There is a small number of cloud jobs at the largest companies.
+>
+> **Our view.** Learn cloud skills, which are useful everywhere, and don't plan around the headlines.
+
 ## Executive overview
 Large capital headlines, few CS-fresher jobs. **Data centres** are capital-intensive with lean staffing (~3 direct jobs per MW on one estimate). **Climate tech** funding rose to $2.6bn (2025) but hires mostly non-CS engineers. **Quantum** is a research track. Geospatial, legal tech and proptech were **not researched**.
 

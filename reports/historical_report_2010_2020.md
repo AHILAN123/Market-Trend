@@ -1,5 +1,7 @@
 # Historical report: India's CS graduate market, 2010–2020
 
+*This is a detailed report. For the short version, read the [5-minute explanation](../explanation.md) or the [one-page summary](executive_synthesis.md).*
+
 *Information cutoff: 31 December 2020. This report describes only what happened up to that date. Some figures come from sources published later (e.g. World Bank or AISHE releases), but no post-2020 event is used. Indian fiscal years (FY) run April–March.*
 
 ## Bottom line

@@ -145,13 +145,13 @@ L 519.453171 31.682813
     <g id="ytick_2">
      <g id="line2d_14"/>
      <g id="text_8">
-      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="67.230897" transform="rotate(-0 191.88 67.230897)">Consulting</text>
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="67.230897" transform="rotate(-0 191.88 67.230897)">Consulting (Accenture, Big 4)</text>
      </g>
     </g>
     <g id="ytick_3">
      <g id="line2d_15"/>
      <g id="text_9">
-      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="87.192664" transform="rotate(-0 191.88 87.192664)">Banks' tech centres</text>
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="87.192664" transform="rotate(-0 191.88 87.192664)">Banking, payments, trading firms</text>
      </g>
     </g>
     <g id="ytick_4">
@@ -169,7 +169,7 @@ L 519.453171 31.682813
     <g id="ytick_6">
      <g id="line2d_18"/>
      <g id="text_12">
-      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="147.077964" transform="rotate(-0 191.88 147.077964)">Cars and EVs</text>
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="147.077964" transform="rotate(-0 191.88 147.077964)">Cars and electric vehicles</text>
      </g>
     </g>
     <g id="ytick_7">
@@ -187,7 +187,7 @@ L 519.453171 31.682813
     <g id="ytick_9">
      <g id="line2d_21"/>
      <g id="text_15">
-      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="206.962892" transform="rotate(-0 191.88 206.962892)">AI</text>
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="206.963264" transform="rotate(-0 191.88 206.963264)">Artificial intelligence</text>
      </g>
     </g>
     <g id="ytick_10">
@@ -205,7 +205,7 @@ L 519.453171 31.682813
     <g id="ytick_12">
      <g id="line2d_24"/>
      <g id="text_18">
-      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="266.848564" transform="rotate(-0 191.88 266.848564)">Chips</text>
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="266.848564" transform="rotate(-0 191.88 266.848564)">Chips (semiconductors)</text>
      </g>
     </g>
     <g id="ytick_13">
@@ -217,13 +217,13 @@ L 519.453171 31.682813
     <g id="ytick_14">
      <g id="line2d_26"/>
      <g id="text_20">
-      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="306.772097" transform="rotate(-0 191.88 306.772097)">Government tech jobs</text>
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="306.772097" transform="rotate(-0 191.88 306.772097)">Government tech</text>
      </g>
     </g>
     <g id="ytick_15">
      <g id="line2d_27"/>
      <g id="text_21">
-      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="326.733864" transform="rotate(-0 191.88 326.733864)">Factories</text>
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="326.733864" transform="rotate(-0 191.88 326.733864)">Factories (manufacturing)</text>
      </g>
     </g>
     <g id="ytick_16">
@@ -235,7 +235,7 @@ L 519.453171 31.682813
     <g id="ytick_17">
      <g id="line2d_29"/>
      <g id="text_23">
-      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="366.657397" transform="rotate(-0 191.88 366.657397)">EdTech</text>
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="366.657397" transform="rotate(-0 191.88 366.657397)">Education startups (EdTech)</text>
      </g>
     </g>
     <g id="ytick_18">
@@ -253,7 +253,7 @@ L 519.453171 31.682813
     <g id="ytick_20">
      <g id="line2d_32"/>
      <g id="text_26">
-      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="426.542697" transform="rotate(-0 191.88 426.542697)">Data centres, climate, quantum</text>
+      <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #191919" x="191.88" y="426.542697" transform="rotate(-0 191.88 426.542697)">Data centres, climate tech, quantum</text>
      </g>
     </g>
     <g id="ytick_21">
@@ -455,24 +455,24 @@ z
    <g id="text_29">
     <g id="patch_27">
      <path d="M 470.392439 69.651991 
-L 553.663533 69.651991 
-L 553.663533 57.591288 
+L 592.449314 69.651991 
+L 592.449314 57.591288 
 L 470.392439 57.591288 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="471.922439" y="65.959881" transform="rotate(-0 471.922439 65.959881)">hiring roughly flat</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="471.922439" y="65.959881" transform="rotate(-0 471.922439 65.959881)">big campus drives still run</text>
    </g>
    <g id="text_30">
     <g id="patch_28">
      <path d="M 470.392439 89.613757 
-L 637.256658 89.613757 
-L 637.256658 77.553054 
+L 616.656502 89.613757 
+L 616.656502 77.553054 
 L 470.392439 77.553054 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="471.922439" y="85.921648" transform="rotate(-0 471.922439 85.921648)">growing; trading firms take very few</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="471.922439" y="85.921648" transform="rotate(-0 471.922439 85.921648)">at banks, rarely at trading firms</text>
    </g>
    <g id="text_31">
     <g id="patch_29">
@@ -499,24 +499,24 @@ z
    <g id="text_33">
     <g id="patch_31">
      <path d="M 416.380244 149.499057 
-L 557.189463 149.499057 
-L 557.189463 137.438354 
+L 591.00415 149.499057 
+L 591.00415 137.438354 
 L 416.380244 137.438354 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="417.910244" y="145.806948" transform="rotate(-0 417.910244 145.806948)">engineering firms are cautious</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="417.910244" y="145.806948" transform="rotate(-0 417.910244 145.806948)">drives are shared with other branches</text>
    </g>
    <g id="text_34">
     <g id="patch_32">
      <path d="M 416.380244 169.460824 
-L 486.183681 169.460824 
-L 486.183681 157.400121 
+L 515.875244 169.460824 
+L 515.875244 157.400121 
 L 416.380244 157.400121 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="417.910244" y="165.768715" transform="rotate(-0 417.910244 165.768715)">growing slowly</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="417.910244" y="165.768715" transform="rotate(-0 417.910244 165.768715)">small, growing slowly</text>
    </g>
    <g id="text_35">
     <g id="patch_33">
@@ -532,13 +532,13 @@ z
    <g id="text_36">
     <g id="patch_34">
      <path d="M 362.368049 209.384357 
-L 500.991955 209.384357 
-L 500.991955 197.323654 
+L 484.410861 209.384357 
+L 484.410861 197.323654 
 L 362.368049 197.323654 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="363.898049" y="205.692248" transform="rotate(-0 363.898049 205.692248)">most job ads want experience</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="363.898049" y="205.692248" transform="rotate(-0 363.898049 205.692248)">most ads want experience</text>
    </g>
    <g id="text_37">
     <g id="patch_35">
@@ -576,24 +576,24 @@ z
    <g id="text_40">
     <g id="patch_38">
      <path d="M 362.368049 289.231424 
-L 406.853361 289.231424 
-L 406.853361 277.170721 
+L 472.356486 289.231424 
+L 472.356486 277.170721 
 L 362.368049 277.170721 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="363.898049" y="285.539315" transform="rotate(-0 363.898049 285.539315)">shrinking</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="363.898049" y="285.539315" transform="rotate(-0 363.898049 285.539315)">small, mostly field work</text>
    </g>
    <g id="text_41">
     <g id="patch_39">
      <path d="M 308.355854 309.193191 
-L 403.281947 309.193191 
-L 403.281947 297.132487 
+L 447.892416 309.193191 
+L 447.892416 297.132487 
 L 308.355854 297.132487 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="309.885854" y="305.501081" transform="rotate(-0 309.885854 305.501081)">a few hundred posts</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="309.885854" y="305.501081" transform="rotate(-0 309.885854 305.501081)">a few hundred posts, by exam</text>
    </g>
    <g id="text_42">
     <g id="patch_40">
@@ -631,24 +631,24 @@ z
    <g id="text_45">
     <g id="patch_43">
      <path d="M 308.355854 389.040257 
-L 473.715385 389.040257 
-L 473.715385 376.979554 
+L 480.106791 389.040257 
+L 480.106791 376.979554 
 L 308.355854 376.979554 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="309.885854" y="385.348148" transform="rotate(-0 309.885854 385.348148)">money games were banned in 2025</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="309.885854" y="385.348148" transform="rotate(-0 309.885854 385.348148)">studios want to see games you made</text>
    </g>
    <g id="text_46">
     <g id="patch_44">
      <path d="M 308.355854 409.002024 
-L 352.841166 409.002024 
-L 352.841166 396.941321 
+L 394.162416 409.002024 
+L 394.162416 396.941321 
 L 308.355854 396.941321 
 z
 " style="fill: #ffffff"/>
     </g>
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="309.885854" y="405.309915" transform="rotate(-0 309.885854 405.309915)">shrinking</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #666666" x="309.885854" y="405.309915" transform="rotate(-0 309.885854 405.309915)">very few openings</text>
    </g>
    <g id="text_47">
     <g id="patch_45">

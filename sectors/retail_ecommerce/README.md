@@ -1,5 +1,11 @@
 # Retail and e-commerce (including quick commerce)
 
+> **In plain words.** Flipkart, Swiggy, Zomato and Zepto are famous, but their tech teams are small and staff cuts come back almost every year. Most of the new jobs in quick delivery are in warehouses and on the road.
+>
+> **Can a fresher get in?** Medium at top colleges, low everywhere else. Batches are small.
+>
+> **Our view.** Great training if you get in. Don't build your whole plan around it.
+
 ## Executive overview
 E-commerce was the biggest non-IT-services employer of CS graduates in the 2014–16 and 2020–22 booms. Since 2022 hiring has been **lean and cyclical**, with annual performance-linked cuts. Quick commerce has grown fast, but in dark stores and gig workers, not engineers.
 

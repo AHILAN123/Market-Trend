@@ -1,5 +1,7 @@
 # Global → India transmission analysis
 
+*This is a detailed report. For the short version, read the [5-minute explanation](../explanation.md) or the [one-page summary](executive_synthesis.md).*
+
 *How global events reached Indian CS graduates. Each row runs event → mechanism → Indian response → CS-graduate effect, with a confidence grade. **No econometric estimate exists in the evidence base**: grades rest on timing and co-movement across about six annual data points.*
 
 ## Bottom line

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import re
+import sys
 from pathlib import Path
 from urllib.parse import unquote
 
@@ -9,6 +10,7 @@ import pandas as pd
 import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT / "analysis" / "python"), str(ROOT / "scripts")]  # the build scripts these tests check
 DOCS = [p for p in ROOT.rglob("*.md")
         if not {".venv", ".git", "archive", "node_modules", "cache_india_world"} & set(p.relative_to(ROOT).parts)]
 LINK = re.compile(r"\]\(([^()\s]+(?:\([^()]*\)[^()\s]*)*)\)")
@@ -100,8 +102,6 @@ def test_readme_forecast_matches_the_model():
 
 
 def test_questions_page_is_built_from_checked_answers():
-    import sys
-    sys.path.insert(0, str(ROOT / "analysis" / "python"))
     import build_questions as b
     q = pd.read_csv(b.FOLDER / "questions.csv", dtype=str, keep_default_na=False)
     assert b.problems(q) == []
@@ -118,13 +118,40 @@ def test_questions_page_is_built_from_checked_answers():
 
 
 def test_blog_numbers_match_the_data():
-    import sys
-    sys.path.insert(0, str(ROOT / "scripts"))
     import build_blog as b
     text = (ROOT / "blog.md").read_text(encoding="utf-8")
     assert b.problems(text) == []
     for right, wrong in (("**83 thousand**", "**38 thousand**"), ("33,380", "33,390"), ("[19]", "[29]"), ("(explanation.md)", "(explanations.md)")):
         assert b.problems(text.replace(right, wrong)), f"a mistake was not caught: {wrong}"
+
+
+def test_files_named_on_the_main_pages_exist():
+    """A path in backticks must lead somewhere. Research notes and logs are left out: they record old folder names."""
+    top = {p.name for p in ROOT.iterdir()} - {"dist"}
+    missing = [f"{d.relative_to(ROOT)}: {name}" for d in DOCS if d.relative_to(ROOT).parts[0] not in ("research", "logs")
+               for name in re.findall(r"`([\w.\-/]+/[\w.\-]*)`", d.read_text(encoding="utf-8"))
+               if name.split("/")[0] in top and not (ROOT / name).exists()]
+    assert not missing, missing
+
+
+JARGON = re.compile(r"\b(BFSI|DPDP|ER&D|OSAT|L1|SDE|DPI|MSSP|AMISP|PLI|RMG|DC|MES|IIoT|lateral|experience-weighted|headcount|intake)\b")
+
+
+@pytest.mark.parametrize("page", sorted((ROOT / "sectors").glob("*/README.md")), ids=lambda p: p.parent.name)
+def test_sector_pages_open_in_plain_words(page):
+    """The box at the top must agree with the index, use only numbers from its page, and avoid jargon."""
+    from build_tool_data import numbers, rating_level
+    text = page.read_text(encoding="utf-8")
+    box = re.match(r"# .+\n\n> \*\*In plain words\.\*\* (.+)\n>\n> \*\*Can a fresher get in\?\*\* (.+)\n>\n> \*\*Our view\.\*\* (.+)\n\n", text)
+    assert box, "the page must start with the three-part box"
+    assert not JARGON.search(" ".join(box.groups())), JARGON.search(" ".join(box.groups()))
+    assert len(" ".join(box.groups()).split()) <= 100
+    missing = numbers(" ".join(box.groups())) - numbers(text[box.end():])
+    assert not missing, f"not on the page below: {missing}"
+    index = (ROOT / "sectors" / "README.md").read_text(encoding="utf-8")
+    row = next(l for l in index.splitlines() if f"({page.parent.name}/README.md)" in l)
+    assert rating_level(box.group(2)) == rating_level(row.split("|")[2].strip())
+    assert not JARGON.search(row), JARGON.search(row)
 
 
 def test_thinking_page_is_labelled_and_adds_up():

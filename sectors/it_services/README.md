@@ -1,5 +1,11 @@
 # IT services (TCS, Infosys, Wipro, HCLTech, Tech Mahindra and mid-tier)
 
+> **In plain words.** The most common first job for a CS fresher: TCS, Infosys, Wipro, HCLTech and firms like them. They keep earning more, but the big four hired 83,244 freshers in FY26 against 227,000 in FY22. Starting pay has been about ₹3–3.6 lakh since 2007–08.
+>
+> **Can a fresher get in?** High. More seats than anywhere else, with low pay and sometimes a long wait to join.
+>
+> **Our view.** A fine place to start, not to settle. Go for the better-paid coding tracks, and keep learning on the side.
+
 ## Executive overview
 Still the largest single entry route for CS freshers, but it no longer turns revenue into fresher seats. Fresher intake fell about **60–80% from FY22 to FY24–FY25** (TCS, Infosys, Wipro and HCLTech: 227,000 in FY22 to 83,244 in FY26) and has stayed flat at that lower level; entry pay has been about ₹3–3.6 lakh since 2007–08.
 

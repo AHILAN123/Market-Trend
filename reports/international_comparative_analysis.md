@@ -1,5 +1,7 @@
 # International comparative analysis
 
+*This is a detailed report. For the short version, read the [5-minute explanation](../explanation.md) or the [one-page summary](executive_synthesis.md).*
+
 *India vs the US, UK, Germany, Singapore, Poland and Asian competitors. All pay comparisons carry the **PPP caveats** in section 3.*
 
 ## Bottom line

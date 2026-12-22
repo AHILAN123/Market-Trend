@@ -1,5 +1,11 @@
 # Education and EdTech
 
+> **In plain words.** The clearest boom and bust of all. Funding went from $4.7bn in 2021 to about $283M in 2023, and Byju's shrank from about 50,000 staff through repeated cuts. The companies that survived mostly employ teachers and sales staff.
+>
+> **Can a fresher get in?** Low. The sales and operations jobs that took many graduates in 2020–21 have largely gone too.
+>
+> **Our view.** If an offer from an education startup is really a sales job, judge it as one.
+
 ## Executive overview
 The clearest boom-and-bust. EdTech funding went from **$4.7bn (2021) to ~$283M (2023)**; Byju's fell from a peak of ~50,000 staff through repeated cuts. The sector absorbed many CS graduates into sales, ops and product roles in 2020–21; since 2023 it offers few engineering openings.
 

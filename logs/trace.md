@@ -254,3 +254,9 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - The 5-minute explanation was rewritten in plainer words, with a word list and two charts.
 - Four sector pages listed gaps we had already filled: startup funding for 2014-2020, startup layoffs for 2025 and 2026, the fresher share of GCC hiring, and pay on the premium IT tracks. They now give the numbers.
 - The limitations page said no weights are given to the 2027 scenarios. The forecast report does give them (30, 55 and 15%), so the page now says they are our judgement.
+
+## 2026-12-22: sector pages and a one-page summary in plain words
+- All 21 sector pages now open with a short box: what is going on, whether a fresher can get in, and our view. The words avoid the industry's abbreviations. A test checks that every number in a box is also on its page, that the rating matches the index, and that the jargon stays out.
+- The sector index was rewritten as one table in plain words, easiest sectors first. The sector chart and the student tool now read their wording from it, so the three cannot disagree. No rating changed.
+- `reports/executive_synthesis.md` is now a one-page summary. Each long report says at the top where the short versions are.
+- **Mistake corrected.** The limitations page pointed to a file that does not exist (`data/processed/india_world_panel.csv`). The file is `data/raw/india/india_world_panel.csv`. A test now checks that files named on the main pages exist.

@@ -1,5 +1,11 @@
 # Startups and product companies
 
+> **In plain words.** Money for Indian startups peaked at $42bn in 2021, fell to about $10bn in 2023 and has stayed at $10–12bn. In 2026 there was a little more money but 38% fewer deals, so fewer young companies are hiring.
+>
+> **Can a fresher get in?** Low-medium. Small batches, mostly from top colleges. The big education and gaming employers have largely gone.
+>
+> **Our view.** You learn fast, and you can lose the job fast. Before you join, ask how many months of money the company has left.
+
 ## Executive overview
 The most volatile entry route. Indian startup funding fell from **$42bn (2021) to ~$10bn (2023)** and has stayed at $10–12bn since, even when rates fell. In 2026 dollar value rose but deal counts fell 38% and seed fell 37%: fewer young companies hiring at scale.
 

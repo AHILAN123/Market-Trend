@@ -1,5 +1,11 @@
 # Healthcare, pharma and biotech (health-tech, ABDM, pharma/health GCCs)
 
+> **In plain words.** Global drug and health companies are opening tech offices in India, which now employ about 2.22 lakh people. But 93% of their openings are for experienced people. Health startups get far less money than in 2021.
+>
+> **Can a fresher get in?** Low-medium. The usual way in is an IT firm that works for drug companies, or one of the few graduate programmes.
+>
+> **Our view.** Better as a second step than a first. Knowing how health data and privacy work will help you get there.
+
 ## Executive overview
 Computing demand has moved from venture-funded health-tech startups to **multinational pharma and health GCCs** and to government digital-health infrastructure (ABDM). Healthcare GCCs employ about **2.22 lakh** people, but **93% of their demand is for experienced talent**.
 

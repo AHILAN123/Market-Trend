@@ -10,8 +10,8 @@ Every release states its **data cut-off date**. Each forecast is frozen at relea
 ## [1.0.0] – 2026-12-22 (data cut-off: 22 Dec 2026)
 First public release.
 - 16,230 sourced observations (2,274 series, 998 sources graded A–D) covering 2010–2026; about 11,000 are official India-and-world comparison statistics. The public dataset holds 15,574, because some third-party series cannot be redistributed
-- 20 research notes, a full report and 7 companion reports (history 2010–20, present 2020–26, 2027 forecast, global context, transmission, international comparison, executive synthesis)
-- 21 sector one-pagers in a five-part structure, with fresher-accessibility ratings
+- 20 research notes, a full report and 7 companion reports (history 2010–20, present 2020–26, 2027 forecast, global context, transmission, international comparison, one-page summary)
+- 21 sector pages, each opening with a short box in plain words: what is going on, whether a fresher can get in, and our view
 - Reproducible Python pipeline: datasets, structural-break tests, exploratory econometrics, 2027 scenarios with rolling-origin backtests, 45 charts, about 300 tests
 - Evaluations: a plain-language guide, quality scorecard (3.1/5), source coverage, data and model quality, contradictions register (23 items), limitations, open questions
 - Questions folder: 189 questions people ask online, in 19 topics, each with a 1-2 line answer from the data and one line of opinion

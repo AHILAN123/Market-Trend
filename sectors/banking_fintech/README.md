@@ -1,5 +1,11 @@
 # Banking, financial services, fintech and quant/HFT
 
+> **In plain words.** Global banks run big tech offices in India. Together they are probably the largest employer of CS freshers after the IT firms. Payment startups shrank after 2021. Trading firms pay the most of all, but each takes only tens of people, nearly all from IITs.
+>
+> **Can a fresher get in?** Medium-high at the tech offices of global banks, mostly for well-known colleges. Low at government banks. Very low at trading firms.
+>
+> **Our view.** The first place we would look after IT services. Learn how payments or risk work, and you will have something to talk about in the interview.
+
 ## Executive overview
 BFSI is probably the **most important non-IT-services employer of CS freshers by volume**, mainly through BFSI GCCs (the largest GCC segment). Fintech startups shrank after 2021. Quant/HFT pays the most of any campus recruiter but hires tens per firm, almost all at IITs.
 

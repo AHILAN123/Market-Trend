@@ -1,5 +1,11 @@
 # Artificial intelligence (AI roles, AI startups, IndiaAI, model labs)
 
+> **In plain words.** Job ads for AI grew 29% in 2026, faster than for any other kind of work, but most ask for experience. The companies that build AI models hire few people, mostly with research backgrounds.
+>
+> **Can a fresher get in?** Low-medium. The real opening is a normal software job where you work with AI.
+>
+> **Our view.** Don't wait for a job with AI in its title. Join a software team and be the one who uses it well.
+
 ## Executive overview
 AI/ML is the fastest-growing job family in India (**Naukri AI/ML hiring +29% in 2026, +81% since 2024**), but demand is "heavily skewed towards experienced professionals". The real fresher channel is **AI-augmented software engineering across all sectors**, not the AI sector itself. Data centres are covered in `../emerging/`.
 

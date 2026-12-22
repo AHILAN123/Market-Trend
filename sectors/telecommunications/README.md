@@ -1,5 +1,11 @@
 # Telecommunications (4G/5G, network software, 6G)
 
+> **In plain words.** The rush to build 5G is over. Staff at Jio's digital arm fell 21% in FY26, and most telecom jobs are field work.
+>
+> **Can a fresher get in?** Low-medium. There are a few roles in AI, cloud, security and network software.
+>
+> **Our view.** Come here because you like networks, not for the number of jobs.
+
 ## Executive overview
 Telecom hiring is cyclical and mostly blue-collar or field work. The 5G build-out burst has **cooled**; Jio's digital-services headcount fell 21% in FY26. The CS-relevant slice is AI, cloud, cyber, data-centre and network-automation roles at operators and telecom R&D centres.
 

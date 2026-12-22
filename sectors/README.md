@@ -1,29 +1,33 @@
-# Sector index: where can a fresh Indian CS graduate get hired?
+# Where can a new CS graduate get hired? 21 sectors compared
 
-One row per sector. "Accessibility" is for a median fresh BTech CS graduate and is analyst judgement based on cited evidence. "2027 base case" is a **forecast** (main report, ~55% weight). Ratings use the definitions in each sector file.
+The rating is our judgement, based on the evidence on each page, for a typical new BTech computer science graduate. It is not a measurement, and it is not your personal odds. Each page starts with a short box in plain words.
 
-| Sector | CS fresher accessibility | 2026 direction | 2027 base case (forecast) | Confidence | Link |
+![How easily a fresher gets in, by sector](../visualizations/sectoral/sector_chances.png)
+
+| Sector | Can a fresher get in? | What happened in 2026 | Most likely in 2027 (forecast) | How sure we are | Page |
 |---|---|---|---|---|---|
-| IT services | High volume, low pay | Flat at a low level (intake −60–80% vs FY22) | Top-five fresher intake 60–85k; pay flat | HIGH (direction) | [it_services](it_services/README.md) |
-| GCCs | Medium (experience-weighted) | Up, slowing (demand −3.5% in Q2 FY27) | Headcount +8–12% | MODERATE | [gcc](gcc/README.md) |
-| Consulting / Big 4 | Medium-high | Mixed (Accenture cuts; campus drives continue) | Roughly flat intake; tilt to AI, cyber, DPDP | LOW | [consulting](consulting/README.md) |
-| Banking, fintech, quant/HFT | Medium-high (BFSI GCCs); very low (quant) | Up in BFSI GCCs; fintech flat | BFSI GCCs grow in the GCC band; fintech flat | MODERATE | [banking_fintech](banking_fintech/README.md) |
-| Cybersecurity | Moderate (L1 SOC) | Up, but shortages easing | DPDP (13 May 2027) lifts mostly experienced hiring | MODERATE | [cybersecurity](cybersecurity/README.md) |
-| Artificial intelligence | Low to moderate | Up strongly (AI/ML +29%) | AI/ML postings +15–30%, experience-weighted | MODERATE | [artificial_intelligence](artificial_intelligence/README.md) |
-| Startups / product | Medium-low | Value +7%, deals −38% | Funding $10–13bn; selective hiring | MODERATE | [startups](startups/README.md) |
-| Automotive, EV, ER&D | Medium | Mixed (ER&D firms cautious; auto postings +16%) | Modest growth via OEM GCCs | MODERATE | [automotive_ev](automotive_ev/README.md) |
-| Healthcare / pharma | Moderate to low | Up in GCCs (93% experienced demand) | GCC growth; freshers via vendors | MODERATE | [healthcare](healthcare/README.md) |
-| Logistics | Moderate | Up modestly (global logistics GCCs) | Steady GCC growth | LOW | [logistics](logistics/README.md) |
-| Retail / e-commerce | Moderate (tier-1 only) | Lean; recurring cuts | Small SDE-1 cohorts; flat | LOW | [retail_ecommerce](retail_ecommerce/README.md) |
-| Semiconductors | Low-medium (ECE-skewed) | Capex up; design hiring −22% | Design demand stabilises; few fresher roles | MODERATE | [semiconductors](semiconductors/README.md) |
-| Telecommunications | Low-medium | Down (Jio −21% FY26) | Flat; small AI/cloud growth | LOW | [telecommunications](telecommunications/README.md) |
-| Government / DPI | Low (direct); moderate (via vendors) | Flat (NIC 153 posts) | A few hundred direct posts | MODERATE | [government_digital](government_digital/README.md) |
-| Manufacturing | Low (via vendors) | Blue-collar up; CS flat | Slow CS growth via vendors | LOW | [manufacturing](manufacturing/README.md) |
-| Energy / renewables | Low | Physical rollout up; CS unmeasured | Small vendor-side growth | LOW | [energy](energy/README.md) |
-| Education / EdTech | Low | Down (funding ~10–15% of 2021 peak) | Small tech teams at survivors | MODERATE | [education_edtech](education_edtech/README.md) |
-| Media / gaming | Low | Down (RMG ban, Aug 2025) | Small, portfolio-based hiring | MODERATE | [media_gaming](media_gaming/README.md) |
-| Agriculture / agritech | Low | Down; tentative revival talk | Flat | LOW | [agriculture](agriculture/README.md) |
-| Defence, aerospace, space | Very low by volume | Up from small base; ISRO CS posts 44 → 21 | Well under a few thousand CS-fresher roles | MODERATE | [defence_aerospace_space](defence_aerospace_space/README.md) |
-| Emerging (data centres, climate, quantum) | Low | Capacity and funding up; jobs lean | DC capacity rises; few CS roles | LOW / INSUFFICIENT | [emerging](emerging/README.md) |
+| IT services | High: most seats by far, low pay | Flat, 60–80% below FY22 | The top five firms take 60,000–85,000 freshers. Pay flat | HIGH (direction) | [open](it_services/README.md) |
+| Consulting (Accenture, Big 4) | Medium-high: big campus drives still run | Mixed. Accenture cut staff, campus drives went on | About as many freshers as now. More AI, security and privacy work | LOW | [open](consulting/README.md) |
+| Banking, payments, trading firms | Medium-high: at banks, rarely at trading firms | Banks' offices grew, payment startups were flat | The same again | MODERATE | [open](banking_fintech/README.md) |
+| Global companies' India offices (GCCs) | Medium: mostly want experience | Grew, but demand dipped 3.5% in July to September | Staff up 8–12% | MODERATE | [open](gcc/README.md) |
+| Cybersecurity | Medium: start in security monitoring | Grew, while the shortage of people eased | The privacy law of 13 May 2027 adds jobs, mostly for experienced people | MODERATE | [open](cybersecurity/README.md) |
+| Cars and electric vehicles | Medium: drives are shared with other branches | Mixed. Job ads up 16% in October and November, engineering firms cautious | Modest growth at car makers' own offices | MODERATE | [open](automotive_ev/README.md) |
+| Logistics | Medium: small, growing slowly | Grew modestly | Steady growth | LOW | [open](logistics/README.md) |
+| Online shopping | Medium: top colleges only | Lean, with more staff cuts | Small batches from top colleges. Flat | LOW | [open](retail_ecommerce/README.md) |
+| Artificial intelligence | Low-medium: most ads want experience | Grew fast. Job ads up 29% | Ads up another 15–30%, still mostly for experienced people | MODERATE | [open](artificial_intelligence/README.md) |
+| Startups | Low-medium: fewer deals, choosy hiring | Money up 7%, number of deals down 38% | $10–13bn raised. Careful hiring | MODERATE | [open](startups/README.md) |
+| Healthcare and pharma | Low-medium: mostly want experience | Grew, with 93% of demand for experienced people | More growth. Freshers come in through IT firms | MODERATE | [open](healthcare/README.md) |
+| Chips (semiconductors) | Low-medium: mostly for electronics students | Money poured in. Design openings had fallen 22% by mid-2025 | Openings stop falling. Few are for freshers | MODERATE | [open](semiconductors/README.md) |
+| Telecom | Low-medium: small, mostly field work | Shrank. Jio's digital staff down 21% in FY26 | Flat, with a few AI and cloud roles | LOW | [open](telecommunications/README.md) |
+| Government tech | Low: a few hundred posts, by exam | Flat. The main IT agency advertised 153 posts | A few hundred posts | MODERATE | [open](government_digital/README.md) |
+| Factories (manufacturing) | Low: work comes through IT firms | Factory jobs up, CS jobs flat | Slow growth, through IT firms | LOW | [open](manufacturing/README.md) |
+| Energy | Low: work comes through IT firms | More meters and solar. CS jobs are not counted | Small growth at meter companies and IT firms | LOW | [open](energy/README.md) |
+| Education startups (EdTech) | Low: shrinking | Shrank. Funding is far below its 2021 peak | Small tech teams at the survivors | MODERATE | [open](education_edtech/README.md) |
+| Media and games | Low: studios want to see games you made | Shrank, after real-money games were banned in August 2025 | Small hiring, based on what you have built | MODERATE | [open](media_gaming/README.md) |
+| Farm tech | Low: very few openings | Shrank, with some talk of a revival | Flat | LOW | [open](agriculture/README.md) |
+| Data centres, climate tech, quantum | Low: big money, few jobs | More money and more buildings, few jobs | More data centres, few CS jobs | LOW / INSUFFICIENT | [open](emerging/README.md) |
+| Defence and space | Very low: very few posts | Grew from a small base. CS posts at ISRO fell from 44 to 21 | Well under a few thousand jobs for CS freshers in the whole country | MODERATE | [open](defence_aerospace_space/README.md) |
 
-**How to read this:** the sectors that grew fastest in output (DPI, data centres, quick commerce, semiconductors capex) create the fewest CS-fresher jobs per unit of growth. No sector outside IT services and GCCs is large enough to absorb the fall in IT-services fresher intake by itself. See the main report: [`reports/full_report_2010_2027.md`](../reports/full_report_2010_2027.md).
+**What stands out.** The sectors that grow fastest in the news (digital payments, data centres, quick delivery, chips) create the fewest jobs for CS freshers. Outside IT services and GCCs, no sector is big enough to make up for the fresher jobs that IT services cut. [The full report](../reports/full_report_2010_2027.md) has the detail.
+
+*A GCC is a global company's own office in India. FY26 runs from April 2025 to March 2026. HIGH, MODERATE and LOW are explained in [how to judge this project](../evaluations/README.md#3-confidence-how-sure-are-we-of-each-finding).*

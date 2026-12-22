@@ -616,33 +616,8 @@ def ch_geo(df):
            "The three shares use different bases (count, workforce, leasing) and are not additive. Grade-C aggregator; indicative only.", "21")
 
 
-SECTOR_WORDS = {  # sector in sectors/README.md: (plain name, the one thing to know)
-    "IT services": ("IT services", "most seats by far, low pay"),
-    "GCCs": ("Global companies' India offices (GCCs)", "mostly want experience"),
-    "Consulting / Big 4": ("Consulting", "hiring roughly flat"),
-    "Banking, fintech, quant/HFT": ("Banks' tech centres", "growing; trading firms take very few"),
-    "Cybersecurity": ("Cybersecurity", "start in security monitoring"),
-    "Artificial intelligence": ("AI", "most job ads want experience"),
-    "Startups / product": ("Startups", "fewer deals, choosy hiring"),
-    "Automotive, EV, ER&D": ("Cars and EVs", "engineering firms are cautious"),
-    "Healthcare / pharma": ("Healthcare and pharma", "mostly want experience"),
-    "Logistics": ("Logistics", "growing slowly"),
-    "Retail / e-commerce": ("Online shopping", "top colleges only"),
-    "Semiconductors": ("Chips", "mostly for electronics students"),
-    "Telecommunications": ("Telecom", "shrinking"),
-    "Government / DPI": ("Government tech jobs", "a few hundred posts"),
-    "Manufacturing": ("Factories", "work comes through IT firms"),
-    "Energy / renewables": ("Energy", "work comes through IT firms"),
-    "Education / EdTech": ("EdTech", "shrinking"),
-    "Media / gaming": ("Media and games", "money games were banned in 2025"),
-    "Agriculture / agritech": ("Farm tech", "shrinking"),
-    "Defence, aerospace, space": ("Defence and space", "very few posts"),
-    "Emerging (data centres, climate, quantum)": ("Data centres, climate, quantum", "big money, few jobs"),
-}
-
-
 def sector_level(rating: str) -> int:
-    """'Medium-high (BFSI GCCs); ...' -> 5, on a scale from 1 (very low) to 6 (high)."""
+    """'Medium-high: big campus drives still run' -> 5, on a scale from 1 (very low) to 6 (high)."""
     r = rating.lower()
     for words, level in ((("high",), 6), (("medium-high",), 5), (("medium-low", "low-medium", "low to moderate", "moderate to low"), 3),
                          (("very low",), 1), (("low",), 2), (("medium", "moderate"), 4)):
@@ -652,11 +627,10 @@ def sector_level(rating: str) -> int:
 
 
 def ch_sector_chances():
-    """Our rating of how easily a fresher gets in, read from the table in sectors/README.md."""
+    """Our rating of how easily a fresher gets in, read from the table in sectors/README.md ("Medium: the one thing to know")."""
     rows = [[c.strip() for c in l.strip("|\n").split("|")] for l in (VIS.parent / "sectors" / "README.md").read_text(encoding="utf-8").splitlines()
             if l.startswith("|") and "README.md)" in l]
-    assert {r[0] for r in rows} == set(SECTOR_WORDS), "sectors/README.md and SECTOR_WORDS name different sectors"
-    d = sorted(((sector_level(r[1]), *SECTOR_WORDS[r[0]]) for r in rows), key=lambda t: -t[0])
+    d = sorted(((sector_level(r[1]), r[0], r[1].split(": ", 1)[1]) for r in rows), key=lambda t: -t[0])
     fig, ax = plt.subplots(figsize=(9, 7.2))
     for i, (level, _, note) in enumerate(d):
         ax.barh(i, level, 0.62, color=S[0])

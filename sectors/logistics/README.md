@@ -1,5 +1,11 @@
 # Logistics and transportation
 
+> **In plain words.** Shipping giants such as Maersk, FedEx, DHL and UPS run tech offices in India, and these are growing. Indian delivery companies are large, but most of their staff move parcels.
+>
+> **Can a fresher get in?** Medium. Some of these offices are said to run graduate programmes, which we could not confirm. Much of the hiring is of experienced people.
+>
+> **Our view.** Steady work that is easy to overlook. Put Maersk and FedEx on your list next to the famous names.
+
 ## Executive overview
 Computing demand comes from two places: domestic logistics-tech firms (large total headcount, mostly operations) and, increasingly, **global logistics GCCs** (Maersk, FedEx, DHL, UPS). The GCCs are a steadier source of software roles than startups, though they often hire laterally.
 

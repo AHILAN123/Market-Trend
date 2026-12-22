@@ -1,5 +1,11 @@
 # Defence, aerospace and space (ISRO, IN-SPACe startups, DRDO, iDEX)
 
+> **In plain words.** Space startups went from about 1 in 2014 to about 440 in 2026, and defence output is at a record. But few of the jobs are for CS: ISRO's 2026 notice had 21 CS posts and 99 for electronics.
+>
+> **Can a fresher get in?** Very low. A few posts, mostly through exams.
+>
+> **Our view.** If this is your dream, sit the exam every year, but look for a normal job at the same time.
+
 ## Executive overview
 Fast growth from a small base: space startups went from ~1 (2014) to ~440 (Aug 2026) and defence production hit a record ₹1.78 lakh crore in FY26. But **direct entry for CS freshers is tiny**: ISRO's 2026 notice had **21 CS posts vs 99 electronics**, down from 44 CS posts in 2025.
 

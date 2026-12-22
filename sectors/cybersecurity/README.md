@@ -1,5 +1,11 @@
 # Cybersecurity (industry and occupation)
 
+> **In plain words.** Attacks are rising fast: 29.4 lakh incidents in 2025, up from 11.6 lakh in 2020. A privacy law with heavy fines takes full effect on 13 May 2027. But companies are short of skills more than of people.
+>
+> **Can a fresher get in?** Medium. The usual way in is a junior security monitoring job (SOC) at a security company or an IT firm. Some of that work is being automated.
+>
+> **Our view.** Worth it if you enjoy it. Build a home lab and write up what you find before you pay for certificates.
+
 ## Executive overview
 Threat pressure is rising fast (CERT-In incidents **11.6 lakh in 2020 → 29.4 lakh in 2025**) and DPDP core obligations start **13 May 2027**. But the "talent gap" is now a **skills gap, not a headcount gap**: Indian staffing shortages eased in 2025 and employers want hands-on experience.
 

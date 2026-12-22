@@ -1,5 +1,7 @@
 # Forecast report: Indian CS fresher market to 31 December 2027
 
+*This is a detailed report. For the short version, read the [5-minute explanation](../explanation.md) or the [one-page summary](executive_synthesis.md).*
+
 > **Everything in this report is a FORECAST made on 18 December 2026.** Scenario bands are this project's own construction from cited inputs; probability weights are analyst judgement, not model outputs. Numbers match the main report (`reports/full_report_2010_2027.md`).
 
 ## Bottom line (forecast)

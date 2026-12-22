@@ -1,5 +1,11 @@
 # Semiconductors and electronics (VLSI design, verification, EDA, fabs, OSAT)
 
+> **In plain words.** India is putting huge sums into chips, and the first ones have been made here. But openings at chip design offices fell 22% in a year, and factory jobs go mostly to technicians and electronics engineers.
+>
+> **Can a fresher get in?** Low-medium. About 35% of design-office hiring is for software: testing tools, firmware and design software.
+>
+> **Our view.** If you study CS, aim at the software side of chips. The big job numbers in the news are mostly for other branches.
+
 ## Executive overview
 Huge policy capital and the first "made in India" chips, but **design-GCC hiring fell 22% year on year** and fab/OSAT jobs are mostly for technicians and ECE/EEE graduates. The CS-accessible slice is system/application software, verification tooling, EDA software and post-silicon validation, about **35% of design-GCC recruitment**.
 

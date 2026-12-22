@@ -1,5 +1,11 @@
 # Consulting and professional services (Accenture, Big 4)
 
+> **In plain words.** Accenture, Deloitte, EY, KPMG and PwC hire CS graduates in large numbers. The totals are shrinking along with IT services, and the work is moving to AI, security, cloud and privacy.
+>
+> **Can a fresher get in?** Medium-high. Big campus drives still run. Pay on the mass tracks is about ₹3–4 lakh.
+>
+> **Our view.** A good fit if you can code and also explain things to people who can't.
+
 ## Executive overview
 Among the largest absorbers of CS graduates outside the Indian IT majors, and still running **mass campus programmes**. Volumes are shrinking with the IT-services cycle, and the work mix is moving to AI-augmented delivery, cyber, cloud, data and privacy advisory.
 

@@ -199,14 +199,15 @@ def build_sectors() -> list[dict]:
         title = plain(body.splitlines()[0].lstrip("# "))
         overview = plain(section(body, r"Executive overview"))
         fa = section(body, r"Fresher accessibility")
+        # The one-line reason is the page's own plain-words answer, without its rating word.
+        box = re.search(r"^> \*\*Can a fresher get in\?\*\* (.+)$", body, re.M)
+        if not box:
+            _errors.append(f"no 'Can a fresher get in?' line in {rel}")
         # Drop the leading bold rating word (e.g. "**MODERATE.**"); the index table already gives it.
         conf_detail = plain(re.sub(r"^\*\*[^*]+\*\*\s*", "", section(body, r"Confidence")))
         level, word = rating_level(access)
         fa_plain = plain(fa)
-        bold = re.match(r"\*\*(.+?)\*\*\s*(.*)", fa, re.S)
-        rest = plain(bold.group(2)) if bold else ""
-        # Use the text after the bold rating only when it stands as its own sentence.
-        reason = rest if rest[:1].isupper() else fa_plain
+        reason = plain(box.group(1)).split(". ", 1)[-1] if box and re.match(r"[\w-]+( \w+)?\. ", box.group(1)) else plain(box.group(1)) if box else fa_plain
         item = {
             "key": key,
             "name": name,
@@ -237,10 +238,10 @@ def build_sectors() -> list[dict]:
         if key == RETAIL_LOW_FOR_OTHERS:
             item["level_by_tier"] = {"t1": 4, "t2": 2, "t3": 2, "t4": 2}
         if key == "banking_fintech":
-            item["sub_note"] = "Quant/HFT inside this sector is rated very low (IIT-centric)."
+            item["sub_note"] = "Trading firms inside this sector are rated very low: they hire almost only at IITs."
             verify(rel, "**very low** for quant/HFT (IIT-centric)")
         sectors.append(item)
-    verify("sectors/README.md", "is analyst judgement based on cited evidence")
+    verify("sectors/README.md", "The rating is our judgement, based on the evidence on each page")
     return sectors
 
 
@@ -377,7 +378,7 @@ def build_branches() -> list[dict]:
         {"id": "cse", "label": "CSE or IT", "related": ["it_services", "gcc", "banking_fintech", "consulting"],
          "points": [
              {"text": "The sector ratings on this page were made for a median fresh BTech CS graduate, so they apply most directly to you.",
-              "src": src("Sector index", None, "sectors/README.md", "\"Accessibility\" is for a median fresh BTech CS graduate")},
+              "src": src("Sector index", None, "sectors/README.md", "for a typical new BTech computer science graduate")},
              {"text": "Competition is large: 3,90,245 of 12.53 lakh BTech entrants in 2024-25 chose CS and allied branches, and computer engineering graduates are heading for about 4.4 lakh in 2026-27, up from 2.62 lakh in 2023-24 (forecast).",
               "src": src("EducationPost; AISHE; project estimate", edp, FULL, "3,90,245 of 12.53 lakh BTech entrants (about 31%)", "C", also=(FCST,))},
          ]},

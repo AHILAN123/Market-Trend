@@ -156,7 +156,7 @@ good = load("observations", grades="A,B")   # only the stronger sources
 |---|---|
 | [Questions/](Questions/) | 189 real questions in 19 topics, short answers, and links to where each was asked |
 | [dataset_release/](dataset_release/) | The open dataset |
-| [reports/](reports/) | [Full report](reports/full_report_2010_2027.md), one-page summary, history, present, 2027 forecast, global context |
+| [reports/](reports/) | [One-page summary](reports/executive_synthesis.md), [full report](reports/full_report_2010_2027.md), history, present, 2027 forecast, global context |
 | [sectors/](sectors/README.md) | One page for each of 21 sectors |
 | [evaluations/](evaluations/README.md) | Quality scores, forecast tests, conflicts, limitations |
 | [visualizations/](visualizations/) | 45 charts as PNG and SVG |

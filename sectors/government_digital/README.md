@@ -1,5 +1,11 @@
 # Government and digital public infrastructure (Aadhaar, UPI, DigiLocker, ONDC, NIC, GeM)
 
+> **In plain words.** Aadhaar, UPI and DigiLocker work at a huge scale, but the government hires few people to build them. Its main IT agency, NIC, advertised 153 posts in 2026. Most of the jobs around these systems are at banks, payment firms and IT companies.
+>
+> **Can a fresher get in?** Low for government posts, which come through exams. Medium at the private firms around them.
+>
+> **Our view.** Prepare for the exam only if you want the job for itself, and keep applying elsewhere. The 2022 NIC drive was cancelled after the results came out.
+
 ## Executive overview
 India's DPI runs at enormous scale (UPI ~228bn transactions in 2025), yet **direct government tech hiring is tiny**: NIC advertised 153 scientist posts in 2026. DPI creates jobs mostly *indirectly*, in banks, fintechs and IT vendors, and no official count of those jobs exists.
 

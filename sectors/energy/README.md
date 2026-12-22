@@ -1,5 +1,11 @@
 # Energy and renewables (smart meters, grid digitalisation, renewable analytics)
 
+> **In plain words.** India has installed about 5.4 crore smart meters, and renewable energy added about 6.5 lakh jobs between FY23 and FY26. Nearly all of those jobs are building and running equipment.
+>
+> **Can a fresher get in?** Low. Software jobs sit with a few meter companies and IT firms, and nobody counts them.
+>
+> **Our view.** A good cause with few CS seats today. Data and billing software are the way in.
+
 ## Executive overview
 Grid digitalisation is large in physical terms (about **5.4 crore smart meters** installed by January 2026), and renewables added about 6.5 lakh FTE jobs in FY23–FY26. But the jobs are overwhelmingly installation, construction and O&M. Software and analytics roles sit with a few metering vendors and IT firms, and their numbers are **unquantified**.
 

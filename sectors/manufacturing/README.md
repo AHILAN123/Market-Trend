@@ -1,5 +1,11 @@
 # Manufacturing and industrial automation (PLI electronics, Apple supply chain, Industry 4.0)
 
+> **In plain words.** Electronics factories have created more than 1.85 lakh jobs under one government scheme, nearly all on the factory floor. IT firms write much of the software these factories use.
+>
+> **Can a fresher get in?** Low. The realistic way in is an IT or industrial software company that serves manufacturers.
+>
+> **Our view.** If you like machines, look at car software first. It has far more room for CS.
+
 ## Executive overview
 PLI-driven electronics manufacturing created **large blue-collar job growth**, but computing roles (MES, IIoT, automation, data) are a small, unmeasured share. CS graduates mostly reach factory digitalisation **indirectly**, through IT services, ER&D firms and industrial-software vendors.
 
