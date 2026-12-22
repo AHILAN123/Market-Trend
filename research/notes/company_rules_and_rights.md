@@ -29,7 +29,7 @@ So an open backlog blocks you at TCS and Accenture, but a cleared one is not men
 | Digital | Rs 7.09-7.30 lakh | Rs 7.39-7.60 lakh |
 | Prime | Rs 9.09-9.30 lakh | Rs 11.59-11.80 lakh |
 
-These are for under a year of experience. **Correction:** we used to give Prime as Rs 11 lakh, from a press report. That is closer to the postgraduate rate. — [TCS](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring)
+These are for under a year of experience. By our subtraction, a postgraduate degree adds Rs 20,000 a year on Ninja, Rs 30,000 on Digital and Rs 2.5 lakh on Prime. **Correction:** we used to give Prime as Rs 11 lakh, from a press report. That is closer to the postgraduate rate. — [TCS](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring)
 
 ## 3. The bench, notice periods and background checks
 
@@ -49,14 +49,19 @@ In force since 21 November 2025 (A). — [PIB, 21 November 2025](https://www.pib
 
 - A written appointment letter for every employee, with the job, pay and benefits.
 - IT staff must be paid by the 7th of the next month. Only deductions allowed by law can be made.
-- Equal pay for equal work. Women can work nights if they agree and the employer provides safe transport.
+- Equal pay for equal work. Women can work nights if they agree in writing and the employer provides safe transport.
 - A complaints committee at any workplace with 20 or more people.
 - A free health check every year.
-- The government's list for IT staff does not mention overtime pay. Double pay for overtime is listed for other kinds of work.
+- **Overtime.** The ministry's October 2026 answers say the law sets 8 hours a day and 48 hours a week, and that employees who work beyond normal hours get at least twice the normal rate. They say any employee "whose minimum rate of wages is fixed under the Code" qualifies. They have no line about software staff, and the government's December 2025 note for the IT sector does not mention overtime. We found nothing on whether IT firms pay it. — [Labour ministry FAQ, 25 October 2026](https://www.labour.gov.in/static/uploads/2026/11/da640b1558a315e81e22ce5ac12f463f.pdf), answers 43, 192, 196 and 214
+- **Leaving a job.** Your last pay is due within 2 working days, whether you resign or are removed (answers 51 and 68).
+- **Unpaid salary.** You have three years to file a claim (answer 60). The pay rules cover every employee, whatever they earn. — [PIB, 23 November 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2193095)
+- **Where to complain.** The ministry says workers can file claims for wages and illegal termination on its [Samadhan portal](https://samadhan.labour.gov.in/). — [PIB, 1 December 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2196927). We could not open the portal itself. Many private firms come under the state government, so your state's labour office may be the one that handles it.
+- **Fixed-term contracts.** Staff on them get the same benefits as permanent staff, and gratuity after one year (answers 75 and 76).
 
 ## 6. Paying for a job
 
 - **Don't.** TCS says it "does not ask candidates to deposit any money for job offers". The government's job portal says never to pay for a job. — [NCS](https://www.ncs.gov.in), [India Post warning on PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=1969732) (A)
+- **If you have already paid:** call 1930, the national cybercrime helpline, or report it at [cybercrime.gov.in](https://cybercrime.gov.in). By 30 June 2026 it had saved more than Rs 11,158 crore in over 32.80 lakh complaints about all kinds of online fraud. — [PIB](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2287674) (A)
 - Recent police cases: a fake job office in Dwarka, Delhi, in November 2026 ([ANI](https://aninews.in/news/national/general-news/delhi-police-bust-fake-job-racket-in-dwarka-main-accused-arrested-for-cheating-job-seekers20261122125522/)), and an Rs 8 crore racket in Shahdara, Delhi, with 14 arrests in May 2026 ([The420](https://the420.in/delhi-work-from-home-job-scam-cyber-police-arrests/)) (B/C).
 
 ## 7. Your college must publish its placements

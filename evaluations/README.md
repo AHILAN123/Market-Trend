@@ -28,7 +28,7 @@ These are our own scores, so be sceptical of them. The reason for each one is in
 | C | Ordinary press, staffing firms, data aggregators | 5% |
 | D | Blogs and community posts. Never used alone for a main finding | 0% |
 
-There are 16,211 data points from 995 sources. One catch: most grade A data is about the economy (GDP, prices, exports). The numbers about **fresher hiring** are mostly B and C, because nobody publishes an official count.
+There are 16,230 data points from 998 sources. One catch: most grade A data is about the economy (GDP, prices, exports). The numbers about **fresher hiring** are mostly B and C, because nobody publishes an official count.
 
 ![Source grades by topic](../visualizations/evals/source_grade_mix.png)
 

@@ -25,6 +25,31 @@ def test_internal_links_exist(doc):
     assert not missing, missing
 
 
+def anchors(doc: Path) -> set[str]:
+    """Places on a page that a link can point to: headings, the way GitHub names them, and ids written by hand."""
+    text = re.sub(r"(?ms)^```.*?^```", "", doc.read_text(encoding="utf-8"))
+    found = set(re.findall(r'<a (?:id|name)="([^"]+)"', text))
+    seen: dict[str, int] = {}
+    for h in re.findall(r"(?m)^#{1,6} +(.+?) *#* *$", text):
+        h = re.sub(r"<[^>]+>|[`*]", "", re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", h))
+        slug = re.sub(r"[^\w\- ]", "", h.lower()).replace(" ", "-")
+        n = seen.get(slug, 0)
+        seen[slug] = n + 1
+        found.add(f"{slug}-{n}" if n else slug)
+    return found
+
+
+@pytest.mark.parametrize("doc", DOCS, ids=lambda p: str(p.relative_to(ROOT)))
+def test_links_to_a_heading_land_on_one(doc):
+    missing = []
+    for target in LINK.findall(doc.read_text(encoding="utf-8")):
+        path, _, anchor = unquote(target).partition("#")
+        page = doc.parent / path if path else doc
+        if anchor and not re.match(r"(https?:|mailto:)", target) and page.suffix == ".md" and anchor not in anchors(page):
+            missing.append(target)
+    assert not missing, missing
+
+
 def test_readme_counts_match_the_data():
     text = (ROOT / "README.md").read_text(encoding="utf-8")
     points, sources = (int(x.replace(",", "")) for x in re.search(r"Based on ([\d,]+) data points from ([\d,]+) sources", text).groups())
@@ -32,6 +57,10 @@ def test_readme_counts_match_the_data():
     assert sources == len(pd.read_csv(ROOT / "research/source_registry/source_registry.csv"))
     score = pd.read_csv(ROOT / "evaluations/research_quality/scorecard_scores.csv")["score_1_to_5"].mean()
     conflicts = len(pd.read_csv(ROOT / "evaluations/contradictory_evidence_register.csv"))
+    questions = len(pd.read_csv(ROOT / "Questions/questions.csv"))
+    assert f"[{questions} questions people ask online]" in text and f"{questions} real questions" in text
+    assert f"{len(pd.read_csv(ROOT / 'visualizations/chart_index.csv'))} charts as PNG" in text
+    assert f"**{len(pd.read_csv(ROOT / 'dataset_release/observations.csv', low_memory=False)):,} published numbers" in text
     for name in ("README.md", "blog.md"):
         t = (ROOT / name).read_text(encoding="utf-8")
         assert f"{score:.1f} out of 5" in t, (name, round(score, 1))
@@ -76,9 +105,16 @@ def test_questions_page_is_built_from_checked_answers():
     import build_questions as b
     q = pd.read_csv(b.FOLDER / "questions.csv", dtype=str, keep_default_na=False)
     assert b.problems(q) == []
-    assert (b.FOLDER / "README.md").read_text(encoding="utf-8") == b.page(q)
-    wrong = q[q["evidence_file"] != ""].head(1).assign(answer="Exactly 987,654,321 freshers were hired.")
-    assert b.problems(wrong), "an invented number must be caught"
+    built = b.pages(q)
+    for name, text in built.items():
+        assert (b.FOLDER / name).read_text(encoding="utf-8") == text, f"{name} is out of date: run analysis/python/build_questions.py"
+    assert {p.name for p in b.FOLDER.glob("*.md")} == {*built, "how_collected.md"}, "a page with no topic, or a topic with no page"
+    how = (b.FOLDER / "how_collected.md").read_text(encoding="utf-8")
+    assert how == b.refresh(how, q)
+    for column in ("answer", "our_take"):
+        wrong = q.copy()
+        wrong.loc[wrong["evidence_file"].ne("").idxmax(), column] = "Exactly 987,654,321 freshers were hired."
+        assert len(b.problems(wrong)) == 1, f"an invented number in {column} must be caught"
 
 
 def test_blog_numbers_match_the_data():
@@ -89,3 +125,24 @@ def test_blog_numbers_match_the_data():
     assert b.problems(text) == []
     for right, wrong in (("**83 thousand**", "**38 thousand**"), ("33,380", "33,390"), ("[19]", "[29]"), ("(explanation.md)", "(explanations.md)")):
         assert b.problems(text.replace(right, wrong)), f"a mistake was not caught: {wrong}"
+
+
+def test_thinking_page_is_labelled_and_adds_up():
+    page = (ROOT / "thinking.md").read_text(encoding="utf-8")
+    assert "This page is opinion" in page[:200]
+    bets = pd.read_csv(ROOT / "data/forecasts/bets_2027.csv")
+    assert bets["chance_pct"].between(1, 99).all() and bets["check_with"].notna().all()
+    table = re.search(r"<!-- bets:start -->\n(.*?)\n<!-- bets:end -->", page, re.S).group(1).split("\n")[2:]
+    assert table == [f"| {b.id} | {b.prediction} | {b.chance_pct}% | {b.check_with} | {b.check_when} |" for b in bets.itertuples()]
+    jobs = pd.read_csv(ROOT / "data/processed/jobs_per_100_graduates.csv").set_index("fiscal_year")
+    per100 = jobs["jobs_per_100_graduates"]
+    grads = pd.read_csv(ROOT / "data/forecasts/cs_graduate_supply_forecast.csv").set_index("year_ending")["graduates"][2027]
+    hired = jobs["freshers_hired_top4"]["FY2027"]
+    as_fy25 = per100["FY2025"] / 100 * grads
+    scen = pd.read_csv(ROOT / "data/forecasts/scenarios_2027.csv")
+    it = scen[scen["indicator"].str.contains("Xpheno") & (scen["period"] == "FY2027") & (scen["scenario"] == "base")]["p50"].iloc[0]
+    for text in (f"{per100['FY2022']:.0f} freshers for every 100", f"In FY26 it was {per100['FY2026']:.0f}", f"about {per100['FY2027']:.0f} in FY27",
+                 f"about {hired / grads * 100:.0f} jobs per 100", f"{as_fy25 / 1e5:.2f} lakh freshers from the class of 2027",
+                 f"{(as_fy25 / hired - 1) * 100:.0f}% more than we expect", f"about {round(it, -3):,.0f} ([forecast]",
+                 f"{round(it, -3) + 150000:,.0f} jobs for about {grads:,.0f} people, or {(round(it, -3) + 150000) / grads * 100:.0f} in every 100"):
+        assert text in page, text

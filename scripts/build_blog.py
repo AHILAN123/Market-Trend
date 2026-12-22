@@ -87,7 +87,8 @@ def problems(text: str) -> list[str]:
     out += [f"reference [{n}] is listed but never used" for n in sorted(listed - used, key=int)]
     out += [f"missing file: {t}" for t in re.findall(r"\]\((?!https?:|#)([^)#]+)", text) if not (ROOT / t).exists()]
     # Every other number must appear somewhere in the repo's own pages (written in lakh, thousands or percent).
-    pages = ["README.md", "explanation.md", "docs/TIMELINE_AND_BREAKS.md", "Questions/README.md", "sectors/README.md", "reports/forecast_report_2027.md"]
+    pages = ["README.md", "explanation.md", "docs/TIMELINE_AND_BREAKS.md", "sectors/README.md", "reports/forecast_report_2027.md"]
+    pages += sorted(str(p.relative_to(ROOT)) for p in (ROOT / "Questions").glob("*.md"))
     known = set().union(*(numbers((ROOT / p).read_text(encoding="utf-8")) for p in pages))
     same = lambda n: {f"{float(n) * m:.10g}" for m in (1, 1000, 1e5)} | {f"{float(n) / 1e5:.10g}"}
     plain = re.sub(r"\[\d{1,2}\](?!\()|\]\([^)]*\)|^\d+\. |^#.*$", " ", body, flags=re.M)

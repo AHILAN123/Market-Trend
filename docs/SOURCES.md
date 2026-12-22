@@ -1,6 +1,6 @@
 # Where the numbers come from
 
-The project uses 995 sources. Each has a grade: **A** official or first-hand (290), **B** established research, industry bodies and major press (425), **C** weaker press, staffing firms and aggregators (263), **D** blogs and community posts (17). D sources are never used alone for a main finding.
+The project uses 998 sources. Each has a grade: **A** official or first-hand (290), **B** established research, industry bodies and major press (427), **C** weaker press, staffing firms and aggregators (264), **D** blogs and community posts (17). D sources are never used alone for a main finding.
 
 The most credible ones are listed here. The complete list, with links, is in [source_registry.csv](../research/source_registry/source_registry.csv).
 

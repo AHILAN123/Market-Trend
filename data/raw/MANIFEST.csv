@@ -1,7 +1,7 @@
 file,raw_path,source_path,route,rows,bytes,sha256,action,synced_on
-ai_and_india_jobs.csv,data/raw/india/ai_and_india_jobs.csv,data/raw/collection/ai_and_india_jobs.csv,india,27.0,11771,b82ea50ce3ed92a4a436ede2010e17f228c699c55eeccc78cfe89690f44efa3e,updated,2026-12-22
+ai_and_india_jobs.csv,data/raw/india/ai_and_india_jobs.csv,data/raw/collection/ai_and_india_jobs.csv,india,27.0,11771,b82ea50ce3ed92a4a436ede2010e17f228c699c55eeccc78cfe89690f44efa3e,unchanged,2026-12-22
 ai_automation.csv,data/raw/global/ai_automation.csv,data/raw/collection/ai_automation.csv,global,155.0,54938,01eb4af182fa474d10f42b8aff9df17b027e345e60f03d7d4f8803cbfd6db59b,unchanged,2026-12-22
-company_rules_and_pay.csv,data/raw/india/company_rules_and_pay.csv,data/raw/collection/company_rules_and_pay.csv,india,29.0,10673,0b7fd932f9a9eb35e76e7042010038cb035583f8cac3b95f191a7513ae6a9477,unchanged,2026-12-22
+company_rules_and_pay.csv,data/raw/india/company_rules_and_pay.csv,data/raw/collection/company_rules_and_pay.csv,india,35.0,13012,db23f74bcadd7e7d2fd0a87a49fd02ae0df6355edcf40276129fd4d486c260b5,unchanged,2026-12-22
 current_2026_outlook_2027.csv,data/raw/india/current_2026_outlook_2027.csv,data/raw/collection/current_2026_outlook_2027.csv,india,147.0,46949,5cc5350d7a8dc726f8af8487e7527e739c17b57b448fba85da5e4099081ec9e9,unchanged,2026-12-22
 firms_bigtech_gcc.csv,data/raw/india/firms_bigtech_gcc.csv,data/raw/collection/firms_bigtech_gcc.csv,india,116.0,44950,75d6865dec2c2ec56b1163ed76592786e09b1757fbcb032323998def8e1d242c,unchanged,2026-12-22
 firms_it_services.csv,data/raw/india/firms_it_services.csv,data/raw/collection/firms_it_services.csv,india,219.0,79558,ddcfb9497da826d59a347308601174686cc873b4f2e61246d680b0583fb5abd4,unchanged,2026-12-22
@@ -20,7 +20,7 @@ india_world_definitions.csv,data/raw/india/india_world_definitions.csv,data/raw/
 india_world_panel.csv,data/raw/india/india_world_panel.csv,data/raw/collection/india_world_panel.csv,india,11053.0,6183282,a3fc0d8caa6e565e585238c885cc8cc6c0d8cb71fa53284bc7e39b9d1c464c03,unchanged,2026-12-22
 india_world_panel_headline_wide.csv,data/raw/india/india_world_panel_headline_wide.csv,data/raw/collection/india_world_panel_headline_wide.csv,india,220.0,23381,a31315ce6374a797dca1a57767e2054962c9945584f4699db600839a6c851819,unchanged,2026-12-22
 international_comparisons.csv,data/raw/global/international_comparisons.csv,data/raw/collection/international_comparisons.csv,global,891.0,323296,8b99eed0b3249287039b7d3c39b6af773e610fbb6f1af72166c5818d2d025506,unchanged,2026-12-22
-job_ads_2026.csv,data/raw/india/job_ads_2026.csv,data/raw/collection/job_ads_2026.csv,india,32.0,10764,3af452d1725367924c1275f9d68b7f846ed8187bf0d14b4bc2acff431b9122ae,unchanged,2026-12-22
+job_ads_2026.csv,data/raw/india/job_ads_2026.csv,data/raw/collection/job_ads_2026.csv,india,40.0,14084,1e1eebf88aea806f6f080bc7e1a76a4b96ffe8817cc7515243006e41ae9caee3,unchanged,2026-12-22
 layoffs_aggregates.csv,data/raw/india/layoffs_aggregates.csv,data/raw/collection/layoffs_aggregates.csv,india,55.0,20483,06e1c4b13365608ac6b7c2fc9d1822870746aaed1d1d6f5eade40bd908251a37,unchanged,2026-12-22
 layoffs_events.csv,data/raw/india/layoffs_events.csv,data/raw/collection/layoffs_events.csv,india,99.0,37417,057a2dfdde23cdca58a4307577433713d06eae9b8564e086d63a4bdb26cd1095,unchanged,2026-12-22
 media_items_2026.csv,data/raw/india/media_items_2026.csv,data/raw/collection/media_items_2026.csv,india,130.0,52621,4a5fc50a579206c705280e5f0b30bf7891ec1a17e0dc3b21233cb039f2b7a02c,unchanged,2026-12-22
@@ -28,8 +28,8 @@ media_sweep_2026.csv,data/raw/india/media_sweep_2026.csv,data/raw/collection/med
 official_india_series.csv,data/raw/india/official_india_series.csv,data/raw/collection/official_india_series.csv,india,405.0,214596,9abe3b6dfa2b71c3fea43b0106ec2171a59ac90129d9a356e3e2fb84aedefa10,unchanged,2026-12-22
 sectors_consumer_public_ai.csv,data/raw/india/sectors_consumer_public_ai.csv,data/raw/collection/sectors_consumer_public_ai.csv,india,173.0,52544,c61a917a6d047d76c370d74619abf461a9035afd5a4075da04243189367d7f7d,unchanged,2026-12-22
 sectors_industrial_deeptech.csv,data/raw/india/sectors_industrial_deeptech.csv,data/raw/collection/sectors_industrial_deeptech.csv,india,114.0,42266,7ba68f920e6f9949812588a5c300898f6dab088cd85554301302eb4cfb78c1fc,unchanged,2026-12-22
-student_impact.csv,data/raw/india/student_impact.csv,data/raw/collection/student_impact.csv,india,92.0,36198,44ef1ad3ad2158686e565ef012f399a1baf2b40b6482406fa1c01f799b15cddb,unchanged,2026-12-22
-student_outcomes_2026.csv,data/raw/india/student_outcomes_2026.csv,data/raw/collection/student_outcomes_2026.csv,india,37.0,13323,da0216ff13c9b0da925ed242eb7400005f8d265e1602080b1c13951005f8f8fa,unchanged,2026-12-22
+student_impact.csv,data/raw/india/student_impact.csv,data/raw/collection/student_impact.csv,india,92.0,36273,4881b4a559cce7d49d1a9511ae7534f5d3e8a5a26b514e5c3c39ca0c1fff1f78,unchanged,2026-12-22
+student_outcomes_2026.csv,data/raw/india/student_outcomes_2026.csv,data/raw/collection/student_outcomes_2026.csv,india,42.0,15494,86a8db4913c8f9cb194a60d7e1a2556607741d7ca5819e3f93847eac773d041b,unchanged,2026-12-22
 vc_startup_funding.csv,data/raw/india/vc_startup_funding.csv,data/raw/collection/vc_startup_funding.csv,india,650.0,246777,b14c5dba50eefec3843c7875b5152a4f794c58205ad4f0bc0283542f8cb3aa4c,unchanged,2026-12-22
 INTDSRINM193N.csv,data/raw/global/api_cache/fred/INTDSRINM193N.csv,data/raw/collection/raw/fred/INTDSRINM193N.csv,global,,10712,d0040c355b9f60c83583d4ccf726c4e07372f4b22e826709c196a73b27a83011,unchanged,2026-12-22
 BX.GSR.CCIS.CD.json,data/raw/india/api_cache/worldbank_wdi/BX.GSR.CCIS.CD.json,data/raw/collection/raw/worldbank_wdi/BX.GSR.CCIS.CD.json,india,,3705,db598da9f448fee66d03904d177149fe5a6add027763320968e990d8512c23a2,unchanged,2026-12-22

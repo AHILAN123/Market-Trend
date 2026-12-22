@@ -20,7 +20,7 @@ I wanted to know where they went, with numbers and not vibes. This is what I fou
 
 > **In a hurry? Go straight to what you need:**
 >
-> - Got a question, like "is 3.5 LPA okay?" or "will AI replace freshers?" **[Go here: 132 questions people actually asked](Questions/README.md)**, mostly on Quora, each with a 1-2 line answer.
+> - Got a question, like "is 3.5 LPA okay?" or "will AI replace freshers?" **[Go here: 189 questions people actually asked](Questions/README.md)**, mostly on Quora, each with a 1-2 line answer.
 > - Want the whole thing in 5 minutes? **[Read the simple version](explanation.md)**.
 > - Don't believe me? Good. **[See how far you can trust this](evaluations/README.md)**.
 
@@ -43,6 +43,8 @@ More money, more graduates, fewer seats, same pay. Everything below is just me e
 <!-- YOUR WORDS: 1-2 lines on the moment this idea came to you. A real moment beats any statistic here. -->
 
 I kept coming back to one question: if companies only want experienced engineers and stop training freshers, **where do the next experienced engineers come from?**
+
+([My honest guess is here](thinking.md#3-firms-are-creating-their-own-shortage).)
 
 The news says record revenue, new offices, AI creating jobs. Students say they can't find one. Both can't be true for the same people, right? So I checked.
 
@@ -87,7 +89,7 @@ Computer engineering enrolment went from 9.4 lakh to **17.9 lakh** in four years
 [![Computer engineering graduates a year, rising to a forecast 4.4 lakh in 2026-27](visualizations/blog/graduates.png)](visualizations/india/cs_supply_wave.png)
 *The line of people gets longer every year. Click for the full chart, with enrolment.*
 
-About the same seats as before the boom, way more people standing in line. That's the whole problem in one line. And of all the Indian trends I tested, this jump in students is the only one that passes a [strict statistical test](docs/TIMELINE_AND_BREAKS.md).
+About the same seats as before the boom, way more people standing in line. In FY22 these four firms took in 110 freshers for every 100 new computer engineers. In FY26 it was **27** ([the chart](visualizations/india/jobs_per_100_graduates.png)). That's the whole problem in one line. And of all the Indian trends I tested, this jump in students is the only one that passes a [strict statistical test](docs/TIMELINE_AND_BREAKS.md).
 
 ## The pay
 
@@ -161,7 +163,7 @@ I added up what each big IT firm has said and already done. The six largest hire
 | Jobs added by the whole industry | 31,000 | **93,000** | 179,000 |
 | Starting pay after inflation | down 6% | **down 4%** | up 2% |
 
-**No version of this brings back 2022.** I'm fairly unsure about the exact numbers, and I'd rather say that than pretend. [The full forecast is here](reports/forecast_report_2027.md), and I'll check it against what really happens. The first test is January 2027, when TCS reports its results.
+**No version of this brings back 2022.** I'm fairly unsure about the exact numbers, and I'd rather say that than pretend. [The full forecast is here](reports/forecast_report_2027.md). There are also [eight predictions with odds on them](thinking.md#9-our-bets-for-2027), and I'll check every one against what really happens. The first test is January 2027, when TCS reports its results.
 
 ## So what do you do?
 
@@ -188,7 +190,7 @@ Most of us are not getting the crore offer. Most of us are in the middle, with f
 
 **When will mass hiring come back?** Not soon, on my forecast. Even the good case for FY27 is 92,000 at six firms. In FY22, just four of them hired 2.27 lakh.
 
-**[The other 127, with sources, are here](Questions/README.md)**. Where the data has no answer, it says so.
+**[The other 184, with sources, are here](Questions/README.md)**. Where the data has no answer, it says so.
 
 # Part 5: Can you trust this?
 
@@ -224,6 +226,7 @@ Every figure sits in a table with its link, grade and date. A script checks the 
 | An answer to your question | [Questions](Questions/README.md) |
 | What happened, year by year | [Timeline of 75 events](docs/TIMELINE_AND_BREAKS.md) |
 | Which sectors take freshers | [21 sector pages](sectors/README.md) |
+| An opinion, not just numbers | [What we think](thinking.md) |
 | The raw data | [Open dataset](dataset_release/README.md), free to use |
 | To help | [How to contribute](CONTRIBUTING.md) |
 

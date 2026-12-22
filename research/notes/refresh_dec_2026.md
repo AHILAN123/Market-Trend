@@ -37,7 +37,7 @@ A second research pass, made to fill gaps and correct mistakes in the first. Gra
 - **Same report, table 4.7.** Average lifetime gain after paying for the degree, in today's money: engineering Rs 16.8 lakh, medicine Rs 14.0 lakh, other technical courses Rs 8.4 lakh, non-technical courses Rs 6.7 lakh. It uses the 2017-18 labour survey.
   - For engineering, the extra lifetime earnings are Rs 25.9 lakh against Rs 6.6 lakh without the degree, a gap of Rs 19.3 lakh, and the average cost was Rs 2.5 lakh.
   - Our calculation: at the *average* gain, a degree that costs about Rs 19 lakh would leave nothing over. Good colleges earn far more than the average and weak ones less.
-- Our calculation: a loan of Rs 25 lakh at 10% over 10 years costs about Rs 33,000 a month. A loan of Rs 10 lakh costs about Rs 13,200.
+- Our calculation, at 10% interest over 10 years: a loan of Rs 10 lakh costs about Rs 13,200 a month, Rs 18 lakh about Rs 23,800, and Rs 25 lakh about Rs 33,000. To keep the Rs 25 lakh payment under a third of take-home pay, you need about Rs 1 lakh a month in hand.
 
 ## 3. IIT placements: what the 23 IITs told Parliament
 
@@ -52,7 +52,7 @@ Each IIT filled in its own row for a Rajya Sabha question due on 17 December 202
 | 2024-25 | 18,447 | 13,403 | 72.7% |
 
 - The totals are ours. IITs count differently: some list every student who registered, some only one group, so compare years rather than campuses.
-- The number placed went up every year. The share fell because registrations grew faster: 48% more students registered in 2024-25 than in 2020-21.
+- The number placed went up every year. The share has fallen since 2021-22 because registrations grew 33% and placements only 20%. (2020-21 was the pandemic year.)
 - This does not match the "38% of the 2024 batch unplaced" figure (21,500 registered, 13,410 placed). That count was made before the season ended, and it covers more students, both registered and placed. On the replies to Parliament about 29% were not placed in 2023-24.
 - Placed is not the same as jobless otherwise. Some students go on to study, start a company or find work on their own.
 - About 17 of the IITs split placed students into General, SC, ST, OBC and EWS. None says how many from each group registered, so **no placement rate by category can be worked out.**
@@ -70,6 +70,13 @@ Each IIT filled in its own row for a Rajya Sabha question due on 17 December 202
 - **JobGodam (C).** 4,259 live tech jobs on about 555 companies' own career pages, 3 December 2026. — [post](https://dev.to/jobgodam/the-tech-skills-indian-employers-ask-for-most-december-2026-5eb5)
   - All jobs: Python 40%, CI/CD 33%, AWS 29%, SQL 26%, Java 22%, Git 20%, generative AI 15%.
   - The 150 entry-level ones: Python 54%, SQL 44%, AWS 32%, machine learning 27%, Excel 24%, Java 23%, Git 23%.
+  - 54.7% asked for senior people. That is nearly fifteen senior openings for every entry-level one, up from eight in July.
+- **foundit, July 2026 (C, a job portal's index of all fresher jobs, not only tech).** — [The Hans India](https://www.thehansindia.com/hans/young-hans/employers-seek-more-specialised-skills-from-freshers-survey-1122312)
+  - Fresher hiring was down 10% on a year earlier. IT firms' share of it fell from 32% in 2025 to 24% in 2026.
+  - 42% of fresher ads were open to people with no internship experience. The other 58% preferred or required some.
+  - About two-thirds of fresher jobs offered under Rs 5 lakh a year, and 12% offered Rs 8 lakh or more.
+  - AI jobs were 4% of fresher hiring, up from about 1% in 2025. Within them, 44% were for AI engineers, data scientists and generative AI developers, and 51% for data analysts, prompt engineers, AI operations and AI testing.
+  - By city: Delhi NCR 19%, Bengaluru, Mumbai and Pune 14% each, Hyderabad 11%.
 - GCCs' experienced hires, by one recruiter's count: 41% from IT services, 32% from other GCCs, 27% from startups and product companies (C, method not stated). — [Taggd](https://taggd.in/blogs/hiring-trends-every-india-gcc-must-watch/)
 
 ## 5. Campus surveys, 2026
@@ -83,20 +90,28 @@ Each IIT filled in its own row for a Rajya Sabha question due on 17 December 202
   - 68% of students say they are job-ready on day one. 9% of employers agree.
   - 51% of employers still use CGPA to shortlist, and 21% hire on skills first.
   - 85% prefer freshers with generative AI skills. 12% require them.
+- **Gi Group, September 2026 (C, a staffing firm).** 750 employers and 579 candidates. — [DQ India](https://www.dqindia.com/upskilling/what-should-freshers-learn-when-degrees-are-no-longer-enough-12581576)
+  - What employers look for in a fresher: ability to learn 59%, clear everyday communication 52%, subject knowledge 29%.
+  - Why interviews fail: 42% of employers say candidates can't apply their skills. Only 4% blame academic knowledge.
+- **Referrals.** No count was found of how many freshers get in through one. The only estimate, about 30% of all hiring, is from 2011 (D, too old to rely on). — [Business Standard](https://www.business-standard.com/article/companies/30-hiring-through-employee-referrals-experts-111083000161_1.html)
+- **LeetCode (C, a mock-interview company studying almost 700 of its own users, not India).** — [interviewing.io](https://interviewing.io/blog/how-well-do-leetcode-ratings-predict-interview-performance)
+  - More problems solved went with better interview results, but the link is weak (correlation 0.27), and it does not prove cause.
+  - People who went past 500 problems did "only marginally better" than those who stopped near 500.
+  - Hard problems counted for more: 100 hard ones went with the same gain as about 233 medium ones. Contest ratings made no difference.
 - Students and placement tests pull apart: in 23 interviews, Indian engineering students said campus tests ban AI while the jobs expect it (B, small). — [arXiv 2610.29140](https://arxiv.org/abs/2610.29140)
 
 ## 6. Pay rises after joining
 
 - TCS raised pay by an average of 6-8% in India from April 2026, over 10% for top performers and 2-3% for the lowest rated. Its annual report gives 4.5-7% for junior and mid-level staff in FY26 (B). — [Business Standard](https://www.business-standard.com/companies/news/tcs-rolls-out-average-salary-hikes-of-6-8-for-employees-in-india-126051801278_1.html). Moneycontrol's figure was about 5%.
 - Infosys raised pay from October 2026 for most staff, HCLTech started in October 2026, Wipro's last rise was on 1 March 2026, and Cognizant's next is in April 2027 (B). — [Business Today, 17 December 2026](https://www.businesstoday.in/amp/jobs/story/cognizant-salary-hikes-coming-from-april-2027-heres-how-it-compares-with-infosys-tcs-hcltech-and-wipro-573962-2026-12-17)
-- Our calculation: Rs 3.36 lakh growing 7% a year is about Rs 3.85 lakh after two years. Rs 3.36 lakh is Rs 28,000 a month before deductions, and Rs 3.5 lakh is about Rs 29,000.
+- Our calculation: Rs 3.36 lakh growing 7% a year is about Rs 3.85 lakh after two years and Rs 5.8 lakh after eight. Rs 3 lakh is Rs 25,000 a month before deductions, Rs 3.36 lakh is Rs 28,000, and Rs 3.5 lakh is about Rs 29,000.
 - Rent: the cheapest room in 109 Bengaluru paying-guest listings started at a typical Rs 9,999 a month in October 2026, from Rs 6,613 in Marathahalli to Rs 14,572 in Indiranagar (C, one listing site). — [Instadwell](https://instadwell.com/blog/pg-in-bangalore-guide)
 
 ## 7. Fairness
 
 - **Caste and the job people end up in (B, preprint).** In the 2025 labour survey (82,830 employed graduates, all subjects), 5.3% of graduates outside the SC, ST and OBC groups were software developers, against 2.1% of SC graduates. — [arXiv 2606.13314](https://arxiv.org/abs/2606.13314)
 - **Bias in calls (B, old).** Researchers sent 3,160 made-up CVs to 371 jobs around Delhi. They found no caste or religious gap for software jobs, but did for call centre jobs. — [Banerjee and others, 2009](https://dspace.mit.edu/bitstream/handle/1721.1/52303/ResumePaper_July24.pdf). A second study found low-caste names needed 20% more applications to get a call. — [IZA 3737](https://docs.iza.org/dp3737.pdf)
-- **Women.** They were 34% of IT job postings by foundit's measure in 2026, up from 32%, but 49% at 0-3 years, down from 53% (C). — [Storyboard18](https://www.storyboard18.com/how-it-works/womens-it-role-share-rises-to-34-in-2026-foundit-91330.htm). Women were about a third of campus placements in 2025, and 29% in IT services (C). — [Careernet](https://www.socialnews.xyz/2026/04/23/women-hiring-in-india-stable-with-33-pc-share-in-placements-report)
+- **Women.** They were about a third of campus placements in 2025, and 29% in IT services (C). This can't show whether firms prefer men, because it does not say how many women applied. — [Careernet](https://www.socialnews.xyz/2026/04/23/women-hiring-in-india-stable-with-33-pc-share-in-placements-report)
 - No study was found that tests whether Indian tech firms prefer men.
 
 ## 8. Going abroad
@@ -113,11 +128,19 @@ Each IIT filled in its own row for a Rajya Sabha question due on 17 December 202
 - **Bank IT officer (C).** The 2026 common exam for public banks opened with 301 IT officer posts, later revised to about 370. — [Testbook](https://testbook.com/ibps-so)
 - **Public sector companies through GATE 2027 (C).** Grid-India (15 computer science posts), NTPC, Power Grid, NPCIL, NTPC Mining, DRDO and BARC list computer science. — [GATE Overflow's running list](https://gateoverflow.in/blog/18652/psu-career-opportunities-via-gate-2027)
 
-## 10. Working hours
+## 10. Working life
+
+- **The workforce is getting older (B, Mint's reading of annual reports).** At Infosys in FY26, 50.7% were 30 or under, the lowest share in 15 years. 45.7% were 31 to 50, the highest in 15 years, and 3.5% were over 50. — [People Matters](https://www.peoplematters.in/news/business/infosys-sees-lowest-proportion-of-under-30-employees-in-15-years-50011). At TCS in India, 47.7% were under 30 in FY25, down from 59% in FY22. That is 44,542 fewer young staff in three years. — [The Wire](https://m.thewire.in/article/economy/young-workforce-is-rapidly-declining-for-top-tech-companies-report)
+  - Nobody tracks where people go when they leave IT services in their forties.
 
 - In a March 2025 survey on the app Blind, 72% of 1,450 Indian IT staff said they work more than 48 hours a week and 25% said 70 or more (C). People chose to answer, so it overstates the average. — [Storyboard18](https://www.storyboard18.com/how-it-works/burnout-crisis-grips-indias-it-sector-25-of-professionals-work-70-hours-weekly-report-61114.htm)
 
-## 11. Still missing
+## 11. Internships
+
+- **The government's PM Internship Scheme now takes final-year students (A, 22 April 2026).** They must be 18 to 25 and bring a no-objection letter from their college. The rest of the rules did not change. — [PIB](https://pib.gov.in/PressReleasePage.aspx?PRID=2254498)
+- By one recruiter's summary, internships that turn into job offers cover only 15-20% of a graduating class (C). — [Teksands](https://teksands.ai/news/ppo-conversions-up-6-as-india-inc-quietly-replaces-campus-interviews-with-internships)
+
+## 12. Still missing
 
 - Any Indian study that follows CS graduates from degree to job. Section 2 covers all subjects and men only.
 - How many people hired in IT services later move to product companies.

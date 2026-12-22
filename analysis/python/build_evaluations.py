@@ -75,47 +75,67 @@ SCORES = [
 ]
 
 FINDINGS = [
-    # finding, confidence, basis
+    # finding, confidence, basis, the same in plain words (used in the chart)
     ("India ICT services exports kept growing in 2010-2025 (~9% nominal CAGR, faster after 2020)", "HIGH",
-     "World Bank WDI (A), 16 contiguous years"),
+     "World Bank WDI (A), 16 contiguous years",
+     "India's tech service exports kept growing from 2010 to 2025"),
     ("FY24 brought the first multi-firm headcount decline at the top Indian IT firms in ~20 years (TCS+Infosys+Wipro -63,759)", "HIGH",
-     "Several B-grade outlets consistent with company figures"),
+     "Several B-grade outlets consistent with company figures",
+     "TCS, Infosys and Wipro shrank in FY24, a first in about 20 years"),
     ("Indian startup funding fell ~75% from its 2021 spike to 2023, back to about its 2017-2020 level (~$10-14bn), and has stayed there", "HIGH",
-     "Inc42 and Tracxn agree on the direction and rough level"),
+     "Inc42 and Tracxn agree on the direction and rough level",
+     "Startup funding crashed after 2021 and has stayed low"),
     ("US software-development postings fell ~65% from the 2022 peak and have recovered only slowly since 2025", "HIGH",
-     "Indeed Hiring Lab (B), 83 monthly points (US, not India)"),
+     "Indeed Hiring Lab (B), 83 monthly points (US, not India)",
+     "US software job ads fell by about two-thirds and are recovering slowly"),
     ("Industry revenue now grows ~2.5-3x faster than headcount (elasticity ~0.3-0.4, down from ~0.65-0.75 in FY22-23)", "MODERATE",
-     "NASSCOM growth pairs (B); only 4 years; restatement break in FY25"),
+     "NASSCOM growth pairs (B); only 4 years; restatement break in FY25",
+     "Tech revenue now grows much faster than the number of staff"),
     ("IT-services fresher intake fell roughly 60-80% from the FY22 peak and has been flat since FY25", "MODERATE",
-     "Xpheno (B, method undisclosed) is consistent in direction with company data; the level is uncertain to +/-50%"),
+     "Xpheno (B, method undisclosed) is consistent in direction with company data; the level is uncertain to +/-50%",
+     "IT firms hire far fewer freshers than they did in FY22"),
     ("Computer engineering enrolment nearly doubled from 2019-20 (9.4 lakh) to 2023-24 (17.9 lakh), so graduate numbers will keep rising", "HIGH",
-     "AISHE (A), 12 years; some of the rise may be better college coverage"),
+     "AISHE (A), 12 years; some of the rise may be better college coverage",
+     "Computer engineering enrolment nearly doubled in four years"),
     ("People with advanced education are far more likely to be unemployed in India (13.5%) than in the US, UK or Germany (about 2.5-2.7%), 2024", "HIGH",
-     "ILO harmonised surveys (A), same definition; all degrees, not CS only"),
+     "ILO harmonised surveys (A), same definition; all degrees, not CS only",
+     "Graduates are jobless far more often in India than in the US or UK"),
     ("Freshers joining TCS, Infosys, Wipro and HCLTech fell 63% from FY22 (227,000) to FY26 (83,244)", "MODERATE",
-     "Company figures via filings and press (A/B); TCS FY22 is disputed (C19), which would make it 59%; all degrees, not CS only"),
+     "Company figures via filings and press (A/B); TCS FY22 is disputed (C19), which would make it 59%; all degrees, not CS only",
+     "The four biggest IT firms hired 63% fewer freshers in FY26 than in FY22"),
     ("Mass-recruiter fresher CTC has been ~flat in nominal terms since ~2010, a ~55-60% real decline", "MODERATE",
-     "Direction HIGH; magnitude rests on sparse C/B anchors"),
+     "Direction HIGH; magnitude rests on sparse C/B anchors",
+     "Starting pay at the big recruiters lost over half its value since 2010"),
     ("GCCs are the main growth channel (1.9M -> 2.36M, FY24-FY26), but their demand is skewed to experienced hires", "MODERATE",
-     "Zinnov-NASSCOM (A/B); Quess mix data (C)"),
+     "Zinnov-NASSCOM (A/B); Quess mix data (C)",
+     "Global companies' India offices drive growth, but want experience"),
     ("AI/ML postings are rising (+29% in 2026) while IT-services postings are flat", "MODERATE",
-     "Naukri JobSpeak (A/B); postings, not hires"),
+     "Naukri JobSpeak (A/B); postings, not hires",
+     "AI job ads are rising while IT services job ads are flat"),
     ("Young engineering graduates face high unemployment (~29-36% at ages 22-24 in PLFS tabulations)", "MODERATE",
-     "PLFS unit-data tabulations (B) with small cells"),
+     "PLFS unit-data tabulations (B) with small cells",
+     "About a third of engineers aged 22 to 24 who want work have none"),
     ("Computer engineering graduates reach about 4.4 lakh in 2026-27 (range 3.7-4.5), up from 2.6 lakh in 2023-24", "MODERATE",
-     "Most of these students are already enrolled; the method missed past years by about 11%, on 5 tests"),
+     "Most of these students are already enrolled; the method missed past years by about 11%, on 5 tests",
+     "About 4.4 lakh computer engineers will graduate in 2026-27"),
     ("2027 base case: IT fresher hiring about flat to -10% (Xpheno basis ~107-121k in FY27)", "LOW",
-     "Scenario arithmetic on C/D-grade anchors and company plans"),
+     "Scenario arithmetic on C/D-grade anchors and company plans",
+     "IT fresher hiring in FY27 will be flat or up to 10% lower"),
     ("2027 base case: NASSCOM net additions of ~70-115k in FY27 (vs 135k in FY26)", "LOW",
-     "Elasticity x revenue scenarios; 4 elasticity points"),
+     "Elasticity x revenue scenarios; 4 elasticity points",
+     "The tech industry will add 70,000 to 115,000 jobs in FY27"),
     ("US rate hikes caused the Indian startup funding collapse", "INSUFFICIENT EVIDENCE",
-     "n<10 and no visible association (see econometrics E1); confounded by the 2021 bubble and AI concentration of VC; easing in 2024-25 did not revive funding"),
+     "n<10 and no visible association (see econometrics E1); confounded by the 2021 bubble and AI concentration of VC; easing in 2024-25 did not revive funding",
+     "US interest rates caused the startup funding crash"),
     ("GenAI is the main cause of the Indian entry-level hiring decline", "INSUFFICIENT EVIDENCE",
-     "The decline started in 2022-23, before enterprise GenAI adoption. A World Bank study links AI to fewer entry-level job ads, but ads are not hires and it does not explain the first fall"),
+     "The decline started in 2022-23, before enterprise GenAI adoption. A World Bank study links AI to fewer entry-level job ads, but ads are not hires and it does not explain the first fall",
+     "AI is the main reason fresher hiring fell in India"),
     ("After ChatGPT, ads for entry-level jobs exposed to AI grew more slowly in South Asia (mostly India); ads for senior jobs did not", "MODERATE",
-     "World Bank comparison on 28 million ads, 2020-2025 (A). Ads, not hires; ads that need a degree show no change, which pulls the other way"),
+     "World Bank comparison on 28 million ads, 2020-2025 (A). Ads, not hires; ads that need a degree show no change, which pulls the other way",
+     "After ChatGPT, beginner job ads fell in work AI can do"),
     ("At the 23 IITs, the share of registered students who were placed fell from 80.5% (2021-22) to 72.7% (2024-25), because more students registered", "MODERATE",
-     "Each IIT's own reply to a question in Parliament (B); they count differently, so the trend is safer than the level"),
+     "Each IIT's own reply to a question in Parliament (B); they count differently, so the trend is safer than the level",
+     "A smaller share of IIT students get placed than in 2021-22"),
 ]
 
 CONTRADICTIONS = [
@@ -561,7 +581,7 @@ def main():
     write_csv(sc, rq / "scorecard_scores.csv")
     dim = sc.groupby("dimension", sort=False)["score_1_to_5"].agg(["mean", "min", "max", "count"]).round(2).reset_index()
     write_csv(dim, rq / "scorecard_dimension_means.csv")
-    fd = pd.DataFrame(FINDINGS, columns=["finding", "confidence", "basis"])
+    fd = pd.DataFrame(FINDINGS, columns=["finding", "confidence", "basis", "in_plain_words"])
     write_csv(fd, rq / "key_findings_confidence.csv")
     md = ["# Research quality scorecard", "",
           f"Generated by `analysis/python/build_evaluations.py` on {TODAY_STR}. Scale: 1 = absent/poor, 2 = weak, 3 = adequate with clear gaps, "
@@ -572,7 +592,7 @@ def main():
           "underlying evidence base (source independence, data completeness, comparability).", ""]
     for d, g in sc.groupby("dimension", sort=False):
         md += [f"## {d}", "", md_table(g[["criterion", "score_1_to_5", "basis"]]), ""]
-    md += ["## Confidence in key findings", "", "Ratings: HIGH, MODERATE, LOW, INSUFFICIENT EVIDENCE.", "", md_table(fd), ""]
+    md += ["## Confidence in key findings", "", "Ratings: HIGH, MODERATE, LOW, INSUFFICIENT EVIDENCE.", "", md_table(fd[["finding", "confidence", "basis"]]), ""]
     (rq / "research_quality_scorecard.md").write_text("\n".join(md), encoding="utf-8")
 
     cr = pd.DataFrame(CONTRADICTIONS)

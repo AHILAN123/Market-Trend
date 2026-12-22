@@ -1,25 +1,29 @@
-# Market-Trend: the Indian CS graduate job market, 2010 to 2027
+# Market-Trend: jobs for CS graduates in India, 2010 to 2027
 
-**India's tech industry kept growing, but it stopped hiring at the bottom.** Revenue is up, entry-level hiring is down, starting pay has fallen in real terms, and far more CS graduates are on the way.
+**India's tech industry kept growing, but it stopped hiring at the bottom.** The money went up. Jobs for new graduates went down. Starting pay has barely moved in 18 years, and far more CS students are on the way.
 
-This repo is an open, source-graded study of what happened to jobs for Indian computer science undergraduates, why, and what 2027 is likely to look like.
+This is an open study of what happened, why, and what 2027 is likely to look like. Every number links to its source, and the data is free for anyone to use.
 
-| Read this | If you want |
+| If you are | Start here |
 |---|---|
-| [blog.md](blog.md) | The whole story as a blog post, in about 10 minutes |
-| [explanation.md](explanation.md) | A 5-minute plain-language version, with advice for students |
-| [Questions](Questions/) | Questions people really ask online, each with a 1-2 line answer from this data |
-| [Student tool](tool/) | Realistic options for your college tier, branch and sectors |
-| [How to judge this project](evaluations/README.md) | How far to trust the numbers, explained without jargon |
-| [Open dataset](dataset_release/) | The data, [what it contains in plain words](dataset_release/README.md#what-this-dataset-is-in-plain-words), and [how to use and change it](dataset_release/USING_THIS_DATA.md) |
+| **A student or a parent** | [189 questions people ask online](Questions/), each with a short answer, or the [student tool](tool/) for options that fit your college and branch |
+| **In a hurry** | [The 5-minute version](explanation.md) |
+| **Here for the story** | [The blog post](blog.md), about 10 minutes |
+| **After an opinion** | [What we think](thinking.md), with eight dated predictions you can hold us to |
+| **Here for the data** | [The open dataset](#the-open-dataset) |
+| **Not convinced** | [How far to trust this](evaluations/README.md), explained without jargon |
 
-*Based on 16,211 data points from 995 sources, current to 22 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
+*Based on 16,230 data points from 998 sources, current to 22 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
+
+**New to the words?** A *fresher* is a new graduate in a first job. A *lakh* is 100,000. *LPA* is lakhs of rupees a year. *FY26* runs from April 2025 to March 2026. A *GCC* is a global company's own office in India. *Net jobs* means people hired minus people who left.
 
 ---
 
 ## The story in one picture
 
-![Dashboard](visualizations/summary/readme_dashboard.png)
+![Four charts: industry revenue is up, fresher hiring at the biggest firms is down, more computer engineers graduate, and starting pay buys less than half as much as in 2010](visualizations/summary/readme_dashboard.png)
+
+[A more detailed version, with the forecasts](visualizations/summary/detailed_dashboard.png).
 
 ## Then and now
 
@@ -32,31 +36,41 @@ This repo is an open, source-graded study of what happened to jobs for Indian co
 | Starting pay at the big recruiters | ₹3.6 lakh (Infosys) | ₹3.0–3.4 lakh | Flat for 18 years, so worth **less than half of 2010** after inflation | [People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362), [World Bank prices](https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=IN) |
 | Computer engineering graduates a year | 2.17 lakh (2021-22) | 2.62 lakh (2023-24, latest official) | **+21%**, and rising fast | [AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf) |
 
-You may have seen "fresher hiring fell from 600,000 to 120,000". That comes from [one staffing firm](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21) that has not published its method. The 63% above comes from the companies' own figures. They count everyone each firm hired, in India and abroad, from all degrees. FY22 was a record year: the same four firms hired about 82,000 in FY21. NASSCOM also changed how it counts the industry around FY25, so treat the 39% and 70% as approximate.
+FY22 was a record year: the same four firms hired about 82,000 in FY21. Their counts cover everyone they hired, in India and abroad, from all degrees. NASSCOM changed how it counts the industry around FY25, so treat the 39% and 70% as approximate.
 
-## More graduates, fewer openings
+You may have seen "fresher hiring fell from 600,000 to 120,000". That comes from [one staffing firm](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21) that has not published its method. The 63% above comes from the companies' own figures.
 
-![Supply wave](visualizations/india/cs_supply_wave.png)
+## More graduates for each job
 
-The number of students enrolled in computer engineering nearly doubled in four years, from 9.4 lakh to 17.9 lakh ([AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf)). Most of them have not graduated yet. On past patterns, about **4.4 lakh will graduate in 2026-27** (range 3.7 to 4.5 lakh).
+![Fresher jobs at the four biggest IT firms for every 100 new computer engineers](visualizations/india/jobs_per_100_graduates.png)
 
-![Freshers hired by the largest firms](visualizations/india/top_firms_fresher_hiring.png)
+Hiring at the biggest firms has been roughly flat since FY25. The number of graduates has not. Students enrolled in computer engineering nearly doubled in four years, from 9.4 lakh to 17.9 lakh ([AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf)), and most of them have not graduated yet. On past patterns, about **4.4 lakh will graduate in 2026-27** (range 3.7 to 4.5 lakh). [See the graduate numbers](visualizations/india/cs_supply_wave.png).
 
 ## How students are affected
 
 - **Waiting.** Firms delay joining dates instead of announcing cuts. In 2024 a union complaint counted about 2,000 Infosys recruits still waiting, some for two years ([People Matters](https://www.peoplematters.in/news/strategic-hr/tech-mahindra-delays-onboarding-of-1000-freshers-amid-hiring-slowdown-48782)).
 - **Offers that disappear.** IITs penalised 22 companies ([Business Today](https://www.businesstoday.in/jobs/story/oracle-among-22-firms-facing-2-year-ban-from-iit-campus-placements-over-revoked-offers-report-558027-2026-09-26)) after more than 150 offers to the 2026 batch were not honoured ([Times of India](https://timesofindia.indiatimes.com/city/hyderabad/iit-hyderabad-accounted-for-15-of-150-unhonoured-offers-two-firms-barred-for-two-years/articleshow/134525248.cms)).
-- **Fewer software roles on campus.** At most campuses that gave a comparison, software offers are down this season ([Economic Times](https://m.economictimes.com/jobs/hr-policies-trends/ai-reshapes-iit-placements-cuts-traditional-software-jobs/articleshow/136487686.cms) and others, listed in the [notes](research/notes/media_sweep_2026.md)).
-- **Unemployment.** Among engineering graduates aged 22 to 24, 29–36% are looking for work in 2025 ([Avanti Fellows, from the government labour survey](https://docs.avantifellows.org/analyses/plfs/entry/engineering/)).
+- **Fewer software roles on campus.** At most campuses that gave a comparison, software offers are down this season ([Economic Times](https://m.economictimes.com/jobs/hr-policies-trends/ai-reshapes-iit-placements-cuts-traditional-software-jobs/articleshow/136487686.cms) and others; [chart](visualizations/india/campus_2026_27.png)).
+- **No job yet.** Among engineering graduates aged 22 to 24, 29–36% of those in the job market had no work in 2025 ([Avanti Fellows, from the government labour survey](https://docs.avantifellows.org/analyses/plfs/entry/engineering/)).
+- **Crowded openings.** Tech ads on Naukri open to people with no experience drew a typical 1,788 applicants each in December 2026, against 279 for the rest ([notes](research/notes/refresh_dec_2026.md)).
 - **Fewer exits abroad.** Indian enrolment in US master's programmes fell 34% in 2025-26 ([Telangana Today, from Open Doors](https://telanganatoday.com/indian-enrolment-in-us-masters-programmes-drops-34-4)), and Canadian study permits for Indians halved in 2025 ([Tribune](https://www.tribuneindia.com/news/diaspora/indian-students-see-50-per-cent-drop-in-canadian-study-permits-in-2025/)).
 
-![Campus season](visualizations/india/campus_2026_27.png)
+Even the IITs feel it. More of their students sign up for placement every year, and about 5,000 of those who signed up in 2024-25 did not get a job through campus.
 
-## India compared with the world
+![IIT students who signed up for placement and those who got a job](visualizations/india/iit_registered_vs_placed.png)
 
-![India and the world](visualizations/global/india_vs_world_unemployment.png)
+## Why it happened
 
-In most countries a degree lowers your chance of being unemployed. In India it raises it: **13.5%** of people with advanced education are unemployed, against 4.2% of everyone. In the US it is 2.6% against 4.0%. These are all degrees, not only CS, for 2024 ([ILO](https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_A&ref_area=IND+USA+CHN+GBR+DEU+JPN+KOR+BRA+IDN+VNM+PHL&timefrom=2010&format=.csv&sex=SEX_T)).
+1. **2020–22, the boom.** Cheap money and the rush online. Firms took on far more people than usual.
+2. **2022–24, the hangover.** Clients cut budgets and the over-hiring was reversed, while interest rates rose.
+3. **2023 onward, growth without hiring.** Firms learned to earn more without adding many people. A 1% rise in revenue now brings about 0.4% more staff, down from about 0.7% ([calculated](analysis/outputs/revenue_headcount_elasticity.csv) from [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) figures).
+4. **2025 onward, AI.** It started taking over routine junior work. US firms that adopted AI employ about 9% fewer juniors than similar firms ([Hosseini and Lichtinger](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf)).
+
+![Effect of AI on job ads by experience asked for](visualizations/india/ai_effect_by_experience.png)
+
+The best evidence with Indian data is a World Bank study of 28 million job ads. After ChatGPT came out, entry-level ads for work AI can do a lot of, such as software development, grew 21% more slowly than ads for work it barely touches, such as an electrician's. Senior roles saw no change ([World Bank](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)).
+
+**That is the order of events, not proof of cause.** India's fall in fresher hiring began before companies used AI widely. Job ads are not hires, and nobody has measured hires. Nor can the data blame US interest rates: across nine years they barely move with Indian startup funding (correlation −0.20, [calculated](analysis/outputs/econometrics_summary.md) from Inc42 and US Federal Reserve data).
 
 ## What 2027 could look like (forecast)
 
@@ -70,49 +84,47 @@ In most countries a degree lowers your chance of being unemployed. In India it r
 | Starting pay after inflation, 2027 | −5.7% | **−4.2%** | +1.8% | | [our forecast](data/forecasts/scenarios_2027.csv) |
 | Computer engineering graduates, 2026-27 | | **4.4 lakh** | | 2.6 lakh (2023-24) | [our forecast](data/forecasts/cs_graduate_supply_forecast.csv); 2023-24: [AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf) |
 
-**No scenario brings back 2022.** The firm-by-firm forecast (first row) is the gloomier of the two. Both can be right only if smaller employers hire about 18% more freshers than last year. These forecasts are rated LOW to MODERATE confidence. [Full forecast, triggers and dates to watch](reports/forecast_report_2027.md).
+**No scenario brings back 2022.** The firm-by-firm forecast (first row) is the gloomier of the two. Both can be right only if smaller employers hire about 18% more freshers than last year. We rate our confidence in these numbers LOW to MODERATE.
+
+![Freshers hired by the largest firms, and three scenarios for FY27](visualizations/india/top_firms_fresher_hiring.png)
+
+[Full forecast, with triggers and dates to watch](reports/forecast_report_2027.md). [Our eight predictions, with odds](thinking.md#9-our-bets-for-2027).
 
 ## Where freshers can realistically get hired
 
-![Sector accessibility](visualizations/sectoral/sector_accessibility_matrix.png)
+![How easily a fresher gets in, by sector](visualizations/sectoral/sector_chances.png)
 
-The best odds are in IT services, banks' tech centres (GCCs), consulting, entry-level security roles and automotive software. GCCs hire somewhere between 0.6 and 1.5 lakh freshers a year, depending on who counts as a fresher ([HAN Digital](https://businessnewsweek.in/technology/ai-skills-could-nearly-double-fresher-pay-in-some-tech-roles-han-digital-study/), [TeamLease](https://gigantum.net/article/news/business/a047922cc9e888)). Semiconductors, electronics and energy are growing fast but mostly hire other branches. [All 21 sectors](sectors/README.md).
+GCCs hire somewhere between 0.6 and 1.5 lakh freshers a year, depending on who counts as a fresher ([HAN Digital](https://businessnewsweek.in/technology/ai-skills-could-nearly-double-fresher-pay-in-some-tech-roles-han-digital-study/), [TeamLease](https://gigantum.net/article/news/business/a047922cc9e888)). Chips, electronics and energy are growing fast but mostly hire other branches. [All 21 sectors, with the evidence](sectors/README.md).
+
+## India compared with the world
+
+![India and the world](visualizations/global/india_vs_world_unemployment.png)
+
+In most countries a degree lowers your chance of being unemployed. In India it raises it: **13.5%** of people with advanced education are unemployed, against 4.2% of everyone. In the US it is 2.6% against 4.0%. These are all degrees, not only CS, for 2024 ([ILO](https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_A&ref_area=IND+USA+CHN+GBR+DEU+JPN+KOR+BRA+IDN+VNM+PHL&timefrom=2010&format=.csv&sex=SEX_T)).
 
 ## When the timeline broke
 
 ![Where the timeline breaks](visualizations/structural_breaks/timeline_breaks.png)
 
-Fresher hiring has been cut three times: in 2009, in 2017–18 and from 2022. It recovered the first two times. This time companies are growing without hiring much, and far more graduates are coming. Of all the breaks we tested in Indian data, only the surge in CS enrolment passes a strict statistical test.
+Fresher hiring has been cut three times: in 2009, in 2017–18 and from 2022. It recovered the first two times. This time companies are growing without hiring much, and far more graduates are coming. Of all the breaks we tested in Indian data, only the surge in CS enrolment passes a strict statistical test. [All 75 events and each break, with sources](docs/TIMELINE_AND_BREAKS.md).
 
-[All 75 events and each break, with sources](docs/TIMELINE_AND_BREAKS.md).
+## The open dataset
 
-## Why it happened
+**15,574 published numbers about CS jobs in India and the world, in plain CSV files.** One row is one number, with its source, its date, and a grade from A (official) to D (unverified). You can use it, change it and share it, even commercially, as long as you give credit ([CC BY 4.0](LICENSE-DATA.md)).
 
-1. **2020–22:** a funding and hiring boom. Firms took on far more people than usual.
-2. **2022–24:** clients cut budgets and the over-hiring was reversed, while interest rates rose.
-3. **2023 onward:** firms learned to grow revenue without adding many people. A 1% rise in revenue now brings about 0.4% more staff, down from about 0.7% ([calculated](analysis/outputs/revenue_headcount_elasticity.csv) from [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) figures).
-4. **2025 onward:** AI started taking over routine junior work. US firms that adopted AI employ about 9% fewer juniors than similar firms ([Hosseini and Lichtinger](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf)). In 28 million mostly Indian job ads, entry-level ads for work AI can do a lot of, such as software development, grew 21% more slowly than ads for work it barely touches, such as an electrician's. Senior roles saw no change ([World Bank](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)).
-
-That is the order of events, not proof of cause. **The data cannot show that AI caused India's fall in hiring**, which began before companies used AI widely. Job ads are not hires, and nobody has measured hires. It cannot show that US interest rates did either: across nine years of data, they barely move with Indian startup funding (correlation −0.20, [calculated](analysis/outputs/econometrics_summary.md) from Inc42 and US Federal Reserve data).
-
-## Can you trust this?
-
-| | |
+| Open this file | To find out |
 |---|---|
-| ![Scorecard](visualizations/evals/research_quality_scorecard.png) | ![Confidence](visualizations/evals/confidence_by_finding.png) |
-| ![Source grades](visualizations/evals/source_grade_mix.png) | ![Company plans](visualizations/evals/company_plans_vs_actual.png) |
+| [fresher_hiring_estimates.csv](dataset_release/fresher_hiring_estimates.csv) | How many freshers were hired, and by whose count |
+| [fresher_salary_real.csv](dataset_release/fresher_salary_real.csv) | Starting pay since 2008, before and after inflation |
+| [graduate_supply_annual.csv](dataset_release/graduate_supply_annual.csv) | How many students enrol and graduate |
+| [scenarios_2027.csv](dataset_release/scenarios_2027.csv), [firm_fresher_forecast.csv](dataset_release/firm_fresher_forecast.csv) | Our 2027 forecast, sector by sector and firm by firm |
+| [observations.csv](dataset_release/observations.csv) | Everything, one number per row |
+| [source_registry.csv](dataset_release/source_registry.csv) | Every source and its grade |
 
-- We score ourselves **3.1 out of 5**. The sourcing and labelling are good. The evidence on fresher hiring is patchy, because nobody publishes an official count.
-- Trust the **direction** of the trends more than exact figures.
-- 23 conflicts between sources are [written down](evaluations/contradictory_evidence_register.csv), with how each was handled.
-- The research and code were produced with AI agents, so every figure links to its source for you to check. [How to judge this project](evaluations/README.md) shows how to do that in four steps.
-
-## Use the data
+Download the [dataset_release](dataset_release/) folder, or load it in Python:
 
 ```bash
 pip install "git+https://github.com/AHILAN123/Market-Trend"
-market-trend list
-market-trend show scenarios_2027
 ```
 
 ```python
@@ -120,23 +132,37 @@ from market_trend import load
 good = load("observations", grades="A,B")   # only the stronger sources
 ```
 
-Add your college's placement numbers, change the forecast assumptions, or build something new: [USING_THIS_DATA.md](dataset_release/USING_THIS_DATA.md) has worked examples. To contribute, see [CONTRIBUTING.md](CONTRIBUTING.md). College placement figures (totals only, no names) are what we need most.
+- [What the dataset contains, in plain words](dataset_release/README.md#what-this-dataset-is-in-plain-words)
+- [How to use it, with worked examples](dataset_release/USING_THIS_DATA.md)
+- [How to cite it](CITATION.cff). A few outside series can't be shared again, so they are [listed but left out](dataset_release/excluded_series.csv).
+
+**What we need most is your college's placement numbers**, as totals with no names. [How to add them](CONTRIBUTING.md).
+
+## Can you trust this?
+
+![How sure we are of each finding](visualizations/evals/confidence_by_finding.png)
+
+- We score ourselves **3.1 out of 5** ([the scorecard](visualizations/evals/research_quality_scorecard.png)). The sourcing and labelling are good. The evidence on fresher hiring is patchy, because nobody publishes an official count.
+- Trust the **direction** of the trends more than exact figures.
+- 23 conflicts between sources are [written down](evaluations/contradictory_evidence_register.csv), with how each was handled.
+- Our own mistakes are written down too, in the [running log](logs/trace.md).
+- The research, the writing and the code were produced with AI agents, so every figure links to its source for you to check. [Here is how, in four steps](evaluations/README.md).
 
 ## What's in the repo
 
 | Folder | Contents |
 |---|---|
+| [Questions/](Questions/) | 189 real questions in 19 topics, short answers, and links to where each was asked |
+| [dataset_release/](dataset_release/) | The open dataset |
 | [reports/](reports/) | [Full report](reports/full_report_2010_2027.md), one-page summary, history, present, 2027 forecast, global context |
-| [Questions/](Questions/) | Real questions about CS jobs, short answers, and links to where each was asked |
 | [sectors/](sectors/README.md) | One page for each of 21 sectors |
 | [evaluations/](evaluations/README.md) | Quality scores, forecast tests, conflicts, limitations |
-| [visualizations/](visualizations/) | 41 charts as PNG and SVG |
-| [dataset_release/](dataset_release/) | Clean CSVs with a source link and grade on every row |
-| [data/](data/), [analysis/](analysis/) | Raw data and the code that builds everything |
+| [visualizations/](visualizations/) | 45 charts as PNG and SVG |
 | [research/](research/) | Detailed research notes and the list of sources |
+| [data/](data/), [analysis/](analysis/) | Raw data and the code that builds everything |
 | [docs/](docs/) | [Events and breaks](docs/TIMELINE_AND_BREAKS.md), [credible sources used](docs/SOURCES.md), [answers to the 50 research questions](docs/COVERAGE_50_QUESTIONS.md), original brief, package guide |
 | [logs/trace.md](logs/trace.md) | A running record of how this was made, including mistakes and corrections |
 
-Rebuild everything (under a minute): `python3 -m venv .venv && .venv/bin/pip install ".[analysis,dev]" && .venv/bin/python analysis/python/run_all.py --test`
+Rebuild everything (about a minute): `python3 -m venv .venv && .venv/bin/pip install ".[analysis,dev]" && .venv/bin/python analysis/python/run_all.py --test`
 
 Code is MIT. Data and text are CC BY 4.0. Releases are versioned: see [CHANGELOG.md](CHANGELOG.md).

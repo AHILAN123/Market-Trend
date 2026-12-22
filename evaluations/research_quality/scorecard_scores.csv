@@ -1,5 +1,5 @@
 dimension,criterion,score_1_to_5,basis
-Source quality,Primary-source coverage,3,18% of 995 distinct URLs are official/government/central-bank; 72% of sources graded A or B; much company data reaches us through C-grade aggregators.
+Source quality,Primary-source coverage,3,18% of 998 distinct URLs are official/government/central-bank; 72% of sources graded A or B; much company data reaches us through C-grade aggregators.
 Source quality,Global source coverage,3,"IMF, FRED, World Bank, Crunchbase, Eurostat, NY Fed and Indeed are present; China, Japan and Korea are thin."
 Source quality,Indian source coverage,4,"PLFS from the MoSPI API, AISHE 2012-13 to 2023-24, EPFO, RBI and DPIIT, plus filings for the largest IT firms. The AICTE dashboard and TCS's site could not be read directly."
 Source quality,Academic coverage,2,"28 academic/independent sources, mostly US AI-labour papers; little Indian labour-economics literature."

@@ -9,7 +9,8 @@ This project tracks the job market for Indian CS undergraduates. Its value depen
 | A new data point (a report, a filing, a government release) | Open an **Add a data point** issue |
 | Your college's placement outcomes (from a placement cell or an alumni survey) | Open a **College placement outcome** issue. This is the biggest gap in the data. |
 | A number in the repo you think is wrong | Open a **Dispute a figure** issue |
-| A question students keep asking, or a better answer | Add a row to [Questions/questions.csv](Questions/questions.csv), with a link to where it was asked |
+| A question students keep asking, or a better answer | Add a row to [Questions/questions.csv](Questions/questions.csv), with a link to where it was asked. Keep the answer to 1-2 lines from the data. An opinion goes in the `our_take` column |
+| A different opinion | Tell us where [what we think](thinking.md) is wrong, with a source if you have one |
 | Code or chart fixes | Open a pull request (see below) |
 
 ## Rules for any number

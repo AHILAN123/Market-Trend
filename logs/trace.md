@@ -233,3 +233,16 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Three new entries in the list of conflicts between sources (now 23).
 - The 2027 forecasts were made on 18 December and have not been changed.
 - Some pages refuse automated reading (TCS, Accenture, HCLTech). Their rules were read through a search engine's copy, and the notes say so.
+
+## 2026-12-22: more questions, our own opinions, and a simpler front page
+- Owner asked for work to be pushed to GitHub as it is finished, and for everything to be polished and easy for anyone to follow.
+- Questions grew from 132 to 189, now one page per topic. 30 of the 39 that used to say "no data" have an answer. 52 of the first 132 answers changed because of new or corrected data. 12 still have no answer, and the page says so.
+- Each question now has one line called "Our view". It is opinion, kept apart from the answer. The build checks the numbers in both.
+- **Mistake corrected.** The project said women are 49% of junior hires. The source says something else: 49% of the job ads aimed at women ask for 0 to 3 years of experience. Two notes, one data row and one answer were fixed, and two rows with an unclear meaning were removed.
+- **Mistake corrected.** A note said IIT registrations grew faster than placements since 2020-21. The right starting year is 2021-22: registrations rose 33% and placements 20%.
+- **Better source.** The note on overtime now uses the labour ministry's own FAQ of 25 October 2026.
+- Added data on fresher job ads by city and pay (foundit), what employers look for (Gi Group), and the age of staff at TCS and Infosys.
+- New page `thinking.md`: opinions, claims people repeat that the data does not back, and eight dated predictions with odds. A test checks its sums against the data.
+- New charts: fresher jobs per 100 new computer engineers, IIT students signed up against placed, and the World Bank's AI estimate by experience.
+- Four old charts were hard to read. The first picture on the front page is now four plain panels (the old one is kept as the detailed version). The sector chart had left out IT services, the largest employer of freshers; it is now built from the sector pages. The confidence chart is in plain words.
+- Left out because they could not be checked: the share of TCS staff over 40, typical bond amounts, fresher pay at startups, and how many people move from service to product companies.

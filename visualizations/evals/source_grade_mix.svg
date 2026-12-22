@@ -775,8 +775,8 @@ z
    </g>
    <g id="patch_33">
     <path d="M 240.66256 225.817344 
-L 251.755119 225.817344 
-L 251.755119 219.774607 
+L 257.301399 225.817344 
+L 257.301399 219.774607 
 L 240.66256 219.774607 
 z
 " clip-path="url(#p2fba3b706d)" style="fill: #1b64be; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
@@ -967,17 +967,17 @@ z
    </g>
    <g id="patch_57">
     <path d="M 243.435699 235.113862 
-L 251.755119 235.113862 
-L 251.755119 229.071125 
+L 254.528259 235.113862 
+L 254.528259 229.071125 
 L 243.435699 229.071125 
 z
 " clip-path="url(#p2fba3b706d)" style="fill: #338ced; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_58">
-    <path d="M 251.755119 225.817344 
-L 260.074539 225.817344 
-L 260.074539 219.774607 
-L 251.755119 219.774607 
+    <path d="M 257.301399 225.817344 
+L 265.620818 225.817344 
+L 265.620818 219.774607 
+L 257.301399 219.774607 
 z
 " clip-path="url(#p2fba3b706d)" style="fill: #338ced; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
@@ -1166,18 +1166,18 @@ z
 " clip-path="url(#p2fba3b706d)" style="fill: #84b9f3; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_82">
-    <path d="M 251.755119 235.113862 
-L 251.755119 235.113862 
-L 251.755119 229.071125 
-L 251.755119 229.071125 
+    <path d="M 254.528259 235.113862 
+L 254.528259 235.113862 
+L 254.528259 229.071125 
+L 254.528259 229.071125 
 z
 " clip-path="url(#p2fba3b706d)" style="fill: #84b9f3; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
    <g id="patch_83">
-    <path d="M 260.074539 225.817344 
-L 260.074539 225.817344 
-L 260.074539 219.774607 
-L 260.074539 219.774607 
+    <path d="M 265.620818 225.817344 
+L 265.620818 225.817344 
+L 265.620818 219.774607 
+L 265.620818 219.774607 
 z
 " clip-path="url(#p2fba3b706d)" style="fill: #84b9f3; stroke: #ffffff; stroke-width: 2; stroke-linejoin: miter"/>
    </g>
@@ -1356,10 +1356,10 @@ L 602.28 283.757891
     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="251.755119" y="243.337253" transform="rotate(-0 251.755119 243.337253)">7</text>
    </g>
    <g id="text_38">
-    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="254.528259" y="234.040736" transform="rotate(-0 254.528259 234.040736)">8</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="257.301399" y="234.040736" transform="rotate(-0 257.301399 234.040736)">9</text>
    </g>
    <g id="text_39">
-    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="262.847679" y="224.744218" transform="rotate(-0 262.847679 224.744218)">11</text>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="268.393958" y="224.744218" transform="rotate(-0 268.393958 224.744218)">13</text>
    </g>
    <g id="text_40">
     <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="290.579077" y="215.4477" transform="rotate(-0 290.579077 215.4477)">21</text>
@@ -1470,7 +1470,7 @@ z
   </g>
   <g id="text_64">
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 333.395883)">Source: evaluations/source_quality/source_coverage_matrix.csv (built from research/source_registry/source_registry.csv).</text>
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 341.557742)">Note: 995 distinct URLs: A 290, B 425, C 263, D 17. Event and policy registers are ungraded for some rows.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 341.557742)">Note: 998 distinct URLs: A 290, B 427, C 264, D 17. Event and policy registers are ungraded for some rows.</text>
   </g>
  </g>
  <defs>

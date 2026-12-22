@@ -1,36 +1,53 @@
-# Notes on the questions collection
+# How we collected the questions
 
-Collected 19 December 2026. 132 questions, 239 links.
+Collected on 19 and 22 December 2026.
 
-## Where the questions came from
+<!-- counts:start -->
+189 questions, 334 links. 13 keep their original title and the rest are reworded.
+<!-- counts:end -->
 
-A question can appear on more than one site, so these add up to more than 132.
+## Where they came from
 
+A question can appear on more than one site, so these add up to more than the total.
+
+<!-- places:start -->
 | Place | Questions |
 |---|---|
-| Quora | 108 |
+| Quora | 156 |
 | Hacker News | 24 |
+| Blind | 11 |
+| Grapevine | 7 |
 | Stack Exchange | 7 |
-| Blind | 6 |
-| YouTube | 3 |
-| Careers360 | 3 |
-| Fishbowl | 3 |
+| Fishbowl | 6 |
+| Careers360 | 4 |
 | Glassdoor | 3 |
-| LeetCode | 2 |
+| YouTube | 3 |
 | GeeksforGeeks | 2 |
-| News quoting Reddit | 1 |
-| News (People Matters) | 1 |
+| LeetCode | 2 |
+| freeCodeCamp forum | 1 |
+| news story about a Reddit post | 1 |
 | PaGaLGuY | 1 |
+| People Matters | 1 |
 
-83 of the 132 questions rest on Quora alone. This is a Quora-heavy set, not an even sample of the internet.
+126 of the 189 questions rest on Quora alone. This is a Quora-heavy set, not an even sample of the internet.
+<!-- places:end -->
 
 ## How we read them
 
 - Hacker News and Stack Exchange: titles and dates came from their public data services.
 - Everything else: we saw the question title in search results. We did not open the threads, so the replies were not read. One Blind page was opened for its title and date only.
-- Most Quora results show no date. Only 30 questions have one, and some threads are many years old.
+- Most Quora results show no date, and some threads are many years old.
 - Some Hacker News and Stack Exchange questions come from people outside India. They are included where Indian students ask the same thing.
-- "reworded" means we shortened or merged titles. "original" means it matches the title, ignoring punctuation and prefixes such as "Ask HN".
+- "reworded" means we shortened or merged titles, or took names and personal details out. "original" means it matches the title, ignoring punctuation and prefixes such as "Ask HN".
+
+## How the answers and opinions were written
+
+- Claude, an AI model, drafted the answers and the "Our view" lines from the files in this repo. A script then checked that every number in them appears in the file each answer links to. The script can't check whether the wording is right, so please report anything that looks off.
+- "How sure" describes the evidence, not how strongly we feel. High: official figures, or a rule read at its source. Moderate: a good source with gaps. Low: a small sample, one company's own count, or an old source.
+- On 22 December 2026 we went back over every answer, answered 30 that used to say "no data", and corrected these:
+  - Q012 said India had no study of AI and hiring. It does.
+  - Q056 and Q057 gave TCS Prime pay as Rs 11 lakh. TCS's own page says Rs 9.09-9.30 lakh for BTech graduates.
+  - Q123 said women were 49% of junior hires on one job portal. The figure was the share of job ads *for women* that ask for 0-3 years of experience, which is a different thing.
 
 ## Not covered
 
@@ -45,53 +62,28 @@ A question can appear on more than one site, so these add up to more than 132.
 
 YouTube was covered by video titles only. No comments were read.
 
-## Questions our data cannot answer (39)
+## Questions we still can't answer
 
-Where we know something nearby, the answer gives that one fact and names the file it came from, so evidence_file is filled in for 29 of these. The other 10 are blank.
+<!-- unanswered:start -->
+12 questions. Where we know something nearby, the answer gives that one fact.
 
-- Q004 Is CSE safe for the next 4 to 15 years?
-- Q023 How hard is it to get a good off-campus job from a tier-3 college, and how many manage it?
-- Q028 How long does it take to get a job after engineering?
-- Q031 Is it OK to take a BPO or non-technical job after BTech in computer science?
-- Q033 Should I take a testing or support job when I want to be a developer?
-- Q034 Can I still get an IT job as a fresher years after passing out?
-- Q036 How can I get a job if I have backlogs?
-- Q040 Can a tier-3 student get into Google, Amazon or other top product companies?
-- Q047 Should I take a drop year for JEE or join CSE at a tier-3 college?
-- Q061 How much salary can a CS fresher expect at an Indian startup?
-- Q062 How do you negotiate salary in India without reliable pay data?
-- Q069 What can I do if a company withdraws an offer I already accepted?
-- Q071 What happens if I break a company bond in India?
-- Q072 Are job bonds still common in India?
-- Q074 Will TCS fire me if I fail the ILP training?
-- Q076 Is a 90-day notice period normal in India?
-- Q080 Is it good to join Accenture as a fresher?
-- Q083 Can I move from a service company to a product company later?
-- Q085 Is DSA necessary to get a job as a fresher?
-- Q087 Is Python enough for placements, or which language should I learn?
-- Q089 How much CGPA do I need for good companies?
-- Q090 How do I actually get an internship?
-- Q093 CSE, AI/ML or data science: which BTech is better for placements?
-- Q098 BCA or BTech CSE: which is better for IT jobs?
-- Q099 BSc computer science or BCA: which has more scope?
-- Q100 Is MCA worth it, and is it equal to a BTech?
-- Q101 Is a BTech degree necessary for a software job in India?
-- Q106 Do Indian students get jobs after a master's in Germany?
-- Q108 Is a master's abroad worth it after BTech?
-- Q109 Is a master's degree in CS worthless now because of AI?
-- Q110 Should I do an MBA after BTech in CSE?
-- Q113 Which PSUs can a BTech in computer science apply for?
-- Q123 Do companies prefer men over women when hiring engineers?
-- Q124 Do students admitted through reservation get good placements at IITs?
-- Q125 How can a fresher in India get a remote software job?
-- Q128 Can I get a software job after a gap of 2 or more years?
-- Q129 Should I do an MCA after a long gap so that I count as a fresher again?
-- Q131 Is Scaler or Masai worth it for a fresher?
-- Q132 Is a consultancy that asks for money to get me a job genuine?
+- [Is it OK to take a BPO or non-technical job after BTech in computer science?](first-job.md#q031)
+- [Can a tier-3 student get into Google, Amazon or other top product companies?](college-and-tier.md#q040)
+- [How much salary can a CS fresher expect at an Indian startup?](pay.md#q061)
+- [How do you negotiate salary in India without reliable pay data?](pay.md#q062)
+- [Are job bonds still common in India?](offers-joining-and-bonds.md#q072)
+- [Will TCS fire me if I fail the ILP training?](offers-joining-and-bonds.md#q074)
+- [Is a master's abroad worth it after BTech?](higher-study-and-going-abroad.md#q108)
+- [Is a master's degree in CS worthless now because of AI?](higher-study-and-going-abroad.md#q109)
+- [Do students admitted through reservation get good placements at IITs?](women-and-fairness.md#q124)
+- [Do referrals actually work for freshers?](skills-cvs-and-interviews.md#q146)
+- [Do Indian IT companies make new employees work night shifts?](life-at-work.md#q165)
+- [How much stipend do TCS interns get?](internships.md#q171)
+<!-- unanswered:end -->
 
 ## Themes that came up most
 
-Counted over 536 thread titles that our searches returned from Quora, Blind, LeetCode, Fishbowl, Glassdoor, Careers360 and PaGaLGuY. This partly reflects what we searched for, so it is a rough guide, not a ranking of what India asks. A title can count under two themes.
+Counted on 19 December 2026 over 536 thread titles that our searches returned from Quora, Blind, LeetCode, Fishbowl, Glassdoor, Careers360 and PaGaLGuY. This partly reflects what we searched for, so it is a rough guide, not a ranking of what India asks. A title can count under two themes.
 
 | Theme | Titles |
 |---|---|

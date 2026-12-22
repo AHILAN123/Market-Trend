@@ -20,7 +20,7 @@ Which number to bump (see [CHANGELOG.md](CHANGELOG.md)):
 
    This updates `VERSION`, `CITATION.cff` (version and date-released), the dataset card version (and its checksum), and adds a `CHANGELOG.md` stub marked TODO.
 
-3. **Fill in the CHANGELOG section.** Replace every TODO: the data cut-off date, what changed, how the forecasts frozen in the previous release scored against actuals, and the new forecasts frozen in this release. `market-trend release` refuses to run while a TODO is left.
+3. **Fill in the CHANGELOG section.** Replace every TODO: the data cut-off date, what changed, how the forecasts frozen in the previous release scored against actuals (and which predictions in `data/forecasts/bets_2027.csv` came true), and the new forecasts frozen in this release. `market-trend release` refuses to run while a TODO is left.
 
 4. **Rebuild and test.**
 

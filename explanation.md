@@ -68,7 +68,7 @@ The market has **split in two**. A small, globally priced top tier keeps getting
 
 ## 6. What this means if you're a student
 
-Based on the evidence, not opinion:
+This part is based on the evidence above. For our own opinions, see [what we think](thinking.md).
 
 1. **The degree alone no longer sorts you; proof of skill does.** Projects, internships and pre-placement offers are now the main signals.
 2. **Learn to work *with* AI, not just to code.** Debugging and reviewing AI-written code, systems and security work, and domain knowledge are the tasks AI isn't absorbing.
@@ -86,4 +86,4 @@ Based on the evidence, not opinion:
 
 The project's own quality score is **3.1 / 5**: honest reporting on a patchy evidence base. Details are in [evaluations/](evaluations/).
 
-*Want to help close the gaps? Submit your college's placement numbers → [CONTRIBUTING.md](CONTRIBUTING.md)*
+*Got a question? [189 short answers](Questions/). Want an opinion? [What we think](thinking.md). Want to help? Send your college's placement numbers: [CONTRIBUTING.md](CONTRIBUTING.md).*

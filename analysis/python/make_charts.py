@@ -52,7 +52,7 @@ plt.rcParams.update({
 })
 
 
-def finish(fig, folder, name, title, source, note="", brief_no="", subtitle=""):
+def finish(fig, folder, name, title, source, note="", brief_no="", subtitle="", title_size=12):
     for a in fig.axes:  # year axes get integer ticks (date axes have much larger limits)
         lo, hi = a.get_xlim()
         fixed = isinstance(a.xaxis.get_major_locator(), matplotlib.ticker.FixedLocator)
@@ -60,7 +60,7 @@ def finish(fig, folder, name, title, source, note="", brief_no="", subtitle=""):
             width = a.get_position().width * fig.get_size_inches()[0]
             a.xaxis.set_major_locator(matplotlib.ticker.MaxNLocator(integer=True, nbins=max(3, int(width / 0.5))))
     hgt = fig.get_size_inches()[1]
-    fig.suptitle(title, x=0.01, ha="left", fontsize=12, fontweight="bold", y=1 - 0.06 / hgt, va="top")
+    fig.suptitle(title, x=0.01, ha="left", fontsize=title_size, fontweight="bold", y=1 - 0.06 / hgt, va="top")
     top = 1.0  # tight_layout already reserves room for the suptitle
     if subtitle:
         fig.text(0.01, 1 - 0.34 / hgt, subtitle, ha="left", va="top", fontsize=8.5, color=INK2)
@@ -616,32 +616,60 @@ def ch_geo(df):
            "The three shares use different bases (count, workforce, leasing) and are not additive. Grade-C aggregator; indicative only.", "21")
 
 
-def ch_sector_matrix():
-    sectors = ["BFSI GCCs / bank tech", "Consulting & Big 4", "Cybersecurity (SOC entry)", "Logistics & healthcare GCCs",
-               "Auto ER&D / SDV", "E-commerce / quick commerce", "Fintech startups", "Applied AI roles (any sector)",
-               "Semiconductors", "Telecom", "EdTech", "Gaming (post RMG ban)", "Manufacturing / PLI", "Energy / renewables",
-               "Agritech", "Government direct roles", "Space / defence", "Quant / HFT"]
-    # 1 = very low ... 5 = high (analyst judgement from the sector notes)
-    access = [4, 4, 3, 3, 3, 2, 2, 2, 2, 2, 1, 1, 2, 1, 1, 1, 1, 1]
-    cs_share = [5, 4, 4, 3, 4, 4, 3, 5, 2, 2, 3, 3, 1, 1, 2, 3, 2, 5]
-    growth = [5, 3, 4, 4, 3, 3, 1, 5, 5, 2, 1, 1, 5, 5, 1, 2, 4, 4]
-    m = np.array([access, cs_share, growth]).T
-    fig, ax = plt.subplots(figsize=(8.5, 7.0))
-    cmap = matplotlib.colors.ListedColormap(["#e8f1fc", "#b6d5f8", "#84b9f3", "#338ced", "#1757ac"])
-    ax.imshow(m, cmap=cmap, vmin=0.5, vmax=5.5, aspect="auto")
-    labels = {1: "very low", 2: "low", 3: "medium", 4: "med-high", 5: "high"}
-    for i in range(m.shape[0]):
-        for j in range(m.shape[1]):
-            ax.text(j, i, labels[m[i, j]], ha="center", va="center", fontsize=7.5, color="white" if m[i, j] >= 4 else INK)
-    ax.set_xticks(range(3), ["Fresher accessibility\n(median BTech CS)", "CS-native share\nof new jobs", "Headline growth\n2020-26"])
-    ax.set_yticks(range(len(sectors)), sectors)
-    ax.grid(False)
-    ax.tick_params(length=0)
-    ax.xaxis.tick_top()
-    finish(fig, "sectoral", "sector_accessibility_matrix", "Sector accessibility for fresh BTech CS graduates (ANALYST JUDGEMENT)",
-           "Qualitative ratings in research/notes/ sectors_industrial_deeptech.md (section 8) and sectors_consumer_public_ai.md (section 12).",
-           "These are judgements synthesised from cited evidence, NOT measured values. Sectors appearing in only one note's table were placed on the "
-           "same 5-point scale by this project. Read rows, not exact cell values.", "9")
+SECTOR_WORDS = {  # sector in sectors/README.md: (plain name, the one thing to know)
+    "IT services": ("IT services", "most seats by far, low pay"),
+    "GCCs": ("Global companies' India offices (GCCs)", "mostly want experience"),
+    "Consulting / Big 4": ("Consulting", "hiring roughly flat"),
+    "Banking, fintech, quant/HFT": ("Banks' tech centres", "growing; trading firms take very few"),
+    "Cybersecurity": ("Cybersecurity", "start in security monitoring"),
+    "Artificial intelligence": ("AI", "most job ads want experience"),
+    "Startups / product": ("Startups", "fewer deals, choosy hiring"),
+    "Automotive, EV, ER&D": ("Cars and EVs", "engineering firms are cautious"),
+    "Healthcare / pharma": ("Healthcare and pharma", "mostly want experience"),
+    "Logistics": ("Logistics", "growing slowly"),
+    "Retail / e-commerce": ("Online shopping", "top colleges only"),
+    "Semiconductors": ("Chips", "mostly for electronics students"),
+    "Telecommunications": ("Telecom", "shrinking"),
+    "Government / DPI": ("Government tech jobs", "a few hundred posts"),
+    "Manufacturing": ("Factories", "work comes through IT firms"),
+    "Energy / renewables": ("Energy", "work comes through IT firms"),
+    "Education / EdTech": ("EdTech", "shrinking"),
+    "Media / gaming": ("Media and games", "money games were banned in 2025"),
+    "Agriculture / agritech": ("Farm tech", "shrinking"),
+    "Defence, aerospace, space": ("Defence and space", "very few posts"),
+    "Emerging (data centres, climate, quantum)": ("Data centres, climate, quantum", "big money, few jobs"),
+}
+
+
+def sector_level(rating: str) -> int:
+    """'Medium-high (BFSI GCCs); ...' -> 5, on a scale from 1 (very low) to 6 (high)."""
+    r = rating.lower()
+    for words, level in ((("high",), 6), (("medium-high",), 5), (("medium-low", "low-medium", "low to moderate", "moderate to low"), 3),
+                         (("very low",), 1), (("low",), 2), (("medium", "moderate"), 4)):
+        if r.startswith(words):
+            return level
+    raise ValueError(rating)
+
+
+def ch_sector_chances():
+    """Our rating of how easily a fresher gets in, read from the table in sectors/README.md."""
+    rows = [[c.strip() for c in l.strip("|\n").split("|")] for l in (VIS.parent / "sectors" / "README.md").read_text(encoding="utf-8").splitlines()
+            if l.startswith("|") and "README.md)" in l]
+    assert {r[0] for r in rows} == set(SECTOR_WORDS), "sectors/README.md and SECTOR_WORDS name different sectors"
+    d = sorted(((sector_level(r[1]), *SECTOR_WORDS[r[0]]) for r in rows), key=lambda t: -t[0])
+    fig, ax = plt.subplots(figsize=(9, 7.2))
+    for i, (level, _, note) in enumerate(d):
+        ax.barh(i, level, 0.62, color=S[0])
+        ax.text(level + 0.12, i, note, va="center", fontsize=9, color=INK2, bbox=dict(fc="white", ec="none", pad=1.5))
+    ax.set_yticks(range(len(d)), [t[1] for t in d], fontsize=9.5, color=INK)
+    ax.set_xticks(range(1, 7), ["very low", "low", "low to\nmedium", "medium", "medium\nto high", "high"], fontsize=9)
+    ax.set_xlim(0, 8.2)
+    ax.set_ylim(len(d) - 0.4, -0.6)
+    ax.grid(axis="y", visible=False)
+    ax.tick_params(axis="y", length=0)
+    finish(fig, "sectoral", "sector_chances", "Where can a fresher get in? Our judgement, sector by sector",
+           "sectors/README.md, where each sector has a page with its evidence.",
+           "For a typical new BTech computer science graduate. These are ratings based on evidence, not measurements.", "9")
 
 
 # ---------------------------------------------------------------------------------------------
@@ -918,27 +946,27 @@ def ch_eval_backtest():
 def ch_eval_confidence():
     fd = pd.read_csv(EVALS / "research_quality" / "key_findings_confidence.csv")
     lvl = {"HIGH": 4, "MODERATE": 3, "LOW": 2, "INSUFFICIENT EVIDENCE": 1}
-    fig, ax = plt.subplots(figsize=(10, 6.6))
-    y = np.arange(len(fd))
+    fd = fd.assign(level=fd["confidence"].map(lvl)).sort_values("level", ascending=False, kind="stable").reset_index(drop=True)
+    fig, ax = plt.subplots(figsize=(10, 7.4))
     for i, r in fd.iterrows():
-        c = CONF_COL[r["confidence"]]
-        ax.barh(i, lvl[r["confidence"]], color=c, height=0.6, edgecolor=INK2 if r["confidence"].startswith("INSUFF") else c,
-                hatch="//" if r["confidence"].startswith("INSUFF") else None)
-        ax.text(lvl[r["confidence"]] + 0.05, i, r["confidence"], va="center", fontsize=7.5)
-    ax.set_yticks(y, [textwrap.fill(f, 70) for f in fd["finding"]], fontsize=7.2)
-    ax.invert_yaxis()
-    ax.set_xlim(0, 5.6)
-    ax.set_xticks([1, 2, 3, 4], ["insufficient", "low", "moderate", "high"])
+        unknown = r["level"] == 1
+        ax.barh(i, r["level"], 0.62, color="white" if unknown else CONF_COL[r["confidence"]], edgecolor=NEUTRAL if unknown else CONF_COL[r["confidence"]],
+                hatch="//" if unknown else None)
+    ax.set_yticks(range(len(fd)), fd["in_plain_words"], fontsize=9.5, color=INK)
+    ax.set_ylim(len(fd) - 0.4, -0.6)
+    ax.set_xlim(0, 4.15)
+    ax.set_xticks([1, 2, 3, 4], ["we can't tell", "low", "moderate", "high"], fontsize=9.5)
     ax.grid(axis="y", visible=False)
-    finish(fig, "evals", "confidence_by_finding", "How confident are we? Key findings and their evidence ratings",
-           "evaluations/research_quality/key_findings_confidence.csv (bases for each rating listed there).",
-           "Ratings describe the strength of evidence for each statement (brief section 52), not its importance.")
+    ax.tick_params(axis="y", length=0)
+    finish(fig, "evals", "confidence_by_finding", "How sure are we of each finding?",
+           "key_findings_confidence.csv, which has the exact wording and the reason for each rating.",
+           "A rating is about the strength of the evidence. The last two are claims people make that the data can't show.")
 
 
 # ---------------------------------------------------------------------------------------------
 # README dashboard
 # ---------------------------------------------------------------------------------------------
-def ch_dashboard(df):
+def ch_dashboard_detailed(df):
     fig, axs = plt.subplots(2, 3, figsize=(10, 6.4))
     ch_rev_vs_hc(axs[0, 0])
     axs[0, 0].set_title("1. Revenue grows, headcount lags (NASSCOM)", loc="left", fontsize=8.5)
@@ -985,10 +1013,58 @@ def ch_dashboard(df):
     axs[1, 2].set_xlim(2015.5, 2028.4)
     axs[1, 2].set_ylabel("USD bn", fontsize=7)
     axs[1, 2].set_title("6. ICT exports keep growing (projected)", loc="left", fontsize=8.5)
-    finish(fig, "summary", "readme_dashboard", "India's CS-graduate job market at a glance: output grows, entry-level hiring does not",
+    finish(fig, "summary", "detailed_dashboard", "India's CS-graduate job market at a glance: output grows, entry-level hiring does not",
            "NASSCOM, Xpheno, TeamLease, HAN Digital, company filings, AISHE, World Bank WDI, IMF, RBI (grades A-D); full provenance in data/processed/ and research/source_registry/.",
            "Panels 5-6 show this project's 2027 scenarios (orange conservative, blue base, aqua optimistic; bands = P10-P90), which are projections, "
            "not observations. Panels 2 and 4 juxtapose estimates with different definitions; they are not reconciled.")
+
+
+def ch_dashboard(df):
+    """The first picture in the README: four plain panels, every bar labelled."""
+    up, down = S[0], S[1]
+    val = lambda sid, per: df[(df["series_id"] == sid) & (df["period"] == per) & df["value_num"].notna()]["value_num"].iloc[0]
+    p = pd.read_csv(PROCESSED / "india_it_employment_annual.csv")
+    p = p[p["indicator"] == "nasscom_revenue"].set_index("period")["value"]
+    pay = pd.read_csv(PROCESSED / "fresher_salary_real.csv")
+    then = pay[pay["year"] == 2010].iloc[0]
+    now = pay[(pay["year"] == 2026) & (pay["employer"] == "TCS")].iloc[0]
+    sup = pd.read_csv(FORECASTS / "cs_graduate_supply_forecast.csv")
+    sup = sup[sup["year_ending"] >= 2020]
+    jobs = pd.read_csv(PROCESSED / "jobs_per_100_graduates.csv").set_index("fiscal_year")["freshers_hired_top4"]
+    fig, axs = plt.subplots(2, 2, figsize=(10, 7))
+
+    def panel(ax, title, sub, ys, labels, colour, text, striped=()):
+        top = max(y for y in ys if y)
+        for i, y in enumerate(ys):
+            if y:
+                f = i in striped
+                ax.bar(i, y, 0.62, color="white" if f else colour, edgecolor=colour, hatch="//" if f else None, linewidth=1)
+                ax.text(i, y + top * 0.03, text(y), ha="center", fontsize=11, fontweight="bold")
+            else:
+                ax.text(i, top * 0.04, "TCS did\nnot say", ha="center", fontsize=8.5, color=INK2)
+        ax.set_xticks(range(len(ys)), labels, fontsize=10)
+        ax.set_yticks([])
+        ax.set_ylim(0, top * 1.14)
+        ax.grid(False)
+        ax.spines["left"].set_visible(False)
+        ax.set_title(f"{title}\n", loc="left", fontsize=12, fontweight="bold")
+        ax.text(0, 1.03, sub, transform=ax.transAxes, fontsize=9.5, color=INK2)
+
+    panel(axs[0, 0], "The industry earns more", "Revenue, billion US dollars",
+          [p["FY2022"], p["FY2023"], p["FY2024"], p["FY2025 (revised)"], p["FY2026"]], [f"FY{y}" for y in range(22, 27)], up, lambda v: f"{v:.0f}")
+    panel(axs[0, 1], "Its biggest firms hire fewer freshers", "TCS, Infosys, Wipro and HCLTech together, thousands",
+          [jobs[f"FY20{y}"] / 1000 if f"FY20{y}" in jobs else None for y in range(21, 27)], [f"FY{y}" for y in range(21, 27)], down, lambda v: f"{v:.0f}")
+    panel(axs[1, 0], "More computer engineers graduate", "Lakh a year. Striped bars are our forecast",
+          (sup["graduates"] / 1e5).tolist(), [f"{y - 1}-{y - 2000}" for y in sup["year_ending"]], up, lambda v: f"{v:.1f}",
+          [i for i, s in enumerate(sup["status"]) if s == "projected"])
+    axs[1, 0].tick_params(axis="x", labelsize=8.5)
+    panel(axs[1, 1], "Starting pay buys less than half as much", "At the big recruiters, lakh a year in 2025 prices",
+          [then["real_lpa_2025_prices"], now["real_lpa_2025_prices"]],
+          [f"2010\non paper: {then['nominal_lpa']:.2f}", f"2026\non paper: {now['nominal_lpa']:.2f}"], down, lambda v: f"{v:.1f}")
+    axs[1, 1].set_xlim(-0.9, 1.9)
+    finish(fig, "summary", "readme_dashboard", "More money, more graduates, fewer seats",
+           "NASSCOM (B); company filings and press (A-C); AISHE, Ministry of Education (A); pay from People Matters and Careers360 (B/C), prices from the World Bank and IMF.",
+           "NASSCOM changed how it counts the industry in FY25. Fresher counts are for all degrees, worldwide. Pay is Infosys in 2010 and TCS in 2026.", title_size=16)
 
 
 def ch_top_firms(df):
@@ -1171,6 +1247,85 @@ def ch_india_world(df):
            "All degrees and diplomas, not CS only. Counts people in the labour force who want work, not all graduates. India's survey design changed in January 2025, so read 2025 with care.", "")
 
 
+def ch_iit_placements(df):
+    """How many IIT students sign up for placement, and how many of them get a job."""
+    val = lambda sid, y: df[(df["series_id"] == sid) & (df["period"] == y)]["value_num"].iloc[0]
+    years = ["2020-21", "2021-22", "2022-23", "2023-24", "2024-25"]
+    reg, placed = ([val(f"iit_all23_{k}", y) for y in years] for k in ("reg", "placed"))
+    fig, ax = plt.subplots(figsize=(8.5, 4.3))
+    x = range(len(years))
+    for ys, col, lab, dy in ((reg, S[0], "Signed up for placement", 9), (placed, S[1], "Got a job", -15)):
+        ax.plot(x, ys, "o-", color=col, ms=6, mec="white", mew=1)
+        ax.annotate(lab, (x[-1], ys[-1]), xytext=(12, 0), textcoords="offset points", va="center", fontsize=8.5)
+        for i in (0, 1, len(years) - 1):
+            ax.annotate(f"{ys[i]:,.0f}", (x[i], ys[i]), xytext=(0, dy), textcoords="offset points", ha="center", fontsize=8)
+    for i, (r, d) in enumerate(zip(reg, placed)):
+        ax.text(i, 1500, f"{r - d:,.0f}\nwithout a job", ha="center", va="center", fontsize=8, color=INK2, bbox=dict(fc="white", ec="none", pad=2))
+    ax.set_xticks(list(x), years)
+    ax.set_xlim(-0.35, 5.1)
+    ax.set_ylim(0, 21000)
+    ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:,.0f}"))
+    ax.set_ylabel("Students")
+    finish(fig, "india", "iit_registered_vs_placed", "At the IITs, more students sign up for placement each year than get placed",
+           "Replies of the 23 IITs to a Rajya Sabha question, via IIT Delhi's RTI page (B); totals added up by this project.",
+           "All degrees and branches. Each IIT counts in its own way, so read the direction, not the exact level. Some of those without a job through campus found one elsewhere or went on to study.", "")
+
+
+def ch_ai_by_experience(df):
+    """World Bank estimate of what happened to exposed job ads after ChatGPT, by experience asked for."""
+    rows = [("0 to 5 years", "wb_ai_did_0_5y", 0.058), ("5 to 10 years", "wb_ai_did_5_10y", 0.048), ("10 to 15 years", "wb_ai_did_10_15y", 0.052)]
+    fig, ax = plt.subplots(figsize=(8.5, 3.4))
+    for i, (lab, sid, se) in enumerate(rows):
+        r = df[df["series_id"] == sid].iloc[0]
+        assert f"standard error {se}" in r["notes"], sid
+        b, lo, hi = r["value_num"], r["value_num"] - 1.96 * se, r["value_num"] + 1.96 * se
+        clear = lo > 0 or hi < 0
+        ax.plot([lo, hi], [i, i], color=S[0], lw=2, solid_capstyle="round")
+        ax.plot([b], [i], "o", ms=9, mfc=S[0] if clear else "white", mec=S[0], mew=1.8)
+        ax.text(0.24, i, "Clear fall" if clear else "No clear change", va="center", fontsize=8.5, bbox=dict(fc="white", ec="none", pad=2))
+    ax.axvline(0, color=INK, lw=1)
+    ax.set_yticks(range(3), [r[0] for r in rows])
+    ax.invert_yaxis()
+    ax.set_ylim(2.6, -0.6)
+    ax.set_xlim(-0.46, 0.42)
+    ax.grid(axis="y", visible=False)
+    ax.set_xlabel("Estimated effect on the number of job ads (log points; left of zero = fewer ads)")
+    ax.set_ylabel("Experience asked for")
+    finish(fig, "india", "ai_effect_by_experience", "After ChatGPT, beginner job ads fell in work AI can do. Senior ads held steady",
+           "World Bank, South Asia Development Update, October 2025, annex table A2.12 (A).",
+           "28 million job ads from South Asia, most of them Indian, 2022-2025. Dot = estimate, line = 95% range; hollow dot = could be zero. These are ads, not people hired.", "")
+
+
+def ch_jobs_per_100(df):
+    """Freshers hired by the four biggest IT firms for every 100 new computer engineering graduates."""
+    val = lambda sid, per: df[(df["series_id"] == sid) & (df["period"] == per) & df["value_num"].notna()]["value_num"].iloc[0]
+    four = ["tcs_freshers_hired_fy", "infy_freshers_hired_fy", "hcl_freshers_hired_fy", "wipro_freshers_hired_fy"]
+    hired = {2021: val("top4_freshers_hired_fy", "FY2021"), 2022: val("top4_freshers_hired_fy", "FY2022"),
+             **{y: sum(val(f, f"FY{y}") for f in four) for y in (2023, 2025, 2026)}}
+    ff = pd.read_csv(FORECASTS / "firm_fresher_forecast.csv")
+    ff = ff[(ff["scenario"] == "base") & ff["firm"].isin(["TCS", "Infosys", "HCLTech", "Wipro"])]
+    hired[2027] = ff["fy27_p50"].sum()
+    g = pd.read_csv(FORECASTS / "cs_graduate_supply_forecast.csv").set_index("year_ending")["graduates"]
+    out = pd.DataFrame([dict(fiscal_year=f"FY{y}", freshers_hired_top4=round(h), graduating_class=y - 1, computer_engineering_graduates=round(g[y - 1]),
+                             jobs_per_100_graduates=round(h / g[y - 1] * 100, 2), status="projected" if y == 2027 else ("estimated" if y == 2026 else "observed"))
+                        for y, h in hired.items()])
+    write_csv(out, PROCESSED / "jobs_per_100_graduates.csv")
+    fig, ax = plt.subplots(figsize=(8.5, 4.2))
+    for _, r in out.iterrows():
+        y, v, proj = int(r["fiscal_year"][2:]), r["jobs_per_100_graduates"], r["status"] != "observed"
+        ax.bar(y, v, 0.56, color="white" if proj else S[0], edgecolor=S[0], hatch="//" if proj else None, linewidth=1)
+        ax.text(y, v + 2.5, f"{v:.0f}", ha="center", fontsize=10, fontweight="bold")
+    ax.text(2024, 4, "FY24\nTCS did\nnot say", ha="center", fontsize=7.5, color=INK2)
+    ax.set_xticks(range(2021, 2028), [f"FY{y - 2000}\nclass of {y - 1}" for y in range(2021, 2028)])
+    ax.set_xlim(2020.4, 2027.6001)
+    ax.set_ylim(0, 128)
+    ax.set_ylabel("Jobs per 100 graduates")
+    finish(fig, "india", "jobs_per_100_graduates", "Fresher jobs at the four biggest IT firms for every 100 new computer engineers",
+           "Company filings and press (A-C); AISHE, Ministry of Education (A); our forecast.",
+           "TCS, Infosys, Wipro and HCLTech. This measures crowding, not your chance of a job: these firms also hire from other branches and degrees, and there are other employers. "
+           "Hatched = uses our forecast: of graduates for FY26, and of both graduates and jobs for FY27.", "")
+
+
 def ch_breaks(df):
     """Four series on one time axis, with the points where the pattern changes."""
     fig, axs = plt.subplots(4, 1, figsize=(10, 8.4), sharex=True)
@@ -1212,9 +1367,10 @@ def main():
     df = load_long()
     charts = [ch_global_macro, ch_vc, ch_layoffs, ch_indeed, ch_eu_ict, ch_india_macro, ch_nasscom, ch_company,
               lambda d: ch_rev_vs_hc(), ch_fresher, ch_salary, ch_gcc, ch_funding, ch_exports, ch_unemployment, ch_naukri, ch_geo,
-              lambda d: ch_sector_matrix(), lambda d: ch_event_timeline(), lambda d: ch_before_after(), ch_fans,
+              lambda d: ch_sector_chances(), lambda d: ch_event_timeline(), lambda d: ch_before_after(), ch_fans,
               lambda d: ch_overview(), lambda d: ch_eval_scorecard(), lambda d: ch_eval_grades(), lambda d: ch_eval_backtest(),
-              lambda d: ch_eval_confidence(), ch_top_firms, lambda d: ch_plans(), ch_campus, ch_layoff_patterns, ch_vc_deals, lambda d: ch_supply_wave(), ch_india_world, ch_breaks, ch_dashboard]
+              lambda d: ch_eval_confidence(), ch_top_firms, lambda d: ch_plans(), ch_campus, ch_layoff_patterns, ch_vc_deals, lambda d: ch_supply_wave(), ch_india_world, ch_iit_placements,
+              ch_ai_by_experience, ch_jobs_per_100, ch_breaks, ch_dashboard, ch_dashboard_detailed]
     for fn in charts:
         try:
             fn(df)
