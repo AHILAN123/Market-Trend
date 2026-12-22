@@ -130,7 +130,7 @@ def test_release_zip(tmp_path):
     with zipfile.ZipFile(zip_path) as zf:
         names = set(zf.namelist())
         assert all(n.startswith(f"{top}/") for n in names)
-        assert {f"{top}/RELEASE_NOTES.md", f"{top}/CITATION.cff", f"{top}/LICENSE-DATA.md"} <= names
+        assert {f"{top}/RELEASE_NOTES.md", f"{top}/CITATION.cff", f"{top}/LICENSE-DATA.txt"} <= names
         lines = zf.read(f"{top}/dataset_release/CHECKSUMS.sha256").decode().splitlines()
         listed = {name: digest for digest, name in (line.split("  ", 1) for line in lines if line.strip())}
         data_files = {n.rsplit("/", 1)[1] for n in names if "/dataset_release/" in n} - {"CHECKSUMS.sha256"}
@@ -152,7 +152,7 @@ def test_changelog_section():
 
 # ---------------------------------------------------------------- bump script
 def test_bump_version_on_a_copy(tmp_path):
-    for rel in ("VERSION", "CITATION.cff", "CHANGELOG.md", "LICENSE-DATA.md", "scripts/bump_version.py"):
+    for rel in ("VERSION", "CITATION.cff", "CHANGELOG.md", "LICENSE-DATA.txt", "scripts/bump_version.py"):
         (tmp_path / rel).parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(ROOT / rel, tmp_path / rel)
     shutil.copytree(REL, tmp_path / "dataset_release")

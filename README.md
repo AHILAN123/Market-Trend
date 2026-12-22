@@ -7,7 +7,7 @@ An open study of computer science jobs in India, from 2010 to 2027.
 
 [![Tests](https://github.com/AHILAN123/Market-Trend/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AHILAN123/Market-Trend/actions/workflows/ci.yml)
 [![code license: MIT](https://img.shields.io/badge/code_license-MIT-257de0)](LICENSE)
-[![data license: CC BY 4.0](https://img.shields.io/badge/data_license-CC_BY_4.0-257de0?logo=creativecommons&logoColor=white)](LICENSE-DATA.md)
+[![data license: CC BY 4.0](https://img.shields.io/badge/data_license-CC_BY_4.0-257de0?logo=creativecommons&logoColor=white)](LICENSE-DATA.txt)
 [![python: 3.11+](https://img.shields.io/badge/python-3.11%2B-257de0?logo=python&logoColor=white)](pyproject.toml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AHILAN123/Market-Trend/blob/main/notebooks/start_here.ipynb)
 
@@ -148,7 +148,7 @@ Fresher hiring has been cut three times: in 2009, in 2017–18 and from 2022. It
 
 ## The open dataset
 
-**15,574 published numbers about CS jobs in India and the world, in plain CSV files.** One row is one number, with its source, its date and its grade. Use it, change it and share it, even commercially, as long as you give credit ([CC BY 4.0](LICENSE-DATA.md)).
+**15,574 published numbers about CS jobs in India and the world, in plain CSV files.** One row is one number, with its source, its date and its grade. Use it, change it and share it, even commercially, as long as you give credit ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 | Open this file | To find out |
 |---|---|
@@ -227,7 +227,7 @@ You need Python 3.11 or newer. The same steps run on GitHub after every change.
 | What | License | What you may do |
 |---|---|---|
 | The code | [MIT](LICENSE) | Use it for anything. Keep the copyright notice |
-| The data, charts and text | [CC BY 4.0](LICENSE-DATA.md) | Share it, change it, even sell it, as long as you give credit |
+| The data, charts and text | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([full text](LICENSE-DATA.txt)) | Share it, change it, even sell it, as long as you give credit |
 | Single figures quoted from others | Belong to whoever published them | Follow the link next to the number and check their terms |
 
 To give credit, this line is enough:

@@ -58,4 +58,4 @@ The loader looks in this order and uses the first match:
    `https://github.com/AHILAN123/Market-Trend/releases/download/vX.Y.Z/market-trend-dataset-vX.Y.Z.zip`,
    downloaded once into `~/.cache/market-trend/` (change it with `MARKET_TREND_CACHE`).
 
-The code is MIT licensed. The data is CC BY 4.0 (see `LICENSE-DATA.md`), and each original source keeps its own terms.
+The code is MIT licensed. The data is CC BY 4.0: use it for anything, as long as you give credit (full text in `LICENSE-DATA.txt`). Each original source keeps its own terms.

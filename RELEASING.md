@@ -53,4 +53,4 @@ Which number to bump (see [CHANGELOG.md](CHANGELOG.md)):
 
 - Never move or delete a pushed tag. If a release is wrong, fix it and release a patch.
 - Never edit a forecast after its release. Add a new one in the next release and score the old one.
-- The release zip contains exactly the `dataset_release/` committed at the tag, its `CHECKSUMS.sha256`, `CITATION.cff`, `LICENSE-DATA.md` and `RELEASE_NOTES.md`.
+- The release zip contains exactly the `dataset_release/` committed at the tag, its `CHECKSUMS.sha256`, `CITATION.cff`, `LICENSE-DATA.txt` and `RELEASE_NOTES.md`.

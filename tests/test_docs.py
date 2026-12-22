@@ -1,6 +1,7 @@
 """Docs must not drift from the repo: internal links work, and the counts quoted in the README match the data."""
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
@@ -92,9 +93,16 @@ def test_readme_badges_tell_the_truth():
         "data points": f"{len(pd.read_csv(ROOT / 'data/processed/observations_long.csv', low_memory=False)):,}",
         "questions answered": str(len(pd.read_csv(ROOT / "Questions/questions.csv"))),
         "data up to": f"{pd.Timestamp(CUTOFF):%d %b %Y}"}
-    assert (ROOT / "LICENSE").read_text(encoding="utf-8").startswith("MIT License") and "CC BY 4.0" in (ROOT / "LICENSE-DATA.md").read_text(encoding="utf-8")
     assert f"{registry['grade'].isin(['A', 'B']).sum()} of our {len(registry)} sources are graded A or B" in text
     assert f"version      = {{{(ROOT / 'VERSION').read_text(encoding='utf-8').strip()}}}" in text
+
+
+def test_licences_are_the_official_texts():
+    """GitHub names a licence only when its file is the official text. Notes about what it covers belong in the README."""
+    words = lambda name: " ".join((ROOT / name).read_text(encoding="utf-8").split())
+    sha = lambda s: hashlib.sha256(s.encode()).hexdigest()
+    assert sha(re.sub(r"Copyright \(c\) .*? (?=Permission is hereby)", "", words("LICENSE"))) == "7c9b48b52decb9837c70f608678129e1ac79e056829c8d1e82e8cdd8aed562f8", "MIT"
+    assert sha(words("LICENSE-DATA.txt")) == "1f5a529dc95849305307f0d6861169d8cae9e99807e4abcec68ef9ad19235652", "CC BY 4.0"
 
 
 def test_what_others_expect_matches_the_data():

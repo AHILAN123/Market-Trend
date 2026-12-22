@@ -48,4 +48,4 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 ## Code of conduct
 
-Be respectful, cite your sources, and argue with evidence. Harassment or personal attacks lead to removal. Never post personal data about students.
+Be respectful, argue with evidence, and never post personal data about students. The full text is in [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).

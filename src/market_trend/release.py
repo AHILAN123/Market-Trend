@@ -10,7 +10,7 @@ import zipfile
 from pathlib import Path
 
 # Files copied next to the data inside the zip, so the download is self-describing.
-EXTRA_FILES = ["CITATION.cff", "LICENSE-DATA.md"]
+EXTRA_FILES = ["CITATION.cff", "LICENSE-DATA.txt"]
 FIXED_TIME = (2020, 1, 1, 0, 0, 0)  # constant zip timestamps: same input, same zip bytes
 
 
