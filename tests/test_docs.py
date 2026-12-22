@@ -153,6 +153,11 @@ def test_readme_forecast_matches_the_model():
     s = s[(s["indicator"].str.contains("bottom-up")) & (s["period"] == "FY2027")].set_index("scenario")["p50"]
     row = next(l for l in text.splitlines() if l.startswith("| Freshers hired by the six largest"))
     assert [int(x.replace(",", "")) for x in re.findall(r"\d+,\d{3}", row)][:3] == [round(s[k] / 1000) * 1000 for k in ("conservative", "base", "optimistic")]
+    # The release notes repeat four rows of that table.
+    plain = lambda t: [c.strip().replace("*", "") for c in t.strip("|").split("|")][:4]
+    readme = {plain(l)[0]: plain(l)[1:] for l in text.splitlines() if l.startswith("| ")}
+    notes = [plain(l) for l in (ROOT / "CHANGELOG.md").read_text(encoding="utf-8").splitlines() if re.match(r"\| .*(FY27|2027) \|", l)]
+    assert len(notes) == 4 and all(readme[n[0]] == n[1:] for n in notes), notes
 
 
 def test_questions_page_is_built_from_checked_answers():

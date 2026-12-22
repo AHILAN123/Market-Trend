@@ -277,3 +277,4 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - We searched again for similar projects and closed a gap from 19 December, when Kaggle could not be searched properly. Nothing with the same scope turned up. The closest ones are listed in `research/notes/prior_art_and_existing_data.md`.
 - `notebooks/start_here.ipynb` lets anyone try the data in a browser. A test runs it.
 - The package now asks for Python 3.11 or newer. It said 3.10, which we had never tested.
+- The notes for version 1.0.0 (`CHANGELOG.md`) are rewritten in plain words, because GitHub shows them on the release page. A test compares their forecast table with the front page. A trial run of the release worked; nothing has been released yet.
