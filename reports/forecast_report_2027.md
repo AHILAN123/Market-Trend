@@ -94,5 +94,5 @@
 
 ## 6. What the forecast does not claim
 - No econometric model: the bands rest on company plans, guidance (1–6%) and Naukri/GCC trends, over about six annual data points.
-- No causal estimate of AI's effect on Indian fresher hiring.
+- No estimate of AI's effect on Indian fresher hiring. The one study that measures an effect in India covers job ads, not hires ([World Bank, October 2025](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)).
 - Sector-wide fresher levels are uncertain by about ±50%. Treat bands as ranges and the **direction** (flat volumes, sharper sorting) as the most reliable finding.

@@ -1,8 +1,8 @@
 dimension,criterion,score_1_to_5,basis
-Source quality,Primary-source coverage,3,19% of 961 distinct URLs are official/government/central-bank; 72% of sources graded A or B; much company data reaches us through C-grade aggregators.
+Source quality,Primary-source coverage,3,18% of 995 distinct URLs are official/government/central-bank; 72% of sources graded A or B; much company data reaches us through C-grade aggregators.
 Source quality,Global source coverage,3,"IMF, FRED, World Bank, Crunchbase, Eurostat, NY Fed and Indeed are present; China, Japan and Korea are thin."
 Source quality,Indian source coverage,4,"PLFS from the MoSPI API, AISHE 2012-13 to 2023-24, EPFO, RBI and DPIIT, plus filings for the largest IT firms. The AICTE dashboard and TCS's site could not be read directly."
-Source quality,Academic coverage,2,"21 academic/independent sources, mostly US AI-labour papers; little Indian labour-economics literature."
+Source quality,Academic coverage,2,"28 academic/independent sources, mostly US AI-labour papers; little Indian labour-economics literature."
 Source quality,Industry coverage,4,"NASSCOM, Zinnov, Naukri, Xpheno, TeamLease, Quess, Gartner, Crunchbase and Tracxn are all represented."
 Source quality,Independent research coverage,2,"Few independent Indian studies (Avanti Fellows PLFS tabulation, ILO-IHD); most numbers come from vendors or industry bodies."
 Source quality,Niche/community sources,2,"Used sparingly and flagged grade D; no systematic Reddit, Glassdoor or Blind evidence."
@@ -11,7 +11,7 @@ Source quality,Source diversity,3,"Many source types, but concentrated in Busine
 Source quality,Independent corroboration,2,"Most key labour figures rest on one relay of one primary (e.g. Xpheno 600k->120k, Q2 FY27 company headcounts)."
 Data quality,Completeness,2,"Core Indian labour series have gaps (TCS FY13-16, FY19; NASSCOM FY17-18, FY20; no annual fresher series)."
 Data quality,Missingness handling,4,"Gaps are kept as gaps, gap rows are retained and no interpolation is done anywhere."
-Data quality,Reliability,3,"13,696 grade-A observations (mostly macro), but the employment series are largely B/C; 56 grade-D rows are flagged."
+Data quality,Reliability,3,"13,731 grade-A observations (mostly macro), but the employment series are largely B/C; 56 grade-D rows are flagged."
 Data quality,Consistency,3,Units and status vocabularies are clean; cross-file restatements exist under different series IDs.
 Data quality,Comparability,2,"Multiple breaks: NASSCOM GCC restatement, EUS->PLFS, PLFS CWS revamp, GDP/CPI rebasing, AICTE definitional families, Wipro rounding."
 Data quality,Definitions documented,4,Basis/definition notes are carried per row and per panel; definition families are never spliced.

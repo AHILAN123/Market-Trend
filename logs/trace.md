@@ -223,3 +223,13 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - Blog made fuller at the owner's request: five parts (story, now, good and bad, 2027, trust), a short-version table, sector chances, college pay, India against the US, 2027 scenarios and five common questions.
 - New script `scripts/build_blog.py` checks the blog against the data and builds the website page. It is also a test, so the blog cannot go out of date unnoticed.
 - Mistake found while checking: the repo said starting pay is "about 55% lower since 2010". That compared 2010 with 2025. The repo's own table gives 58 to 62% by 2026. The main pages now say "less than half".
+
+## 2026-12-22: second research pass, and three corrections
+- Owner asked for another deep search, more questions, and our own thinking added.
+- **Mistake corrected.** The project said in 15 places that no study of AI and Indian hiring existed. The World Bank published one in October 2025: 28 million job ads, mostly Indian. It finds fewer entry-level ads in jobs exposed to AI and no change for senior ones. Every page now says so, and says that ads are not hires.
+- **Mistake corrected.** TCS's best-paid track was listed at Rs 11 lakh from a press report. TCS's own page says Rs 9.09-9.30 lakh for BTech and Rs 11.59-11.80 lakh for postgraduates.
+- **Better number.** "38% of IIT students unplaced in 2024" was a mid-season count. All 23 IITs have since told Parliament their figures: about 29% not placed in 2023-24. The share placed fell from 80.5% to 72.7% in three years because more students registered.
+- Added 597 data points in six files named by theme: AI and Indian jobs, job ads, company rules and pay, student outcomes, IIT placements, and AI use and moving abroad. Two new research notes hold the sources.
+- Three new entries in the list of conflicts between sources (now 23).
+- The 2027 forecasts were made on 18 December and have not been changed.
+- Some pages refuse automated reading (TCS, Accenture, HCLTech). Their rules were read through a search engine's copy, and the notes say so.

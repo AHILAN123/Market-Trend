@@ -1,21 +1,27 @@
 topic,academic / independent research,aggregator / blog / wiki,company disclosure / company site,industry research / association / data vendor,news media / press,official / government / central bank,grade_A_sources,grade_B_sources,grade_C_sources,grade_D_sources,grade_A_observations,grade_B_observations,grade_C_observations,grade_D_observations,total_sources,share_primary_official_pct,share_grade_AB_sources_pct
+AI and Indian entry-level jobs,1.0,0.0,0.0,0.0,0.0,1.0,1.0,1.0,0.0,0.0,8.0,19.0,0.0,0.0,2.0,50.0,100.0
+AI use and moving abroad,3.0,0.0,1.0,0.0,1.0,2.0,3.0,3.0,1.0,0.0,4.0,9.0,8.0,0.0,7.0,28.6,85.7
 "AI, automation and entry-level work",15.0,2.0,1.0,8.0,12.0,3.0,10.0,13.0,17.0,1.0,39.0,43.0,65.0,8.0,41.0,7.3,56.1
 Companies: Big Tech and GCCs,0.0,5.0,0.0,5.0,33.0,0.0,5.0,24.0,13.0,1.0,15.0,70.0,28.0,3.0,43.0,0.0,67.4
 Companies: IT services,0.0,1.0,46.0,1.0,43.0,0.0,50.0,35.0,6.0,0.0,110.0,91.0,18.0,0.0,91.0,0.0,93.4
 "Companies: startups, trading firms and consulting",0.0,5.0,9.0,6.0,36.0,9.0,19.0,34.0,11.0,1.0,87.0,94.0,16.0,1.0,65.0,13.8,81.5
+"Company hiring rules, pay tracks and worker rights",0.0,0.0,5.0,1.0,5.0,0.0,4.0,4.0,3.0,0.0,15.0,8.0,6.0,0.0,11.0,0.0,72.7
 Current state 2026 and 2027 outlook,0.0,13.0,1.0,11.0,23.0,6.0,13.0,17.0,19.0,5.0,39.0,48.0,48.0,12.0,54.0,11.1,55.6
 Global events register,0.0,0.0,0.0,8.0,23.0,14.0,18.0,23.0,4.0,0.0,0.0,0.0,0.0,0.0,45.0,31.1,91.1
 "Global macro, finance and transmission",0.0,2.0,0.0,12.0,14.0,17.0,18.0,10.0,17.0,0.0,612.0,32.0,42.0,1.0,45.0,37.8,62.2
 Graduate supply and outcomes,3.0,6.0,0.0,7.0,11.0,4.0,5.0,14.0,10.0,2.0,97.0,67.0,78.0,13.0,31.0,12.9,61.3
+IIT placements reported to Parliament,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.0,0.0,451.0,0.0,0.0,1.0,100.0,100.0
 "Indian IT, GCCs and startups",0.0,19.0,0.0,7.0,27.0,2.0,5.0,29.0,20.0,1.0,19.0,120.0,133.0,11.0,55.0,3.6,61.8
 "Indian macro, policy and labour",0.0,1.0,0.0,0.0,18.0,31.0,21.0,15.0,14.0,0.0,367.0,43.0,20.0,0.0,50.0,62.0,72.0
 Indian policy timeline,0.0,1.0,0.0,0.0,4.0,16.0,15.0,4.0,2.0,0.0,0.0,0.0,0.0,0.0,21.0,76.2,90.5
-International comparisons,0.0,2.0,0.0,6.0,40.0,17.0,25.0,12.0,28.0,0.0,667.0,171.0,53.0,0.0,65.0,26.2,56.9
+International comparisons,1.0,2.0,0.0,6.0,39.0,17.0,25.0,12.0,28.0,0.0,667.0,171.0,53.0,0.0,65.0,26.2,56.9
+"Job ads, 2026",0.0,2.0,0.0,2.0,1.0,0.0,0.0,0.0,5.0,0.0,0.0,0.0,32.0,0.0,5.0,0.0,0.0
 Layoffs,0.0,1.0,0.0,8.0,21.0,0.0,1.0,17.0,12.0,0.0,3.0,24.0,23.0,1.0,30.0,0.0,60.0
 "News sweep, July to December 2026",1.0,0.0,0.0,0.0,57.0,0.0,0.0,55.0,3.0,0.0,0.0,96.0,4.0,0.0,58.0,0.0,94.8
 Official India statistics and world comparison,1.0,1.0,0.0,0.0,3.0,55.0,57.0,0.0,3.0,0.0,11041.0,0.0,12.0,0.0,60.0,91.7,95.0
 "Sectors: consumer, public, AI",0.0,4.0,2.0,39.0,76.0,7.0,14.0,77.0,34.0,3.0,25.0,105.0,40.0,3.0,128.0,5.5,71.1
 Sectors: industrial and deep tech,1.0,1.0,0.0,7.0,57.0,11.0,12.0,37.0,25.0,3.0,16.0,54.0,41.0,3.0,77.0,14.3,63.6
+"Students: first jobs, exams and campus surveys",2.0,2.0,0.0,1.0,1.0,2.0,2.0,3.0,3.0,0.0,8.0,16.0,13.0,0.0,8.0,25.0,62.5
 "Students: internships, waiting, debt and alternatives",0.0,10.0,1.0,1.0,32.0,3.0,5.0,26.0,16.0,0.0,7.0,55.0,30.0,0.0,47.0,6.4,66.0
 Venture and startup funding,0.0,1.0,0.0,25.0,12.0,4.0,9.0,14.0,19.0,0.0,552.0,43.0,55.0,0.0,42.0,9.5,54.8
-ALL (distinct URLs),21.0,71.0,60.0,124.0,507.0,178.0,280.0,413.0,251.0,17.0,13696.0,1156.0,706.0,56.0,961.0,18.5,72.1
+ALL (distinct URLs),28.0,75.0,66.0,128.0,514.0,184.0,290.0,425.0,263.0,17.0,13731.0,1659.0,765.0,56.0,995.0,18.5,71.9

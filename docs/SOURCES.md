@@ -1,6 +1,6 @@
 # Where the numbers come from
 
-The project uses 961 sources. Each has a grade: **A** official or first-hand (280), **B** established research, industry bodies and major press (413), **C** weaker press, staffing firms and aggregators (251), **D** blogs and community posts (17). D sources are never used alone for a main finding.
+The project uses 995 sources. Each has a grade: **A** official or first-hand (290), **B** established research, industry bodies and major press (425), **C** weaker press, staffing firms and aggregators (263), **D** blogs and community posts (17). D sources are never used alone for a main finding.
 
 The most credible ones are listed here. The complete list, with links, is in [source_registry.csv](../research/source_registry/source_registry.csv).
 
@@ -12,12 +12,14 @@ The most credible ones are listed here. The complete list, with links, is in [so
 | Ministry of Labour | Unemployment tables, provident-fund job data | 3 | [open](https://dge.gov.in/sites/default/files/2025-05/Employment_Indicators_In_India.pdf) |
 | Ministry of Education (AISHE) | College enrolment and graduates, 2012-13 to 2023-24 | 12 | [open](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/202506041358047572.pdf) |
 | Reserve Bank of India | Interest rates, software exports, 2016 note ban | 12 | [open](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63625) |
-| Press Information Bureau | Government announcements and their dates | 29 | [open](https://pib.gov.in/PressReleasePage.aspx?PRID=2253019) |
+| Press Information Bureau | Government announcements and their dates | 31 | [open](https://pib.gov.in/PressReleasePage.aspx?PRID=2253019) |
 | UIDAI | Aadhaar launch | 1 | [open](https://uidai.gov.in/en/media-resources/media/press-releases/4636-press-brief-for-national-launch-of-unique-identification-numbers-aadhaar.html) |
 | NPCI | UPI launch and volumes | 1 | [open](https://www.npci.org.in/PDF/npci/press-releases/2016/UPI_Launch_Press_Release_April_11_2016.pdf) |
 | Startup India | Startup policy | 1 | [open](https://www.startupindia.gov.in/content/sih/en/about_us/about-us.html) |
 | Digital India | Digital policy | 3 | [open](https://www.digitalindia.gov.in/press_release/indiaai-mission-expands-ai-ecosystem-with-affordable-compute-and-startup-support/) |
 | ISRO | Computer science vacancies | 2 | [open](https://www.isro.gov.in/media_isro/pdf/recruitmentNotice/2026/August/Bilingual_Advertisement_27082026.pdf) |
+| IIT Delhi's right-to-information page | Placements at all 23 IITs, as each one told Parliament | 1 | [open](https://rti.iitd.ac.in/sites/default/files/rti_files/PQ2025.pdf) |
+| JEE (Advanced) | Students who sat, qualified and got an IIT seat | 1 | [open](https://jeeadv.ac.in/reports/2026.pdf) |
 
 ## International bodies and foreign governments
 
@@ -25,7 +27,7 @@ The most credible ones are listed here. The complete list, with links, is in [so
 |---|---|---|---|
 | International Labour Organization | Unemployment on one definition for every country | 13 | [open](https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_A&ref_area=IND+USA+CHN+GBR+DEU+JPN+KOR+BRA+IDN+VNM+PHL&timefrom=2010&format=.csv&sex=SEX_T) |
 | International Monetary Fund | Growth, inflation, price levels | 4 | [open](https://www.imf.org/external/datamapper/PPPEX) |
-| World Bank | Prices, exports, GDP | 24 | [open](https://data.worldbank.org/indicator/SL.TLF.CACT.ZS) |
+| World Bank | Prices, exports, GDP, and how AI changed job ads in India | 26 | [open](https://data.worldbank.org/indicator/SL.TLF.CACT.ZS) |
 | US Federal Reserve data (FRED) | Interest rates, exchange rates | 17 | [open](https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU) |
 | US Federal Reserve | Rate decisions and projections | 2 | [open](https://www.federalreserve.gov/monetarypolicy/files/fomcprojtabl20261209.pdf) |
 | New York Fed | Jobs for US graduates by subject | 1 | [open](https://www.newyorkfed.org/research/college-labor-market) |
@@ -41,9 +43,11 @@ The most credible ones are listed here. The complete list, with links, is in [so
 
 | Source | What we used it for | Pages used | Example |
 |---|---|---|---|
-| US Securities and Exchange Commission | Infosys, Wipro, Cognizant and Accenture filings | 42 | [open](https://www.sec.gov/Archives/edgar/data/1067491/000106749124000016/exv99w04.htm) |
+| US Securities and Exchange Commission | Infosys, Wipro, Cognizant and Accenture filings | 43 | [open](https://www.sec.gov/Archives/edgar/data/1067491/000106749124000016/exv99w04.htm) |
 | National Stock Exchange | Tech Mahindra and LTIMindtree filings | 11 | [open](https://nsearchives.nseindia.com/corporate/Apekshakhemka_28042026190700_SEintimationtranscriptQ4_S.pdf) |
 | Reliance Industries | Jio launch release | 1 | [open](https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-02092016.pdf) |
+| TCS careers pages | Who can apply, and starting pay on each track | 2 | [open](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring) |
+| Accenture India careers pages | Who can apply | 1 | [open](https://indiacampus.accenture.com/myzone/accenture/1/jobs/1808531/job-details) |
 
 ## Research
 
@@ -52,8 +56,12 @@ The most credible ones are listed here. The complete list, with links, is in [so
 | Stanford Digital Economy Lab | AI and young workers in the US | 2 | [open](https://digitaleconomy.stanford.edu/wp-content/uploads/2025/08/Canaries_BrynjolfssonChandarChen.pdf) |
 | Hosseini and Lichtinger (Harvard) | AI adoption and junior hiring in the US | 1 | [open](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf) |
 | Avanti Fellows | Engineering graduates in India's labour survey | 4 | [open](https://docs.avantifellows.org/analyses/employability/) |
+| ICRIER | Survey of Indian IT firms on AI | 1 | [open](https://www.icrier.org/pdf/AI-and-Jobs.pdf) |
 | NBER | AI and jobs | 1 | [open](https://www.nber.org/papers/w33777) |
 | Open Doors (IIE) | Indian students in the US | 3 | [open](https://opendoorsdata.org/wp-content/uploads/2026/01/OD_India_Fact-Sheet-2025.pdf) |
+| Azim Premji University | How long the first job takes, and what a degree is worth | 1 | [open](https://publications.azimpremjiuniversity.edu.in/6848/1/SWI%202026%20-%20Web.pdf) |
+| arXiv papers | AI and hiring, caste and graduate jobs | 7 | [open](https://arxiv.org/abs/2303.10130) |
+| German Economic Institute | Pay and jobs of Indians in Germany | 1 | [open](https://www.iwkoeln.de/studien/axel-pluennecke-indische-beschaeftigte-verdienen-weiterhin-am-meisten.html) |
 
 ## Industry reports
 

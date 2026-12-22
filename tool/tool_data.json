@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Fresher market explainer",
-  "data_cutoff": "2026-12-18",
+  "data_cutoff": "2026-12-22",
   "repo_url": "https://github.com/AHILAN123/Market-Trend",
   "blob": "https://github.com/AHILAN123/Market-Trend/blob/main/",
   "generator": "analysis/python/build_tool_data.py",
@@ -421,7 +421,7 @@
    "base_2027": "AI/ML postings +15–30%, experience-weighted",
    "confidence": "MODERATE",
    "confidence_text": "MODERATE",
-   "confidence_detail": "Portal data (B/C) agree on direction; no causal Indian study links AI to fresher hiring.",
+   "confidence_detail": "Portal data (B/C) agree on direction.",
    "overview": "AI/ML is the fastest-growing job family in India (Naukri AI/ML hiring +29% in 2026, +81% since 2024), but demand is \"heavily skewed towards experienced professionals\".",
    "scenarios_2027": {
     "basis": "Forecast, from the main report (Naukri AI/ML YoY).",
@@ -2166,14 +2166,14 @@
     }
    },
    {
-    "title": "No causal study of AI and Indian hiring",
-    "text": "The evidence that AI shrinks junior hiring is mostly from the US. For India it is commentary and correlation.",
+    "title": "No study of AI and actual hires in India",
+    "text": "For India there is a World Bank study of job ads: entry-level ads exposed to AI grew 21% more slowly. Nobody has followed actual fresher hires.",
     "src": {
-     "label": "Main report",
-     "url": null,
+     "label": "World Bank, via the main report",
+     "url": "https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf",
      "repo": "reports/full_report_2010_2027.md",
      "repo_url": "https://github.com/AHILAN123/Market-Trend/blob/main/reports/full_report_2010_2027.md",
-     "grade": null
+     "grade": "A"
     }
    }
   ]

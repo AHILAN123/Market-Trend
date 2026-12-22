@@ -23,12 +23,12 @@ These are our own scores, so be sceptical of them. The reason for each one is in
 
 | Grade | Meaning | Share of data points |
 |---|---|---|
-| A | Official: government data, regulators, company filings | 88% |
-| B | Research groups and industry bodies with a known method, or solid reporting of them | 7% |
+| A | Official: government data, regulators, company filings | 85% |
+| B | Research groups and industry bodies with a known method, or solid reporting of them | 10% |
 | C | Ordinary press, staffing firms, data aggregators | 5% |
 | D | Blogs and community posts. Never used alone for a main finding | 0% |
 
-There are 15,614 data points from 961 sources. One catch: most grade A data is about the economy (GDP, prices, exports). The numbers about **fresher hiring** are mostly B and C, because nobody publishes an official count.
+There are 16,211 data points from 995 sources. One catch: most grade A data is about the economy (GDP, prices, exports). The numbers about **fresher hiring** are mostly B and C, because nobody publishes an official count.
 
 ![Source grades by topic](../visualizations/evals/source_grade_mix.png)
 
@@ -37,7 +37,7 @@ There are 15,614 data points from 961 sources. One catch: most grade A data is a
 | Rating | What it means | Findings |
 |---|---|---|
 | HIGH | Several good sources agree | 6 |
-| MODERATE | The direction is clear, the exact size is not | 8 |
+| MODERATE | The direction is clear, the exact size is not | 10 |
 | LOW | A reasonable estimate that could easily be wrong. Most 2027 numbers are here | 2 |
 | INSUFFICIENT EVIDENCE | People say it, but the data can't show it | 2 |
 
@@ -45,7 +45,7 @@ There are 15,614 data points from 961 sources. One catch: most grade A data is a
 
 ## 4. Observed, estimated or projected?
 
-Every data point carries one of three labels. **Observed** means it happened and someone reported it. **Estimated** means it was worked out from other numbers. **Projected** means it is a forecast. Nothing dated after 18 December 2026 can be labelled observed, and an automatic test enforces that.
+Every data point carries one of three labels. **Observed** means it happened and someone reported it. **Estimated** means it was worked out from other numbers. **Projected** means it is a forecast. Nothing dated after 22 December 2026 can be labelled observed, and an automatic test enforces that.
 
 ## 5. How we tested the forecasts
 
@@ -71,7 +71,7 @@ More detail: [model evaluation](model_quality/model_evaluation_report.md).
 
 ## 6. When sources disagree
 
-We found 20 important conflicts. Each one is written down with both claims, why they differ and what we did: [contradictions register](contradictory_evidence_register.csv). The best known is the claim that fresher hiring fell from 600,000 to 120,000. It comes from one staffing firm that has not published its method, so we report a range instead.
+We found 23 important conflicts. Each one is written down with both claims, why they differ and what we did: [contradictions register](contradictory_evidence_register.csv). The best known is the claim that fresher hiring fell from 600,000 to 120,000. It comes from one staffing firm that has not published its method, so we report a range instead.
 
 ## 7. Check a number yourself
 

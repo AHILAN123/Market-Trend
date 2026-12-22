@@ -1,6 +1,6 @@
 # Questions people ask about CS jobs in India
 
-132 real questions from Quora, Hacker News, Blind, workplace.stackexchange.com and other public sites, each with a short answer from the data in this repo (up to 18 December 2026).
+132 real questions from Quora, Hacker News, Blind, workplace.stackexchange.com and other public sites, each with a short answer from the data in this repo (up to 22 December 2026).
 
 - Every question links to a place where someone asked it. Some are reworded to be shorter.
 - Every answer that uses our data links to the file it comes from. "How sure" is how strong the evidence is.

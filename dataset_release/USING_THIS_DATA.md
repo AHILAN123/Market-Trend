@@ -40,7 +40,7 @@ treated as the answer. If you use one, say whose it is.
 market you are entering. Read the numbers as ranges, not as your personal odds. Pay figures for mass
 recruiters are typical offers, not the top-campus packages that make the news.
 
-**Journalists.** Use `contradictory_evidence_register.csv` before you quote a headline figure. It lists 20
+**Journalists.** Use `contradictory_evidence_register.csv` before you quote a headline figure. It lists 23
 cases where sources disagree, and explains why. Use only grade A and B rows for claims, and link to
 `source_url`.
 

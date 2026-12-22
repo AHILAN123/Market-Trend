@@ -30,9 +30,10 @@ LOGS = ROOT / "logs"
 REGISTRY = ROOT / "research" / "source_registry"
 
 # The research cut-off. Nothing dated after this may carry status "observed".
-CUTOFF = pd.Timestamp("2026-12-18")
-TODAY_STR = "2026-12-18"
+CUTOFF = pd.Timestamp("2026-12-22")
+TODAY_STR = "2026-12-22"
 CUTOFF_TEXT = f"{CUTOFF.day} {CUTOFF:%B %Y}"  # every page that shows the date takes it from here
+FORECAST_DATE = "2026-12-18"  # when the 2027 forecasts were made; change it only if the forecast assumptions change
 
 SCHEMA = [
     "series_id", "series_name", "geography", "period", "value", "unit", "status",

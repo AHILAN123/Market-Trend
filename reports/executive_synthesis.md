@@ -18,7 +18,7 @@
 |---|---|---|
 | 2020–23 | Global liquidity boom and bust (Fed +525bp; Indian VC $42bn → $10bn) | MODERATE |
 | FY23 → | Revenue–headcount decoupling (top three firms −63,759 in FY24) | HIGH |
-| 2025 → | AI removing junior tasks (strong US evidence; **no causal Indian study**) | MODERATE |
+| 2025 → | AI removing junior tasks (strong US evidence; for India, [a World Bank study of job ads](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf), not hires) | MODERATE |
 
 ## 2027 outlook (forecast)
 | | Conservative (~30%) | **Base (~55%)** | Optimistic (~15%) |
@@ -49,6 +49,6 @@ The bottleneck has moved from **number of jobs** to **sorting between graduates*
 - A published method for sector-wide fresher counts.
 - GCC fresher intake: estimates run from 0.6 to 1.5 lakh a year.
 - CS-specific PLFS outcomes.
-- Any causal study of AI and Indian hiring.
+- How much of the fall in Indian fresher *hiring*, not just job ads, is due to AI.
 
 *Excluded as unverified: a single-source November 2026 Nvidia CEO claim and the HIRE Act outsourcing tax.*

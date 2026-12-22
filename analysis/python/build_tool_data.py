@@ -32,7 +32,7 @@ TOOL = ROOT / "tool"
 REPO_URL = "https://github.com/AHILAN123/Market-Trend"
 BLOB = REPO_URL + "/blob/main/"
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import CUTOFF_TEXT, TODAY_STR as DATA_CUTOFF  # noqa: E402
+from common import CUTOFF_TEXT, FORECAST_DATE, TODAY_STR as DATA_CUTOFF  # noqa: E402
 
 NOTES_GRAD = "research/notes/graduate_supply_outcomes.md"
 NOTES_IT = "research/notes/india_it_gcc_startups.md"
@@ -484,7 +484,7 @@ def build_scenarios() -> dict:
     triggers = [plain(r[0]) + ": conservative if " + plain(r[1]) + "; optimistic if " + plain(r[2])
                 for r in md_table(section(fr, r"4\. Triggers"))[1:]]
     return {
-        "made_on": DATA_CUTOFF,
+        "made_on": FORECAST_DATE,
         "names": names, "weights": dict(zip(names, weights)),
         "weights_note": "Scenario weights are analyst judgement about the economy, not your chance of a job.",
         "table": table, "model": model, "interval_note": interval_note,
@@ -637,9 +637,9 @@ def build_honesty() -> dict:
             {"title": "Few tier-2 and tier-3 outcomes",
              "text": "Only 263 of 2,897 AICTE engineering colleges publish NIRF outcomes, and there is no verified tier-2/3 data for the 2026-27 season.",
              "src": src("Current outlook notes", None, NOTES_NOW, "There is no verified data on salaries or on tier-2/3 colleges.", also=(NOTES_GRAD,))},
-            {"title": "No causal study of AI and Indian hiring",
-             "text": "The evidence that AI shrinks junior hiring is mostly from the US. For India it is commentary and correlation.",
-             "src": src("Main report", None, FULL, "**no causal study of AI and Indian fresher hiring exists.**")},
+            {"title": "No study of AI and actual hires in India",
+             "text": "For India there is a World Bank study of job ads: entry-level ads exposed to AI grew 21% more slowly. Nobody has followed actual fresher hires.",
+             "src": src("World Bank, via the main report", "https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf", FULL, "**No study follows actual fresher hires in India by how exposed the job is to AI.**", "A")},
         ],
     }
 

@@ -24,7 +24,7 @@ pip install "git+https://github.com/AHILAN123/Market-Trend@v1.0.0"
 import market_trend as mt
 
 mt.__version__                 # "1.0.0"
-mt.cutoff_date()               # "2026-12-18": nothing after this is labelled observed
+mt.cutoff_date()               # "2026-12-22": nothing after this is labelled observed
 mt.list_tables()               # every table in the release
 
 hiring = mt.load("fresher_hiring_estimates", grades="A,B", status="observed")

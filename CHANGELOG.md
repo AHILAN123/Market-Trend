@@ -7,14 +7,14 @@ Versions follow `MAJOR.MINOR.PATCH`:
 
 Every release states its **data cut-off date**. Each forecast is frozen at release and scored against actuals in later releases.
 
-## [1.0.0] – 2026-12-18 (data cut-off: 18 Dec 2026)
+## [1.0.0] – 2026-12-22 (data cut-off: 22 Dec 2026)
 First public release.
-- 15,614 sourced observations (2,069 series, 961 sources graded A–D) covering 2010–2026; about 11,000 are official India-and-world comparison statistics. The public dataset holds 14,958, because some third-party series cannot be redistributed
-- 18 research notes, a full report and 7 companion reports (history 2010–20, present 2020–26, 2027 forecast, global context, transmission, international comparison, executive synthesis)
+- 16,211 sourced observations (2,256 series, 995 sources graded A–D) covering 2010–2026; about 11,000 are official India-and-world comparison statistics. The public dataset holds 15,555, because some third-party series cannot be redistributed
+- 20 research notes, a full report and 7 companion reports (history 2010–20, present 2020–26, 2027 forecast, global context, transmission, international comparison, executive synthesis)
 - 21 sector one-pagers in a five-part structure, with fresher-accessibility ratings
 - Reproducible Python pipeline: datasets, structural-break tests, exploratory econometrics, 2027 scenarios with rolling-origin backtests, 41 charts, 65+ tests
-- Evaluations: a plain-language guide, quality scorecard (3.1/5), source coverage, data and model quality, contradictions register (20 items), limitations, open questions
+- Evaluations: a plain-language guide, quality scorecard (3.1/5), source coverage, data and model quality, contradictions register (23 items), limitations, open questions
 - Open dataset release (`dataset_release/`), student explainer tool (`tool/`), contribution templates
 
-### Forecasts frozen in this release (to be scored in later releases)
+### Forecasts frozen in this release (made on 18 December 2026, to be scored in later releases)
 Base case: NASSCOM FY27 net additions ~93k; top-5 IT FY27 net +19k; IT fresher hiring FY27 ~114k (Xpheno basis); freshers at the six largest IT firms FY27 ~80k; computer engineering graduates 2026-27 ~4.4 lakh; GCC headcount FY27 2.57M; 2027 startup funding $11.2bn; 2027 ICT exports $238bn; real fresher pay −4.2%. Full bands: `data/forecasts/scenarios_2027.csv`.

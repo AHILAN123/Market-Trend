@@ -56,7 +56,7 @@ Each link opens a page that cites the original sources. The most credible ones a
 | # | Question | Short answer | Confidence | Sources |
 |---|---|---|---|---|
 | 31 | Is AI changing the economics of software? | Yes. Trials show faster work on many tasks, with mixed results for experts. | MODERATE | [AI notes](../research/notes/ai_automation_entry_level.md) |
-| 32 | Is AI reducing the need for juniors? | In the US, at firms that adopt it, yes. For India it is not proven. | MODERATE (US), INSUFFICIENT (India) | [AI notes](../research/notes/ai_automation_entry_level.md) |
+| 32 | Is AI reducing the need for juniors? | In the US, at firms that adopt it, yes. In India, entry-level job ads exposed to AI grew more slowly after ChatGPT, but nobody has measured hires. | MODERATE (US hires, Indian ads), INSUFFICIENT (Indian hires) | [AI notes](../research/notes/ai_automation_entry_level.md), [December 2026 update](../research/notes/refresh_dec_2026.md) |
 | 33 | Are graduates expected to produce more? | Yes. Employers now look for AI fluency, and 44% hire fewer junior developers than two years ago. | MODERATE | [Media notes](../research/notes/media_sweep_2026.md) |
 | 34 | What new jobs are emerging? | AI engineer, ML operations, forward-deployed engineer, AI evaluation. Most ask for experience. | MODERATE | [AI page](../sectors/artificial_intelligence/README.md) |
 | 35 | Which jobs are vulnerable? | Junior testing, first-line support, routine coding and maintenance. | MODERATE | [AI notes](../research/notes/ai_automation_entry_level.md) |

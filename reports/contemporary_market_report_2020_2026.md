@@ -1,4 +1,4 @@
-# Contemporary market report: 2020 to 18 December 2026
+# Contemporary market report: 2020 to 22 December 2026
 
 *Companion to the main report, `reports/full_report_2010_2027.md`. FY = April–March (FY27 = Apr 2026–Mar 2027). "Our estimate" = arithmetic on cited figures.*
 
@@ -71,7 +71,9 @@ Unemployment drops to 10.5% by age 26: the squeeze is a **longer transition**, n
 - The decoupling started **before** GenAI was used at scale (FY23–24), so demand and margins drove phase one.
 - AI is a credible driver of phase two (FY26 onward). Wipro cites "AI-led efficiencies"; TCS said its 2025 cuts were "not because of AI".
 - Global evidence is consistent: US 22–25-year-olds in AI-exposed jobs are 19% below trend ([Stanford DEL](https://digitaleconomy.stanford.edu/wp-content/uploads/2025/08/Canaries_BrynjolfssonChandarChen.pdf)).
-- **No causal Indian study exists.**
+- **India, job ads:** after ChatGPT, ads for entry-level jobs as exposed to AI as a software developer's grew 21% more slowly than ads for jobs as exposed as an electrician's; senior roles saw no change ([World Bank, October 2025](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)).
+- **India, employers:** 55% of 651 IT firms said entry-level headcount fell over two years, 35% said it rose ([ICRIER](https://www.icrier.org/pdf/AI-and-Jobs.pdf), paid for by OpenAI).
+- **No study follows actual fresher hires.**
 
 ## 7. Macro and global, 2020–2026
 - Fed +525bp (2022–23); easing Sep 2024–Dec 2025.
@@ -96,4 +98,4 @@ Unemployment drops to 10.5% by age 26: the squeeze is a **longer transition**, n
 ## Data gaps
 - No published method for sector-wide fresher counts; GCC fresher intake has no agreed figure (estimates run from 0.6 to 1.5 lakh a year).
 - PLFS has no CS-branch field; NASSCOM base restated at FY25; PLFS, GDP and CPI bases all changed.
-- No causal study of AI and Indian hiring.
+- No study of AI and actual fresher hires in India. The World Bank's covers job ads.

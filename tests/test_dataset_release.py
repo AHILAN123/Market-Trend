@@ -175,6 +175,6 @@ def test_card_says_in_plain_words_what_the_data_is(tables):
     assert "## What this dataset is, in plain words" in card
     part = card.split("**What is inside**")[1].split("**What is not inside**")[0]
     counts = [int(x.replace(",", "")) for x in re.findall(r"\| ([\d,]+) \|$", part, flags=re.M)]
-    assert len(counts) == 10 and sum(counts) == len(tables["observations"])
+    assert len(counts) == 13 and sum(counts) == len(tables["observations"])
     guide = (REL / "USING_THIS_DATA.md").read_text(encoding="utf-8")
     assert f"It lists {len(tables['contradictory_evidence_register'])}" in guide

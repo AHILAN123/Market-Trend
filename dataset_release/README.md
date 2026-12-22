@@ -97,7 +97,7 @@ configs:
 ---
 # Market-Trend: India CS Graduate Job Market Evidence, 2010-2027
 
-Version 1.0.0. Data cutoff 2026-12-18. Compiled by Ahilan Bhattacharya and Market-Trend contributors.
+Version 1.0.0. Data cutoff 2026-12-22. Compiled by Ahilan Bhattacharya and Market-Trend contributors.
 Source repository (code, research notes, charts): https://github.com/AHILAN123/Market-Trend
 
 ## What this dataset is, in plain words
@@ -114,24 +114,27 @@ format, and marked how far each can be trusted.
 
 Trust grades: A is an official source or company filing, B a reputable secondary source, C a weaker one, D unverified.
 
-**What is inside** (`observations.csv`, 14,958 rows)
+**What is inside** (`observations.csv`, 15,555 rows)
 
 | Subject | Examples | Rows |
 |---|---|---:|
 | Freshers and IT companies | Fresher hiring, headcount, attrition and starting pay at TCS, Infosys, Wipro, HCLTech and others | 436 |
 | Big Tech, GCCs (India offices of global companies), startups and trading firms | Campus offers, pay, share of jobs open to freshers, layoffs at each company | 309 |
-| Students and colleges | Enrolment, graduates, campus placements, unemployment by age, internships, joining delays, study abroad | 347 |
-| AI and jobs | AI use at work, exposure of jobs, measured effects on junior hiring | 155 |
+| Students and colleges | Enrolment, graduates, campus placements, unemployment by age, internships, joining delays, exams, study abroad | 384 |
+| Placements at every IIT | How many students registered and how many were placed at each of the 23 IITs, by year, as they told Parliament | 451 |
+| Company rules and pay tracks | Minimum marks, backlog and gap rules, TCS pay by track, pay rises, bench and notice periods, bonds | 29 |
+| What job ads ask for | Share of ads open to freshers, applicants per ad, skills named, remote jobs | 32 |
+| AI and jobs | AI use at work, exposure of jobs, measured effects on junior hiring and on Indian job ads | 182 |
 | Other industries in India | Chips, cars, telecom, health, e-commerce, data centres, space, government | 286 |
 | Startup funding and layoffs | Yearly funding by stage, unicorns, layoffs in India and worldwide | 310 |
 | Latest news and 2027 plans | Figures reported from July to December 2026, hiring plans, other people's forecasts | 246 |
 | The economy | Interest rates, inflation, growth, the rupee, software exports, jobs surveys | 1,083 |
-| Software jobs in other countries | Pay, employment, visas and graduates in the US, UK, Germany and others | 733 |
+| Software jobs in other countries | Pay, employment, visas and graduates in the US, UK, Germany and others | 754 |
 | India compared with other countries | Official jobs, education and growth statistics from the World Bank, the ILO, UNESCO and the Indian government | 11,053 |
 
-Most rows (11,053) are official statistics that compare India with other countries. The other 3,905 were
-collected for this study, and they are the part you won't easily find in one place elsewhere. 6,683 rows are about India.
-45 rows are from before 2010 and 83 are about years after 2026.
+Most rows (11,053) are official statistics that compare India with other countries. The other 4,502 were
+collected for this study, and they are the part you won't easily find in one place elsewhere. 7,258 rows are about India.
+45 rows are from before 2010 and 87 are about years after 2026.
 
 The other files are built from this one or written by us: yearly tables, 75 events
 and how they affected jobs, forecasts for 2027, and a list of places where sources disagree.
@@ -162,7 +165,7 @@ New to this? [USING_THIS_DATA.md](USING_THIS_DATA.md) has examples you can copy.
 
 An evidence-graded, reconciled dataset on how the global and Indian economy changed the job market for Indian
 computer-science undergraduates between 2010 and 2026, with scenario projections for 2027. It brings together
-14,958 sourced data points (IT industry revenue and headcount, fresher hiring, graduate supply, starting
+15,555 sourced data points (IT industry revenue and headcount, fresher hiring, graduate supply, starting
 salaries, macro and finance indicators, AI-and-jobs signals, international comparisons), annual panels built
 from them, an event-impact matrix, 2027 scenarios and forecast backtests.
 
@@ -172,7 +175,7 @@ Every row carries three provenance fields:
 - `source_grade` (A-D): how much to trust it;
 - `status` (observed, estimated or projected): what kind of number it is.
 
-The release has 18 CSV files and 19,329 rows in total.
+The release has 18 CSV files and 20,150 rows in total.
 
 Headline pattern in the data: the industry kept growing, but it stopped hiring at the bottom.
 NASSCOM industry revenue rose from about US$227bn (FY22) to US$315bn (FY26), while net hiring fell from about
@@ -203,7 +206,7 @@ side by side and records why they differ.
   November 2026. We did not verify it and nothing else supports it. It is not
   released as an observation: it is listed in `excluded_series.csv` (rule V1) and documented in the
   contradictions register (C10). The project only names it as a risk in the conservative scenario.
-- In total, `contradictory_evidence_register.csv` documents 20 such conflicts, with treatment and confidence.
+- In total, `contradictory_evidence_register.csv` documents 23 such conflicts, with treatment and confidence.
   Other examples are the Inc42 vs Tracxn startup-funding trackers, the IMF fiscal-year vs calendar-year growth
   figures, the Wheebox "employability" scores, and AICTE placement data where more students are placed than
   graduate.
@@ -212,7 +215,7 @@ side by side and records why they differ.
 
 | File | Rows | Size | Description |
 |---|---:|---:|---|
-| `observations.csv` | 14,958 | 9,907 KB | Every sourced data point in long format (one row per series x period), including ranges and non-numeric values. The master table. |
+| `observations.csv` | 15,555 | 10,260 KB | Every sourced data point in long format (one row per series x period), including ranges and non-numeric values. The master table. |
 | `india_it_employment_annual.csv` | 75 | 25 KB | Annual India IT / IT-BPM panel: NASSCOM revenue, headcount and net additions (original vs GCC-restated basis), GCC headcount, company headcounts from public disclosures, derived net additions. |
 | `fresher_hiring_estimates.csv` | 30 | 11 KB | All competing estimates of Indian IT fresher (entry-level) hiring, side by side, with estimator, scope and measure. The bottom-up company sum is a separate, explicitly partial row. |
 | `graduate_supply_annual.csv` | 117 | 55 KB | Engineering / CS graduate supply (AISHE, AICTE, NIRF, PLFS-based) by academic year and definition family. Families are never spliced. |
@@ -226,9 +229,9 @@ side by side and records why they differ.
 | `company_plans_vs_actual.csv` | 8 | 2 KB | Eight cases where a firm's fresher-hiring plan can be compared with how many actually joined. |
 | `cs_graduate_supply_forecast.csv` | 15 | 3 KB | Computer engineering enrolment and graduates (AISHE, 2012-13 to 2023-24) and projected graduates to 2026-27. |
 | `forecast_backtesting.csv` | 60 | 20 KB | Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models. |
-| `source_registry.csv` | 961 | 756 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
-| `data_dictionary.csv` | 2,018 | 1,298 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
-| `contradictory_evidence_register.csv` | 20 | 16 KB | Documented conflicts between sources (claim A vs claim B), why they differ, and how the project treats them. |
+| `source_registry.csv` | 995 | 784 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
+| `data_dictionary.csv` | 2,205 | 1,409 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
+| `contradictory_evidence_register.csv` | 23 | 18 KB | Documented conflicts between sources (claim A vs claim B), why they differ, and how the project treats them. |
 | `excluded_series.csv` | 63 | 33 KB | Pointer rows for series NOT redistributed (licensing or verification), with reason, URL and how to obtain them. |
 
 Plus `README.md` (this card), `USING_THIS_DATA.md` (a plain-language guide with worked pandas examples for
@@ -317,7 +320,7 @@ Every data table has `source_url`, `source_grade` and `status`. Full variable de
 | C | Secondary report with unclear method, aggregator, or a single press relay | Staffing-firm surveys via press, aggregators, blogs citing filings | Supporting evidence, ranges |
 | D | Unverified, self-described illustrative, snippet-only or anecdotal | Unattributed figures, social posts, search snippets | Never used for major conclusions (`qa_flags` marks them) |
 
-Grade mix in `observations.csv`: A 13,271, B 998, C 634, D 55.
+Grade mix in `observations.csv`: A 13,306, B 1,501, C 693, D 55.
 In tables without a single source per row, the grade is assigned as follows (documented in the `grade_basis`
 column):
 
@@ -328,17 +331,17 @@ column):
 - `forecast_backtesting.csv`: the weakest grade of the backtested series.
 - `data_dictionary.csv`: the most common grade of the variable's rows.
 
-## Status labels and the 2026-12-18 cutoff
+## Status labels and the 2026-12-22 cutoff
 
 - **observed**: reported for a period that has already happened, as published.
 - **estimated**: a modelled, derived, approximate or third-party estimate of a past period. This includes
   differences and sums computed by this project, staffing-firm estimates and chart reads.
 - **projected**: refers to the future, or is a forecast, target, plan or guidance.
 
-The research cutoff is **2026-12-18**. No row dated after the cutoff is labelled `observed`. The pipeline
+The research cutoff is **2026-12-22**. No row dated after the cutoff is labelled `observed`. The pipeline
 reclassifies future-dated "observed" rows to `projected`, and this release is validated for it. Status counts in
-`observations.csv`: observed 12,887, estimated 1,743, projected
-328.
+`observations.csv`: observed 13,441, estimated 1,781, projected
+333.
 
 Period conventions:
 
@@ -396,12 +399,12 @@ Consult them before reusing a figure outside this compilation.
 
 Every row is tagged with an `access_class`. Counts in `observations.csv`:
 
-- `open_statistics` (12,815 rows): official and intergovernmental statistics (IMF,
+- `open_statistics` (12,828 rows): official and intergovernmental statistics (IMF,
   World Bank, FRED-hosted public series, RBI, MoSPI, PIB, Eurostat, NY Fed, BLS and others), reused with
   attribution under their terms.
-- `cited_public_source` (1,797 rows): individual figures quoted from public
+- `cited_public_source` (2,372 rows): individual figures quoted from public
   articles, reports and company statements, each with its link.
-- `restricted_platform_summary` (326 rows): figures that originate from
+- `restricted_platform_summary` (335 rows): figures that originate from
   scraped, paywalled or ToS-restricted platforms (for example Levels.fyi, Naukri JobSpeak, Indeed Hiring Lab
   posts, Crunchbase News, Tracxn, Moneycontrol, Bloomberg, layoffs.fyi). Only individual summary figures as cited
   publicly are kept, each with its link, never bulk series.
@@ -438,7 +441,7 @@ and believe a figure here should not be redistributed, open an issue in the GitH
   year         = {2026},
   month        = Dec,
   howpublished = {\url{https://github.com/AHILAN123/Market-Trend}},
-  note         = {Evidence-graded dataset, data cutoff 2026-12-18. Compilation licensed CC BY 4.0}
+  note         = {Evidence-graded dataset, data cutoff 2026-12-22. Compilation licensed CC BY 4.0}
 }
 ```
 

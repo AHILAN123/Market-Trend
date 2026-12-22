@@ -13,7 +13,7 @@ This repo is an open, source-graded study of what happened to jobs for Indian co
 | [How to judge this project](evaluations/README.md) | How far to trust the numbers, explained without jargon |
 | [Open dataset](dataset_release/) | The data, [what it contains in plain words](dataset_release/README.md#what-this-dataset-is-in-plain-words), and [how to use and change it](dataset_release/USING_THIS_DATA.md) |
 
-*Based on 15,614 data points from 961 sources, current to 18 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
+*Based on 16,211 data points from 995 sources, current to 22 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
 
 ---
 
@@ -91,9 +91,9 @@ Fresher hiring has been cut three times: in 2009, in 2017–18 and from 2022. It
 1. **2020–22:** a funding and hiring boom. Firms took on far more people than usual.
 2. **2022–24:** clients cut budgets and the over-hiring was reversed, while interest rates rose.
 3. **2023 onward:** firms learned to grow revenue without adding many people. A 1% rise in revenue now brings about 0.4% more staff, down from about 0.7% ([calculated](analysis/outputs/revenue_headcount_elasticity.csv) from [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) figures).
-4. **2025 onward:** AI started taking over routine junior work. US firms that adopted AI employ about 9% fewer juniors than similar firms ([Hosseini and Lichtinger](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf)).
+4. **2025 onward:** AI started taking over routine junior work. US firms that adopted AI employ about 9% fewer juniors than similar firms ([Hosseini and Lichtinger](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf)). In 28 million mostly Indian job ads, entry-level ads for work AI can do a lot of, such as software development, grew 21% more slowly than ads for work it barely touches, such as an electrician's. Senior roles saw no change ([World Bank](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)).
 
-That is the order of events, not proof of cause. **The data cannot show that AI caused India's decline**, which began before companies used AI widely. It cannot show that US interest rates did either: across nine years of data, they barely move with Indian startup funding (correlation −0.20, [calculated](analysis/outputs/econometrics_summary.md) from Inc42 and US Federal Reserve data).
+That is the order of events, not proof of cause. **The data cannot show that AI caused India's fall in hiring**, which began before companies used AI widely. Job ads are not hires, and nobody has measured hires. It cannot show that US interest rates did either: across nine years of data, they barely move with Indian startup funding (correlation −0.20, [calculated](analysis/outputs/econometrics_summary.md) from Inc42 and US Federal Reserve data).
 
 ## Can you trust this?
 
@@ -104,7 +104,7 @@ That is the order of events, not proof of cause. **The data cannot show that AI 
 
 - We score ourselves **3.1 out of 5**. The sourcing and labelling are good. The evidence on fresher hiring is patchy, because nobody publishes an official count.
 - Trust the **direction** of the trends more than exact figures.
-- 20 conflicts between sources are [written down](evaluations/contradictory_evidence_register.csv), with how each was handled.
+- 23 conflicts between sources are [written down](evaluations/contradictory_evidence_register.csv), with how each was handled.
 - The research and code were produced with AI agents, so every figure links to its source for you to check. [How to judge this project](evaluations/README.md) shows how to do that in four steps.
 
 ## Use the data

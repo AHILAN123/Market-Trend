@@ -195,7 +195,7 @@ Exposure indices rank software, data and clerical work as highly exposed, but th
 ## 4. India: what do companies, NASSCOM, job portals and government say, and what has actually happened?
 
 ### Takeaway
-India has **no causal study** of AI and fresher hiring. What exists is management commentary, headcount filings, portal indices and industry-body surveys.
+**Corrected on 22 December 2026.** We first wrote that India had no causal study of AI and hiring. The World Bank published one on job *ads* in October 2025, and we missed it: see the [December 2026 update](refresh_dec_2026.md). No study covers actual fresher *hires*. What else exists is management commentary, headcount filings, portal indices and industry-body surveys.
 - Realised outcomes: very weak net hiring at the top five IT firms in FY25–FY26, a recovery to +16,055 net adds in H1 FY27, and fresher intake well below the FY22 peak.
 - Management rarely names AI as the reason for cuts. TCS explicitly denied AI caused its 2025 cuts.
 - NASSCOM's president said in November 2026 that AI is a real concern for freshers.
@@ -253,7 +253,7 @@ India has **no causal study** of AI and fresher hiring. What exists is managemen
 - **Economic Survey 2024-25:** the AI-and-labour chapter PDF on indiabudget.gov.in returned 403. Its contents could not be verified and are **not cited**.
 - No primary earnings-call transcripts (TCS, Infosys, Wipro, HCLTech, Cognizant) were accessed. As a result, specific "pyramid reshaping", "decoupling revenue from headcount" and "AI-led productivity" quotes from Infosys, HCLTech, Wipro and Cognizant are **not verified** in these notes. Cognizant's statements were not retrieved at all.
 - **Not accessed:** the Indeed India AI/GenAI posting data, the NASSCOM AI-native report primary PDF, and the NASSCOM Strategic Review FY26 primary document.
-- There is no India dataset comparable to ADP or résumé panels for measuring fresher employment by AI exposure. This is a major gap for causal claims about India.
+- There is no India dataset comparable to ADP or résumé panels for measuring fresher *employment* by AI exposure. The World Bank's 2025 study uses job ads instead. This is still a major gap for claims about hiring.
 
 ## 5. Are new AI roles (AI engineer, MLOps, LLM app developer, evaluation, forward-deployed engineer, AI safety) accessible to fresh BTech graduates?
 
@@ -321,7 +321,7 @@ As of 18 December 2026 the best evidence supports **composition change rather th
 - Total software employment and senior or AI-titled demand are stable to rising (US software postings +15% since February 2025; overall software-developer employment growing).
 - Entry-level demand per unit of output is falling (junior shares, new-grad shares and junior employment at adopting firms are all down).
 
-The Jevons-type expansion argument has support at the aggregate and senior level, but no evidence yet shows it restoring junior hiring. Causal identification is moderate at best (best: the Hosseini & Lichtinger firm-adoption event study), and India-specific causal evidence is absent.
+The Jevons-type expansion argument has support at the aggregate and senior level, but no evidence yet shows it restoring junior hiring. Causal identification is moderate at best (best: the Hosseini & Lichtinger firm-adoption event study), and the India-specific evidence covers job ads, not hires ([December 2026 update](refresh_dec_2026.md)).
 
 ### Cited Findings
 - **No economy-wide displacement**, but a widening junior gap. — [Stanford DEL PDF](https://digitaleconomy.stanford.edu/wp-content/uploads/2025/08/Canaries_BrynjolfssonChandarChen.pdf)
@@ -352,6 +352,6 @@ The Jevons-type expansion argument has support at the aggregate and senior level
 | Indian company commentary | C | Self-interested; AI attribution avoided or ambiguous |
 
 ### Gaps
-- **Not found:** causal evidence for India; any study on Indian fresher employment by AI exposure; Indian administrative data (PLFS by occupation/age) linked to AI exposure.
+- **Not found:** any study on Indian fresher employment by AI exposure (a World Bank study of job ads was found later: [December 2026 update](refresh_dec_2026.md)); Indian administrative data (PLFS by occupation/age) linked to AI exposure.
 - No evidence was found for 2026 on agentic AI's realised headcount effects at Indian IT firms beyond press commentary.
 - Search budget was exhausted before targeted searches on earnings transcripts (Infosys, HCLTech, Wipro, Cognizant), interview-format changes, and posting-level experience requirements for AI roles could be run. These remain open.

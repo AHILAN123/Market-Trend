@@ -158,7 +158,7 @@ The closest single analogue in method and spirit is Avanti Fellows' synthesis, w
 **ICRIER, "AI and Jobs" (2026)** (Grade B for the PDF, C via press)
 - Survey of 651 IT firms in 10 Indian cities, November 2025 to January 2026.
 - Found modest moderation in entry-level hiring, rising mid-level demand, and continued growth in total sector employment.
-- This is the closest existing India-specific study of AI and IT entry-level hiring. — [ICRIER PDF](https://www.icrier.org/pdf/AI-and-Jobs.pdf); [The Register](https://www.theregister.com/2026/02/19/ai_impact_tech_jobs_india/); [India TV](https://www.indiatvnews.com/technology/news/entry-level-hiring-moderates-as-ai-adoption-reshapes-india-it-sector-icrier-study-2026-02-15-1030335)
+- This is the closest existing survey of Indian IT firms on AI and entry-level hiring. (Added 22 December 2026: the World Bank's October 2025 study of job ads is stronger evidence, and we missed it at first. See the [December 2026 update](refresh_dec_2026.md).) — [ICRIER PDF](https://www.icrier.org/pdf/AI-and-Jobs.pdf); [The Register](https://www.theregister.com/2026/02/19/ai_impact_tech_jobs_india/); [India TV](https://www.indiatvnews.com/technology/news/entry-level-hiring-moderates-as-ai-adoption-reshapes-india-it-sector-icrier-study-2026-02-15-1030335)
 - Conflicting claims in the press:
   - LinkedIn data reportedly shows Indian entry-level hiring up 168% from 2023 to 2025.
   - Secondary pieces claim a 70% entry-level collapse between FY23 and FY24.
@@ -203,11 +203,11 @@ The closest single analogue in method and spirit is Avanti Fellows' synthesis, w
 - **What exists:**
   - PLFS-based graduate unemployment studies (SWI, IER) are authoritative but all-discipline. They cannot isolate CS/B.Tech-CSE outcomes or fresher salaries by employer type.
   - Employability reports (ISR, NER) measure test scores, not jobs, and they disagree wildly: ISR gives CS 80% "employable" while NER 2019 gave about 3.84% start-up-ready. That gap is a good entry for the contradictions register.
-  - The rigorous AI and entry-level evidence (Canaries, BGI) is US-based. In India the strongest is ICRIER 2026, a firm survey over one time window.
+  - The rigorous AI and entry-level evidence (Canaries, BGI) is US-based. In India the strongest are the World Bank's 2025 study of job ads (added 22 December 2026) and ICRIER 2026, a firm survey over one time window.
 - **The project's distinct contribution:** joining these strands into one CS-specific, multi-source, graded timeline with explicit reconciliation. The underlying measurement itself is not new.
 
 ### Gaps
-- No 2025-2026 peer-reviewed or arXiv paper specifically on Indian CS-graduate employment and AI was found. The search returned only press, ICRIER and commentary.
+- No 2025-2026 peer-reviewed or arXiv paper specifically on Indian CS-graduate *employment* and AI was found. The search returned only press, ICRIER and commentary.
 - Full texts were not fetched for SWI 2026, ISR 2026, ICRIER 2026, BGI or the NASSCOM SR. Figures above come from press or snippets and should be verified against the PDFs before being quoted.
 - Whether SWI 2026 reports any engineering or CS breakdown is not confirmed.
 
@@ -277,7 +277,7 @@ The most similar existing effort is Avanti Fellows. Its work overlaps substantia
 ### Cited Findings
 - Avanti already maintains public pipelines for PLFS (2018-19 to CY2025), NIRF (2016-2025) and AICTE (2012-13 to 2022-23), plus a cross-source synthesis. The synthesis uses verification scripts and published retractions, and finds NIRF salary claims 1.80x PLFS. No licence file was detected on these repos. — [external_data_sources](https://github.com/avantifellows/external_data_sources); [India-education-data](https://github.com/avantifellows/India-education-data); [Avanti synthesis](https://docs.avantifellows.org/analyses/employability/)
 - Stanford's Canaries is the methodological gold standard for AI and early-career employment, with a monthly dashboard, but it is US payroll data only. — [Canaries dashboard](https://digitaleconomy.stanford.edu/project/indicators/canaries-dashboard/)
-- ICRIER 2026 is the only India-specific AI and IT entry-level study found, and it is a single survey wave. — [ICRIER](https://www.icrier.org/pdf/AI-and-Jobs.pdf)
+- ICRIER 2026 is a single survey wave. The World Bank's October 2025 study of job ads is the other India-specific one (added 22 December 2026, see the [December 2026 update](refresh_dec_2026.md)). — [ICRIER](https://www.icrier.org/pdf/AI-and-Jobs.pdf)
 - Hobby GitHub projects on India tech layoffs and fresher salaries exist, but they have 0-23 stars, no source grading, and mostly no licence. — for example [LayoffLens-India](https://github.com/Anuswiya93/LayoffLens-India) and [fresher-jobs-2027](https://github.com/JakkulaVeerababu/fresher-jobs-2027)
 - India-Startup-Pulse (MIT, November 2026) already applies backtesting and correction templates to Indian startup hiring signals, but for live job-board velocity rather than historical outcomes. — [GitHub](https://github.com/hemant2ai/India-Startup-Pulse)
 

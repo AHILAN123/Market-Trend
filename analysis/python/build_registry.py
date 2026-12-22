@@ -44,6 +44,12 @@ TOPIC = {
     "firms_startups_quant_consulting.csv": "Companies: startups, trading firms and consulting",
     "media_sweep_2026.csv": "News sweep, July to December 2026",
     "student_impact.csv": "Students: internships, waiting, debt and alternatives",
+    "ai_and_india_jobs.csv": "AI and Indian entry-level jobs",
+    "job_ads_2026.csv": "Job ads, 2026",
+    "company_rules_and_pay.csv": "Company hiring rules, pay tracks and worker rights",
+    "student_outcomes_2026.csv": "Students: first jobs, exams and campus surveys",
+    "iit_placements_parliament.csv": "IIT placements reported to Parliament",
+    "global_ai_and_migration.csv": "AI use and moving abroad",
     "global_events.csv": "Global events register",
     "india_policy_timeline.csv": "Indian policy timeline",
 }
@@ -53,19 +59,19 @@ OFFICIAL = ["gov.in", "nic.in", "rbi.org.in", "federalreserve.gov", "imf.org", "
             "europa.eu", "uscis", "govdelivery", "mospi", "pib.gov", "sansad", "eparlib", "rsdebate", "ilo.org",
             "bls.gov", "census.gov", "ec.europa", "gov.uk", "canada.ca", "stats.gov.cn", "meti.go.jp", "newsonair",
             "iitk.ac.in", "aicte", "isro.gov", "digitalindia.gov", "data.gov", "oecd.org", "whitehouse.gov", "dhs.gov",
-            "newyorkfed.org", "uidai", "npci", "aiu.ac.in", "education.gov", "epfindia", "dst.gov", "nasa.gov", "abs.gov.au"]
+            "newyorkfed.org", "rti.iitd.ac.in", "jeeadv.ac.in", "uidai", "npci", "aiu.ac.in", "education.gov", "epfindia", "dst.gov", "nasa.gov", "abs.gov.au"]
 ACADEMIC = ["stanford.edu", "nber.org", "arxiv", "pnas", "ssrn", "harvard", "mit.edu", "metr.org", "brookings", "ceew",
-            "ac.uk", ".edu", "iza.org", "anthropic.com", "hiringlab", "aeaweb", "avantifellows"]
+            "ac.uk", ".edu", "iza.org", "anthropic.com", "hiringlab", "aeaweb", "avantifellows", "icrier.org", "iwkoeln.de", "swp-berlin.org"]
 INDUSTRY = ["nasscom", "gartner", "kpmg", "zinnov", "crunchbase", "tracxn", "deloitte", "wheebox", "xpheno", "naukri",
             "teamlease", "quess", "mckinsey", "bcg", "pwc", "ey.com", "accenture", "careernet", "lumikai", "indeed",
             "cbinsights", "jll", "colliers", "cushman", "cbre", "servicenow", "github", "linkedin", "burning-glass",
-            "lightcast", "iie", "opendoors", "aspiringminds", "shl", "inc42", "dsci", "comptia", "isc2"]
-COMPANY = ["sec.gov", "nseindia.com", "bseindia.com", "tcs.com", "infosys.com", "wipro.com", "hcltech", "techmahindra", "ltimindtree", "cognizant", "nvidia",
+            "lightcast", "iie", "opendoors", "aspiringminds", "shl", "inc42", "dsci", "comptia", "isc2", "hirepro", "authbridge", "taggd", "prepnplaced"]
+COMPANY = ["sec.gov", "indiacampus.accenture", "nseindia.com", "bseindia.com", "tcs.com", "infosys.com", "wipro.com", "hcltech", "techmahindra", "ltimindtree", "cognizant", "nvidia",
            "google", "microsoft", "amazon", "meta.com", "blog.google", "about.fb", "jio", "airtel"]
 AGGREGATOR = ["stockanalysis", "lapaasvoice", "glorytecks", "wikipedia", "flexiple", "digg", "medium.com", "scribd",
               "slideshare", "dazeinfo", "naukrimitra", "macrotrends", "companiesmarketcap", "hiredoor", "applyin",
               "collegesimplified", "latintimes", "quartr", "goodreturns", "mediavault", "masai", "indiamacroindicators",
-              "statista", "careers360", "outsourceaccelerator", "domain-b", "tmv.in", "kotakneo", "angelone"]
+              "statista", "careers360", "outsourceaccelerator", "domain-b", "tmv.in", "kotakneo", "angelone", "dev.to", "oliveboard", "instadwell"]
 
 
 def source_type(url: str, org: str, grade: str) -> str:
@@ -135,11 +141,13 @@ WHO = {
         "uidai.gov.in": ("UIDAI", "Aadhaar launch"), "npci.org.in": ("NPCI", "UPI launch and volumes"),
         "startupindia.gov.in": ("Startup India", "Startup policy"), "digitalindia.gov.in": ("Digital India", "Digital policy"),
         "labour.gov.in": ("Ministry of Labour", "Labour codes"), "isro.gov.in": ("ISRO", "Computer science vacancies"),
+        "iitd.ac.in": ("IIT Delhi's right-to-information page", "Placements at all 23 IITs, as each one told Parliament"),
+        "jeeadv.ac.in": ("JEE (Advanced)", "Students who sat, qualified and got an IIT seat"),
     },
     "International bodies and foreign governments": {
         "ilo.org": ("International Labour Organization", "Unemployment on one definition for every country"),
         "imf.org": ("International Monetary Fund", "Growth, inflation, price levels"),
-        "worldbank.org": ("World Bank", "Prices, exports, GDP"),
+        "worldbank.org": ("World Bank", "Prices, exports, GDP, and how AI changed job ads in India"),
         "stlouisfed.org": ("US Federal Reserve data (FRED)", "Interest rates, exchange rates"),
         "federalreserve.gov": ("US Federal Reserve", "Rate decisions and projections"),
         "newyorkfed.org": ("New York Fed", "Jobs for US graduates by subject"),
@@ -153,6 +161,8 @@ WHO = {
         "nseindia.com": ("National Stock Exchange", "Tech Mahindra and LTIMindtree filings"),
         "bseindia.com": ("Bombay Stock Exchange", "Indian company filings"),
         "ril.com": ("Reliance Industries", "Jio launch release"),
+        "tcs.com": ("TCS careers pages", "Who can apply, and starting pay on each track"),
+        "accenture.com": ("Accenture India careers pages", "Who can apply"),
     },
     "Research": {
         "digitaleconomy.stanford.edu": ("Stanford Digital Economy Lab", "AI and young workers in the US"),
@@ -160,6 +170,9 @@ WHO = {
         "docs.avantifellows.org": ("Avanti Fellows", "Engineering graduates in India's labour survey"),
         "icrier.org": ("ICRIER", "Survey of Indian IT firms on AI"), "nber.org": ("NBER", "AI and jobs"),
         "opendoorsdata.org": ("Open Doors (IIE)", "Indian students in the US"),
+        "azimpremjiuniversity.edu.in": ("Azim Premji University", "How long the first job takes, and what a degree is worth"),
+        "arxiv.org": ("arXiv papers", "AI and hiring, caste and graduate jobs"),
+        "iwkoeln.de": ("German Economic Institute", "Pay and jobs of Indians in Germany"),
     },
     "Industry reports": {
         "nasscom.in": ("NASSCOM", "Tech industry revenue and jobs"), "cloudfront.net": ("NASSCOM Strategic Review 2026", "Latest industry totals"),

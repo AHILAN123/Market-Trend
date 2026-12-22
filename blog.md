@@ -8,7 +8,7 @@
 
 # 2.27 lakh freshers to 83 thousand: what happened to CS jobs in India?
 
-*By Ahilan Bhattacharya. Data till 18 December 2026. Anything about 2027 is a forecast, not a fact.*
+*By Ahilan Bhattacharya. Data till 22 December 2026. Anything about 2027 is a forecast, not a fact.*
 
 Hello, Ahilan Bhattacharya here.
 
@@ -48,7 +48,7 @@ The news says record revenue, new offices, AI creating jobs. Students say they c
 
 ## What I actually looked at
 
-**15,600+ data points from 960+ sources**, across [21 sectors](sectors/README.md):
+**16,200+ data points from 990+ sources**, across [21 sectors](sectors/README.md):
 
 - **India:** government labour surveys, college data, RBI, company results, job portals, startup funding, layoffs.
 - **World:** IMF, World Bank, ILO and the US Fed, to see what is an India problem and what is everyone's problem.
@@ -130,7 +130,7 @@ Partly. And not first.
 
 Fresher hiring started falling in 2022-23, before companies were using AI widely. But it is eating the routine junior work now. In the US, firms that adopted AI ended up with about **9% fewer juniors** than similar firms, while senior jobs didn't change [13].
 
-I found no such study for India, so anyone who tells you exactly how many jobs AI took here is guessing.
+For India, the World Bank went through 28 million job ads, mostly Indian [20]. After ChatGPT came out, entry-level ads for work AI can do a lot of, like software development, grew **21% slower** than ads for work it barely touches, like an electrician's. Senior roles didn't change. But those are ads, not hires, so anyone who tells you exactly how many jobs AI took here is guessing.
 
 ## Where freshers can still get in
 
@@ -196,7 +196,7 @@ Most of us are not getting the crore offer. Most of us are in the middle, with f
 
 Don't, blindly. I used AI agents to collect and crunch this, which is exactly why every number has a link you can open.
 
-- When sources disagreed, I wrote it down. There are [20 such cases](evaluations/contradictory_evidence_register.csv), with how I handled each.
+- When sources disagreed, I wrote it down. There are [23 such cases](evaluations/contradictory_evidence_register.csv), with how I handled each.
 - That famous "6 lakh to 1.2 lakh freshers" number? It comes from [one staffing firm](https://www.businesstoday.in/technology/story/indian-its-fresher-hiring-slump-signals-structural-shift-not-just-slowdown-521374-2026-03-21) that hasn't published its method. So I used the companies' own numbers.
 - I was wrong on the way too. With 5 years of data, US interest rates explained the startup crash almost perfectly. With 9 years, the link mostly vanished.
 - The project gives itself **3.1 out of 5**. Not 5. There are real gaps.
@@ -254,4 +254,5 @@ It's all open: **[github.com/AHILAN123/Market-Trend](https://github.com/AHILAN12
 | 17 | Pay and placement by college rank | [Avanti Fellows, from NIRF](https://docs.avantifellows.org/analyses/employability/) |
 | 18 | Unemployment, India and the US | [ILO](https://rplumber.ilo.org/data/indicator/?id=UNE_DEAP_SEX_AGE_EDU_RT_A&ref_area=IND+USA+CHN+GBR+DEU+JPN+KOR+BRA+IDN+VNM+PHL&timefrom=2010&format=.csv&sex=SEX_T) |
 | 19 | Canadian study permits | [Tribune](https://www.tribuneindia.com/news/diaspora/indian-students-see-50-per-cent-drop-in-canadian-study-permits-in-2025/) |
+| 20 | AI and job ads in South Asia, mostly India | [World Bank, October 2025](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf) |
 | | Everything else | [Full source list](research/source_registry/source_registry.csv), [credible sources by topic](docs/SOURCES.md) |

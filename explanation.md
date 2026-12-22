@@ -1,6 +1,6 @@
 # What is happening to CS jobs in India, explained simply
 
-*A 5-minute read. Every number links back to the data in this repo. Facts are current to 18 Dec 2026; anything about 2027 is a forecast.*
+*A 5-minute read. Every number links back to the data in this repo. Facts are current to 22 Dec 2026; anything about 2027 is a forecast.*
 
 ## 1. The short version
 
@@ -31,7 +31,8 @@ It also wasn't the first time. Fresher hiring was cut in [2009](https://www.busi
 
 - India's fresher collapse began in **2022–23**, before companies were using AI at scale. The more likely first causes are over-hiring in the boom and weak client demand. Interest rates rose at the same time, but the data can't show they caused it.
 - In the US, firms that adopted AI ended up with about **9%** fewer **juniors** than similar firms ([Hosseini and Lichtinger](https://raw.githack.com/s-mahdihosseini/Website/b99fa2962dcc4c165bbc3c41dd283afa99c5ccfb/GenAI_SenBTC_May_2026.pdf)). They did it by hiring fewer people, not by layoffs, and senior jobs were unaffected.
-- India has no comparable study yet. What we can see is that IT services job postings are flat while **AI/ML postings grew +29% in 2026** ([Naukri via ANI](https://www.newkerala.com/news/a/ai-hiring-india-rises-29-2026-despite-flat-705.htm)), and those AI/ML roles mostly want experience.
+- For India, the best evidence is a [World Bank study](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf) of 28 million job ads, most of them Indian. After ChatGPT came out, ads for entry-level jobs as exposed to AI as a software developer's grew **21% more slowly** than ads for jobs as exposed as an electrician's. Senior roles saw no change. These are ads, not hires. (Until December 2026 this page said no such study existed. That was our mistake.)
+- IT services job postings are flat while **AI/ML postings grew +29% in 2026** ([Naukri via ANI](https://www.newkerala.com/news/a/ai-hiring-india-rises-29-2026-despite-flat-705.htm)), and those AI/ML roles mostly want experience.
 
 **Bottom line:** AI isn't eliminating computing work. It's eliminating the *routine junior tasks* freshers used to learn on.
 
