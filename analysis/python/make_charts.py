@@ -658,7 +658,7 @@ def ch_sector_chances():
         ax.text(level + 0.12, i, note, va="center", fontsize=9, color=INK2, bbox=dict(fc="white", ec="none", pad=1.5))
     ax.set_yticks(range(len(d)), [t[1] for t in d], fontsize=9.5, color=INK)
     ax.set_xticks(range(1, 7), ["very low", "low", "low to\nmedium", "medium", "medium\nto high", "high"], fontsize=9)
-    ax.set_xlim(0, 8.2)
+    ax.set_xlim(0, 8.5)
     ax.set_ylim(len(d) - 0.4, -0.6)
     ax.grid(axis="y", visible=False)
     ax.tick_params(axis="y", length=0)

@@ -279,3 +279,4 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - The package now asks for Python 3.11 or newer. It said 3.10, which we had never tested.
 - The notes for version 1.0.0 (`CHANGELOG.md`) are rewritten in plain words, because GitHub shows them on the release page. A test compares their forecast table with the front page. A trial run of the release worked; nothing has been released yet.
 - **Mistake corrected.** Many pages called TCS, Infosys, Wipro and HCLTech "the four biggest IT firms". They are the four biggest *Indian* IT firms: Cognizant, a US company, has 256,900 people in India, more than Wipro or HCLTech. The wording is fixed on every page and chart. No number changed.
+- Two charts had a label cut off at the edge of the picture ("How sure are we of each finding?" and "Where can a fresher get in?"). Both are fixed, and a new test looks at the outermost pixels of every chart.

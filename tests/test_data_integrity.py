@@ -213,6 +213,22 @@ def test_required_charts_exist():
         assert (ROOT / "visualizations" / f.replace(".png", ".svg")).exists(), f
 
 
+def test_no_chart_loses_text_at_its_edge():
+    """A long label can run off a picture without any error, so look at the outermost pixels of every chart."""
+    from PIL import Image  # comes with matplotlib, which draws the charts
+    charts = sorted((ROOT / "visualizations").rglob("*.png"))
+    assert len(charts) >= 45
+    cut = []
+    for p in charts:
+        pic = Image.open(p).convert("RGB")
+        w, h = pic.size
+        for side, box in dict(left=(0, 0, 3, h), right=(w - 3, 0, w, h), top=(0, 0, w, 3), bottom=(0, h - 3, w, h)).items():
+            strip = np.asarray(pic.crop(box)).astype(int)
+            if (np.abs(strip - np.asarray(pic.getpixel((0, 0)))).sum(axis=2) > 60).any():
+                cut.append(f"{p.relative_to(ROOT)}: {side}")
+    assert not cut, cut
+
+
 # ---------------------------------------------------------------- firm-level forecast
 def test_firm_forecast_adds_up():
     f = pd.read_csv(F / "firm_fresher_forecast.csv")

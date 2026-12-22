@@ -102,7 +102,7 @@ FINDINGS = [
      "Graduates are jobless far more often in India than in the US or UK"),
     ("Freshers joining TCS, Infosys, Wipro and HCLTech fell 63% from FY22 (227,000) to FY26 (83,244)", "MODERATE",
      "Company figures via filings and press (A/B); TCS FY22 is disputed (C19), which would make it 59%; all degrees, not CS only",
-     "The four biggest Indian IT firms hired 63% fewer freshers in FY26 than in FY22"),
+     "Four big Indian IT firms hired 63% fewer freshers in FY26 than in FY22"),
     ("Mass-recruiter fresher CTC has been ~flat in nominal terms since ~2010, a ~55-60% real decline", "MODERATE",
      "Direction HIGH; magnitude rests on sparse C/B anchors",
      "Starting pay at the big recruiters lost over half its value since 2010"),
