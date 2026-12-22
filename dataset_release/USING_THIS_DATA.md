@@ -4,7 +4,11 @@ This folder is a set of CSV files about one question: what happened to jobs for 
 graduates between 2010 and 2026, and what 2027 might look like. You can use it without reading the research
 behind it. This page shows you how.
 
-You need Python with pandas (and matplotlib if you want charts). Every example below runs from inside this
+**No Python?** Every file opens in Excel or Google Sheets. On GitHub, open a file and press the download button. Good
+ones to start with are [iit_placements.csv](iit_placements.csv), [jobs_per_100_graduates.csv](jobs_per_100_graduates.csv)
+and [questions_answered.csv](questions_answered.csv). They are small, so GitHub also shows them as a table you can search.
+
+**With Python** you need pandas (and matplotlib if you want charts). Every example below runs from inside this
 folder.
 
 ```bash
@@ -17,17 +21,12 @@ Every row in every file has these three columns. Check them before you quote a n
 
 - `source_url` is where the number came from. Open it if a number surprises you. A link to the GitHub
   repository means the number was calculated by the project, not published by someone else.
-- `source_grade` runs from A to D.
-  - A: official statistics or company filings.
-  - B: a reputable secondary source.
-  - C: a weaker relay, such as a blog citing a filing.
-  - D: unverified.
-  If you are writing something people will rely on, stick to A and B.
-- `status` is one of three labels.
-  - `observed`: the number was published for a period that has happened.
-  - `estimated`: someone (often us) derived or approximated it.
-  - `projected`: it is about the future.
-  Nothing dated after 18 December 2026 is labelled observed.
+- `source_grade` says how far to trust it. A is official statistics or a company filing. B is a reputable secondary
+  source. C is a weaker one, such as a blog quoting a filing. D is unverified. If people will rely on what you write,
+  stick to A and B.
+- `status` says what kind of number it is. `observed` was published for a period that has happened. `estimated` was
+  worked out or approximated, often by us. `projected` is about the future.
+  Nothing dated after 22 December 2026 is labelled observed.
 
 The number you hear most often is "fresher hiring fell from 600,000 to 120,000". It comes from one staffing
 firm that does not publish its method. Company disclosures put the six largest IT firms at 85,529
@@ -45,7 +44,7 @@ cases where sources disagree, and explains why. Use only grade A and B rows for 
 `source_url`.
 
 **Placement cells.** The biggest gap in this data is college-level outcomes: how many students were placed,
-where, and at what pay. If you add your college's numbers (example 4), you can compare them with the national
+where, and at what pay. If you add your college's numbers (example 5), you can compare them with the national
 picture. You can also send them to the project so others can do the same.
 
 **Researchers.** `observations.csv` is the full long-format table. The annual panels are tidy subsets with
@@ -53,7 +52,28 @@ the definitional breaks already marked. `data_dictionary.csv` describes every va
 breaks are listed in the dataset card (README.md). Read that section before running a regression across
 2017-18 (survey change) or FY25 (NASSCOM restatement).
 
-## Example 1: fresher pay in real terms
+## Example 1: how many students does each IIT place?
+
+The 23 IITs reported these numbers for a question in Parliament. There is one row per IIT per year.
+
+```python
+import pandas as pd
+
+iit = pd.read_csv("iit_placements.csv")
+
+# All 23 together: how the share placed has moved
+total = iit[iit["institute"] == "All 23 IITs"]
+print(total[["academic_year", "students_registered", "students_placed", "placed_pct"]].to_string(index=False))
+
+# One IIT over the years
+one = iit[iit["institute"] == "IIT Kharagpur"]
+print(one[["academic_year", "placed_pct"]].to_string(index=False))
+```
+
+Compare one IIT with itself over the years, not with another IIT. Each one counts "registered" in its own way, so a
+league table made from this file would be wrong. These are students of all branches, not only CS.
+
+## Example 2: fresher pay in real terms
 
 The headline starting salary at the big IT services firms has barely moved in nominal terms since 2008. Once
 you adjust for inflation, it has fallen a lot.
@@ -75,7 +95,7 @@ Two cautions. Some of these rows are grade C. Avoid the 2007 row for conclusions
 2026 deflator uses IMF projections for the last stretch. The direction of the change is solid. Treat the exact
 percentage as approximate.
 
-## Example 2: India vs the world on youth unemployment
+## Example 3: India vs the world on youth unemployment
 
 There is no single world series in the data that matches India's definition. So this chart puts India's
 modelled youth (15-24) unemployment rate next to the US rate for young workers (22-27, from the New York Fed),
@@ -114,7 +134,7 @@ For Indian graduates specifically, look at the `plfs_ur_youth_*` series in `macr
 come from the Periodic Labour Force Survey (official, 2017-18 onward). Do not join them to the older EUS
 numbers: the surveys are not comparable.
 
-## Example 3: keep only grade A and B evidence
+## Example 4: keep only grade A and B evidence
 
 This is the filter to apply before you use the data for anything serious.
 
@@ -136,7 +156,7 @@ print(fresher[fresher["source_grade"].isin(["A", "B"])][
 
 Grade D rows also carry `grade_D_not_for_major_conclusions` in the `qa_flags` column of `observations.csv`.
 
-## Example 4: add your own college's data point
+## Example 5: add your own college's data point
 
 Say your placement cell knows that 412 of 540 CS graduates from the 2025-26 batch were placed, at a median
 offer of 4.2 LPA. Here is how to add that to your copy of the data with the same columns, so it sits
@@ -177,7 +197,7 @@ Some rules make a data point useful to others:
 To contribute it back, see CONTRIBUTING.md in the GitHub repository. It explains the grading rules and has an
 issue template for new data points.
 
-## Example 5: re-run a forecast with your own assumptions
+## Example 6: re-run a forecast with your own assumptions
 
 The 2027 scenarios are simple on purpose. NASSCOM net hiring for FY27 is modelled as:
 

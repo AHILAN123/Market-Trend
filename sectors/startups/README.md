@@ -6,7 +6,7 @@ The most volatile entry route. Indian startup funding fell from **$42bn (2021) t
 ## 1. What the scenario used to be (around 2010/2015/2020)
 - **2015:** Flipkart had 33,000 staff (incl. logistics) and said hiring would be "aggressive, with a prime focus on technology" ([Business Standard](https://www.business-standard.com/article/companies/flipkart-to-create-2-million-jobs-in-2015-115032500839_1.html)); it was poaching from Google ([Quartz](https://qz.com/india/380597/flipkart-is-flush-with-cash-and-is-poaching-hires-from-google-and-beyond)).
 - **2016–17:** Flipkart's two-year hiring freeze; ~700 hires planned in 2018 ([Business Insider India](https://www.businessinsider.in/after-a-two-year-freeze-flipkart-is-set-to-hire-close-to-700-employees-this-year/amp_articleshow/63431135.cms)).
-- Annual Indian funding for 2014–2020 was **not retrieved**.
+- **2014–2020:** venture and growth funding went from $4.6bn (2014) to $11.1bn (2019) and $10.0bn (2020), then jumped to $38.5bn in 2021 ([Bain-IVCA](https://www.bain.com/globalassets/noindex/2026/bain_report_india_venture_capital_report_2026.pdf)). New unicorns went from 1 a year (2011–2014) to 10 in 2020 and 44 in 2021 ([EY-IVCA](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/private-equity/documents/ey-private-equity-and-venture-capital-trendbook-2026.pdf)).
 
 ## 2. Current scenario (to Dec 2026)
 | Indicator | Value |
@@ -14,7 +14,7 @@ The most volatile entry route. Indian startup funding fell from **$42bn (2021) t
 | Funding (Inc42) | $42bn (2021) → $25bn (2022) → $10bn (2023) → $12bn (2024) → $11bn (2025) ([Inc42](https://inc42.com/features/indian-startup-funding-decline-8-yoy-to-11-bn-in-2025/)) |
 | 2026 to 21 Sep (Tracxn) | $10.3bn (+7%), rounds −38% ([MediaBrief](https://mediabrief.com/india-tech-funding-rises-7-to-10-3b-as-deal-volume-falls-38-tracxn/)) |
 | Seed, 2026 | $698mn, −37% ([AIM](https://analyticsindiamag.com/ai-news/indias-seed-funding-falls-37-to-698-mn-as-investors-favour-proven-bets-tracxn-report)) |
-| Layoffs at funded tech startups | ~18k (2022), ~17k (2023), ~9k (2024) ([Inc42](https://inc42.com/features/indian-startups-sacked-more-than-9000-employees-in-2024)) |
+| Layoffs at startups | ~18k (2022), ~17k (2023), ~9k (2024) ([Inc42](https://inc42.com/features/indian-startups-sacked-more-than-9000-employees-in-2024)), 9,500+ ([2025](https://inc42.com/buzz/a-year-of-pink-slips-9500-layoffs-among-indian-startups-in-2025/)), 4,300+ ([2026, to 7 December](https://inc42.com/buzz/startup-workforce-reset-4000-jobs-gone-in-ai-adoption-business-resets-in-2026/)) |
 | DPIIT recognitions, FY26 | 55,200; 4.99 lakh self-reported jobs ([Inc42](https://inc42.com/?p=555314)) |
 
 DPIIT job counts are declarations at recognition, not tech payroll, and do not net out closures.
@@ -45,9 +45,9 @@ DPIIT job counts are declarations at recognition, not tech payroll, and do not n
 
 ## Data gaps
 - No independent startup tech-employment series (e.g. EPFO by sector).
-- Layoff tracker stops in March 2024; 2025–26 India layoff totals not found.
-- Inc42 and Tracxn scopes differ; do not splice.
-- 2014–2020 funding series and unicorn counts not retrieved.
+- Layoff counts differ: Inc42 has 9,500+ for 2025, while a layoffs.fyi-based count has 2,387 for its first half. See the [layoff notes](../../research/notes/layoff_patterns.md).
+- No reliable figure for what startups pay freshers.
+- Bain-IVCA, Inc42 and Tracxn count different deals. Don't join their series.
 
 ## Sources
 - [Inc42 funding](https://inc42.com/features/indian-startup-funding-decline-8-yoy-to-11-bn-in-2025/)

@@ -44,7 +44,7 @@ You may have seen "fresher hiring fell from 600,000 to 120,000". That comes from
 
 ![Fresher jobs at the four biggest IT firms for every 100 new computer engineers](visualizations/india/jobs_per_100_graduates.png)
 
-Hiring at the biggest firms has been roughly flat since FY25. The number of graduates has not. Students enrolled in computer engineering nearly doubled in four years, from 9.4 lakh to 17.9 lakh ([AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf)), and most of them have not graduated yet. On past patterns, about **4.4 lakh will graduate in 2026-27** (range 3.7 to 4.5 lakh). [See the graduate numbers](visualizations/india/cs_supply_wave.png).
+Since FY25 the biggest firms have hired about a third as many freshers a year as in FY22, while the number of graduates keeps growing. Students enrolled in computer engineering nearly doubled in four years, from 9.4 lakh to 17.9 lakh ([AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf)), and most of them have not graduated yet. On past patterns, about **4.4 lakh will graduate in 2026-27** (range 3.7 to 4.5 lakh). [See the graduate numbers](visualizations/india/cs_supply_wave.png).
 
 ## How students are affected
 
@@ -117,7 +117,9 @@ Fresher hiring has been cut three times: in 2009, in 2017–18 and from 2022. It
 | [fresher_hiring_estimates.csv](dataset_release/fresher_hiring_estimates.csv) | How many freshers were hired, and by whose count |
 | [fresher_salary_real.csv](dataset_release/fresher_salary_real.csv) | Starting pay since 2008, before and after inflation |
 | [graduate_supply_annual.csv](dataset_release/graduate_supply_annual.csv) | How many students enrol and graduate |
+| [iit_placements.csv](dataset_release/iit_placements.csv) | How many students each of the 23 IITs placed, year by year |
 | [scenarios_2027.csv](dataset_release/scenarios_2027.csv), [firm_fresher_forecast.csv](dataset_release/firm_fresher_forecast.csv) | Our 2027 forecast, sector by sector and firm by firm |
+| [questions_answered.csv](dataset_release/questions_answered.csv) | The 189 questions and answers, ready to reuse |
 | [observations.csv](dataset_release/observations.csv) | Everything, one number per row |
 | [source_registry.csv](dataset_release/source_registry.csv) | Every source and its grade |
 
@@ -133,7 +135,7 @@ good = load("observations", grades="A,B")   # only the stronger sources
 ```
 
 - [What the dataset contains, in plain words](dataset_release/README.md#what-this-dataset-is-in-plain-words)
-- [How to use it, with worked examples](dataset_release/USING_THIS_DATA.md)
+- [How to use it, with worked examples](dataset_release/USING_THIS_DATA.md). No coding needed: every file opens in Excel or Google Sheets.
 - [How to cite it](CITATION.cff). A few outside series can't be shared again, so they are [listed but left out](dataset_release/excluded_series.csv).
 
 **What we need most is your college's placement numbers**, as totals with no names. [How to add them](CONTRIBUTING.md).

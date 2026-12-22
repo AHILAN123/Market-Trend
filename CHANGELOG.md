@@ -16,7 +16,8 @@ First public release.
 - Evaluations: a plain-language guide, quality scorecard (3.1/5), source coverage, data and model quality, contradictions register (23 items), limitations, open questions
 - Questions folder: 189 questions people ask online, in 19 topics, each with a 1-2 line answer from the data and one line of opinion
 - What we think (`thinking.md`): opinions kept apart from the facts, with eight dated predictions to be scored in 2027 (`data/forecasts/bets_2027.csv`)
-- Open dataset release (`dataset_release/`), student explainer tool (`tool/`), contribution templates
+- Open dataset (`dataset_release/`): 22 CSV files, among them placements at every IIT, fresher jobs per 100 graduates, the answered questions and our dated predictions
+- Student explainer tool (`tool/`), contribution templates
 
 ### Forecasts frozen in this release (made on 18 December 2026, to be scored in later releases)
 Base case: NASSCOM FY27 net additions ~93k; top-5 IT FY27 net +19k; IT fresher hiring FY27 ~114k (Xpheno basis); freshers at the six largest IT firms FY27 ~80k; computer engineering graduates 2026-27 ~4.4 lakh; GCC headcount FY27 2.57M; 2027 startup funding $11.2bn; 2027 ICT exports $238bn; real fresher pay −4.2%. Full bands: `data/forecasts/scenarios_2027.csv`.

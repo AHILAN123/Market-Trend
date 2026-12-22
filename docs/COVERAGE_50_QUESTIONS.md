@@ -74,16 +74,17 @@ Each link opens a page that cites the original sources. The most credible ones a
 | 42 | Which world events mattered most? | The 2020–22 digital and funding boom, and the client budget cuts that followed. | MODERATE | [Transmission](../reports/global_india_transmission_analysis.md) |
 | 43 | Which Indian developments mattered most? | Firms growing without hiring, the expansion of CS seats, and GCC growth. | MODERATE | [Summary](../reports/executive_synthesis.md) |
 | 44 | Which sectors became more important? | GCCs, above all in banking. | MODERATE | [Banking page](../sectors/banking_fintech/README.md) |
-| 45 | What are the biggest risks for graduates? | Rising supply against flat hiring, automation of junior work, and delayed or withdrawn offers. | MODERATE | [Forecast](../reports/forecast_report_2027.md) |
+| 45 | What are the biggest risks for graduates? | More graduates for each job (27 fresher jobs at the four biggest firms per 100 new computer engineers in FY26, against 110 in FY22), automation of junior work, and delayed or withdrawn offers. | MODERATE | [Forecast](../reports/forecast_report_2027.md) |
 | 46 | What are the strongest opportunities? | Bank and other GCCs, security and privacy, and roles that check or build on AI. | MODERATE | [Explanation](../explanation.md) |
 | 47 | What is strongly supported? | Export growth, the FY24 headcount fall, the startup funding spike and reversal, the enrolment surge, and high unemployment among educated Indians. | HIGH | [Confidence list](../evaluations/research_quality/key_findings_confidence.csv) |
 | 48 | What remains uncertain? | Total fresher hiring, GCC fresher hiring, CS-only outcomes, tier-3 colleges, and what causes what. | n/a | [Open questions](../evaluations/unresolved_questions.md) |
 | 49 | What would change the 2027 forecast? | FY28 campus offers from TCS and Infosys, AI spending cuts, oil prices and interest rates. | n/a | [Triggers](../reports/forecast_report_2027.md) |
-| 50 | What does it all suggest? | The industry will keep growing, but a CS degree alone will get fewer people hired. Proof of skill will matter more. | MODERATE | [Blog](../blog.md) |
+| 50 | What does it all suggest? | The industry will keep growing, but a CS degree alone will get fewer people hired. Proof of skill will matter more. | MODERATE | [Blog](../blog.md), [what we think](../thinking.md) |
 
 ## Parts of the brief not done
 
 - **R scripts:** not written. The analysis is in Python.
 - **The 23-post blog series:** one blog was written instead, at the owner's request.
 - **2010–2015 sector baselines:** thin for most sectors; each sector page says so.
-- **Not found anywhere:** outcomes by caste or language of study, time to first job, and CS-only results in national surveys.
+- **Only partly found:** time to first job (one survey of young men, all degrees) and jobs by caste (one study of labour survey data, all degrees). Both are in the [December 2026 update](../research/notes/refresh_dec_2026.md).
+- **Not found anywhere:** outcomes by language of study, placement rates by caste, and CS-only results in national surveys.

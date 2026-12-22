@@ -27,7 +27,7 @@ Quess counts 2,500 GCCs and 3.025M staff on a different method ([CXOToday](https
 - Most optimistic projection: ~1 lakh entry-level GCC jobs over about two years to 2026 ([Careers360/PTI](https://news.careers360.com/indias-gcc-workforce-expected-create-4-lakh-jobs-for-freshers-2030-firstmeridian/amp)).
 
 ## 4. Negatives
-- Experience-weighted hiring; fresher share unmeasured.
+- Experience-weighted hiring. Freshers fell from 28% of GCC hiring in 2024 to 15% in 2025 by one staffing firm's count ([Quess](https://indnewsexpress.com/freshers-lose-ground-as-shorter-job-tenures-gain-traction-in-india-report-economy-policy-news/)), and entry-level ads from 6.6% to 4.3% of all GCC ads during 2026 ([Analytics India Magazine](https://analyticsindiamag.com/ai-features/freshers-got-a-smaller-share-of-gcc-jobs-in-2026)).
 - Partly a **transfer** of work from IT services, not all new demand. GCC growth (+460k FY24–26) vs industry net adds (~268k FY25–26) implies non-GCC IT/BPM employment flat or shrinking (our estimate).
 - Concentrated in Bengaluru (34–39%), Hyderabad (~20%), Pune (15–20%).
 - Demand dipped in Q2 FY27.
@@ -47,7 +47,7 @@ Quess counts 2,500 GCCs and 3.025M staff on a different method ([CXOToday](https
 **MODERATE.** Headcount and revenue are well sourced (NASSCOM-Zinnov); fresher intake has no agreed figure: estimates run from about 0.6 lakh ([HAN Digital](https://businessnewsweek.in/technology/ai-skills-could-nearly-double-fresher-pay-in-some-tech-roles-han-digital-study/), FY27 forecast) to 1.5 lakh a year ([TeamLease](https://gigantum.net/article/news/business/a047922cc9e888), FY26), all degrees.
 
 ## Data gaps
-- No source-grade fresher share of GCC hiring.
+- No official fresher share of GCC hiring. The shares above come from a staffing firm and an ad count.
 - No GCC series before FY2019; counting conventions differ (2,117 firms vs 3,728 units vs Quess 2,500).
 - No city data for Chennai, NCR, Mumbai or tier-2 cities.
 

@@ -46,7 +46,7 @@ AI/ML is the fastest-growing job family in India (**Naukri AI/ML hiring +29% in 
 **MODERATE.** Portal data (B/C) agree on direction. A World Bank study links AI to fewer entry-level job *ads* in mostly Indian data ([October 2025](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)); no study covers actual hires.
 
 ## Data gaps
-- No share of AI postings open to 0–1-year candidates.
+- No share of AI postings open to people with 0–1 years. The closest: AI jobs were 4% of all fresher hiring in July 2026, up from about 1% in 2025, by one job portal's count ([notes](../../research/notes/refresh_dec_2026.md)).
 - No headcounts for Sarvam, BharatGen, Gnani, Soket.
 - NASSCOM "600k AI shortage" and IndiaAI 100K GPU target unverified.
 

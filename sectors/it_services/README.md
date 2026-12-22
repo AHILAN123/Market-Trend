@@ -49,9 +49,9 @@ The Xpheno "600k → 120k" fresher claim is **disputed** (no method published); 
 **HIGH** on direction (company filings and NASSCOM agree); levels uncertain by about ±50%.
 
 ## Data gaps
-- No published method for sector-wide fresher counts; FY22 company fresher totals not retrieved.
+- No published method for sector-wide fresher counts. TCS did not disclose its FY24 number.
 - NASSCOM headcount restated at FY25 to include GCCs: do not splice.
-- Premium-track (Digital/Prime/SP) pay not verified.
+- Premium tracks pay more: TCS lists Rs 7.09–7.30 lakh for Digital and Rs 9.09–9.30 lakh for Prime for undergraduates ([TCS](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring)). No firm says how many freshers get them.
 
 ## Sources
 - [NASSCOM SR 2026](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf)

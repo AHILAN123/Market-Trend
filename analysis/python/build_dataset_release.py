@@ -1,8 +1,8 @@
 """Build the open-dataset release package in dataset_release/.
 
-The release is a Hugging Face style dataset folder: cleaned CSVs, a dataset
-card (README.md with YAML front matter), excluded_series.csv and
-CHECKSUMS.sha256. It is regenerated from data/processed, data/metadata,
+The release is a flat folder: cleaned CSVs, a dataset card (README.md),
+excluded_series.csv and CHECKSUMS.sha256. scripts/huggingface_folder.py makes a
+copy with the settings block that Hugging Face needs. It is regenerated from data/processed, data/metadata,
 data/forecasts, research/source_registry and evaluations/.
 
 Licensing and redistribution filter
@@ -42,7 +42,7 @@ RELEASE = ROOT / "dataset_release"
 VERSION = (ROOT / "VERSION").read_text().strip() if (ROOT / "VERSION").exists() else "1.0.0"
 REPO = "https://github.com/AHILAN123/Market-Trend"
 BLOB = REPO + "/blob/main/"
-HF_REPO_HINT = "<hf-user>/market-trend-india-cs-jobs"
+RAW = "https://raw.githubusercontent.com/AHILAN123/Market-Trend/main/dataset_release/"
 TITLE = "Market-Trend: India CS Graduate Job Market Evidence, 2010-2027"
 GRADE_ORDER = {"A": 0, "B": 1, "C": 2, "D": 3}
 THRESHOLD = 20  # max points one restricted platform table may contribute before the series is dropped
@@ -442,6 +442,48 @@ def build_fresher_and_supply(obs_all: pd.DataFrame) -> dict[str, pd.DataFrame]:
     return {"firm_fresher_forecast": firms, "company_plans_vs_actual": plans, "cs_graduate_supply_forecast": sup}
 
 
+def build_iit_placements(obs: pd.DataFrame) -> pd.DataFrame:
+    """One row per IIT per year: what each IIT reported for a question in Parliament, side by side."""
+    d = obs[obs["source_file"] == "iit_placements_parliament.csv"].copy()
+    d["institute"] = d["series_name"].str.split(":").str[0]
+    d["column"] = np.where(d["series_id"].str.contains("_reg"), "students_registered", "students_placed")
+    d = d[~d["series_id"].str.endswith("_pct")]
+    wide = d.pivot(index=["institute", "period"], columns="column", values="value_num").astype(int)
+    first = d.drop_duplicates(["institute", "period"]).set_index(["institute", "period"])
+    wide = wide[["students_registered", "students_placed"]].join(first[["status", "source_grade", "source_url", "source_url_type", "notes"]])
+    wide.insert(2, "placed_pct", (wide["students_placed"] / wide["students_registered"] * 100).round(1))
+    wide = wide.reset_index().rename(columns={"period": "academic_year"})
+    order = (wide["institute"] != "All 23 IITs").rename("o")
+    return wide.assign(o=order).sort_values(["o", "institute", "academic_year"]).drop(columns="o").reset_index(drop=True)
+
+
+def build_own_work() -> dict[str, pd.DataFrame]:
+    """Three small tables written by this project: a ratio, the answered questions and the dated predictions."""
+    jobs = pd.read_csv(PROCESSED / "jobs_per_100_graduates.csv").rename(columns={"status": "graduates_status"})
+    jobs["status"] = np.where(jobs["graduates_status"] == "projected", "projected", "estimated")
+    jobs["source_grade"] = "C"
+    jobs["grade_basis"] = "weakest grade among the company figures used; graduates are grade A up to FY2025"
+    jobs["source_url"] = BLOB + "analysis/python/make_charts.py"
+
+    q = pd.read_csv(ROOT / "Questions" / "questions.csv", keep_default_na=False)
+    pages = q["evidence_file"].map(lambda f: [BLOB + x.strip() for x in f.split(";") if x.strip()])
+    asked = pd.DataFrame({
+        "id": q["id"], "topic": q["topic"], "question": q["question"], "answer": q["answer"], "our_view": q["our_take"],
+        "confidence": q["confidence"], "asked_on": q["asked_on"], "evidence_pages": pages.map(" ; ".join),
+        "status": "estimated", "source_grade": "C",
+        "grade_basis": "set to C for the whole table: these are our short answers. Each evidence page gives the grade of every number",
+        "source_url": pages.map(lambda p: p[0] if p else BLOB + "Questions/README.md")})
+
+    bets = pd.read_csv(FORECASTS / "bets_2027.csv")
+    bets["status"], bets["source_grade"] = "projected", "D"
+    bets["grade_basis"] = "our own judgement, not evidence"
+    bets["source_url"] = BLOB + "thinking.md#9-our-bets-for-2027"
+    out = {"jobs_per_100_graduates": jobs, "questions_answered": asked, "bets_2027": bets}
+    for t in out.values():
+        t["source_url_type"] = "project"
+    return out
+
+
 def build_backtesting(obs_all: pd.DataFrame, excluded_sids: set, panel_raw: pd.DataFrame):
     import forecast_2027 as f27
     bt = pd.read_csv(FORECASTS / "forecast_backtesting.csv")
@@ -586,6 +628,10 @@ DESCRIPTIONS = {
     "firm_fresher_forecast": "Freshers hired by six large Indian IT firms: FY26 actual, joined so far in FY27, and FY27 scenarios, with the evidence for each range.",
     "company_plans_vs_actual": "Eight cases where a firm's fresher-hiring plan can be compared with how many actually joined.",
     "cs_graduate_supply_forecast": "Computer engineering enrolment and graduates (AISHE, 2012-13 to 2023-24) and projected graduates to 2026-27.",
+    "iit_placements": "Students registered and placed at each of the 23 IITs, 2014-15 to 2024-25, one row per IIT per year, as each IIT told Parliament.",
+    "jobs_per_100_graduates": "Freshers hired by TCS, Infosys, Wipro and HCLTech for every 100 computer engineering graduates of the year before, FY2021 to FY2027 (projected).",
+    "questions_answered": "Questions students asked online, each with a short answer, our own view, how sure we are and the evidence page. Our words, not data.",
+    "bets_2027": "Eight dated predictions with the odds we give them, and empty columns to score them in 2027. Opinion, not evidence.",
     "forecast_backtesting": "Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models.",
     "source_registry": "One row per source: publisher, date, topic, grade, methodology, limitations, verification status.",
     "data_dictionary": "One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it.",
@@ -621,6 +667,10 @@ COLS = {
     "status_mix": "Counts of statuses among released rows that cite this source.",
     "n_obs_in_release": "Number of rows for this variable in observations.csv.",
     "p50": "Median of the scenario's Monte Carlo draws.",
+    "placed_pct": "Students placed as a share of students registered. Each IIT counts 'registered' in its own way, so compare one IIT over the years, not one IIT with another.",
+    "graduates_status": "Whether the number of graduates is published, estimated or projected.",
+    "our_view": "Our opinion on the question. Separate from `answer`, which sticks to the evidence.",
+    "chance_pct": "The odds we give a prediction, in percent.",
     "exclusion_rule": "X0-X3 licensing rules, V1 verification rule.",
 }
 
@@ -691,7 +741,7 @@ collected for this study, and they are the part you won't easily find in one pla
 {early} rows are from before 2010 and {late} are about years after {CUTOFF.year}.
 
 The other files are built from this one or written by us: yearly tables, {len(pd.read_csv(PROCESSED / "event_impact_matrix.csv"))} events
-and how they affected jobs, forecasts for 2027, and a list of places where sources disagree.
+and how they affected jobs, forecasts for 2027, {len(pd.read_csv(ROOT / "Questions" / "questions.csv"))} answered questions, and a list of places where sources disagree.
 
 **What is not inside**
 
@@ -707,8 +757,11 @@ and how they affected jobs, forecasts for 2027, and a list of places where sourc
 | How many freshers were hired, and who says so | `fresher_hiring_estimates.csv` |
 | What freshers are paid, before and after inflation | `fresher_salary_real.csv` |
 | How many CS students and graduates there are | `graduate_supply_annual.csv`, `cs_graduate_supply_forecast.csv` |
+| How many fresher jobs there are for every 100 graduates | `jobs_per_100_graduates.csv` |
+| How many students each IIT placed, year by year | `iit_placements.csv` |
+| Short answers to questions students ask | `questions_answered.csv` |
 | How the IT industry grew | `india_it_employment_annual.csv` |
-| What 2027 could look like | `scenarios_2027.csv`, `firm_fresher_forecast.csv` |
+| What 2027 could look like | `scenarios_2027.csv`, `firm_fresher_forecast.csv`, `bets_2027.csv` |
 | What happened when, and why it mattered | `event_impact_matrix.csv` |
 | Where the sources contradict each other | `contradictory_evidence_register.csv` |
 | Everything | `observations.csv` |
@@ -721,17 +774,22 @@ def size_category(n: int) -> str:
     return "- " + ("1K<n<10K" if n < 10_000 else "10K<n<100K" if n < 100_000 else "100K<n<1M")
 
 
-def card(tables: dict[str, pd.DataFrame], sizes: dict[str, int], excluded: pd.DataFrame, obs: pd.DataFrame) -> str:
-    total_rows = sum(len(t) for t in tables.values())
+def hub_settings(names: list[str], total_rows: int) -> str:
+    """The block Hugging Face reads from the top of README.md. GitHub would show it as a long table above the text,
+    so only scripts/huggingface_folder.py adds it."""
     yaml = ["---", "license: cc-by-4.0", "language:", "- en", f"pretty_name: \"{TITLE}\"",
             "size_categories:", size_category(total_rows), "task_categories:", "- time-series-forecasting", "tags:",
             "- india", "- labour-market", "- employment", "- computer-science", "- graduates", "- it-services",
             "- gcc", "- ai-and-jobs", "- economics", "- forecasting", "- evidence-grading", "- tabular", "configs:"]
-    for i, name in enumerate(tables):
+    for i, name in enumerate(names):
         yaml += [f"- config_name: {name}", "  data_files:", "  - split: train", f"    path: {name}.csv"]
         if i == 0:
             yaml.append("  default: true")
-    yaml.append("---")
+    return "\n".join([*yaml, "---", ""])
+
+
+def card(tables: dict[str, pd.DataFrame], sizes: dict[str, int], excluded: pd.DataFrame, obs: pd.DataFrame) -> str:
+    total_rows = sum(len(t) for t in tables.values())
 
     g = obs["source_grade"].value_counts()
     st = obs["status"].value_counts()
@@ -843,6 +901,9 @@ column):
 - `contradictory_evidence_register.csv`: the weakest grade of the two claims.
 - `forecast_backtesting.csv`: the weakest grade of the backtested series.
 - `data_dictionary.csv`: the most common grade of the variable's rows.
+- `jobs_per_100_graduates.csv`: C, the weakest grade of the company figures behind it.
+- `questions_answered.csv`: C for the whole table, because these are our own short answers.
+- `bets_2027.csv`: D, because it is opinion.
 
 ## Status labels and the {TODAY_STR} cutoff
 
@@ -956,33 +1017,22 @@ and believe a figure here should not be redistributed, open an issue in the GitH
 
 ## How to load
 
-With pandas (from a local copy or the Hub):
+With pandas, straight from GitHub (or from your own copy, with just the file name):
 
 ```python
 import pandas as pd
 
-obs = pd.read_csv("observations.csv")
+folder = "{RAW}"
+obs = pd.read_csv(folder + "observations.csv")
 # Main conclusions should rest on A/B-graded, observed rows:
 solid = obs[obs["source_grade"].isin(["A", "B"]) & (obs["status"] == "observed")]
 
-fresher = pd.read_csv("fresher_hiring_estimates.csv")
+fresher = pd.read_csv(folder + "fresher_hiring_estimates.csv")
 print(fresher[["fiscal_year", "estimator", "measure", "value", "value_low", "value_high", "source_grade"]])
-
-# Directly from the Hub
-url = "hf://datasets/{HF_REPO_HINT}/observations.csv"
-obs = pd.read_csv(url)
 ```
 
-With the `datasets` library (each CSV is a config with a single `train` split):
-
-```python
-from datasets import load_dataset
-
-obs = load_dataset("{HF_REPO_HINT}", "observations", split="train")
-scen = load_dataset("{HF_REPO_HINT}", "scenarios_2027", split="train").to_pandas()
-```
-
-Replace `{HF_REPO_HINT}` with the actual Hub repository id. Verify the files with `sha256sum -c CHECKSUMS.sha256`.
+Those links always give the newest version. For work you will cite, download a tagged release and check the files with
+`sha256sum -c CHECKSUMS.sha256`.
 
 ## Versioning and contributions
 
@@ -997,7 +1047,7 @@ The release is rebuilt from the repository with `analysis/python/build_dataset_r
 Contributions of new data points are welcome, especially college-level placement outcomes. Each one needs a
 source, URL, grade and an observed/projected label. See `CONTRIBUTING.md` in the repository.
 """
-    return "\n".join(yaml) + "\n" + body.lstrip("\n")
+    return body.lstrip("\n")
 
 
 # --------------------------------------------------------------------------
@@ -1036,6 +1086,8 @@ def build(stage: Path):
     starts["global_india_transmission_matrix"] = tm["event_period"].map(first_date)
     tables["scenarios_2027"] = build_scenarios()
     tables.update(build_fresher_and_supply(obs_all))
+    tables["iit_placements"] = build_iit_placements(obs)
+    tables.update(build_own_work())
     tables["forecast_backtesting"] = build_backtesting(obs_all, excluded_sids, panel_raw)
     tables["source_registry"] = build_registry(obs, unverified)
     tables["data_dictionary"] = build_dictionary(obs)

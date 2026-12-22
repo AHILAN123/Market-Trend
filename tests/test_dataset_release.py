@@ -15,13 +15,14 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 REL = ROOT / "dataset_release"
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "analysis" / "python"))
-from common import CUTOFF  # noqa: E402
+from common import CUTOFF, CUTOFF_TEXT  # noqa: E402
 
 EXPECTED = [
     "observations", "india_it_employment_annual", "fresher_hiring_estimates", "graduate_supply_annual",
     "fresher_salary_real", "macro_global_annual", "macro_india_annual", "event_impact_matrix",
     "global_india_transmission_matrix", "scenarios_2027", "forecast_backtesting",
-    "firm_fresher_forecast", "company_plans_vs_actual", "cs_graduate_supply_forecast", "source_registry",
+    "firm_fresher_forecast", "company_plans_vs_actual", "cs_graduate_supply_forecast", "iit_placements",
+    "jobs_per_100_graduates", "questions_answered", "bets_2027", "source_registry",
     "data_dictionary", "contradictory_evidence_register", "excluded_series",
 ]
 DATA_TABLES = ["observations", "india_it_employment_annual", "fresher_hiring_estimates", "graduate_supply_annual",
@@ -129,17 +130,33 @@ def test_checksums_match():
 
 def test_dataset_card():
     text = (REL / "README.md").read_text(encoding="utf-8")
-    assert text.startswith("---\n")
-    front = text.split("---", 2)[1]
-    assert "license: cc-by-4.0" in front and "- en" in front and "pretty_name:" in front
-    assert "size_categories:" in front and "tags:" in front
+    assert text.startswith("# Market-Trend")  # GitHub would show a settings block as a long table
     for n in EXPECTED:
-        assert f"config_name: {n}\n" in front and f"path: {n}.csv" in front, n
+        assert f"| `{n}.csv` |" in text, n
     for heading in ("## Summary", "## What is unique", "## Files", "## Grading scheme", "## Status labels",
                     "## Forecast caveats", "## Known limitations", "## Third-party terms", "## Citation",
                     "## How to load"):
         assert heading in text, heading
     assert "@misc{" in text and "Ahilan Bhattacharya" in text and "https://github.com/AHILAN123/Market-Trend" in text
+
+
+def test_huggingface_copy(tmp_path):
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import huggingface_folder
+    out = huggingface_folder.build("someone/market-trend-india", tmp_path / "hf")
+    text = (out / "README.md").read_text(encoding="utf-8")
+    assert text.startswith("---\n")
+    front, body = text.split("---\n", 2)[1:]
+    assert "license: cc-by-4.0" in front and "- en" in front and "pretty_name:" in front
+    assert "size_categories:" in front and "tags:" in front and front.count("default: true") == 1
+    for n in EXPECTED:
+        assert f"config_name: {n}\n" in front and f"path: {n}.csv" in front, n
+    assert body.startswith("# Market-Trend") and 'load_dataset("someone/market-trend-india", "observations"' in body
+    for line in (out / "CHECKSUMS.sha256").read_text(encoding="utf-8").splitlines():
+        digest, fname = line.split("  ", 1)
+        assert hashlib.sha256((out / fname).read_bytes()).hexdigest() == digest, fname
+    with pytest.raises(SystemExit):
+        huggingface_folder.build("<user>/market-trend-india", tmp_path / "hf2")
 
 
 @pytest.mark.parametrize("fname", ["README.md", "USING_THIS_DATA.md"])
@@ -178,3 +195,35 @@ def test_card_says_in_plain_words_what_the_data_is(tables):
     assert len(counts) == 13 and sum(counts) == len(tables["observations"])
     guide = (REL / "USING_THIS_DATA.md").read_text(encoding="utf-8")
     assert f"It lists {len(tables['contradictory_evidence_register'])}" in guide
+    assert f"Nothing dated after {CUTOFF_TEXT} is labelled observed" in guide
+
+
+def test_iit_table_matches_the_long_table(tables):
+    iit, o = tables["iit_placements"], tables["observations"]
+    assert iit["institute"].nunique() == 24 and not iit.duplicated(["institute", "academic_year"]).any()  # 23 and their total
+    assert (iit["students_placed"] <= iit["students_registered"]).all()
+    total = iit[iit["institute"] == "All 23 IITs"].set_index("academic_year")
+    published = o[o["series_id"] == "iit_all23_placed_pct"].set_index("period")["value_num"]
+    assert total["placed_pct"].to_dict() == published.to_dict()
+    each = iit[iit["institute"] != "All 23 IITs"].groupby("academic_year")[["students_registered", "students_placed"]].sum()
+    assert (each.loc[total.index] == total[["students_registered", "students_placed"]]).all().all()
+
+
+def test_own_work_is_labelled_as_such(tables):
+    """Our answers and predictions must not look like evidence."""
+    q, bets, jobs = tables["questions_answered"], tables["bets_2027"], tables["jobs_per_100_graduates"]
+    assert len(q) == len(pd.read_csv(ROOT / "Questions" / "questions.csv")) and "asked_as" not in q.columns
+    assert (q["source_grade"] == "C").all() and (q["status"] == "estimated").all()
+    assert (bets["source_grade"] == "D").all() and (bets["status"] == "projected").all()
+    assert not (jobs["status"] == "observed").any()
+
+
+def test_every_example_in_the_guide_runs(tmp_path, monkeypatch):
+    blocks = re.findall(r"```python\n(.*?)```", (REL / "USING_THIS_DATA.md").read_text(encoding="utf-8"), re.S)
+    assert len(blocks) == 6
+    for f in REL.glob("*.csv"):
+        (tmp_path / f.name).symlink_to(f)
+    monkeypatch.chdir(tmp_path)  # the examples write files, so run them away from the release
+    for code in blocks:
+        exec(compile(code, "USING_THIS_DATA.md", "exec"), {})  # noqa: S102 - our own hand-written examples
+    assert (tmp_path / "youth_unemployment_india_vs_world.png").is_file()

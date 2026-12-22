@@ -1,0 +1,7 @@
+fiscal_year,freshers_hired_top4,graduating_class,computer_engineering_graduates,jobs_per_100_graduates,graduates_status,status,source_grade,grade_basis,source_url,source_url_type
+FY2021,82000,2020,172327,47.58,observed,estimated,C,weakest grade among the company figures used; graduates are grade A up to FY2025,https://github.com/AHILAN123/Market-Trend/blob/main/analysis/python/make_charts.py,project
+FY2022,227000,2021,205630,110.39,observed,estimated,C,weakest grade among the company figures used; graduates are grade A up to FY2025,https://github.com/AHILAN123/Market-Trend/blob/main/analysis/python/make_charts.py,project
+FY2023,143374,2022,217465,65.93,observed,estimated,C,weakest grade among the company figures used; graduates are grade A up to FY2025,https://github.com/AHILAN123/Market-Trend/blob/main/analysis/python/make_charts.py,project
+FY2025,74829,2024,262408,28.52,observed,estimated,C,weakest grade among the company figures used; graduates are grade A up to FY2025,https://github.com/AHILAN123/Market-Trend/blob/main/analysis/python/make_charts.py,project
+FY2026,83244,2025,308000,27.03,estimated,estimated,C,weakest grade among the company figures used; graduates are grade A up to FY2025,https://github.com/AHILAN123/Market-Trend/blob/main/analysis/python/make_charts.py,project
+FY2027,72605,2026,370000,19.62,projected,projected,C,weakest grade among the company figures used; graduates are grade A up to FY2025,https://github.com/AHILAN123/Market-Trend/blob/main/analysis/python/make_charts.py,project

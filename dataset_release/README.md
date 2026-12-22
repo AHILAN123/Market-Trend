@@ -1,100 +1,3 @@
----
-license: cc-by-4.0
-language:
-- en
-pretty_name: "Market-Trend: India CS Graduate Job Market Evidence, 2010-2027"
-size_categories:
-- 10K<n<100K
-task_categories:
-- time-series-forecasting
-tags:
-- india
-- labour-market
-- employment
-- computer-science
-- graduates
-- it-services
-- gcc
-- ai-and-jobs
-- economics
-- forecasting
-- evidence-grading
-- tabular
-configs:
-- config_name: observations
-  data_files:
-  - split: train
-    path: observations.csv
-  default: true
-- config_name: india_it_employment_annual
-  data_files:
-  - split: train
-    path: india_it_employment_annual.csv
-- config_name: fresher_hiring_estimates
-  data_files:
-  - split: train
-    path: fresher_hiring_estimates.csv
-- config_name: graduate_supply_annual
-  data_files:
-  - split: train
-    path: graduate_supply_annual.csv
-- config_name: fresher_salary_real
-  data_files:
-  - split: train
-    path: fresher_salary_real.csv
-- config_name: macro_global_annual
-  data_files:
-  - split: train
-    path: macro_global_annual.csv
-- config_name: macro_india_annual
-  data_files:
-  - split: train
-    path: macro_india_annual.csv
-- config_name: event_impact_matrix
-  data_files:
-  - split: train
-    path: event_impact_matrix.csv
-- config_name: global_india_transmission_matrix
-  data_files:
-  - split: train
-    path: global_india_transmission_matrix.csv
-- config_name: scenarios_2027
-  data_files:
-  - split: train
-    path: scenarios_2027.csv
-- config_name: firm_fresher_forecast
-  data_files:
-  - split: train
-    path: firm_fresher_forecast.csv
-- config_name: company_plans_vs_actual
-  data_files:
-  - split: train
-    path: company_plans_vs_actual.csv
-- config_name: cs_graduate_supply_forecast
-  data_files:
-  - split: train
-    path: cs_graduate_supply_forecast.csv
-- config_name: forecast_backtesting
-  data_files:
-  - split: train
-    path: forecast_backtesting.csv
-- config_name: source_registry
-  data_files:
-  - split: train
-    path: source_registry.csv
-- config_name: data_dictionary
-  data_files:
-  - split: train
-    path: data_dictionary.csv
-- config_name: contradictory_evidence_register
-  data_files:
-  - split: train
-    path: contradictory_evidence_register.csv
-- config_name: excluded_series
-  data_files:
-  - split: train
-    path: excluded_series.csv
----
 # Market-Trend: India CS Graduate Job Market Evidence, 2010-2027
 
 Version 1.0.0. Data cutoff 2026-12-22. Compiled by Ahilan Bhattacharya and Market-Trend contributors.
@@ -137,7 +40,7 @@ collected for this study, and they are the part you won't easily find in one pla
 45 rows are from before 2010 and 87 are about years after 2026.
 
 The other files are built from this one or written by us: yearly tables, 75 events
-and how they affected jobs, forecasts for 2027, and a list of places where sources disagree.
+and how they affected jobs, forecasts for 2027, 189 answered questions, and a list of places where sources disagree.
 
 **What is not inside**
 
@@ -153,8 +56,11 @@ and how they affected jobs, forecasts for 2027, and a list of places where sourc
 | How many freshers were hired, and who says so | `fresher_hiring_estimates.csv` |
 | What freshers are paid, before and after inflation | `fresher_salary_real.csv` |
 | How many CS students and graduates there are | `graduate_supply_annual.csv`, `cs_graduate_supply_forecast.csv` |
+| How many fresher jobs there are for every 100 graduates | `jobs_per_100_graduates.csv` |
+| How many students each IIT placed, year by year | `iit_placements.csv` |
+| Short answers to questions students ask | `questions_answered.csv` |
 | How the IT industry grew | `india_it_employment_annual.csv` |
-| What 2027 could look like | `scenarios_2027.csv`, `firm_fresher_forecast.csv` |
+| What 2027 could look like | `scenarios_2027.csv`, `firm_fresher_forecast.csv`, `bets_2027.csv` |
 | What happened when, and why it mattered | `event_impact_matrix.csv` |
 | Where the sources contradict each other | `contradictory_evidence_register.csv` |
 | Everything | `observations.csv` |
@@ -175,7 +81,7 @@ Every row carries three provenance fields:
 - `source_grade` (A-D): how much to trust it;
 - `status` (observed, estimated or projected): what kind of number it is.
 
-The release has 18 CSV files and 20,190 rows in total.
+The release has 22 CSV files and 20,616 rows in total.
 
 Headline pattern in the data: the industry kept growing, but it stopped hiring at the bottom.
 NASSCOM industry revenue rose from about US$227bn (FY22) to US$315bn (FY26), while net hiring fell from about
@@ -228,6 +134,10 @@ side by side and records why they differ.
 | `firm_fresher_forecast.csv` | 18 | 7 KB | Freshers hired by six large Indian IT firms: FY26 actual, joined so far in FY27, and FY27 scenarios, with the evidence for each range. |
 | `company_plans_vs_actual.csv` | 8 | 2 KB | Eight cases where a firm's fresher-hiring plan can be compared with how many actually joined. |
 | `cs_graduate_supply_forecast.csv` | 15 | 3 KB | Computer engineering enrolment and graduates (AISHE, 2012-13 to 2023-24) and projected graduates to 2026-27. |
+| `iit_placements.csv` | 223 | 52 KB | Students registered and placed at each of the 23 IITs, 2014-15 to 2024-25, one row per IIT per year, as each IIT told Parliament. |
+| `jobs_per_100_graduates.csv` | 6 | 1 KB | Freshers hired by TCS, Infosys, Wipro and HCLTech for every 100 computer engineering graduates of the year before, FY2021 to FY2027 (projected). |
+| `questions_answered.csv` | 189 | 131 KB | Questions students asked online, each with a short answer, our own view, how sure we are and the evidence page. Our words, not data. |
+| `bets_2027.csv` | 8 | 3 KB | Eight dated predictions with the odds we give them, and empty columns to score them in 2027. Opinion, not evidence. |
 | `forecast_backtesting.csv` | 60 | 20 KB | Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models. |
 | `source_registry.csv` | 998 | 787 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
 | `data_dictionary.csv` | 2,223 | 1,420 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
@@ -268,6 +178,10 @@ students, journalists, placement cells and researchers) and `CHECKSUMS.sha256` (
 - `status_mix`: Counts of statuses among released rows that cite this source.
 - `n_obs_in_release`: Number of rows for this variable in observations.csv.
 - `p50`: Median of the scenario's Monte Carlo draws.
+- `placed_pct`: Students placed as a share of students registered. Each IIT counts 'registered' in its own way, so compare one IIT over the years, not one IIT with another.
+- `graduates_status`: Whether the number of graduates is published, estimated or projected.
+- `our_view`: Our opinion on the question. Separate from `answer`, which sticks to the evidence.
+- `chance_pct`: The odds we give a prediction, in percent.
 - `exclusion_rule`: X0-X3 licensing rules, V1 verification rule.
 
 ### Schemas
@@ -301,6 +215,14 @@ Every data table has `source_url`, `source_grade` and `status`. Full variable de
 
 `cs_graduate_supply_forecast.csv`: `year_ending`, `academic_year`, `enrolment`, `graduates`, `low`, `high`, `status`, `source_grade`, `source_url`, `source_url_type`, `grade_basis`
 
+`iit_placements.csv`: `institute`, `academic_year`, `students_registered`, `students_placed`, `placed_pct`, `status`, `source_grade`, `source_url`, `source_url_type`, `notes`
+
+`jobs_per_100_graduates.csv`: `fiscal_year`, `freshers_hired_top4`, `graduating_class`, `computer_engineering_graduates`, `jobs_per_100_graduates`, `graduates_status`, `status`, `source_grade`, `grade_basis`, `source_url`, `source_url_type`
+
+`questions_answered.csv`: `id`, `topic`, `question`, `answer`, `our_view`, `confidence`, `asked_on`, `evidence_pages`, `status`, `source_grade`, `grade_basis`, `source_url`, `source_url_type`
+
+`bets_2027.csv`: `id`, `prediction`, `chance_pct`, `basis`, `model_chance_pct`, `check_with`, `check_when`, `made_on`, `result`, `scored_on`, `status`, `source_grade`, `grade_basis`, `source_url`, `source_url_type`
+
 `forecast_backtesting.csv`: `series`, `label`, `unit`, `model`, `horizon`, `n_forecasts`, `origins`, `MAE`, `RMSE`, `MAPE_pct`, `bias`, `coverage_80`, `tiny_sample`, `n_shared`, `MAE_shared`, `MAE_skill_vs_naive`, `best_h1_by_MAE`, `underlying_series_id`, `source_url`, `source_grade`, `status`, `underlying_series_in_release`, `source_url_type`
 
 `source_registry.csv`: `source_id`, `title`, `author`, `organisation`, `publication_date`, `observation_period`, `country`, `sector`, `topic`, `source_url`, `access_date`, `source_type`, `source_grade`, `grade_mix`, `methodology`, `key_findings`, `limitations`, `verification_status`, `n_observations`, `status`, `status_mix`, `status_basis`, `in_release`, `platform`, `access_class`, `source_url_type`
@@ -330,6 +252,9 @@ column):
 - `contradictory_evidence_register.csv`: the weakest grade of the two claims.
 - `forecast_backtesting.csv`: the weakest grade of the backtested series.
 - `data_dictionary.csv`: the most common grade of the variable's rows.
+- `jobs_per_100_graduates.csv`: C, the weakest grade of the company figures behind it.
+- `questions_answered.csv`: C for the whole table, because these are our own short answers.
+- `bets_2027.csv`: D, because it is opinion.
 
 ## Status labels and the 2026-12-22 cutoff
 
@@ -447,33 +372,22 @@ and believe a figure here should not be redistributed, open an issue in the GitH
 
 ## How to load
 
-With pandas (from a local copy or the Hub):
+With pandas, straight from GitHub (or from your own copy, with just the file name):
 
 ```python
 import pandas as pd
 
-obs = pd.read_csv("observations.csv")
+folder = "https://raw.githubusercontent.com/AHILAN123/Market-Trend/main/dataset_release/"
+obs = pd.read_csv(folder + "observations.csv")
 # Main conclusions should rest on A/B-graded, observed rows:
 solid = obs[obs["source_grade"].isin(["A", "B"]) & (obs["status"] == "observed")]
 
-fresher = pd.read_csv("fresher_hiring_estimates.csv")
+fresher = pd.read_csv(folder + "fresher_hiring_estimates.csv")
 print(fresher[["fiscal_year", "estimator", "measure", "value", "value_low", "value_high", "source_grade"]])
-
-# Directly from the Hub
-url = "hf://datasets/<hf-user>/market-trend-india-cs-jobs/observations.csv"
-obs = pd.read_csv(url)
 ```
 
-With the `datasets` library (each CSV is a config with a single `train` split):
-
-```python
-from datasets import load_dataset
-
-obs = load_dataset("<hf-user>/market-trend-india-cs-jobs", "observations", split="train")
-scen = load_dataset("<hf-user>/market-trend-india-cs-jobs", "scenarios_2027", split="train").to_pandas()
-```
-
-Replace `<hf-user>/market-trend-india-cs-jobs` with the actual Hub repository id. Verify the files with `sha256sum -c CHECKSUMS.sha256`.
+Those links always give the newest version. For work you will cite, download a tagged release and check the files with
+`sha256sum -c CHECKSUMS.sha256`.
 
 ## Versioning and contributions
 

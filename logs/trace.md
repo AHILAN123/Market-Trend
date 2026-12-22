@@ -246,3 +246,11 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - New charts: fresher jobs per 100 new computer engineers, IIT students signed up against placed, and the World Bank's AI estimate by experience.
 - Four old charts were hard to read. The first picture on the front page is now four plain panels (the old one is kept as the detailed version). The sector chart had left out IT services, the largest employer of freshers; it is now built from the sector pages. The confidence chart is in plain words.
 - Left out because they could not be checked: the share of TCS staff over 40, typical bond amounts, fresher pay at startups, and how many people move from service to product companies.
+
+## 2026-12-22: the open dataset, and pages that had gone out of date
+- Four tables added to the open dataset: placements at every IIT by year, fresher jobs per 100 graduates, the 189 answered questions, and our eight predictions. Our answers are graded C and our predictions D, so nobody mistakes them for evidence. The wording people used online is left out, only our own is published.
+- The dataset page on GitHub opened with a long block of settings that only Hugging Face needs. The block is now added by a script when the dataset is prepared for Hugging Face.
+- The dataset guide still gave 18 December as the cut-off. It says 22 December now, and a test checks the date. Another test runs all six worked examples.
+- The 5-minute explanation was rewritten in plainer words, with a word list and two charts.
+- Four sector pages listed gaps we had already filled: startup funding for 2014-2020, startup layoffs for 2025 and 2026, the fresher share of GCC hiring, and pay on the premium IT tracks. They now give the numbers.
+- The limitations page said no weights are given to the 2027 scenarios. The forecast report does give them (30, 55 and 15%), so the page now says they are our judgement.

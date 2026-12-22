@@ -41,10 +41,11 @@ Which number to bump (see [CHANGELOG.md](CHANGELOG.md)):
 
 6. **CI creates the GitHub Release.** `.github/workflows/release.yml` checks the tag matches `VERSION`, reruns the pipeline and tests, builds `market-trend-dataset-vX.Y.Z.zip` (plus a `.sha256`) and publishes the Release with the CHANGELOG section as its notes. If the tag and `VERSION` disagree, the job stops before publishing anything.
 
-7. **Optional: push the dataset to Hugging Face** (replace `<user>`):
+7. **Optional: push the dataset to Hugging Face** (replace `<user>`). The first command makes a copy with the settings block the Hub needs at the top of its page:
 
    ```bash
-   hf upload <user>/market-trend-india dataset_release . --repo-type dataset --commit-message "vX.Y.Z"
+   python scripts/huggingface_folder.py <user>/market-trend-india
+   hf upload <user>/market-trend-india dist/huggingface . --repo-type dataset --commit-message "vX.Y.Z"
    hf repos tag create <user>/market-trend-india vX.Y.Z --repo-type dataset
    ```
 
