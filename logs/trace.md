@@ -281,3 +281,12 @@ cf4fd46 Remove emojis from README, CONTRIBUTING and issue templates
 - **Mistake corrected.** Many pages called TCS, Infosys, Wipro and HCLTech "the four biggest IT firms". They are the four biggest *Indian* IT firms: Cognizant, a US company, has 256,900 people in India, more than Wipro or HCLTech. The wording is fixed on every page and chart. No number changed.
 - Two charts had a label cut off at the edge of the picture ("How sure are we of each finding?" and "Where can a fresher get in?"). Both are fixed, and a new test looks at the outermost pixels of every chart.
 - GitHub showed our licence as "Other", because both licence files had notes of our own in them. `LICENSE` is now the MIT text and `LICENSE-DATA.txt` the CC BY 4.0 text, word for word, and a test keeps them so. What each one covers is explained in the README. The code of conduct moved from `CONTRIBUTING.md` to its own file, where GitHub looks for it.
+
+## 23 December 2026: source audit before version 1.0.0
+
+- Opened about 130 pages to check every figure whose note said it had only been seen in a search result (about 150 rows). Most were on the page they cite. 68 now point to a different page where the figure was read. 22 rows went down to grade D because no page could be opened, and D is never used alone.
+- NASSCOM, KPMG, Bain, CB Insights, Naukri, universities and similar bodies were marked A in places. They are not official, so they are B now. Recruiters' own estimates (Xpheno, TeamLease, Quess, HAN Digital) are C, because they do not say how they count.
+- Every change, with the old and new grade and link: `logs/source_audit_2026-12.csv` (851 lines).
+- Mistake found: "starting pay is worth less than half of 2010" rested on one Infosys figure from a page that no longer exists. It now compares TCS with TCS: ₹3.1 lakh in 2008 and ₹3.36 lakh in 2026, about 64% less after inflation. Added what Infosys itself said in October 2015: ₹3.25 lakh.
+- The forecast starts from Xpheno's 120,000 freshers in FY26. That "same as last year" was seen only in a search result, and the forecast now says so. No forecast number changed.
+- New tests: search-only figures must be D, grade A must be official or the company itself, recruiters' estimates cannot be above C.

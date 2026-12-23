@@ -1,6 +1,6 @@
 # Where the numbers come from
 
-The project uses 998 sources. Each has a grade: **A** official or first-hand (290), **B** established research, industry bodies and major press (427), **C** weaker press, staffing firms and aggregators (264), **D** blogs and community posts (17). D sources are never used alone for a main finding.
+The project uses 1,013 sources. Each has a grade: **A** official: government data, regulators, and companies' own filings and results (259); **B** industry bodies, job portals, research firms and papers that publish their own counts or explain their method, or good newspapers reporting what a company or government said (450); **C** recruitment firms' estimates, data aggregators, smaller news sites, press reports that don't say where a number comes from, one person's account (274); **D** could not be checked: blogs, social posts, and figures seen only in a search result. Never used alone for a main finding (30).
 
 The most credible ones are listed here. The complete list, with links, is in [source_registry.csv](../research/source_registry/source_registry.csv).
 
@@ -9,7 +9,7 @@ The most credible ones are listed here. The complete list, with links, is in [so
 | Source | What we used it for | Pages used | Example |
 |---|---|---|---|
 | Ministry of Statistics (MoSPI) | Unemployment survey (PLFS), GDP, inflation | 9 | [open](https://api.mospi.gov.in/api/plfs/getData?indicator_code=1&state_code=99) |
-| Ministry of Labour | Unemployment tables, provident-fund job data | 3 | [open](https://dge.gov.in/sites/default/files/2025-05/Employment_Indicators_In_India.pdf) |
+| Ministry of Labour | Unemployment tables, provident-fund job data | 4 | [open](https://dge.gov.in/sites/default/files/2025-05/Employment_Indicators_In_India.pdf) |
 | Ministry of Education (AISHE) | College enrolment and graduates, 2012-13 to 2023-24 | 12 | [open](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2025/06/202506041358047572.pdf) |
 | Reserve Bank of India | Interest rates, software exports, 2016 note ban | 12 | [open](https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63625) |
 | Press Information Bureau | Government announcements and their dates | 31 | [open](https://pib.gov.in/PressReleasePage.aspx?PRID=2253019) |
@@ -43,7 +43,7 @@ The most credible ones are listed here. The complete list, with links, is in [so
 
 | Source | What we used it for | Pages used | Example |
 |---|---|---|---|
-| US Securities and Exchange Commission | Infosys, Wipro, Cognizant and Accenture filings | 43 | [open](https://www.sec.gov/Archives/edgar/data/1067491/000106749124000016/exv99w04.htm) |
+| US Securities and Exchange Commission | Infosys, Wipro, Cognizant and Accenture filings | 45 | [open](https://www.sec.gov/Archives/edgar/data/1067491/000106749124000016/exv99w04.htm) |
 | National Stock Exchange | Tech Mahindra and LTIMindtree filings | 11 | [open](https://nsearchives.nseindia.com/corporate/Apekshakhemka_28042026190700_SEintimationtranscriptQ4_S.pdf) |
 | Reliance Industries | Jio launch release | 1 | [open](https://www.ril.com/sites/default/files/2023-01/Media-Release-JIO-02092016.pdf) |
 | TCS careers pages | Who can apply, and starting pay on each track | 2 | [open](https://www.tcs.com/careers/india/tcs-all-india-nqt-hiring) |
@@ -67,12 +67,12 @@ The most credible ones are listed here. The complete list, with links, is in [so
 
 | Source | What we used it for | Pages used | Example |
 |---|---|---|---|
-| NASSCOM | Tech industry revenue and jobs | 7 | [open](https://nasscom.in/knowledge-center/publications/india-gcc-landscape-report-5-year-journey) |
+| NASSCOM | Tech industry revenue and jobs | 11 | [open](https://nasscom.in/knowledge-center/publications/india-gcc-landscape-report-5-year-journey) |
 | NASSCOM Strategic Review 2026 | Latest industry totals | 1 | [open](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) |
 | Bain and IVCA | Venture funding in India | 1 | [open](https://www.bain.com/globalassets/noindex/2026/bain_report_india_venture_capital_report_2026.pdf) |
 | KPMG Venture Pulse | World venture funding | 3 | [open](https://assets.kpmg.com/content/dam/kpmgsites/xx/pdf/2026/10/venture-pulse-q3-2026.pdf) |
 | Indeed Hiring Lab | Software job ads | 2 | [open](https://hiringlab.indeed.com/2026/07/23/the-labor-market-is-tilting-toward-seniority/) |
-| Naukri JobSpeak | Job ads in India | 10 | [open](https://www.naukri.com/blog/naukri-jobspeak-march-26-records-a-9-rise-in-white-collar-hiring-as-fy26-closes-at-8-the-strongest-job-growth-in-three-years/) |
+| Naukri JobSpeak | Job ads in India | 8 | [open](https://www.naukri.com/blog/naukri-jobspeak-march-26-records-a-9-rise-in-white-collar-hiring-as-fy26-closes-at-8-the-strongest-job-growth-in-three-years/) |
 
 ## What to be careful with
 

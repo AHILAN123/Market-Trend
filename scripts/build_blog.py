@@ -59,8 +59,8 @@ def claims(f: dict) -> list[str]:
     """Sentences the post must contain, with the numbers calculated from the data."""
     b, g, lakh = f["big4"], f["grads"], lambda n, d=1: f"{n / 1e5:.{d}f} lakh"
     k = lambda n: f"{round(n, -3):,.0f}"
-    old, new = (f["pay"].query(q)["real_lpa_2025_prices"].iloc[0] for q in ("year == 2010", "year == 2026 and employer == 'TCS'"))
-    assert new / old < 0.5, "pay is no longer worth less than half of 2010"
+    old, new = (f["pay"].query(q)["real_lpa_2025_prices"].iloc[0] for q in ("year == 2008 and employer == 'TCS'", "year == 2026 and employer == 'TCS'"))
+    assert new / old < 0.5, "pay is no longer worth less than half of 2008"
     updown = lambda x: f"{'up' if x > 0 else 'down'} {abs(x):.0f}%"
     return [
         f"hired **{lakh(b[2022], 2)} freshers**", f"hired **{b[2026] / 1000:.0f} thousand**", f"That's {(1 - b[2026] / b[2022]) * 100:.0f}% gone",
@@ -71,9 +71,9 @@ def claims(f: dict) -> list[str]:
         f"hired about {k(f['six26'])} freshers in FY26", f"I get about **{round(f['six'][1], -4):,.0f}**",
         f"| {k(f['six'][0])} | **{k(f['six'][1])}** | {k(f['six'][2])} |", f"| {k(f['net'][0])} | **{k(f['net'][1])}** | {k(f['net'][2])} |",
         f"| {updown(f['real'][0])} | **{updown(f['real'][1])}** | {updown(f['real'][2])} |",
-        f"{f['points'] // 100 * 100:,}+ data points from {f['sources'] // 10 * 10}+ sources", f"[{f['sectors']} sectors]",
+        f"{f['points'] // 100 * 100:,}+ data points from {f['sources'] // 10 * 10:,}+ sources", f"[{f['sectors']} sectors]",
         f"All {f['events']} events", f"[{f['conflicts']} such cases]", f"**{f['score']:.1f} out of 5**",
-        f"{f['questions']} questions people actually asked", f"The other {f['questions'] - 5}, with sources", "less than half of what it was in 2010",
+        f"{f['questions']} questions people actually asked", f"The other {f['questions'] - 5}, with sources", "less than half of what it was back then",
     ]
 
 
@@ -134,10 +134,10 @@ def charts(f: dict) -> None:
     g = f["grads"].loc["2016-17":]
     chart("graduates", "Computer engineering graduates each year, in lakh", "Source: AISHE, Ministry of Education. Striped bars are my forecast; lines show the range.",
           [(y[2:], r["graduates"] / 1e5, blue, *((r["low"] / 1e5, r["high"] / 1e5) if r["status"] == "projected" else (None, None))) for y, r in g.iterrows()], 5.1)
-    p10, p26 = f["pay"].query("year == 2010").iloc[0], f["pay"].query("year == 2026 and employer == 'TCS'").iloc[0]
-    chart("pay", "A big recruiter's starting pay, in lakh a year", "Source: press reports (Infosys 2010, TCS 2026), World Bank and IMF prices. Blue: in 2025 rupees.",
-          [("2010, on paper", p10["nominal_lpa"], grey, None, None), ("2026, on paper", p26["nominal_lpa"], grey, None, None),
-           ("2010, real value", p10["real_lpa_2025_prices"], blue, None, None), ("2026, real value", p26["real_lpa_2025_prices"], blue, None, None)], 8.6)
+    p10, p26 = f["pay"].query("year == 2008 and employer == 'TCS'").iloc[0], f["pay"].query("year == 2026 and employer == 'TCS'").iloc[0]
+    chart("pay", "TCS starting pay, in lakh a year", "Source: press reports (TCS), World Bank and IMF prices. Blue: in 2025 rupees.",
+          [("2008, on paper", p10["nominal_lpa"], grey, None, None), ("2026, on paper", p26["nominal_lpa"], grey, None, None),
+           ("2008, real value", p10["real_lpa_2025_prices"], blue, None, None), ("2026, real value", p26["real_lpa_2025_prices"], blue, None, None)], 9.8)
     chart("forecast", "Freshers at the six largest Indian IT firms, in thousands", "Source: company figures; my forecast for FY27 (striped).",
           [("FY26, actual", f["six26"] / 1000, blue, None, None)] + [(n, v / 1000, blue, v / 1000, v / 1000) for n, v in zip(("FY27, bad", "FY27, likely", "FY27, good"), f["six"])], 104)
 
@@ -208,7 +208,7 @@ def main() -> int:
         charts(f)
         listing = site / "blogs.html"  # the list of posts quotes three counts; keep them up to date
         cards = listing.read_text(encoding="utf-8")
-        cards = re.sub(r"[\d,]+\+ data points from [\d,]+\+ sources", f"{f['points'] // 100 * 100:,}+ data points from {f['sources'] // 10 * 10}+ sources", cards)
+        cards = re.sub(r"[\d,]+\+ data points from [\d,]+\+ sources", f"{f['points'] // 100 * 100:,}+ data points from {f['sources'] // 10 * 10:,}+ sources", cards)
         cards = re.sub(r"\d+ questions, answered", f"{f['questions']} questions, answered", cards)
         listing.write_text(cards, encoding="utf-8")
         out = page(text, cards, site)

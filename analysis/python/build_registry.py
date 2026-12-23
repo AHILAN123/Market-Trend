@@ -59,15 +59,17 @@ OFFICIAL = ["gov.in", "nic.in", "rbi.org.in", "federalreserve.gov", "imf.org", "
             "europa.eu", "uscis", "govdelivery", "mospi", "pib.gov", "sansad", "eparlib", "rsdebate", "ilo.org",
             "bls.gov", "census.gov", "ec.europa", "gov.uk", "canada.ca", "stats.gov.cn", "meti.go.jp", "newsonair",
             "iitk.ac.in", "aicte", "isro.gov", "digitalindia.gov", "data.gov", "oecd.org", "whitehouse.gov", "dhs.gov",
-            "newyorkfed.org", "rti.iitd.ac.in", "jeeadv.ac.in", "uidai", "npci", "aiu.ac.in", "education.gov", "epfindia", "dst.gov", "nasa.gov", "abs.gov.au"]
+            "unesco.org", "nsf.gov", "bis.gov", "commerce.gov", "congress.gov", "fdic.gov", "efta.int", "mom.gov.sg", "sidbi.in", "daad.in",
+            "arbeitsagentur.de", "iitg.ac.in", "opendoorsdata.org", "educationforallinindia.com", "newyorkfed.org", "rti.iitd.ac.in", "jeeadv.ac.in", "uidai", "npci", "aiu.ac.in", "education.gov", "epfindia", "dst.gov", "nasa.gov", "abs.gov.au"]
 ACADEMIC = ["stanford.edu", "nber.org", "arxiv", "pnas", "ssrn", "harvard", "mit.edu", "metr.org", "brookings", "ceew",
-            "ac.uk", ".edu", "iza.org", "anthropic.com", "hiringlab", "aeaweb", "avantifellows", "icrier.org", "iwkoeln.de", "swp-berlin.org"]
-INDUSTRY = ["nasscom", "gartner", "kpmg", "zinnov", "crunchbase", "tracxn", "deloitte", "wheebox", "xpheno", "naukri",
+            "ac.uk", ".edu", "iza.org", "anthropic.com", "hiringlab", "aeaweb", "avantifellows", "icrier.org", "doi.org", "githack", "iwkoeln.de", "swp-berlin.org"]
+INDUSTRY = ["nasscom", "cloudfront.net", "nvca.org", "bain.com", "challengergray", "gartner", "kpmg", "zinnov", "crunchbase", "tracxn", "deloitte", "wheebox", "xpheno", "naukri",
             "teamlease", "quess", "mckinsey", "bcg", "pwc", "ey.com", "accenture", "careernet", "lumikai", "indeed",
             "cbinsights", "jll", "colliers", "cushman", "cbre", "servicenow", "github", "linkedin", "burning-glass",
             "lightcast", "iie", "opendoors", "aspiringminds", "shl", "inc42", "dsci", "comptia", "isc2", "hirepro", "authbridge", "taggd", "prepnplaced"]
 COMPANY = ["sec.gov", "indiacampus.accenture", "nseindia.com", "bseindia.com", "tcs.com", "infosys.com", "wipro.com", "hcltech", "techmahindra", "ltimindtree", "cognizant", "nvidia",
-           "google", "microsoft", "amazon", "meta.com", "blog.google", "about.fb", "jio", "airtel"]
+           "google", "microsoft", "amazon", "meta.com", "blog.google", "about.fb", "jio", "airtel", "coforge", "ltts.com", "persistent.com", "fedex", "dhl", "airbus", "mercedes-benz", "ril.com",
+           "prnewswire", "morganstanley", "nykaa"]
 AGGREGATOR = ["stockanalysis", "lapaasvoice", "glorytecks", "wikipedia", "flexiple", "digg", "medium.com", "scribd",
               "slideshare", "dazeinfo", "naukrimitra", "macrotrends", "companiesmarketcap", "hiredoor", "applyin",
               "collegesimplified", "latintimes", "quartr", "goodreturns", "mediavault", "masai", "indiamacroindicators",
@@ -80,7 +82,7 @@ def source_type(url: str, org: str, grade: str) -> str:
     o = (org or "").lower()
     if not u:
         return "no URL recorded"
-    if any(k in u for k in COMPANY) and "news" not in u:
+    if any(k in u for k in COMPANY) and "news" not in re.sub("newsroom|prnewswire", "", u):
         return "company disclosure / company site"
     if any(k in u for k in OFFICIAL):
         return "official / government / central bank"
@@ -88,7 +90,7 @@ def source_type(url: str, org: str, grade: str) -> str:
         return "academic / independent research"
     if any(k in u for k in AGGREGATOR):
         return "aggregator / blog / wiki"
-    if any(k in u for k in INDUSTRY) or any(k in o for k in ["nasscom", "gartner", "crunchbase", "tracxn", "naukri", "xpheno"]) and "via" not in o and "citing" not in o:
+    if any(k in u for k in INDUSTRY) or any(k in o for k in ["nasscom", "cloudfront.net", "nvca.org", "bain.com", "challengergray", "gartner", "crunchbase", "tracxn", "naukri", "xpheno"]) and "via" not in o and "citing" not in o:
         return "industry research / association / data vendor"
     return "news media / press"
 
@@ -186,9 +188,10 @@ def write_sources_page(reg: pd.DataFrame):
     host = reg["url"].map(lambda u: urlparse(u).netloc)
     n = reg["grade"].value_counts()
     out = ["# Where the numbers come from", "",
-           f"The project uses {len(reg):,} sources. Each has a grade: **A** official or first-hand ({n.get('A', 0)}), **B** established research, "
-           f"industry bodies and major press ({n.get('B', 0)}), **C** weaker press, staffing firms and aggregators ({n.get('C', 0)}), "
-           f"**D** blogs and community posts ({n.get('D', 0)}). D sources are never used alone for a main finding.", "",
+           f"The project uses {len(reg):,} sources. Each has a grade: **A** official: government data, regulators, and companies' own filings and results ({n.get('A', 0)}); "
+           f"**B** industry bodies, job portals, research firms and papers that publish their own counts or explain their method, or good newspapers reporting what a company or government said ({n.get('B', 0)}); "
+           f"**C** recruitment firms' estimates, data aggregators, smaller news sites, press reports that don't say where a number comes from, one person's account ({n.get('C', 0)}); "
+           f"**D** could not be checked: blogs, social posts, and figures seen only in a search result. Never used alone for a main finding ({n.get('D', 0)}).", "",
            "The most credible ones are listed here. The complete list, with links, is in "
            "[source_registry.csv](../research/source_registry/source_registry.csv).", ""]
     for group, doms in WHO.items():

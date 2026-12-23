@@ -886,10 +886,10 @@ Every data table has `source_url`, `source_grade` and `status`. Full variable de
 
 | Grade | Meaning | Examples | Use |
 |---|---|---|---|
-| A | Primary official or audited source, transparent method | MoSPI/PLFS, RBI, IMF, World Bank, FRED, company filings | Main conclusions |
-| B | Reputable secondary source, or a primary industry body with a stated method | NASSCOM via major press, Business Standard, company statements reported by press | Main conclusions, with care |
-| C | Secondary report with unclear method, aggregator, or a single press relay | Staffing-firm surveys via press, aggregators, blogs citing filings | Supporting evidence, ranges |
-| D | Unverified, self-described illustrative, snippet-only or anecdotal | Unattributed figures, social posts, search snippets | Never used for major conclusions (`qa_flags` marks them) |
+| A | Official: government data, regulators, and companies' own filings and results | MoSPI/PLFS, RBI, IMF, World Bank, FRED, company filings | Main conclusions |
+| B | Industry bodies, job portals, research firms and papers that publish their own counts or explain their method, or good newspapers reporting what a company or government said | NASSCOM, Naukri JobSpeak, Business Standard | Main conclusions, with care |
+| C | Recruitment firms' estimates, data aggregators, smaller news sites, press reports that don't say where a number comes from, one person's account | Xpheno, TeamLease, Quess, StockAnalysis | Supporting evidence, ranges |
+| D | Could not be checked: blogs, social posts, and figures seen only in a search result. Never used alone for a main finding | Unattributed figures, social posts, search snippets | Never used for major conclusions (`qa_flags` marks them) |
 
 Grade mix in `observations.csv`: A {g.get('A', 0):,}, B {g.get('B', 0):,}, C {g.get('C', 0):,}, D {g.get('D', 0):,}.
 In tables without a single source per row, the grade is assigned as follows (documented in the `grade_basis`

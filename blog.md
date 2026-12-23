@@ -50,7 +50,7 @@ The news says record revenue, new offices, AI creating jobs. Students say they c
 
 ## What I actually looked at
 
-**16,200+ data points from 990+ sources**, across [21 sectors](sectors/README.md):
+**16,200+ data points from 1,010+ sources**, across [21 sectors](sectors/README.md):
 
 - **India:** government labour surveys, college data, RBI, company results, job portals, startup funding, layoffs.
 - **World:** IMF, World Bank, ILO and the US Fed, to see what is an India problem and what is everyone's problem.
@@ -93,10 +93,10 @@ About the same seats as before the boom, way more people standing in line. In FY
 
 ## The pay
 
-[![Fresher pay in 2010 and 2026, on paper and after inflation](visualizations/blog/pay.png)](visualizations/india/fresher_salary_real_vs_nominal.png)
+[![TCS fresher pay in 2008 and 2026, on paper and after inflation](visualizations/blog/pay.png)](visualizations/india/fresher_salary_real_vs_nominal.png)
 *Same number on the offer letter, less than half the value. Click for the full chart.*
 
-The big recruiters still start freshers at ₹3 to 3.4 lakh [3]. Almost the same number as 2008. After inflation, it's worth **less than half of what it was in 2010**.
+The big recruiters still start freshers at ₹3 to 3.4 lakh [3]. Almost the same number as 2008. After inflation, it's worth **less than half of what it was back then**.
 
 ## Your college still matters, mostly for pay
 

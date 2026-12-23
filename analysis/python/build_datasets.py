@@ -553,7 +553,7 @@ def panel_salary(df) -> pd.DataFrame:
     ]
     recs = []
     for firm, sid, _ in anchors:
-        for _, r in df[df["series_id"] == sid].iterrows():
+        for _, r in df[(df["series_id"] == sid) & (df["source_grade"] != "D")].iterrows():  # unconfirmed pay figures stay out
             y = int(r["period_end"][:4]) if r["period_end"] else None
             lo, hi = (r["value_num"], r["value_num"]) if pd.notna(r["value_num"]) else (r["value_low"], r["value_high"])
             recs.append(dict(year=y, employer=firm, concept="mass-recruiter fresher CTC (nominal)", nominal_lpa=r["value_num"],
@@ -583,7 +583,7 @@ def panel_salary(df) -> pd.DataFrame:
     s = s.sort_values(["year", "employer"]).reset_index(drop=True)
     cpi_tab = pd.DataFrame([(y, cpi[y], cpi_status[y]) for y in sorted(cpi)], columns=["year", "cpi_2010_100", "cpi_status"])
     write_csv(cpi_tab, PROCESSED / "india_cpi_deflator.csv")
-    log("- `fresher_salary_real.csv`: only the sparse nominal anchors that exist (2007, 2008, 2010, 2022, 2026) are "
+    log("- `fresher_salary_real.csv`: only the sparse nominal anchors that exist (2007, 2008, 2015, 2022, 2026) are "
         "deflated; no line is interpolated between them. Deflator: World Bank CPI (2010=100) to 2025; 2026-2027 "
         "extended with IMF WEO Oct-2026 projected India inflation and labelled as such "
         "(`india_cpi_deflator.csv`). The PLFS take-home wage is a separate concept row. "

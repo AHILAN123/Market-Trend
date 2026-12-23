@@ -324,7 +324,7 @@ def ch_nasscom(df):
     for a in (a1, a2):
         a.set_xlim(2010, 2027)
     finish(fig, "india", "nasscom_employment_net_additions", "Jobs in India's tech industry, FY2011-FY2026",
-           "NASSCOM via Lok Sabha answer (A), Business Standard, IBEF, YourStory, Free Press Journal (B), domain-b, SlideShare (C), MediaVault (D).",
+           "NASSCOM releases and reviews (B); copies and reports of older reviews (C), MediaVault (D).",
            "NASSCOM started counting GCCs (global companies' India offices) in FY25, so the jump from FY24 to FY25 is not hiring. Years without a figure are left blank.", "6")
 
 
@@ -428,7 +428,7 @@ def ch_fresher(df):
     a2.set_title("Freshers hired by IT in a year: the counts disagree", loc="left", fontsize=9)
     a2.legend(loc="upper right", fontsize=6.8)
     finish(fig, "india", "graduate_supply_vs_fresher_hiring", "Graduates and fresher jobs, by who is counting",
-           "AICTE statistics via AIU (A); Xpheno, TeamLease via Business Today/AIM (B/C); HAN Digital (D); company disclosures (B/C); fresher_hiring_estimates.csv.",
+           "AICTE statistics via AIU (A); Xpheno, TeamLease via Business Today/AIM (C); HAN Digital (D); company disclosures (B/C); fresher_hiring_estimates.csv.",
            "Each source counts something different, so do not join the dots. Vertical lines show ranges; hollow = estimate or plan. "
            "The coloured bars at FY27 are our forecast. " + CASE_KEY, "5, 20")
 
@@ -463,7 +463,7 @@ def ch_salary(df):
         ax.plot(x, r["p50"], "o", mfc="white", mec=SCEN_COL[r["scenario"]], ms=5)
     shade_forecast(ax, 2026.6, 2027.5, "Forecast")
     finish(fig, "india", "fresher_salary_real_vs_nominal", "First salary at the big IT firms, on paper and after inflation, 2007-2027",
-           "Business Today, People Matters, Careers360 (B/C; 2007 traces to a Reddit post); World Bank CPI (A); IMF WEO Oct 2026 (CPI 2026-27).",
+           "Infosys filings (A, B); Business Today, People Matters, Analytics India Magazine (B/C; TCS 2007 traces to a Reddit post); World Bank CPI (A); IMF WEO Oct 2026 (CPI 2026-27).",
            "Each point comes from a separate source, so no line joins them. Hollow points show what the salary would buy in 2025 prices. "
            "The coloured bars at 2027 are our forecast after inflation. " + CASE_KEY, "10, 11")
 
@@ -491,7 +491,7 @@ def ch_gcc(df):
     ax.set_ylabel("Million people")
     ax.legend(loc="upper left")
     finish(fig, "india", "gcc_growth", "People working in global companies' India offices (GCCs)",
-           "Zinnov-NASSCOM GCC landscape via Business Today (B) and NASSCOM snippet (A); 2030 projections via Careers360/PTI, NewsBytes (C); scenarios_2027.csv.",
+           "Zinnov-NASSCOM GCC landscape via Business Today and NASSCOM (B); 2030 projections via Careers360/PTI (C) and a NewsBytes headline (D); scenarios_2027.csv.",
            "NASSCOM's industry total includes GCCs from FY25, so do not add the two. Quess counts more offices and gets 3.025 million. "
            "Shaded bands show the middle 80% of our model runs for each case.", "7")
 
@@ -1085,7 +1085,7 @@ def ch_dashboard(df):
     p = pd.read_csv(PROCESSED / "india_it_employment_annual.csv")
     p = p[p["indicator"] == "nasscom_revenue"].set_index("period")["value"]
     pay = pd.read_csv(PROCESSED / "fresher_salary_real.csv")
-    then = pay[pay["year"] == 2010].iloc[0]
+    then = pay[(pay["year"] == 2008) & (pay["employer"] == "TCS")].iloc[0]
     now = pay[(pay["year"] == 2026) & (pay["employer"] == "TCS")].iloc[0]
     sup = pd.read_csv(FORECASTS / "cs_graduate_supply_forecast.csv")
     sup = sup[sup["year_ending"] >= 2020]
@@ -1117,13 +1117,13 @@ def ch_dashboard(df):
           (sup["graduates"] / 1e5).tolist(), [f"{y - 1}-{y - 2000}" for y in sup["year_ending"]], up, lambda v: f"{v:.1f}",
           [i for i, s in enumerate(sup["status"]) if s == "projected"])
     axs[1, 0].tick_params(axis="x", labelsize=8.5)
-    panel(axs[1, 1], "Starting pay buys less than half as much", "At the big recruiters, lakh a year in 2025 prices",
+    panel(axs[1, 1], "Starting pay buys less than half as much", "At TCS, lakh a year in 2025 prices",
           [then["real_lpa_2025_prices"], now["real_lpa_2025_prices"]],
-          [f"2010\non paper: {then['nominal_lpa']:.2f}", f"2026\non paper: {now['nominal_lpa']:.2f}"], down, lambda v: f"{v:.1f}")
+          [f"2008\non paper: {then['nominal_lpa']:.2f}", f"2026\non paper: {now['nominal_lpa']:.2f}"], down, lambda v: f"{v:.1f}")
     axs[1, 1].set_xlim(-0.9, 1.9)
     finish(fig, "summary", "readme_dashboard", "More money, more graduates, fewer seats",
-           "NASSCOM (B); company filings and press (A-C); AISHE, Ministry of Education (A); pay from People Matters and Careers360 (B/C), prices from the World Bank and IMF.",
-           "NASSCOM changed how it counts the industry in FY25. Fresher counts are for all degrees, worldwide. Pay is Infosys in 2010 and TCS in 2026.", title_size=16)
+           "NASSCOM (B); company filings and press (A-C); AISHE, Ministry of Education (A); pay from People Matters and Business Today (C), prices from the World Bank and IMF.",
+           "NASSCOM changed how it counts the industry in FY25. Fresher counts are for all degrees, worldwide. Pay is TCS in both years.", title_size=16)
 
 
 def ch_top_firms(df):
@@ -1230,7 +1230,7 @@ def ch_layoff_patterns(df):
         ax.set_ylim(0, max(v) * 1.15)
     axs[0].set_ylabel("People, thousands")
     finish(fig, "global", "layoff_patterns", "Layoffs: worldwide tech, Indian startups, and cuts blamed on AI",
-           "layoffs.fyi via press (C), Inc42 (B/C), Challenger, Gray & Christmas (A/B); layoffs_aggregates.csv.",
+           "layoffs.fyi via press (C), Inc42 (B/C), Challenger, Gray & Christmas (B); layoffs_aggregates.csv.",
            "Orange = part-year. Scales differ. Indian IT firms rarely announce layoffs, so these charts understate the effect on freshers. 'Blamed on AI' is the employer's stated reason, not proof.", "3")
 
 
@@ -1422,7 +1422,7 @@ def ch_breaks(df):
     for ax in axs:
         ax.tick_params(axis="x", which="minor", length=0)
     finish(fig, "structural_breaks", "timeline_breaks", "Where the timeline breaks, 2008-2026",
-           "NASSCOM (B), Bain-IVCA (A/B), Indeed Hiring Lab (B), AISHE (A), The Wire (TCS, B).",
+           "NASSCOM (B), Bain-IVCA (B), Indeed Hiring Lab (B), AISHE (A), The Wire (TCS, B).",
            "Everything sits at its true date: a tech industry bar runs from April to March. Shading marks periods, not causes. Among the Indian series, only the enrolment break passes the strict statistical test.", "17", subtitle=" ")
 
 

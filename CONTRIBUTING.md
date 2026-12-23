@@ -17,10 +17,10 @@ This project tracks the job market for Indian CS undergraduates. Its value depen
 
 1. **Link the original source.** Prefer the primary document (a company filing, a MOSPI/PLFS table, an RBI release) over a news article about it.
 2. **Grade the source:**
-   - **A**: primary or official (government data, audited filings, regulator releases)
-   - **B**: transparent institutional or peer-reviewed research (NASSCOM, Zinnov, NBER/arXiv with methods)
-   - **C**: credible press or industry estimates (ET, Mint, staffing-firm surveys)
-   - **D**: blogs, social media, anecdotes. These can lead to discoveries but never establish a figure on their own.
+   - **A**: official: government data, regulators, and companies' own filings and results
+   - **B**: industry bodies, job portals, research firms and papers that publish their own counts or explain their method, or good newspapers reporting what a company or government said
+   - **C**: recruitment firms' estimates, data aggregators, smaller news sites, press reports that don't say where a number comes from, one person's account
+   - **D**: could not be checked: blogs, social posts, and figures seen only in a search result. Never used alone for a main finding.
 3. **Label the status:** `observed` (it happened), `estimated` (derived or modelled), or `projected` (a forecast). Anything dated after the research cut-off can't be `observed`.
 4. **State the definition.** Freshers *offered*, *onboarded* or *net added*? FY (Apr–Mar) or calendar year? All degrees or BTech CS only? Most "contradictions" in this field turn out to be definition mismatches.
 5. **Don't add things together across definitions.** For example, GCC headcount is already inside NASSCOM's industry total.

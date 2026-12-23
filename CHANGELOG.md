@@ -11,7 +11,7 @@ Every release says how recent its data is. A forecast is never edited after its 
 
 First public release: an open record of computer science jobs in India from 2010 to 2026, with a forecast for 2027. Every number has a source, a date and a grade from A (official) to D (could not be checked).
 
-**The dataset: 22 tables, 15,574 numbers.** They are CSV files, so they open in Excel or Google Sheets. Good ones to start with:
+**The dataset: 22 tables, 15,576 numbers.** They are CSV files, so they open in Excel or Google Sheets. Good ones to start with:
 
 | File | What it tells you |
 |---|---|

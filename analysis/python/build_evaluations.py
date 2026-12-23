@@ -92,7 +92,7 @@ FINDINGS = [
      "NASSCOM growth pairs (B); only 4 years; restatement break in FY25",
      "Tech revenue now grows much faster than the number of staff"),
     ("IT-services fresher intake fell roughly 60-80% from the FY22 peak and has been flat since FY25", "MODERATE",
-     "Xpheno (B, method undisclosed) is consistent in direction with company data; the level is uncertain to +/-50%",
+     "Xpheno (C, method undisclosed; the FY26 figure was seen only in a search result) is consistent in direction with company data; the level is uncertain to +/-50%",
      "IT firms hire far fewer freshers than they did in FY22"),
     ("Computer engineering enrolment nearly doubled from 2019-20 (9.4 lakh) to 2023-24 (17.9 lakh), so graduate numbers will keep rising", "HIGH",
      "AISHE (A), 12 years; some of the rise may be better college coverage",
@@ -103,14 +103,14 @@ FINDINGS = [
     ("Freshers joining TCS, Infosys, Wipro and HCLTech fell 63% from FY22 (227,000) to FY26 (83,244)", "MODERATE",
      "Company figures via filings and press (A/B); TCS FY22 is disputed (C19), which would make it 59%; all degrees, not CS only",
      "Four big Indian IT firms hired 63% fewer freshers in FY26 than in FY22"),
-    ("Mass-recruiter fresher CTC has been ~flat in nominal terms since ~2010, a ~55-60% real decline", "MODERATE",
-     "Direction HIGH; magnitude rests on sparse C/B anchors",
-     "Starting pay at the big recruiters lost over half its value since 2010"),
+    ("Mass-recruiter fresher CTC has been ~flat in nominal terms since 2008, a ~64-68% real decline at TCS by 2026", "MODERATE",
+     "Direction HIGH (Infosys itself said Rs 3.25 lakh in 2015, A); the 2008 figure is one former fresher's account (C)",
+     "Starting pay at the big recruiters lost over half its value since 2008"),
     ("GCCs are the main growth channel (1.9M -> 2.36M, FY24-FY26), but their demand is skewed to experienced hires", "MODERATE",
-     "Zinnov-NASSCOM (A/B); Quess mix data (C)",
+     "Zinnov-NASSCOM (B); Quess mix data (C)",
      "Global companies' India offices drive growth, but want experience"),
     ("AI/ML postings are rising (+29% in 2026) while IT-services postings are flat", "MODERATE",
-     "Naukri JobSpeak (A/B); postings, not hires",
+     "Naukri JobSpeak (B); postings, not hires",
      "AI job ads are rising while IT services job ads are flat"),
     ("Young engineering graduates face high unemployment (~29-36% at ages 22-24 in PLFS tabulations)", "MODERATE",
      "PLFS unit-data tabulations (B) with small cells",
@@ -174,7 +174,7 @@ CONTRADICTIONS = [
     dict(id="C05", topic="H-1B $100,000 fee legal status",
          claim_a="Fee upheld by a court (Dec 2025)", source_a="Fortune", grade_a="B",
          claim_b="Vacated by D. Mass. 8 Jun 2026, stayed 12 Jun, First Circuit action 24 Jul 2026 kept it blocked (accounts differ); separate snippets: re-proposed via rulemaking, 'extended till Sept 2027'",
-         source_b="Foley & Lardner (B); Jurist via snippet (B, 403); global-macro stream snippets (unverified)", grade_b="B/unverified",
+         source_b="Foley & Lardner (B); Jurist (D, seen only in a search result); global-macro stream snippets (unverified)", grade_b="B/unverified",
          nature="separate cases, fast-moving litigation, and snippets not read in full",
          explanation="Different cases and dates; the research streams disagree on the current state.",
          status="unresolved", treatment="Treated as a scenario wildcard (optimistic: permanently struck down); top-6 H-1B registration fall (-92%) used as the observed effect",
@@ -195,14 +195,14 @@ CONTRADICTIONS = [
     dict(id="C08", topic="Quess figures",
          claim_a="FY27 IT fresher hiring 115-135k; 'record low ~110,000' the year before", source_a="Attributed to Quess (primary not located)", grade_a="D",
          claim_b="Quess: overall FY27 hiring +12-15% vs early-FY27 demand ~-8%; GCC universe 2,500 / 3.025M vs Zinnov-NASSCOM 2,117 / 2.36M",
-         source_b="Deccan Herald snippet (B, 403); CXOToday (B)", grade_b="B",
+         source_b="Deccan Herald (D, seen only in a search result); CXOToday (C)", grade_b="C/D",
          nature="unverified attribution; internally inconsistent projections; different GCC universe",
          explanation="The fresher range cannot be traced to a Quess publication. It coincides with this project's base-case range, which is NOT evidence for it.",
          status="unresolved", treatment="Kept in the estimates file flagged UNVERIFIED; excluded from all model inputs", confidence="INSUFFICIENT EVIDENCE"),
     dict(id="C09", topic="Wheebox employability comparability",
          claim_a="BE/BTech 'employability' rose from ~47% (2021) to 70-72% (2025-26); CS 80% (2026)", source_a="Wheebox India Skills Report", grade_a="B",
          claim_b="IT fresher hiring fell 60-80% and PLFS shows ~29-36% unemployment for engineering graduates aged 22-24; AMCAT says 80% 'unemployable' (2019)",
-         source_b="Xpheno (B); PLFS tabulations (B); Aspiring Minds (C)", grade_b="B/C",
+         source_b="Xpheno (C); PLFS tabulations (B); Aspiring Minds (B)", grade_b="B/C",
          nature="test score vs employment outcome; self-selected and changing samples (300k -> 650k); test changes between editions",
          explanation="Wheebox measures performance on a voluntary online test, not employment; the series is not comparable across editions.",
          status="explained (not comparable)", treatment="Not used as a labour-market indicator; shown only with a caveat",
@@ -322,7 +322,7 @@ Generated by `analysis/python/build_evaluations.py` on {today}. Each item lists 
 1. **What is the true level of Indian IT fresher hiring, FY22-FY26?** Xpheno says 600k -> 120k; bottom-up company data and TeamLease imply different scales (contradiction C01). *Resolve:* FY22-FY26 fresher counts from TCS, Infosys, Wipro, HCLTech and TechM annual reports, plus Xpheno's methodology.
 2. **Is the revenue-headcount decoupling (elasticity ~0.3-0.4) permanent or cyclical?** Only FY24 and FY26 show the low ratio. *Resolve:* FY27 NASSCOM data (Feb 2027) and company H2 FY27 results.
 3. **How much of the entry-level decline is AI and how much is demand?** The World Bank (2025) finds that entry-level ads grew more slowly in jobs exposed to AI. But ads are not hires, and the fall in hiring began before AI was widely used at work (contradiction C23). *Resolve:* yearly fresher hires by role from the large employers, or provident-fund joiners by occupation.
-4. **What happened to fresher salaries between 2010 and 2022?** There is no anchor between the Infosys 2010 and 2022 values. *Resolve:* company offer letters, NIRF historical medians or Careers360 tables.
+4. **What happened to fresher salaries between 2010 and 2022?** Only one firm figure sits in between: Infosys said in October 2015 that it paid Rs 3.25 lakh. A 2010 figure exists but could not be confirmed. *Resolve:* company offer letters, NIRF historical medians or Careers360 tables.
 5. **What is the GCC universe?** Zinnov-NASSCOM counts 2,117 GCCs / 2.36M people; Quess counts 2,500 / 3.025M (contradiction C03). *Resolve:* a reconciliation of definitions (parent vs unit; India-only vs global roles).
 6. **What was the effect of the H-1B fee and the weighted lottery on offshore hiring in India?** Its legal status is contested (C05). *Resolve:* the court record, plus FY2027/28 cap-season data by employer.
 7. **Did the November 2026 AI repricing (and an unverified report about Nvidia's leadership) happen as described, and will it cut 2027 capex?** It is single-source (C10). *Resolve:* the SEC filing and Q4 2026 hyperscaler capex guidance.
@@ -519,10 +519,10 @@ def guide(df, sc, dim, fd, cr, summ) -> str:
           "[full scorecard](research_quality/research_quality_scorecard.md), so you can disagree with specifics.", "",
           "## 2. Source grades: where did a number come from?", "",
           "| Grade | Meaning | Share of data points |", "|---|---|---|",
-          f"| A | Official: government data, regulators, company filings | {share.get('A', 0)}% |",
-          f"| B | Research groups and industry bodies with a known method, or solid reporting of them | {share.get('B', 0)}% |",
-          f"| C | Ordinary press, staffing firms, data aggregators | {share.get('C', 0)}% |",
-          f"| D | Blogs and community posts. Never used alone for a main finding | {share.get('D', 0)}% |", "",
+          f"| A | Official: government data, regulators, and companies' own filings and results | {share.get('A', 0)}% |",
+          f"| B | Industry bodies, job portals, research firms and papers that publish their own counts or explain their method, or good newspapers reporting what a company or government said | {share.get('B', 0)}% |",
+          f"| C | Recruitment firms' estimates, data aggregators, smaller news sites, press reports that don't say where a number comes from, one person's account | {share.get('C', 0)}% |",
+          f"| D | Could not be checked: blogs, social posts, and figures seen only in a search result. Never used alone for a main finding | {share.get('D', 0)}% |", "",
           f"There are {len(df):,} data points from {len(reg):,} sources. One catch: most grade A data is about the economy (GDP, prices, exports). "
           "The numbers about **fresher hiring** are mostly B and C, because nobody publishes an official count.", "",
           "![Source grades by topic](../visualizations/evals/source_grade_mix.png)", "",

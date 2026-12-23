@@ -842,7 +842,7 @@ L 746.28 212.075
    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="7.56" y="13.438125" transform="rotate(-0 7.56 13.438125)">Layoffs: worldwide tech, Indian startups, and cuts blamed on AI</text>
   </g>
   <g id="text_57">
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.56 260.758023)">Source: layoffs.fyi via press (C), Inc42 (B/C), Challenger, Gray &amp; Christmas (A/B); layoffs_aggregates.csv.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.56 260.758023)">Source: layoffs.fyi via press (C), Inc42 (B/C), Challenger, Gray &amp; Christmas (B); layoffs_aggregates.csv.</text>
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.56 268.919883)">Note: Orange = part-year. Scales differ. Indian IT firms rarely announce layoffs, so these charts understate the effect on freshers. 'Blamed on AI' is the employer's</text>
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(7.56 277.081742)">stated reason, not proof.</text>
   </g>

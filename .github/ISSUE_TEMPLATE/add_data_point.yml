@@ -45,10 +45,10 @@ body:
     attributes:
       label: Source grade
       options:
-        - "A – primary/official (govt data, audited filing, regulator)"
-        - "B – transparent institutional / peer-reviewed"
-        - "C – credible press / industry estimate"
-        - "D – blog / social / anecdote (discovery only)"
+        - "A – official (government, regulator, the company itself)"
+        - "B – industry body, research with a stated method, or a good newspaper quoting one"
+        - "C – recruiter's estimate, aggregator, unsourced press, one person's account"
+        - "D – could not be checked (blog, social post, search result only)"
     validations: { required: true }
   - type: dropdown
     id: status

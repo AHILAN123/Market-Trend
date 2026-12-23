@@ -22,7 +22,7 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 | graduate_supply_outcomes.csv | india | 255 | unchanged |
 | iit_placements_parliament.csv | india | 451 | unchanged |
 | india_goi_vs_harmonised.csv | india | 42 | unchanged |
-| india_it_gcc_startups.csv | india | 283 | unchanged |
+| india_it_gcc_startups.csv | india | 285 | unchanged |
 | india_macro_labour.csv | india | 430 | unchanged |
 | india_policy_timeline.csv | india | 21 | unchanged |
 | india_world_definitions.csv | india | 14 | unchanged |
@@ -58,7 +58,7 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 - `graduate_supply_outcomes.csv`: 255 rows loaded
 - `iit_placements_parliament.csv`: 451 rows loaded
 - `india_goi_vs_harmonised.csv`: SKIPPED, schema mismatch (missing ['series_id', 'series_name', 'geography', 'period', 'value', 'status', 'source_title', 'source_org', 'source_url', 'source_grade', 'access_date', 'notes']).
-- `india_it_gcc_startups.csv`: 283 rows loaded
+- `india_it_gcc_startups.csv`: 285 rows loaded
 - `india_macro_labour.csv`: 430 rows loaded
 - `india_policy_timeline.csv`: not an observation table (event/policy register); used for the event matrices.
 - `india_world_definitions.csv`: SKIPPED, schema mismatch (missing ['series_id', 'series_name', 'geography', 'period', 'value', 'unit', 'status', 'source_title', 'source_org', 'source_url', 'source_grade', 'access_date', 'notes']).
@@ -86,7 +86,7 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 
 | period_type | rows |
 |---|---|
-| calendar_year | 9679 |
+| calendar_year | 9681 |
 | academic_year | 2578 |
 | month | 1887 |
 | fiscal_year | 837 |
@@ -94,9 +94,9 @@ Source folder (read-only): `data/raw/collection/`. Every CSV there is copied byt
 | date | 309 |
 | range | 189 |
 | quarter_fy | 164 |
-| approx_year | 145 |
+| approx_year | 146 |
 | survey_year | 66 |
-| unknown | 26 |
+| unknown | 25 |
 | month_range | 22 |
 | half_fy | 20 |
 | half_cy | 11 |
@@ -108,11 +108,11 @@ Rows whose period is approximate, a range or unparsed (kept, flagged in `parse_f
 | parse_flag | rows |
 |---|---|
 | range | 196 |
-| approximate | 145 |
+| approximate | 146 |
 | season_or_qualified | 42 |
 | split_year_slash | 28 |
 | qualified_year | 27 |
-| unparsed | 26 |
+| unparsed | 25 |
 | forecast_vintage | 12 |
 | non_indian_fy | 9 |
 | us_fy_cap_season | 4 |
@@ -142,11 +142,11 @@ Rows whose period is approximate, a range or unparsed (kept, flagged in `parse_f
 | FUTURE_DATED_OBSERVED_VALUE | 1 |
 | future_dated_observed_event | 1 |
 | gap_row_no_value | 17 |
-| grade_D_not_for_major_conclusions | 56 |
+| grade_D_not_for_major_conclusions | 74 |
 | nonnumeric_value | 6 |
 | range_value | 50 |
-| unparsed_period | 25 |
-| verification_caveat_in_notes | 73 |
+| unparsed_period | 24 |
+| verification_caveat_in_notes | 36 |
 
 Future-dated rows marked `observed` in the source (they describe a scheduled policy parameter or legal date, not a measured value). Their working `status` is set to `projected`; the source label is kept in `status_source`:
 
@@ -155,14 +155,14 @@ Future-dated rows marked `observed` in the source (they describe a scheduled pol
 | UK_GRAD_ROUTE_LEN | from 2027-01-01 | 18 | observed | projected | international_comparisons.csv |
 | EU_AIA_HR_ANNEXIII | 2027-12-02 | deferred | observed | projected | current_2026_outlook_2027.csv |
 
-**Output:** `data/processed/observations_long.csv`: 16230 rows, 2274 series, 963 distinct source URLs, from 23 files.
+**Output:** `data/processed/observations_long.csv`: 16232 rows, 2274 series, 977 distinct source URLs, from 23 files.
 
 ## 6. Curated panels
 
 - `india_it_employment_annual.csv`: NASSCOM levels and net additions kept on their published basis (FY25+ levels are on the GCC-restated base and are not differenced against FY24). Company headcounts are global period-end totals. Net additions are derived only between consecutive annual levels; TechM is excluded from derivation (definition warning) and LTIMindtree FY22->FY23 (merger). GCC headcount is included for context with a do-not-add flag. Rows: 204.
 - `fresher_hiring_estimates.csv`: competing sector estimates (Xpheno, TeamLease, HAN Digital, the unverified Quess figure, the top-5 headline) are kept side by side with their scope and measure. Company components and a labelled PARTIAL bottom-up sum are added. No single 'true' series is chosen. Rows: 30.
 - `graduate_supply_annual.csv`: supply measures kept within their definition family (AICTE degree+diploma 2012-13..2018-19, AICTE UG BTech, AISHE, research estimates). Families are never spliced into one series. Rows: 117.
-- `fresher_salary_real.csv`: only the sparse nominal anchors that exist (2007, 2008, 2010, 2022, 2026) are deflated; no line is interpolated between them. Deflator: World Bank CPI (2010=100) to 2025; 2026-2027 extended with IMF WEO Oct-2026 projected India inflation and labelled as such (`india_cpi_deflator.csv`). The PLFS take-home wage is a separate concept row. Rows: 8.
+- `fresher_salary_real.csv`: only the sparse nominal anchors that exist (2007, 2008, 2015, 2022, 2026) are deflated; no line is interpolated between them. Deflator: World Bank CPI (2010=100) to 2025; 2026-2027 extended with IMF WEO Oct-2026 projected India inflation and labelled as such (`india_cpi_deflator.csv`). The PLFS take-home wage is a separate concept row. Rows: 9.
 - `macro_global_annual.csv`: IMF WEO growth/inflation (observed to 2024, estimated 2025, projected 2026-27 as tagged by the source), FRED annual averages, Crunchbase VC, Gartner forecast vintages kept separately, and year-end Fed/ECB policy levels read from decision dates (step function). Rows: 455.
 - `macro_india_annual.csv`: WDI (calendar-year BoP basis), IMF (fiscal-year basis for India; flagged), FRED INR and Bank Rate, end-March Bank Rate/derived repo, RBI repo year-end 2025-26 only, Inc42 and Tracxn startup funding as separate indicators (different trackers are not spliced), RBI software-exports survey, PLFS annual youth unemployment. Rows: 381.
 

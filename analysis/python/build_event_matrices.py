@@ -161,7 +161,7 @@ EXTRA_EVENTS = [
     dict(event_id="IE04", event="NASSCOM restatement of the industry base to include GCCs", date_or_period="2025-02 (SR2025)", origin="India", category="Measurement break", scope="indian",
          global_mechanism="n/a", indian_mechanism="Headcount 5.43M (FY24 original) -> 5.8M (FY25 restated); revenue FY25 $282.6bn -> $297bn (revised)", indian_sectors_affected="All NASSCOM series",
          occupations="n/a", positive="Better coverage of GCCs", negative="Breaks the time series; invites double counting",
-         observed="Jump of ~370k in FY25 level is mostly restatement, not hiring", estimated="n/a", evidence="NASSCOM community pages via snippet; YourStory; Wikipedia (C)",
+         observed="Jump of ~370k in FY25 level is mostly restatement, not hiring", estimated="n/a", evidence="NASSCOM community pages (seen in search results); YourStory; Wikipedia (C)",
          url="https://community.nasscom.in/communities/nasscom-insights/rewiring-growth-changing-tech-landscape-strategic-review-2024?page=14", quality="B/C", confidence="HIGH",
          short="Measurement only", long="FY25+ not comparable with FY24 and earlier", alt="n/a"),
     dict(event_id="IE05", event="EdTech boom and collapse (incl. Byju's)", date_or_period="2020 to 2024", origin="India", category="Sectoral", scope="sectoral",

@@ -456,7 +456,7 @@ L 602.28 274.08
    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #191919" x="6.12" y="13.438125" transform="rotate(-0 6.12 13.438125)">People working in global companies' India offices (GCCs)</text>
   </g>
   <g id="text_28">
-   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 310.906023)">Source: Zinnov-NASSCOM GCC landscape via Business Today (B) and NASSCOM snippet (A); 2030 projections via Careers360/PTI, NewsBytes (C); scenarios_2027.csv.</text>
+   <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 310.906023)">Source: Zinnov-NASSCOM GCC landscape via Business Today and NASSCOM (B); 2030 projections via Careers360/PTI (C) and a NewsBytes headline (D); scenarios_2027.csv.</text>
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 319.067883)">Note: NASSCOM's industry total includes GCCs from FY25, so do not add the two. Quess counts more offices and gets 3.025 million. Shaded bands show the middle 80% of our</text>
    <text style="font-size: 6.8px; font-family: 'DejaVu Sans'; fill: #666666" transform="translate(6.12 327.229742)">model runs for each case.</text>
   </g>

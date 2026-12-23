@@ -303,7 +303,7 @@ def scenario_rows(df):
                    f"(FY26) to {planned:,.0f} offers and targets (FY27, {(planned / joined - 1) * 100:.0f}%). That understates TCS, which had already taken in 24,000 "
                    f"by September, and is partly offset by GCC and non-IT channels; Naukri 2026: IT flat, freshers "
                    f"(all sectors) +8%; Oct-Nov 2026 flat. FY28 growth {g28[s][0]}..{g28[s][2]}%.")
-            src = "fresher_hiring_estimates.csv; Naukri JobSpeak 2026 (A/B); company FY27 plans (B/C); Xpheno via Business Today (B)"
+            src = "fresher_hiring_estimates.csv; Naukri JobSpeak 2026 (B); company FY27 plans (B/C); Xpheno via Business Today (C; FY25 read on the page, FY26 'same as last year' seen only in a search result)"
             name = f"IT-sector fresher hiring - {label}"
             add(name, "FY2027", s, x27, "freshers", "anchor x (1 + growth) (Monte Carlo)", ass, src, conf,
                 "Quess 115-135k (FY27) is UNVERIFIED and not used as an input")
@@ -333,7 +333,7 @@ def scenario_rows(df):
         x28 = x27 * (1 + tri(*gg[s]) / 100)
         ass = (f"annual growth {gg[s][0]}-{gg[s][2]}% (mode {gg[s][1]}%). FY24-FY26 CAGR 11.4% (1.9M -> 2.36M); 2030 targets of 3.0-3.5M "
                "imply 6.2-10.4% a year; Naukri GCC postings +4% (2026) and +7% (Oct-Nov); Quess GCC tech demand -3.5% (Q2 FY27)")
-        src = "Zinnov-NASSCOM via Business Today (B); NASSCOM/Zinnov FY24 via search snippet (A); 2030 projections (C)"
+        src = "Zinnov-NASSCOM via Business Today (B); NASSCOM/Zinnov FY24 (B); 2030 projections (C/D)"
         add("GCC headcount in India", "FY2027", s, x27, "million persons", "FY26 x (1 + growth)", ass, src, "LOW",
             "Counting conventions differ (Quess: 3.025M across 2,500 GCCs); GCCs are inside the NASSCOM total, so do not add them")
         add("GCC headcount in India", "FY2028", s, x28, "million persons", "compounded", ass, src, "LOW")
@@ -363,7 +363,7 @@ def scenario_rows(df):
     ict25 = v("ict_services_exports_usd_wb", "2025") / 1e9
     g26 = {"conservative": (4, 7, 9), "base": (7, 10, 13), "optimistic": (10, 12.5, 15)}
     g27x = {"conservative": (0, 3, 6), "base": (5, 8, 11), "optimistic": (9, 12, 15)}
-    src6 = "World Bank WDI (A); RBI survey (A); NASSCOM (A/B); Gartner (A/B)"
+    src6 = "World Bank WDI (A); RBI survey (A); NASSCOM (B); Gartner (B)"
     for s in SCEN:
         x26 = ict25 * (1 + tri(*g26[s]) / 100)
         x27 = x26 * (1 + tri(*g27x[s]) / 100)
@@ -378,7 +378,7 @@ def scenario_rows(df):
     for s in SCEN:
         add("NASSCOM tech export revenue", "FY2027", s, nex26 * (1 + tri(*gx[s]) / 100), "USD bn", "FY26 x (1 + growth)",
             f"growth {gx[s][0]}-{gx[s][2]}% (mode {gx[s][1]}%): NASSCOM ~6% for FY27; Infosys 1-2% CC; Accenture 3-6%; UnearthInsight 2-4%",
-            "NASSCOM SR2026 via YourStory/Kotak Neo (B); company guidance (B/C)", "LOW")
+            "NASSCOM SR2026 via KNN India and Kotak Neo (B); company guidance (B/C)", "LOW")
 
     # 7. Fresher real salary ---------------------------------------------------------------
     defl = pd.read_csv(PROCESSED / "india_cpi_deflator.csv").set_index("year")
@@ -398,7 +398,7 @@ def scenario_rows(df):
                "The 2026 CPI level is itself an IMF-based estimate.")
         add("Mass-recruiter fresher CTC, nominal", "CY2027", s, nom27, "INR lakh per annum", "2026 anchor x (1 + nominal change)", ass, src7, "LOW")
         add("Mass-recruiter fresher CTC, real (2025 prices)", "CY2027", s, real27_2025, "INR lakh per annum (2025 prices)",
-            "nominal / CPI index", ass, src7, "LOW", "Infosys's 2010 CTC of 3.25 LPA = 7.57 LPA in 2025 prices")
+            "nominal / CPI index", ass, src7, "LOW", "TCS's 2008 pay of 3.1 LPA = 8.97 LPA in 2025 prices")
         add("Mass-recruiter fresher CTC, real change 2026->2027", "CY2027", s, real_chg, "% change", "nominal change deflated",
             ass, src7, "LOW")
     return pd.DataFrame(rows)

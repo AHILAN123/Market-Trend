@@ -47,7 +47,7 @@ Sources: [World Bank WDI GDP](https://api.worldbank.org/v2/country/IND/indicator
 - **Startup funding (Inc42):** $5.2bn (2014), $13.5bn (2017), $11bn (2018), $11.5bn (2020). Other trackers differ; see `research/notes/vc_startup_funding.md`.
 
 ## 3. Pay
-- TCS entry ~₹3.1 lakh (2008) ([People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362)); Infosys ~₹3.25 lakh (2010) (Careers360 snippet, C-grade).
+- TCS entry ~₹3.1 lakh (2008) ([People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362)); Infosys ₹3.25 lakh in October 2015, unchanged for two to three years ([Infosys filing](https://www.sec.gov/Archives/edgar/data/0001067491/000106749115000050/exv99w03.htm)).
 - Indian CPI rose **1.83x from 2010 to 2020** ([WDI](https://api.worldbank.org/v2/country/IND/indicator/FP.CPI.TOTL?format=json)). If nominal entry pay stayed in a ₹3.2–3.6 lakh band, real entry pay fell roughly **40–45% over the decade** (our arithmetic; no primary 2020 offer letter retrieved).
 
 ## 4. Supply and outcomes

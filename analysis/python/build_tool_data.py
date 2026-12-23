@@ -313,7 +313,7 @@ def build_pay() -> dict:
                 round((float(r["real_lpa_2025_prices"]) + float(r["real_lpa_2025_prices_high"])) / 2, 2),
                 "grade": r["source_grade"], "url": r["source_url"],
                 # Two Careers360 pages have been taken down since; say so in words a reader understands.
-                "org": re.sub(r" - via search snippet \(410 on fetch\)", " (page since removed)", r["source_org"]),
+                "org": r["source_org"],
                 "cpi_status": r["cpi_status"],
             })
     real.sort(key=lambda x: (x["year"], x["employer"]))
@@ -321,8 +321,8 @@ def build_pay() -> dict:
     context = [
         {"text": "Most freshers start at around ₹3–4.5 lakh. A small group at the top earns many times more.",
          "src": src("Our main report", None, FULL, "Pay is now bimodal: a mass mode around ₹3–4.5 lakh and a thin elite tail.")},
-        {"text": "At the big IT firms the first salary went from ₹3.2 lakh in 2010 to ₹3.36 lakh in 2025. After inflation, that is about 55% less.",
-         "src": src("Our calculation, with World Bank inflation data", None, NOTES_GRAD, "| ₹3.2 LPA (2010) → ₹3.36 LPA (2025), central | −55% |")},
+        {"text": "At TCS the first salary went from ₹3.1 lakh in 2008 to ₹3.36 lakh in 2026. After inflation, that is about 64% less.",
+         "src": src("Our calculation, with World Bank inflation data", None, NOTES_GRAD, "| TCS: ₹3.1 LPA (2008) → ₹3.36 LPA (2026) | −64% |")},
         {"text": "Only about 4.4% of engineering graduates aged 22–24 have a formal job that pays ₹6 lakh a year or more (2025, all branches, a small sample).",
          "src": src("Avanti Fellows, from the national job survey (PLFS) 2025", avanti_plfs, NOTES_GRAD, "Only 4.42% of the 22–24 cohort (range 3.6–4.4%) hold formal jobs at ₹6 LPA or more.", "B")},
         {"text": "Your college changes pay far more than it changes whether you get placed. Typical pay at the top 10 is about five times that at colleges ranked 151–200.",

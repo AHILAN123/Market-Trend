@@ -180,7 +180,7 @@ def shares(df):
         v = df[df["series_id"] == sid]["value_num"]
         if len(v):
             out.append(dict(table="NASSCOM FY26 revenue by segment (USD bn)", category=name, value=v.iloc[0],
-                            share_pct=v.iloc[0] / tot * 100, total=tot, source_grade="A (NASSCOM)"))
+                            share_pct=v.iloc[0] / tot * 100, total=tot, source_grade="B (NASSCOM)"))
     for fy in ("FY2024-25", "FY2025-26"):
         total = df[(df["series_id"] == "sw_exports_total") & (df["period"] == fy)]["value_num"]
         for sid, name in [("computer_services_exports", "Computer services"), ("ites_exports", "ITeS/BPO"),

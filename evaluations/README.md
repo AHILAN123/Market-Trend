@@ -23,12 +23,12 @@ These are our own scores, so be sceptical of them. The reason for each one is in
 
 | Grade | Meaning | Share of data points |
 |---|---|---|
-| A | Official: government data, regulators, company filings | 85% |
-| B | Research groups and industry bodies with a known method, or solid reporting of them | 10% |
-| C | Ordinary press, staffing firms, data aggregators | 5% |
-| D | Blogs and community posts. Never used alone for a main finding | 0% |
+| A | Official: government data, regulators, and companies' own filings and results | 81% |
+| B | Industry bodies, job portals, research firms and papers that publish their own counts or explain their method, or good newspapers reporting what a company or government said | 14% |
+| C | Recruitment firms' estimates, data aggregators, smaller news sites, press reports that don't say where a number comes from, one person's account | 5% |
+| D | Could not be checked: blogs, social posts, and figures seen only in a search result. Never used alone for a main finding | 0% |
 
-There are 16,230 data points from 998 sources. One catch: most grade A data is about the economy (GDP, prices, exports). The numbers about **fresher hiring** are mostly B and C, because nobody publishes an official count.
+There are 16,232 data points from 1,013 sources. One catch: most grade A data is about the economy (GDP, prices, exports). The numbers about **fresher hiring** are mostly B and C, because nobody publishes an official count.
 
 ![Source grades by topic](../visualizations/evals/source_grade_mix.png)
 

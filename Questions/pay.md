@@ -20,7 +20,7 @@ We can show the facts, not prove the reason. Starting pay at the big recruiters 
 
 ### Do TCS and Infosys still pay freshers the same as 10 years ago?
 
-Nearly: starting pay has been flat for 18 years, at about Rs 3.0-3.4 lakh now. After inflation, it is worth less than half of what it was in 2010.
+Nearly: starting pay has been flat for 18 years, at about Rs 3.0-3.4 lakh now. After inflation, it is worth less than half of what it was in 2008.
 
 > **Our view:** This is the quietest pay cut in Indian tech. Nobody announced it, and prices did the rest.
 

@@ -93,7 +93,7 @@ def test_readme_badges_tell_the_truth():
         "data points": f"{len(pd.read_csv(ROOT / 'data/processed/observations_long.csv', low_memory=False)):,}",
         "questions answered": str(len(pd.read_csv(ROOT / "Questions/questions.csv"))),
         "data up to": f"{pd.Timestamp(CUTOFF):%d %b %Y}"}
-    assert f"{registry['grade'].isin(['A', 'B']).sum()} of our {len(registry)} sources are graded A or B" in text
+    assert f"{registry['grade'].isin(['A', 'B']).sum()} of our {len(registry):,} sources are graded A or B" in text
     assert f"version      = {{{(ROOT / 'VERSION').read_text(encoding='utf-8').strip()}}}" in text
 
 

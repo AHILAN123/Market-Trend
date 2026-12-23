@@ -11,8 +11,8 @@ An open study of computer science jobs in India, from 2010 to 2027.
 [![python: 3.11+](https://img.shields.io/badge/python-3.11%2B-257de0?logo=python&logoColor=white)](pyproject.toml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AHILAN123/Market-Trend/blob/main/notebooks/start_here.ipynb)
 
-[![data points: 16,230](https://img.shields.io/badge/data_points-16%2C230-0b7a53)](dataset_release/)
-[![sources: 998](https://img.shields.io/badge/sources-998-0b7a53)](docs/SOURCES.md)
+[![data points: 16,232](https://img.shields.io/badge/data_points-16%2C232-0b7a53)](dataset_release/)
+[![sources: 1,013](https://img.shields.io/badge/sources-1%2C013-0b7a53)](docs/SOURCES.md)
 [![questions answered: 189](https://img.shields.io/badge/questions_answered-189-0b7a53)](Questions/)
 [![data up to: 22 Dec 2026](https://img.shields.io/badge/data_up_to-22_Dec_2026-0b7a53)](CHANGELOG.md)
 
@@ -36,7 +36,7 @@ The money went up. Jobs for new graduates went down. Starting pay has barely mov
 | **Here for the data** | [The open dataset](#the-open-dataset) |
 | **Not convinced** | [How far to trust this](evaluations/README.md), explained without jargon |
 
-*Based on 16,230 data points from 998 sources, current to 22 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
+*Based on 16,232 data points from 1,013 sources, current to 22 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
 
 **New to the words?** A *fresher* is a new graduate in a first job. A *lakh* is 100,000. *LPA* is lakhs of rupees a year. *FY26* runs from April 2025 to March 2026. A *GCC* is a global company's own office in India. *Net jobs* means people hired minus people who left.
 
@@ -52,7 +52,7 @@ Pick your type of college, your branch and the sectors you like. It shows where 
 
 In December 2026 we searched GitHub, Kaggle, Hugging Face and the wider web. We did not find another open dataset that follows fresher hiring, pay and graduate numbers in India year by year, with a source and a grade on every number. The closest is the education data from [Avanti Fellows](https://github.com/avantifellows/India-education-data), whose work we use and credit. [What else we found](research/notes/prior_art_and_existing_data.md).
 
-- **A grade on every number**, from A (official) to D (could not be checked). 717 of our 998 sources are graded A or B.
+- **A grade on every number**, from A (official) to D (could not be checked). 709 of our 1,013 sources are graded A or B.
 - **Jobs counted against graduates**, as in the picture at the top. Hiring numbers alone hide the crowding.
 - **All 23 IITs in one table**, from what each of them told Parliament about placements.
 - **189 questions people really ask online**, answered in a line or two. When nobody knows, we say so.
@@ -61,7 +61,7 @@ In December 2026 we searched GitHub, Kaggle, Hugging Face and the wider web. We 
 
 ## The story in four charts
 
-![Four charts: industry revenue is up, fresher hiring at the biggest firms is down, more computer engineers graduate, and starting pay buys less than half as much as in 2010](visualizations/summary/readme_dashboard.png)
+![Four charts: industry revenue is up, fresher hiring at the biggest firms is down, more computer engineers graduate, and starting pay buys less than half as much as in 2008](visualizations/summary/readme_dashboard.png)
 
 [A more detailed version, with the forecasts](visualizations/summary/detailed_dashboard.png).
 
@@ -73,7 +73,7 @@ In December 2026 we searched GitHub, Kaggle, Hugging Face and the wider web. We 
 | Net jobs added by the industry in the year | about 450,000 | about 135,000 | **−70%** | [NASSCOM, FY22](https://business-standard.com/article/companies/indian-it-crosses-200-bn-revenue-mark-hits-227-bn-in-fy22-nasscom-122021500828_1.html), [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) |
 | Freshers hired by TCS, Infosys, Wipro and HCLTech | 227,000 | 83,244 | **−63%** | [FY22](https://www.businesstoday.in/technology/story/the-top-4-tech-firms-hired-22-lakh-freshers-in-fy22-how-do-they-plan-to-tackle-attrition-332031-2022-05-02); FY26: [TCS](https://www.businesstoday.in/technology/story/tcs-sees-23000-drop-in-staff-hr-clarifies-reasons-behind-the-decline-525764-2026-04-15), [Infosys](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w05.htm), [HCLTech](https://informistmedia.com/EquityWire/48836/HCL-Tech-mgmt-says-hiring-of-freshers-in-FY27-to-be-similar-to-FY26), [Wipro](https://www.deccanherald.com/business/companies/ai-impact-wipros-campus-hiring-gradually-comes-down-in-4-years-3970729) |
 | Indian startup funding (calendar 2021 and 2025, Inc42) | $42bn | $11bn | **−74%**, back to its 2017–2020 level | [Inc42](https://inc42.com/features/indian-startup-funding-decline-8-yoy-to-11-bn-in-2025/) |
-| Starting pay at the big recruiters | ₹3.6 lakh (Infosys) | ₹3.0–3.4 lakh | Flat for 18 years, so worth **less than half of 2010** after inflation | [People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362), [World Bank prices](https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=IN) |
+| Starting pay at the big recruiters | ₹3.6 lakh (Infosys) | ₹3.0–3.4 lakh | Flat for 18 years, so worth **less than half of 2008** after inflation | [People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362), [World Bank prices](https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=IN) |
 | Computer engineering graduates a year | 2.17 lakh (2021-22) | 2.62 lakh (2023-24, latest official) | **+21%**, and rising fast | [AISHE, Ministry of Education](https://cdnbbsr.s3waas.gov.in/s392049debbe566ca5782a3045cf300a3c/uploads/2026/07/202607131602421770.pdf) |
 
 FY22 was a record year: the same four firms hired about 82,000 in FY21. Their counts cover all degrees, in India and abroad. NASSCOM changed how it counts the industry around FY25, so treat the 39% and 70% as approximate.
@@ -148,7 +148,7 @@ Fresher hiring has been cut three times: in 2009, in 2017–18 and from 2022. It
 
 ## The open dataset
 
-**15,574 published numbers about CS jobs in India and the world, in plain CSV files.** One row is one number, with its source, its date and its grade. Use it, change it and share it, even commercially, as long as you give credit ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+**15,576 published numbers about CS jobs in India and the world, in plain CSV files.** One row is one number, with its source, its date and its grade. Use it, change it and share it, even commercially, as long as you give credit ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 | Open this file | To find out |
 |---|---|

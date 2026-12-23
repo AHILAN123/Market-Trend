@@ -1048,6 +1048,17 @@
   "real": [
    {
     "year": 2007,
+    "employer": "Infosys",
+    "nominal": 2.7,
+    "nominal_range": null,
+    "real_2025": 8.47,
+    "grade": "B",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001067491/000106749107000012/exv99w06.htm",
+    "org": "Infosys (figure put by an analyst)",
+    "cpi_status": "observed (World Bank CPI, 2010=100)"
+   },
+   {
+    "year": 2007,
     "employer": "TCS",
     "nominal": 3.16,
     "nominal_range": null,
@@ -1063,7 +1074,7 @@
     "nominal": 2.8,
     "nominal_range": null,
     "real_2025": 8.1,
-    "grade": "B",
+    "grade": "C",
     "url": "https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362",
     "org": "People Matters (citing India Today)",
     "cpi_status": "observed (World Bank CPI, 2010=100)"
@@ -1074,20 +1085,20 @@
     "nominal": 3.1,
     "nominal_range": null,
     "real_2025": 8.97,
-    "grade": "B",
+    "grade": "C",
     "url": "https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362",
     "org": "People Matters (citing India Today)",
     "cpi_status": "observed (World Bank CPI, 2010=100)"
    },
    {
-    "year": 2010,
+    "year": 2015,
     "employer": "Infosys",
     "nominal": 3.25,
     "nominal_range": null,
-    "real_2025": 7.57,
-    "grade": "C",
-    "url": "https://engineering.careers360.com/articles/btech-graduates-in-wipro-infosys-tcs-earning-less-plumbers-electricians-brutal-reality",
-    "org": "Careers360 (page since removed)",
+    "real_2025": 5.16,
+    "grade": "A",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001067491/000106749115000050/exv99w03.htm",
+    "org": "Infosys",
     "cpi_status": "observed (World Bank CPI, 2010=100)"
    },
    {
@@ -1097,8 +1108,8 @@
     "nominal_range": null,
     "real_2025": 4.09,
     "grade": "C",
-    "url": "https://engineering.careers360.com/articles/btech-graduates-in-wipro-infosys-tcs-earning-less-plumbers-electricians-brutal-reality",
-    "org": "Careers360 (page since removed)",
+    "url": "https://analyticsindiamag.com/ai-features/behind-the-growing-and-huge-it-ceo-fresher-pay-gap",
+    "org": "Analytics India Magazine",
     "cpi_status": "observed (World Bank CPI, 2010=100)"
    },
    {
@@ -1139,7 +1150,7 @@
     }
    },
    {
-    "text": "At the big IT firms the first salary went from ₹3.2 lakh in 2010 to ₹3.36 lakh in 2025. After inflation, that is about 55% less.",
+    "text": "At TCS the first salary went from ₹3.1 lakh in 2008 to ₹3.36 lakh in 2026. After inflation, that is about 64% less.",
     "src": {
      "label": "Our calculation, with World Bank inflation data",
      "url": null,

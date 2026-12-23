@@ -284,7 +284,8 @@ Mass-recruiter fresher CTC has been nearly flat in nominal terms for about 18 ye
   | Scenario | Real change |
   |---|---|
   | ₹3.16 LPA (2007) → ₹3.36 LPA (2026) | −66% |
-  | ₹3.2 LPA (2010) → ₹3.36 LPA (2025), central | −55% |
+  | TCS: ₹3.1 LPA (2008) → ₹3.36 LPA (2026) | −64% |
+  | ₹3.2 LPA (2010, not confirmed) → ₹3.36 LPA (2025) | −55% |
   | ₹3.0 → ₹4.0 LPA (2010→2025), best case | −43% |
   | ₹3.6 → ₹3.5 LPA (2010→2025), worst case | −58% |
 

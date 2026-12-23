@@ -17,11 +17,11 @@ format, and marked how far each can be trusted.
 
 Trust grades: A is an official source or company filing, B a reputable secondary source, C a weaker one, D unverified.
 
-**What is inside** (`observations.csv`, 15,574 rows)
+**What is inside** (`observations.csv`, 15,576 rows)
 
 | Subject | Examples | Rows |
 |---|---|---:|
-| Freshers and IT companies | Fresher hiring, headcount, attrition and starting pay at TCS, Infosys, Wipro, HCLTech and others | 436 |
+| Freshers and IT companies | Fresher hiring, headcount, attrition and starting pay at TCS, Infosys, Wipro, HCLTech and others | 438 |
 | Big Tech, GCCs (India offices of global companies), startups and trading firms | Campus offers, pay, share of jobs open to freshers, layoffs at each company | 309 |
 | Students and colleges | Enrolment, graduates, campus placements, unemployment by age, internships, joining delays, exams, study abroad | 389 |
 | Placements at every IIT | How many students registered and how many were placed at each of the 23 IITs, by year, as they told Parliament | 451 |
@@ -35,9 +35,9 @@ Trust grades: A is an official source or company filing, B a reputable secondary
 | Software jobs in other countries | Pay, employment, visas and graduates in the US, UK, Germany and others | 754 |
 | India compared with other countries | Official jobs, education and growth statistics from the World Bank, the ILO, UNESCO and the Indian government | 11,053 |
 
-Most rows (11,053) are official statistics that compare India with other countries. The other 4,521 were
-collected for this study, and they are the part you won't easily find in one place elsewhere. 7,273 rows are about India.
-45 rows are from before 2010 and 87 are about years after 2026.
+Most rows (11,053) are official statistics that compare India with other countries. The other 4,523 were
+collected for this study, and they are the part you won't easily find in one place elsewhere. 7,275 rows are about India.
+46 rows are from before 2010 and 87 are about years after 2026.
 
 The other files are built from this one or written by us: yearly tables, 75 events
 and how they affected jobs, forecasts for 2027, 189 answered questions, and a list of places where sources disagree.
@@ -71,7 +71,7 @@ New to this? [USING_THIS_DATA.md](USING_THIS_DATA.md) has examples you can copy,
 
 An evidence-graded, reconciled dataset on how the global and Indian economy changed the job market for Indian
 computer-science undergraduates between 2010 and 2026, with scenario projections for 2027. It brings together
-15,574 sourced data points (IT industry revenue and headcount, fresher hiring, graduate supply, starting
+15,576 sourced data points (IT industry revenue and headcount, fresher hiring, graduate supply, starting
 salaries, macro and finance indicators, AI-and-jobs signals, international comparisons), annual panels built
 from them, an event-impact matrix, 2027 scenarios and forecast backtests.
 
@@ -81,7 +81,7 @@ Every row carries three provenance fields:
 - `source_grade` (A-D): how much to trust it;
 - `status` (observed, estimated or projected): what kind of number it is.
 
-The release has 22 CSV files and 20,616 rows in total.
+The release has 22 CSV files and 20,634 rows in total.
 
 Headline pattern in the data: the industry kept growing, but it stopped hiring at the bottom.
 NASSCOM industry revenue rose from about US$227bn (FY22) to US$315bn (FY26), while net hiring fell from about
@@ -121,16 +121,16 @@ side by side and records why they differ.
 
 | File | Rows | Size | Description |
 |---|---:|---:|---|
-| `observations.csv` | 15,574 | 10,271 KB | Every sourced data point in long format (one row per series x period), including ranges and non-numeric values. The master table. |
-| `india_it_employment_annual.csv` | 75 | 25 KB | Annual India IT / IT-BPM panel: NASSCOM revenue, headcount and net additions (original vs GCC-restated basis), GCC headcount, company headcounts from public disclosures, derived net additions. |
+| `observations.csv` | 15,576 | 10,268 KB | Every sourced data point in long format (one row per series x period), including ranges and non-numeric values. The master table. |
+| `india_it_employment_annual.csv` | 75 | 24 KB | Annual India IT / IT-BPM panel: NASSCOM revenue, headcount and net additions (original vs GCC-restated basis), GCC headcount, company headcounts from public disclosures, derived net additions. |
 | `fresher_hiring_estimates.csv` | 30 | 11 KB | All competing estimates of Indian IT fresher (entry-level) hiring, side by side, with estimator, scope and measure. The bottom-up company sum is a separate, explicitly partial row. |
 | `graduate_supply_annual.csv` | 117 | 55 KB | Engineering / CS graduate supply (AISHE, AICTE, NIRF, PLFS-based) by academic year and definition family. Families are never spliced. |
-| `fresher_salary_real.csv` | 8 | 4 KB | Mass-recruiter fresher CTC (nominal) deflated to 2010 and 2025 prices with the World Bank CPI. |
-| `macro_global_annual.csv` | 421 | 123 KB | Annual global macro-finance panel (policy rates, yields, oil, FX, VC funding, US labour) from FRED, IMF, ECB and cited sources. |
+| `fresher_salary_real.csv` | 9 | 4 KB | Mass-recruiter fresher CTC (nominal) deflated to 2010 and 2025 prices with the World Bank CPI. |
+| `macro_global_annual.csv` | 421 | 122 KB | Annual global macro-finance panel (policy rates, yields, oil, FX, VC funding, US labour) from FRED, IMF, ECB and cited sources. |
 | `macro_india_annual.csv` | 381 | 117 KB | Annual India macro panel (GDP, inflation, rates, trade, labour force) from World Bank, IMF, RBI, MoSPI. |
 | `event_impact_matrix.csv` | 75 | 55 KB | Global and Indian events / policies (2008-2027) with mechanism, affected sectors, evidence and confidence. |
 | `global_india_transmission_matrix.csv` | 34 | 24 KB | How each global event transmitted to Indian sectors, companies, policy and CS-graduate employment. |
-| `scenarios_2027.csv` | 67 | 59 KB | Conservative / base / optimistic 2027 scenarios with P5-P95 Monte Carlo intervals. Projections, not data. |
+| `scenarios_2027.csv` | 67 | 61 KB | Conservative / base / optimistic 2027 scenarios with P5-P95 Monte Carlo intervals. Projections, not data. |
 | `firm_fresher_forecast.csv` | 18 | 7 KB | Freshers hired by six large Indian IT firms: FY26 actual, joined so far in FY27, and FY27 scenarios, with the evidence for each range. |
 | `company_plans_vs_actual.csv` | 8 | 2 KB | Eight cases where a firm's fresher-hiring plan can be compared with how many actually joined. |
 | `cs_graduate_supply_forecast.csv` | 15 | 3 KB | Computer engineering enrolment and graduates (AISHE, 2012-13 to 2023-24) and projected graduates to 2026-27. |
@@ -139,8 +139,8 @@ side by side and records why they differ.
 | `questions_answered.csv` | 189 | 131 KB | Questions students asked online, each with a short answer, our own view, how sure we are and the evidence page. Our words, not data. |
 | `bets_2027.csv` | 8 | 3 KB | Eight dated predictions with the odds we give them, and empty columns to score them in 2027. Opinion, not evidence. |
 | `forecast_backtesting.csv` | 60 | 20 KB | Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models. |
-| `source_registry.csv` | 998 | 787 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
-| `data_dictionary.csv` | 2,223 | 1,420 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
+| `source_registry.csv` | 1,013 | 792 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
+| `data_dictionary.csv` | 2,223 | 1,418 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
 | `contradictory_evidence_register.csv` | 23 | 18 KB | Documented conflicts between sources (claim A vs claim B), why they differ, and how the project treats them. |
 | `excluded_series.csv` | 63 | 33 KB | Pointer rows for series NOT redistributed (licensing or verification), with reason, URL and how to obtain them. |
 
@@ -237,12 +237,12 @@ Every data table has `source_url`, `source_grade` and `status`. Full variable de
 
 | Grade | Meaning | Examples | Use |
 |---|---|---|---|
-| A | Primary official or audited source, transparent method | MoSPI/PLFS, RBI, IMF, World Bank, FRED, company filings | Main conclusions |
-| B | Reputable secondary source, or a primary industry body with a stated method | NASSCOM via major press, Business Standard, company statements reported by press | Main conclusions, with care |
-| C | Secondary report with unclear method, aggregator, or a single press relay | Staffing-firm surveys via press, aggregators, blogs citing filings | Supporting evidence, ranges |
-| D | Unverified, self-described illustrative, snippet-only or anecdotal | Unattributed figures, social posts, search snippets | Never used for major conclusions (`qa_flags` marks them) |
+| A | Official: government data, regulators, and companies' own filings and results | MoSPI/PLFS, RBI, IMF, World Bank, FRED, company filings | Main conclusions |
+| B | Industry bodies, job portals, research firms and papers that publish their own counts or explain their method, or good newspapers reporting what a company or government said | NASSCOM, Naukri JobSpeak, Business Standard | Main conclusions, with care |
+| C | Recruitment firms' estimates, data aggregators, smaller news sites, press reports that don't say where a number comes from, one person's account | Xpheno, TeamLease, Quess, StockAnalysis | Supporting evidence, ranges |
+| D | Could not be checked: blogs, social posts, and figures seen only in a search result. Never used alone for a main finding | Unattributed figures, social posts, search snippets | Never used for major conclusions (`qa_flags` marks them) |
 
-Grade mix in `observations.csv`: A 13,306, B 1,507, C 706, D 55.
+Grade mix in `observations.csv`: A 13,057, B 1,706, C 740, D 73.
 In tables without a single source per row, the grade is assigned as follows (documented in the `grade_basis`
 column):
 
@@ -265,7 +265,7 @@ column):
 
 The research cutoff is **2026-12-22**. No row dated after the cutoff is labelled `observed`. The pipeline
 reclassifies future-dated "observed" rows to `projected`, and this release is validated for it. Status counts in
-`observations.csv`: observed 13,460, estimated 1,781, projected
+`observations.csv`: observed 13,462, estimated 1,781, projected
 333.
 
 Period conventions:
@@ -324,10 +324,10 @@ Consult them before reusing a figure outside this compilation.
 
 Every row is tagged with an `access_class`. Counts in `observations.csv`:
 
-- `open_statistics` (12,828 rows): official and intergovernmental statistics (IMF,
+- `open_statistics` (12,825 rows): official and intergovernmental statistics (IMF,
   World Bank, FRED-hosted public series, RBI, MoSPI, PIB, Eurostat, NY Fed, BLS and others), reused with
   attribution under their terms.
-- `cited_public_source` (2,377 rows): individual figures quoted from public
+- `cited_public_source` (2,382 rows): individual figures quoted from public
   articles, reports and company statements, each with its link.
 - `restricted_platform_summary` (349 rows): figures that originate from
   scraped, paywalled or ToS-restricted platforms (for example Levels.fyi, Naukri JobSpeak, Indeed Hiring Lab

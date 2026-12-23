@@ -42,7 +42,6 @@ Notes: CAGR uses endpoints; where `contiguous` is False the span contains missin
 | India ICT services exports (WDI) | 2021-2025 | 13.8 | 8.98 | US CPI-U (CALC_US_CPI_INFL; 2026 partial-year) |  |
 | NASSCOM industry revenue (as first published) | FY2012-FY2024 | 8.07 | 5.37 | US CPI of CY(b-1) |  |
 | NASSCOM industry revenue (as first published) | FY2022-FY2024 | 5.76 | -0.267 | US CPI of CY(b-1) |  |
-| Mass-recruiter fresher CTC (Infosys 2010 -> TCS 2026) | 2010-2026 | 0.208 | -5.24 | India CPI (WB 2010=100); projected (WB 2025 index x IMF WEO Oct-2026 India inflation  | -57.8 |
 | Mass-recruiter fresher CTC (TCS 2008 -> TCS 2026) | 2008-2026 | 0.448 | -5.57 | India CPI (WB 2010=100); projected (WB 2025 index x IMF WEO Oct-2026 India inflation  | -64.3 |
 | Mass-recruiter fresher CTC (Infosys 2008 -> Infosys 2022) | 2008-2022 | 1.81 | -4.77 | India CPI (WB 2010=100); observed (World Bank CPI, 2010=100) | -49.6 |
 | India GDP (WDI) | 2010-2025 | 5.81 | 6.07 | real = chained WDI real growth (local currency); nominal in USD |  |
@@ -53,11 +52,11 @@ The fresher-salary rows compare two point anchors from different sources and gra
 
 | table | category | value | share_pct | total | source_grade |
 |---|---|---|---|---|---|
-| NASSCOM FY26 revenue by segment (USD bn) | IT services | 149 | 47.3 | 315 | A (NASSCOM) |
-| NASSCOM FY26 revenue by segment (USD bn) | BPM | 59 | 18.7 | 315 | A (NASSCOM) |
-| NASSCOM FY26 revenue by segment (USD bn) | ER&D | 63 | 20 | 315 | A (NASSCOM) |
-| NASSCOM FY26 revenue by segment (USD bn) | Software products | 23 | 7.3 | 315 | A (NASSCOM) |
-| NASSCOM FY26 revenue by segment (USD bn) | Hardware | 21 | 6.67 | 315 | A (NASSCOM) |
+| NASSCOM FY26 revenue by segment (USD bn) | IT services | 149 | 47.3 | 315 | B (NASSCOM) |
+| NASSCOM FY26 revenue by segment (USD bn) | BPM | 59 | 18.7 | 315 | B (NASSCOM) |
+| NASSCOM FY26 revenue by segment (USD bn) | ER&D | 63 | 20 | 315 | B (NASSCOM) |
+| NASSCOM FY26 revenue by segment (USD bn) | Software products | 23 | 7.3 | 315 | B (NASSCOM) |
+| NASSCOM FY26 revenue by segment (USD bn) | Hardware | 21 | 6.67 | 315 | B (NASSCOM) |
 | RBI software & ITeS exports survey FY2024-25 (USD bn) | Computer services | 138 | 67.5 | 205 | A (RBI survey) |
 | RBI software & ITeS exports survey FY2024-25 (USD bn) | ITeS/BPO | 66.6 | 32.5 | 205 | A (RBI survey) |
 | RBI software & ITeS exports survey FY2024-25 (USD bn) | Engineering services | 10.8 | 5.28 | 205 | A (RBI survey) |
