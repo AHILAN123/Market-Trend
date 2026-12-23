@@ -11,9 +11,9 @@ An open study of computer science jobs in India, from 2010 to 2027.
 [![python: 3.11+](https://img.shields.io/badge/python-3.11%2B-257de0?logo=python&logoColor=white)](pyproject.toml)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AHILAN123/Market-Trend/blob/main/notebooks/start_here.ipynb)
 
-[![data points: 16,232](https://img.shields.io/badge/data_points-16%2C232-0b7a53)](dataset_release/)
-[![sources: 1,013](https://img.shields.io/badge/sources-1%2C013-0b7a53)](docs/SOURCES.md)
-[![questions answered: 189](https://img.shields.io/badge/questions_answered-189-0b7a53)](Questions/)
+[![data points: 16,270](https://img.shields.io/badge/data_points-16%2C270-0b7a53)](dataset_release/)
+[![sources: 1,018](https://img.shields.io/badge/sources-1%2C018-0b7a53)](docs/SOURCES.md)
+[![questions answered: 191](https://img.shields.io/badge/questions_answered-191-0b7a53)](Questions/)
 [![data up to: 22 Dec 2026](https://img.shields.io/badge/data_up_to-22_Dec_2026-0b7a53)](CHANGELOG.md)
 
 [**Questions**](Questions/) &nbsp;|&nbsp; [**Student tool**](https://htmlpreview.github.io/?https://github.com/AHILAN123/Market-Trend/blob/main/tool/index.html) &nbsp;|&nbsp; [**5-minute version**](explanation.md) &nbsp;|&nbsp; [**2027 forecast**](#what-2027-could-look-like-forecast) &nbsp;|&nbsp; [**Open data**](#the-open-dataset) &nbsp;|&nbsp; [**License**](#license)
@@ -29,14 +29,14 @@ The money went up. Jobs for new graduates went down. Starting pay has barely mov
 
 | If you are | Start here |
 |---|---|
-| **A student or a parent** | [189 questions people ask online](Questions/), each with a short answer, or the [student tool](https://htmlpreview.github.io/?https://github.com/AHILAN123/Market-Trend/blob/main/tool/index.html) for options that fit your college and branch |
+| **A student or a parent** | [191 questions people ask online](Questions/), each with a short answer, or the [student tool](https://htmlpreview.github.io/?https://github.com/AHILAN123/Market-Trend/blob/main/tool/index.html) for options that fit your college and branch |
 | **In a hurry** | [The 5-minute version](explanation.md) |
 | **Here for the story** | [The blog post](blog.md), about 10 minutes |
 | **After an opinion** | [What we think](thinking.md), with eight dated predictions you can hold us to |
 | **Here for the data** | [The open dataset](#the-open-dataset) |
 | **Not convinced** | [How far to trust this](evaluations/README.md), explained without jargon |
 
-*Based on 16,232 data points from 1,013 sources, current to 22 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
+*Based on 16,270 data points from 1,018 sources, current to 22 December 2026. About 11,000 of those points are official statistics comparing India with other countries. Anything about 2027 is a forecast.*
 
 **New to the words?** A *fresher* is a new graduate in a first job. A *lakh* is 100,000. *LPA* is lakhs of rupees a year. *FY26* runs from April 2025 to March 2026. A *GCC* is a global company's own office in India. *Net jobs* means people hired minus people who left.
 
@@ -52,10 +52,10 @@ Pick your type of college, your branch and the sectors you like. It shows where 
 
 In December 2026 we searched GitHub, Kaggle, Hugging Face and the wider web. We did not find another open dataset that follows fresher hiring, pay and graduate numbers in India year by year, with a source and a grade on every number. The closest is the education data from [Avanti Fellows](https://github.com/avantifellows/India-education-data), whose work we use and credit. [What else we found](research/notes/prior_art_and_existing_data.md).
 
-- **A grade on every number**, from A (official) to D (could not be checked). 709 of our 1,013 sources are graded A or B.
+- **A grade on every number**, from A (official) to D (could not be checked). 712 of our 1,018 sources are graded A or B.
 - **Jobs counted against graduates**, as in the picture at the top. Hiring numbers alone hide the crowding.
 - **All 23 IITs in one table**, from what each of them told Parliament about placements.
-- **189 questions people really ask online**, answered in a line or two. When nobody knows, we say so.
+- **191 questions people really ask online**, answered in a line or two. When nobody knows, we say so.
 - **Predictions you can check.** [Eight of them, with odds](thinking.md#9-our-bets-for-2027), written down before the results.
 - **The awkward parts left in:** 23 conflicts between sources, forecasters who disagree with us, and [our own mistakes](logs/trace.md).
 
@@ -69,8 +69,8 @@ In December 2026 we searched GitHub, Kaggle, Hugging Face and the wider web. We 
 
 | | At the peak (FY22) | Latest (FY26) | Change | Source |
 |---|---|---|---|---|
-| Indian tech industry revenue | $227bn | $315bn | **+39%** | [NASSCOM, FY22](https://business-standard.com/article/companies/indian-it-crosses-200-bn-revenue-mark-hits-227-bn-in-fy22-nasscom-122021500828_1.html), [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) |
-| Net jobs added by the industry in the year | about 450,000 | about 135,000 | **−70%** | [NASSCOM, FY22](https://business-standard.com/article/companies/indian-it-crosses-200-bn-revenue-mark-hits-227-bn-in-fy22-nasscom-122021500828_1.html), [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) |
+| Indian tech industry revenue | $227bn | $315bn | **+39%** | [NASSCOM, FY22](https://nasscom.in/sites/default/files/media_pdf/India-set-for-the-rising-techade-as-industry-revenues-soars-past-dollar-200-billion.pdf), [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) |
+| Net jobs added by the industry in the year | about 450,000 | about 135,000 | **−70%** | [NASSCOM, FY22](https://nasscom.in/sites/default/files/media_pdf/India-set-for-the-rising-techade-as-industry-revenues-soars-past-dollar-200-billion.pdf), [NASSCOM](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf) |
 | Freshers hired by TCS, Infosys, Wipro and HCLTech | 227,000 | 83,244 | **−63%** | [FY22](https://www.businesstoday.in/technology/story/the-top-4-tech-firms-hired-22-lakh-freshers-in-fy22-how-do-they-plan-to-tackle-attrition-332031-2022-05-02); FY26: [TCS](https://www.businesstoday.in/technology/story/tcs-sees-23000-drop-in-staff-hr-clarifies-reasons-behind-the-decline-525764-2026-04-15), [Infosys](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w05.htm), [HCLTech](https://informistmedia.com/EquityWire/48836/HCL-Tech-mgmt-says-hiring-of-freshers-in-FY27-to-be-similar-to-FY26), [Wipro](https://www.deccanherald.com/business/companies/ai-impact-wipros-campus-hiring-gradually-comes-down-in-4-years-3970729) |
 | Indian startup funding (calendar 2021 and 2025, Inc42) | $42bn | $11bn | **−74%**, back to its 2017–2020 level | [Inc42](https://inc42.com/features/indian-startup-funding-decline-8-yoy-to-11-bn-in-2025/) |
 | Starting pay at the big recruiters | ₹3.6 lakh (Infosys) | ₹3.0–3.4 lakh | Flat for 18 years, so worth **less than half of 2008** after inflation | [People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362), [World Bank prices](https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=IN) |
@@ -107,6 +107,16 @@ Even the IITs feel it. About 5,000 of their students who signed up for placement
 The best evidence with Indian data is a World Bank study of 28 million job ads. After ChatGPT came out, entry-level ads for work AI can do a lot of, such as software development, grew 21% more slowly than ads for work it barely touches, such as an electrician's. Senior roles saw no change ([World Bank](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf)).
 
 **That is the order of events, not proof of cause.** India's fall in fresher hiring began before companies used AI widely. Even in the US, software job ads were already down 36% from their peak when ChatGPT came out ([Indeed](https://github.com/hiring-lab/job_postings_tracker)). Job ads are not hires, and nobody has measured hires. Nor can the data blame US interest rates: across nine years they barely move with Indian startup funding (correlation −0.20, [calculated](analysis/outputs/econometrics_summary.md) from Inc42 and US Federal Reserve data).
+
+## Does your GitHub get you hired?
+
+We sampled public GitHub accounts in India and kept group totals only, no names. In 2026, **72% of those who call themselves software engineers had any visible activity, against 51% of students**. That is a link, not proof that GitHub got anyone a job.
+
+A busy graph also says less than it did. AI agents start over 40% of pull requests, up from 17% in March 2026 ([GitHub](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/)). Beginners use AI the most, but only experienced programmers got more productive ([Utrecht University](https://www.uu.nl/en/news/productivity-of-ai-use-in-software-coding-not-equal-among-users)).
+
+![GitHub activity of students and software engineers in India](visualizations/india/github_activity.png)
+
+[Method, limits and the other studies](research/notes/github_and_hiring.md).
 
 ## What 2027 could look like (forecast)
 
@@ -148,7 +158,7 @@ Fresher hiring has been cut three times: in 2009, in 2017–18 and from 2022. It
 
 ## The open dataset
 
-**15,576 published numbers about CS jobs in India and the world, in plain CSV files.** One row is one number, with its source, its date and its grade. Use it, change it and share it, even commercially, as long as you give credit ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
+**15,614 published numbers about CS jobs in India and the world, in plain CSV files.** One row is one number, with its source, its date and its grade. Use it, change it and share it, even commercially, as long as you give credit ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 | Open this file | To find out |
 |---|---|
@@ -157,7 +167,7 @@ Fresher hiring has been cut three times: in 2009, in 2017–18 and from 2022. It
 | [graduate_supply_annual.csv](dataset_release/graduate_supply_annual.csv) | How many students enrol and graduate |
 | [iit_placements.csv](dataset_release/iit_placements.csv) | How many students each of the 23 IITs placed, year by year |
 | [scenarios_2027.csv](dataset_release/scenarios_2027.csv), [firm_fresher_forecast.csv](dataset_release/firm_fresher_forecast.csv) | Our 2027 forecast, sector by sector and firm by firm |
-| [questions_answered.csv](dataset_release/questions_answered.csv) | The 189 questions and answers, ready to reuse |
+| [questions_answered.csv](dataset_release/questions_answered.csv) | The 191 questions and answers, ready to reuse |
 | [observations.csv](dataset_release/observations.csv) | Everything, one number per row |
 | [source_registry.csv](dataset_release/source_registry.csv) | Every source and its grade |
 
@@ -194,14 +204,14 @@ No coding needed: every file opens in Excel or Google Sheets. See [what each fil
 
 | Folder | Contents |
 |---|---|
-| [Questions/](Questions/) | 189 real questions in 19 topics, short answers, and links to where each was asked |
+| [Questions/](Questions/) | 191 real questions in 19 topics, short answers, and links to where each was asked |
 | [dataset_release/](dataset_release/) | The open dataset |
 | [notebooks/](notebooks/start_here.ipynb) | A notebook to try the data in your browser |
 | [tool/](tool/) | The student tool, one page that also works offline |
 | [reports/](reports/) | [One-page summary](reports/executive_synthesis.md), [full report](reports/full_report_2010_2027.md), history, present, 2027 forecast, global context |
 | [sectors/](sectors/README.md) | One page for each of 21 sectors |
 | [evaluations/](evaluations/README.md) | Quality scores, forecast tests, conflicts, limitations |
-| [visualizations/](visualizations/) | 45 charts as PNG and SVG |
+| [visualizations/](visualizations/) | 46 charts as PNG and SVG |
 | [research/](research/) | Detailed research notes and the list of sources |
 | [data/](data/), [analysis/](analysis/) | Raw data and the code that builds everything |
 | [docs/](docs/) | [Events and breaks](docs/TIMELINE_AND_BREAKS.md), [credible sources used](docs/SOURCES.md), [answers to the 50 research questions](docs/COVERAGE_50_QUESTIONS.md), original brief, package guide |

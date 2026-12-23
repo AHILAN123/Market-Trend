@@ -1,6 +1,6 @@
 # Skills, CVs and interviews
 
-What job ads ask for, and how hiring filters work. 12 questions.
+What job ads ask for, and how hiring filters work. 13 questions.
 
 [All topics](README.md) | Before: [Choosing a role](choosing-a-role.md) | Next: [College and tier](college-and-tier.md)
 
@@ -125,6 +125,16 @@ At some firms, yes. Mphasis has done no campus hiring of engineering graduates f
 > **Our view:** Go for the people as much as the prize. A team-mate who gets hired first can refer you.
 
 <sub>How sure: low | Data: [firms it services notes](../research/notes/firms_it_services.md) | Asked on: [Quora](https://www.quora.com/How-can-I-get-a-job-into-US-tech-companies-through-competitive-programming-or-hackathons)</sub>
+
+<a id="q190"></a>
+
+### What do recruiters look for in a GitHub profile?
+
+Nobody has measured it well for freshers in India. In our small sample, 72% of Indian accounts that say software engineer showed any activity in 2026, against 51% of student ones. That is a link, not a cause.
+
+> **Our view:** Pin two or three projects that run and that you can explain line by line. Forget the green squares.
+
+<sub>How sure: low | Data: [github and hiring notes](../research/notes/github_and_hiring.md) | Asked on: [Hacker News](https://news.ycombinator.com/item?id=19413348)</sub>
 
 ---
 

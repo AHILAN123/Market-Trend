@@ -1,6 +1,6 @@
 # Where the numbers come from
 
-The project uses 1,013 sources. Each has a grade: **A** official: government data, regulators, and companies' own filings and results (259); **B** industry bodies, job portals, research firms and papers that publish their own counts or explain their method, or good newspapers reporting what a company or government said (450); **C** recruitment firms' estimates, data aggregators, smaller news sites, press reports that don't say where a number comes from, one person's account (274); **D** could not be checked: blogs, social posts, and figures seen only in a search result. Never used alone for a main finding (30).
+The project uses 1,018 sources. Each has a grade: **A** official: government data, regulators, and companies' own filings and results (259); **B** industry bodies, job portals, research firms and papers that publish their own counts or explain their method, or good newspapers reporting what a company or government said (453); **C** recruitment firms' estimates, data aggregators, smaller news sites, press reports that don't say where a number comes from, one person's account (276); **D** could not be checked: blogs, social posts, and figures seen only in a search result. Never used alone for a main finding (30).
 
 The most credible ones are listed here. The complete list, with links, is in [source_registry.csv](../research/source_registry/source_registry.csv).
 

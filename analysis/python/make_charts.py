@@ -1355,6 +1355,27 @@ def ch_ai_by_experience(df):
            "28 million job ads from South Asia, most of them Indian, 2022-2025. Dot = estimate, line = 95% range; hollow dot = could be zero. These are ads, not people hired.", "")
 
 
+def ch_github(df):
+    """Our own sample: visible GitHub activity of students and software engineers in India, 2026."""
+    fig, axs = plt.subplots(1, 2, figsize=(8.5, 3.2), sharey=True)
+    for ax, key, title in zip(axs, ("active", "100plus"), ("Any visible activity", "100 or more contributions")):
+        for i, (g, lab) in enumerate((("student", "Students"), ("engineer", "Software engineers"))):
+            r = df[(df["series_id"] == f"gh_{g}_{key}") & (df["period"] == "2026-01 to 2026-11")].iloc[0]
+            lo, hi = map(float, r["notes"].split("range ")[1].split(";")[0].split("-"))
+            ax.barh(i, r["value_num"], 0.5, color=S[i])
+            ax.plot([lo, hi], [i, i], color=INK, lw=1.4)
+            ax.text(hi + 2, i, f"{int(r['value_num'] + 0.5)}%", va="center", fontsize=10, fontweight="bold")
+        ax.set_title(title, loc="left", fontsize=9.5)
+        ax.set_xlim(0, 100)
+        ax.set_xlabel("Percent of accounts")
+        ax.grid(axis="y", visible=False)
+    axs[0].set_yticks([0, 1], ["Say they are\nstudents", "Say they are\nsoftware engineers"])
+    axs[0].invert_yaxis()
+    finish(fig, "india", "github_activity", "GitHub activity of Indian accounts, January to November 2026",
+           "Our random sample of public accounts opened in 2021-2023 (C): 93 students, 148 software engineers.",
+           "Thin lines show the 95% range. People describe themselves, and private work is hidden. This does not show that GitHub got anyone a job.", "")
+
+
 def ch_jobs_per_100(df):
     """Freshers hired by the four biggest Indian IT firms for every 100 new computer engineering graduates."""
     val = lambda sid, per: df[(df["series_id"] == sid) & (df["period"] == per) & df["value_num"].notna()]["value_num"].iloc[0]
@@ -1433,7 +1454,7 @@ def main():
               lambda d: ch_sector_chances(), lambda d: ch_event_timeline(), lambda d: ch_before_after(), ch_fans,
               lambda d: ch_overview(), lambda d: ch_eval_scorecard(), lambda d: ch_eval_grades(), lambda d: ch_eval_backtest(),
               lambda d: ch_eval_confidence(), ch_top_firms, lambda d: ch_plans(), ch_campus, ch_layoff_patterns, ch_vc_deals, lambda d: ch_supply_wave(), ch_india_world, ch_iit_placements,
-              ch_ai_by_experience, ch_jobs_per_100, ch_breaks, ch_dashboard, ch_dashboard_detailed]
+              ch_ai_by_experience, ch_github, ch_jobs_per_100, ch_breaks, ch_dashboard, ch_dashboard_detailed]
     for fn in charts:
         try:
             fn(df)

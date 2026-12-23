@@ -42,6 +42,7 @@ TOPIC = {
     "firms_it_services.csv": "Companies: IT services",
     "firms_bigtech_gcc.csv": "Companies: Big Tech and GCCs",
     "firms_startups_quant_consulting.csv": "Companies: startups, trading firms and consulting",
+    "github_and_hiring_2026.csv": "GitHub activity, AI and hiring, December 2026",
     "media_sweep_2026.csv": "News sweep, July to December 2026",
     "student_impact.csv": "Students: internships, waiting, debt and alternatives",
     "ai_and_india_jobs.csv": "AI and Indian entry-level jobs",

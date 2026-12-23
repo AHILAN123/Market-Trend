@@ -1,6 +1,6 @@
 # AI and jobs
 
-What AI has done to jobs so far, and what nobody knows yet. 11 questions.
+What AI has done to jobs so far, and what nobody knows yet. 12 questions.
 
 [All topics](README.md) | Before: [Is CS worth it](is-cs-worth-it.md) | Next: [First job](first-job.md)
 
@@ -115,6 +115,16 @@ Some of it. Ads for the office jobs most exposed to AI fell about 20% in a World
 > **Our view:** Real for tasks, early for jobs, and loud in headlines. Watch entry-level job ads, not speeches.
 
 <sub>How sure: moderate | Data: [December 2026 research notes](../research/notes/refresh_dec_2026.md) | Asked on: [Quora](https://www.quora.com/Why-is-there-so-much-hype-in-Indian-IT-industry-about-new-technologies-taking-away-jobs-How-much-of-it-is-on-the-Ground-reality)</sub>
+
+<a id="q191"></a>
+
+### Does a busy GitHub still mean anything now that AI writes code?
+
+Less than before. AI agents started over 40% of GitHub pull requests in September 2026, up from 17% in March. Less experienced programmers use AI the most, but only experienced ones got more productive.
+
+> **Our view:** Use AI, then make sure you can explain and fix what it wrote. An interviewer will ask you to.
+
+<sub>How sure: moderate | Data: [github and hiring notes](../research/notes/github_and_hiring.md) | Asked on: [Blind](https://www.teamblind.com/post/do-faang-recruiters-look-at-your-github-personal-website-eqtvthlb)</sub>
 
 ---
 

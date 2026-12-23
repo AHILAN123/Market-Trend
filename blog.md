@@ -20,7 +20,7 @@ I wanted to know where they went, with numbers and not vibes. This is what I fou
 
 > **In a hurry? Go straight to what you need:**
 >
-> - Got a question, like "is 3.5 LPA okay?" or "will AI replace freshers?" **[Go here: 189 questions people actually asked](Questions/README.md)**, mostly on Quora, each with a 1-2 line answer.
+> - Got a question, like "is 3.5 LPA okay?" or "will AI replace freshers?" **[Go here: 191 questions people actually asked](Questions/README.md)**, mostly on Quora, each with a 1-2 line answer.
 > - Want the whole thing in 5 minutes? **[Read the simple version](explanation.md)**.
 > - Don't believe me? Good. **[See how far you can trust this](evaluations/README.md)**.
 
@@ -134,6 +134,12 @@ Fresher hiring started falling in 2022-23, before companies were using AI widely
 
 For India, the World Bank went through 28 million job ads, mostly Indian [20]. After ChatGPT came out, entry-level ads for work AI can do a lot of, like software development, grew **21% slower** than ads for work it barely touches, like an electrician's. Senior roles didn't change. But those are ads, not hires, so anyone who tells you exactly how many jobs AI took here is guessing.
 
+## And is a green GitHub worth it?
+
+I checked. I took a random sample of public GitHub accounts from India (only totals, no names). In 2026, **72% of the people who call themselves software engineers had some activity. For students it was 51%** [22].
+
+So there's a gap, but more than a quarter of the engineers show nothing at all. And a full graph means less now, because AI agents start over 40% of the pull requests on GitHub [23]. Two projects you can actually explain will do more for you than a wall of green squares.
+
 ## Where freshers can still get in
 
 | Sector | Chances for a fresher | The catch |
@@ -190,7 +196,7 @@ Most of us are not getting the crore offer. Most of us are in the middle, with f
 
 **When will mass hiring come back?** Not soon, on my forecast. Even the good case for FY27 is 92,000 at six firms. In FY22, just four of them hired 2.27 lakh.
 
-**[The other 184, with sources, are here](Questions/README.md)**. Where the data has no answer, it says so.
+**[The other 186, with sources, are here](Questions/README.md)**. Where the data has no answer, it says so.
 
 # Part 5: Can you trust this?
 
@@ -239,7 +245,7 @@ It's all open: **[github.com/AHILAN123/Market-Trend](https://github.com/AHILAN12
 | # | What | Source |
 |---|---|---|
 | 1 | Freshers hired, firm by firm | [FY22](https://www.businesstoday.in/technology/story/the-top-4-tech-firms-hired-22-lakh-freshers-in-fy22-how-do-they-plan-to-tackle-attrition-332031-2022-05-02); FY26: [TCS](https://www.businesstoday.in/technology/story/tcs-sees-23000-drop-in-staff-hr-clarifies-reasons-behind-the-decline-525764-2026-04-15), [Infosys](https://www.sec.gov/Archives/edgar/data/1067491/000106749126000018/exv99w05.htm), [HCLTech](https://informistmedia.com/EquityWire/48836/HCL-Tech-mgmt-says-hiring-of-freshers-in-FY27-to-be-similar-to-FY26), [Wipro](https://www.deccanherald.com/business/companies/ai-impact-wipros-campus-hiring-gradually-comes-down-in-4-years-3970729) |
-| 2 | Industry revenue and net hiring | [NASSCOM 2026](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf), [Business Standard 2022](https://business-standard.com/article/companies/indian-it-crosses-200-bn-revenue-mark-hits-227-bn-in-fy22-nasscom-122021500828_1.html) |
+| 2 | Industry revenue and net hiring | [NASSCOM 2026](https://d3r3sr3o54kk15.cloudfront.net/s3fs-public/media_pdf/India%E2%80%99s%20tech%20industry%20continues%20to%20redefine%20AI-led%20transformation%2C%20efficiency%20and%20skilling--%20Nasscom%20Annual%20Strategic%20Review%202026.pdf), [Business Standard 2022](https://nasscom.in/sites/default/files/media_pdf/India-set-for-the-rising-techade-as-industry-revenues-soars-past-dollar-200-billion.pdf) |
 | 3 | Starting pay, 2008 and 2026 | [People Matters](https://www.peoplematters.in/news/recruiting-and-onboarding/tcs-and-infosys-still-offer-rs-3-31-lakh-to-freshers-as-entry-level-it-salaries-remain-stuck-48362); inflation from the [World Bank](https://data.worldbank.org/indicator/FP.CPI.TOTL?locations=IN) |
 | 4 | Earlier hiring cuts | [Business Standard, 2009](https://www.business-standard.com/article/companies/satyam-defers-joining-dates-of-9-000-freshers-109032400199_1.html), [The Wire, 2018](https://thewire.in/economy/employee-addition-by-indian-information-technologys-big-4-drops-over-76) |
 | 5 | Startup funding | [Inc42](https://inc42.com/features/indian-startup-funding-decline-8-yoy-to-11-bn-in-2025/) |
@@ -259,4 +265,6 @@ It's all open: **[github.com/AHILAN123/Market-Trend](https://github.com/AHILAN12
 | 19 | Canadian study permits | [Tribune](https://www.tribuneindia.com/news/diaspora/indian-students-see-50-per-cent-drop-in-canadian-study-permits-in-2025/) |
 | 20 | AI and job ads in South Asia, mostly India | [World Bank, October 2025](https://documents1.worldbank.org/curated/en/099520310212533663/pdf/IDU-1bf9cfe2-ce51-4c62-b46e-613807362ae4.pdf) |
 | 21 | US software job ads, month by month | [Indeed Hiring Lab](https://github.com/hiring-lab/job_postings_tracker) |
+| 22 | GitHub activity in India | [My sample, with method and limits](research/notes/github_and_hiring.md) |
+| 23 | AI agents on GitHub | [GitHub Octoverse 2026](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/) |
 | | Everything else | [Full source list](research/source_registry/source_registry.csv), [credible sources by topic](docs/SOURCES.md) |

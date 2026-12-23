@@ -1,12 +1,12 @@
 # Questions people ask about CS jobs in India
 
-189 real questions from Quora, Hacker News, Blind, Grapevine and other public sites. Each one has a short answer from the data in this repo (up to 22 December 2026) and one line of our own opinion.
+191 real questions from Quora, Hacker News, Blind, Grapevine and other public sites. Each one has a short answer from the data in this repo (up to 22 December 2026) and one line of our own opinion.
 
 **How to read an answer**
 
 - The answer comes from data, and links to the file it came from.
 - "Our view" is opinion. You can disagree with it.
-- "How sure" is about the evidence: high (13 answers), moderate (95), low (69, a small or one-sided source), or no data (12). When we don't know, we say so.
+- "How sure" is about the evidence: high (13 answers), moderate (96), low (70, a small or one-sided source), or no data (12). When we don't know, we say so.
 - Numbers describe groups of people. They can't tell you what will happen to you.
 
 New words: a *lakh* is 100,000. *LPA* is lakhs of rupees a year. *Fresher* means a new graduate. *GCC* means a global company's own office in India. *FY26* is April 2025 to March 2026.
@@ -74,7 +74,7 @@ Click a topic to see its questions.
 
 </details>
 
-<details><summary><b>AI and jobs</b> (11). What AI has done to jobs so far, and what nobody knows yet.</summary>
+<details><summary><b>AI and jobs</b> (12). What AI has done to jobs so far, and what nobody knows yet.</summary>
 
 - [Will AI replace software engineers?](ai-and-jobs.md#q012)
 - [Will AI replace IT jobs in India by 2030? What should freshers learn to stay safe?](ai-and-jobs.md#q013)
@@ -87,6 +87,7 @@ Click a topic to see its questions.
 - [Is TCS replacing freshers with AI agents?](ai-and-jobs.md#q136)
 - [What good are 135,000 new tech jobs if 300,000 are disappearing?](ai-and-jobs.md#q137)
 - [How much of the talk about AI taking Indian IT jobs is real?](ai-and-jobs.md#q138)
+- [Does a busy GitHub still mean anything now that AI writes code?](ai-and-jobs.md#q191)
 
 [Read them all on one page](ai-and-jobs.md)
 
@@ -142,7 +143,7 @@ Click a topic to see its questions.
 
 </details>
 
-<details><summary><b>Skills, CVs and interviews</b> (12). What job ads ask for, and how hiring filters work.</summary>
+<details><summary><b>Skills, CVs and interviews</b> (13). What job ads ask for, and how hiring filters work.</summary>
 
 - [Which skills should a fresher focus on for an IT job?](skills-cvs-and-interviews.md#q084)
 - [Is DSA necessary to get a job as a fresher?](skills-cvs-and-interviews.md#q085)
@@ -156,6 +157,7 @@ Click a topic to see its questions.
 - [How much does English matter in campus interviews at TCS, Infosys and Wipro?](skills-cvs-and-interviews.md#q148)
 - [Will a cloud or DevOps certificate get me a job without experience?](skills-cvs-and-interviews.md#q149)
 - [Can hackathons or competitive programming get me hired?](skills-cvs-and-interviews.md#q150)
+- [What do recruiters look for in a GitHub profile?](skills-cvs-and-interviews.md#q190)
 
 [Read them all on one page](skills-cvs-and-interviews.md)
 
@@ -379,5 +381,5 @@ Click a topic to see its questions.
 
 ## About this list
 
-- Most links (247 of 334) are to Quora. We collected question titles, not the replies, and some threads are years old. This is not every question on the internet. [How we collected them](how_collected.md).
+- Most links (247 of 336) are to Quora. We collected question titles, not the replies, and some threads are years old. This is not every question on the internet. [How we collected them](how_collected.md).
 - The raw list is [questions.csv](questions.csv). To add or fix one, change a row and run `python analysis/python/build_questions.py`, or open an issue. See [CONTRIBUTING](../CONTRIBUTING.md).

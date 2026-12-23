@@ -17,7 +17,7 @@ format, and marked how far each can be trusted.
 
 Trust grades: A is an official source or company filing, B a reputable secondary source, C a weaker one, D unverified.
 
-**What is inside** (`observations.csv`, 15,576 rows)
+**What is inside** (`observations.csv`, 15,614 rows)
 
 | Subject | Examples | Rows |
 |---|---|---:|
@@ -28,6 +28,7 @@ Trust grades: A is an official source or company filing, B a reputable secondary
 | Company rules and pay tracks | Minimum marks, backlog and gap rules, TCS pay by track, pay rises, bench and notice periods, bonds | 35 |
 | What job ads ask for | Share of ads open to freshers, applicants per ad, skills named, remote jobs | 40 |
 | AI and jobs | AI use at work, exposure of jobs, measured effects on junior hiring and on Indian job ads | 182 |
+| GitHub, AI and hiring | Visible GitHub activity of students and engineers in India (group totals), AI-written code, AI skills on LinkedIn | 38 |
 | Other industries in India | Chips, cars, telecom, health, e-commerce, data centres, space, government | 286 |
 | Startup funding and layoffs | Yearly funding by stage, unicorns, layoffs in India and worldwide | 310 |
 | Latest news and 2027 plans | Figures reported from July to December 2026, hiring plans, other people's forecasts | 246 |
@@ -35,12 +36,12 @@ Trust grades: A is an official source or company filing, B a reputable secondary
 | Software jobs in other countries | Pay, employment, visas and graduates in the US, UK, Germany and others | 754 |
 | India compared with other countries | Official jobs, education and growth statistics from the World Bank, the ILO, UNESCO and the Indian government | 11,053 |
 
-Most rows (11,053) are official statistics that compare India with other countries. The other 4,523 were
-collected for this study, and they are the part you won't easily find in one place elsewhere. 7,275 rows are about India.
+Most rows (11,053) are official statistics that compare India with other countries. The other 4,561 were
+collected for this study, and they are the part you won't easily find in one place elsewhere. 7,305 rows are about India.
 46 rows are from before 2010 and 87 are about years after 2026.
 
 The other files are built from this one or written by us: yearly tables, 75 events
-and how they affected jobs, forecasts for 2027, 189 answered questions, and a list of places where sources disagree.
+and how they affected jobs, forecasts for 2027, 191 answered questions, and a list of places where sources disagree.
 
 **What is not inside**
 
@@ -71,7 +72,7 @@ New to this? [USING_THIS_DATA.md](USING_THIS_DATA.md) has examples you can copy,
 
 An evidence-graded, reconciled dataset on how the global and Indian economy changed the job market for Indian
 computer-science undergraduates between 2010 and 2026, with scenario projections for 2027. It brings together
-15,576 sourced data points (IT industry revenue and headcount, fresher hiring, graduate supply, starting
+15,614 sourced data points (IT industry revenue and headcount, fresher hiring, graduate supply, starting
 salaries, macro and finance indicators, AI-and-jobs signals, international comparisons), annual panels built
 from them, an event-impact matrix, 2027 scenarios and forecast backtests.
 
@@ -81,7 +82,7 @@ Every row carries three provenance fields:
 - `source_grade` (A-D): how much to trust it;
 - `status` (observed, estimated or projected): what kind of number it is.
 
-The release has 22 CSV files and 20,634 rows in total.
+The release has 22 CSV files and 20,693 rows in total.
 
 Headline pattern in the data: the industry kept growing, but it stopped hiring at the bottom.
 NASSCOM industry revenue rose from about US$227bn (FY22) to US$315bn (FY26), while net hiring fell from about
@@ -121,7 +122,7 @@ side by side and records why they differ.
 
 | File | Rows | Size | Description |
 |---|---:|---:|---|
-| `observations.csv` | 15,576 | 10,268 KB | Every sourced data point in long format (one row per series x period), including ranges and non-numeric values. The master table. |
+| `observations.csv` | 15,614 | 10,289 KB | Every sourced data point in long format (one row per series x period), including ranges and non-numeric values. The master table. |
 | `india_it_employment_annual.csv` | 75 | 24 KB | Annual India IT / IT-BPM panel: NASSCOM revenue, headcount and net additions (original vs GCC-restated basis), GCC headcount, company headcounts from public disclosures, derived net additions. |
 | `fresher_hiring_estimates.csv` | 30 | 11 KB | All competing estimates of Indian IT fresher (entry-level) hiring, side by side, with estimator, scope and measure. The bottom-up company sum is a separate, explicitly partial row. |
 | `graduate_supply_annual.csv` | 117 | 55 KB | Engineering / CS graduate supply (AISHE, AICTE, NIRF, PLFS-based) by academic year and definition family. Families are never spliced. |
@@ -136,11 +137,11 @@ side by side and records why they differ.
 | `cs_graduate_supply_forecast.csv` | 15 | 3 KB | Computer engineering enrolment and graduates (AISHE, 2012-13 to 2023-24) and projected graduates to 2026-27. |
 | `iit_placements.csv` | 223 | 52 KB | Students registered and placed at each of the 23 IITs, 2014-15 to 2024-25, one row per IIT per year, as each IIT told Parliament. |
 | `jobs_per_100_graduates.csv` | 6 | 1 KB | Freshers hired by TCS, Infosys, Wipro and HCLTech for every 100 computer engineering graduates of the year before, FY2021 to FY2027 (projected). |
-| `questions_answered.csv` | 189 | 131 KB | Questions students asked online, each with a short answer, our own view, how sure we are and the evidence page. Our words, not data. |
+| `questions_answered.csv` | 191 | 132 KB | Questions students asked online, each with a short answer, our own view, how sure we are and the evidence page. Our words, not data. |
 | `bets_2027.csv` | 8 | 3 KB | Eight dated predictions with the odds we give them, and empty columns to score them in 2027. Opinion, not evidence. |
 | `forecast_backtesting.csv` | 60 | 20 KB | Rolling-origin backtest metrics (MAE, RMSE, MAPE, bias, 80% coverage) for the statistical forecast models. |
-| `source_registry.csv` | 1,013 | 792 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
-| `data_dictionary.csv` | 2,223 | 1,418 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
+| `source_registry.csv` | 1,018 | 797 KB | One row per source: publisher, date, topic, grade, methodology, limitations, verification status. |
+| `data_dictionary.csv` | 2,237 | 1,426 KB | One row per variable (series_id): definition, unit, coverage, methodology, reliability and the URLs behind it. |
 | `contradictory_evidence_register.csv` | 23 | 18 KB | Documented conflicts between sources (claim A vs claim B), why they differ, and how the project treats them. |
 | `excluded_series.csv` | 63 | 33 KB | Pointer rows for series NOT redistributed (licensing or verification), with reason, URL and how to obtain them. |
 
@@ -242,7 +243,7 @@ Every data table has `source_url`, `source_grade` and `status`. Full variable de
 | C | Recruitment firms' estimates, data aggregators, smaller news sites, press reports that don't say where a number comes from, one person's account | Xpheno, TeamLease, Quess, StockAnalysis | Supporting evidence, ranges |
 | D | Could not be checked: blogs, social posts, and figures seen only in a search result. Never used alone for a main finding | Unattributed figures, social posts, search snippets | Never used for major conclusions (`qa_flags` marks them) |
 
-Grade mix in `observations.csv`: A 13,057, B 1,706, C 740, D 73.
+Grade mix in `observations.csv`: A 13,057, B 1,714, C 770, D 73.
 In tables without a single source per row, the grade is assigned as follows (documented in the `grade_basis`
 column):
 
@@ -265,7 +266,7 @@ column):
 
 The research cutoff is **2026-12-22**. No row dated after the cutoff is labelled `observed`. The pipeline
 reclassifies future-dated "observed" rows to `projected`, and this release is validated for it. Status counts in
-`observations.csv`: observed 13,462, estimated 1,781, projected
+`observations.csv`: observed 13,496, estimated 1,785, projected
 333.
 
 Period conventions:
@@ -327,9 +328,9 @@ Every row is tagged with an `access_class`. Counts in `observations.csv`:
 - `open_statistics` (12,825 rows): official and intergovernmental statistics (IMF,
   World Bank, FRED-hosted public series, RBI, MoSPI, PIB, Eurostat, NY Fed, BLS and others), reused with
   attribution under their terms.
-- `cited_public_source` (2,382 rows): individual figures quoted from public
+- `cited_public_source` (2,418 rows): individual figures quoted from public
   articles, reports and company statements, each with its link.
-- `restricted_platform_summary` (349 rows): figures that originate from
+- `restricted_platform_summary` (351 rows): figures that originate from
   scraped, paywalled or ToS-restricted platforms (for example Levels.fyi, Naukri JobSpeak, Indeed Hiring Lab
   posts, Crunchbase News, Tracxn, Moneycontrol, Bloomberg, layoffs.fyi). Only individual summary figures as cited
   publicly are kept, each with its link, never bulk series.

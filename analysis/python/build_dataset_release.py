@@ -693,6 +693,7 @@ SUBJECTS = [
      ["company_rules_and_pay.csv"]),
     ("What job ads ask for", "Share of ads open to freshers, applicants per ad, skills named, remote jobs", ["job_ads_2026.csv"]),
     ("AI and jobs", "AI use at work, exposure of jobs, measured effects on junior hiring and on Indian job ads", ["ai_automation.csv", "ai_and_india_jobs.csv"]),
+    ("GitHub, AI and hiring", "Visible GitHub activity of students and engineers in India (group totals), AI-written code, AI skills on LinkedIn", ["github_and_hiring_2026.csv"]),
     ("Other industries in India", "Chips, cars, telecom, health, e-commerce, data centres, space, government",
      ["sectors_consumer_public_ai.csv", "sectors_industrial_deeptech.csv"]),
     ("Startup funding and layoffs", "Yearly funding by stage, unicorns, layoffs in India and worldwide",

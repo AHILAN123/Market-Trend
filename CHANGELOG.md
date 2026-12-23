@@ -11,23 +11,23 @@ Every release says how recent its data is. A forecast is never edited after its 
 
 First public release: an open record of computer science jobs in India from 2010 to 2026, with a forecast for 2027. Every number has a source, a date and a grade from A (official) to D (could not be checked).
 
-**The dataset: 22 tables, 15,576 numbers.** They are CSV files, so they open in Excel or Google Sheets. Good ones to start with:
+**The dataset: 22 tables, 15,614 numbers.** They are CSV files, so they open in Excel or Google Sheets. Good ones to start with:
 
 | File | What it tells you |
 |---|---|
 | `jobs_per_100_graduates.csv` | Fresher jobs at the four biggest Indian IT firms for every 100 new computer engineers |
 | `iit_placements.csv` | How many students each of the 23 IITs placed, year by year |
 | `fresher_salary_real.csv` | Starting pay since 2008, before and after inflation |
-| `questions_answered.csv` | 189 questions people ask online, with short answers |
+| `questions_answered.csv` | 191 questions people ask online, with short answers |
 | `observations.csv` | Everything, one number per row |
 
 **Also in the project**
 
 - [A student tool](https://htmlpreview.github.io/?https://github.com/AHILAN123/Market-Trend/blob/main/tool/index.html) that opens in your browser: pick a college, a branch and sectors to see pay, chances and 2027
 - [A notebook](https://colab.research.google.com/github/AHILAN123/Market-Trend/blob/main/notebooks/start_here.ipynb) to try the data with nothing to install
-- [189 questions and answers](https://github.com/AHILAN123/Market-Trend/blob/main/Questions/README.md), [21 sector pages](https://github.com/AHILAN123/Market-Trend/blob/main/sectors/README.md), [a timeline of 75 events](https://github.com/AHILAN123/Market-Trend/blob/main/docs/TIMELINE_AND_BREAKS.md), [a 5-minute version](https://github.com/AHILAN123/Market-Trend/blob/main/explanation.md) and [a one-page summary](https://github.com/AHILAN123/Market-Trend/blob/main/reports/executive_synthesis.md)
+- [191 questions and answers](https://github.com/AHILAN123/Market-Trend/blob/main/Questions/README.md), [21 sector pages](https://github.com/AHILAN123/Market-Trend/blob/main/sectors/README.md), [a timeline of 75 events](https://github.com/AHILAN123/Market-Trend/blob/main/docs/TIMELINE_AND_BREAKS.md), [a 5-minute version](https://github.com/AHILAN123/Market-Trend/blob/main/explanation.md) and [a one-page summary](https://github.com/AHILAN123/Market-Trend/blob/main/reports/executive_synthesis.md)
 - [What we think](https://github.com/AHILAN123/Market-Trend/blob/main/thinking.md), kept apart from the facts, with eight predictions and their odds
-- 45 charts, and the code that rebuilds and tests everything
+- 46 charts, and the code that rebuilds and tests everything
 
 **How far to trust it.** We score ourselves 3.1 out of 5. Trust the direction of the trends more than the exact figures: nobody publishes an official count of the freshers hired in India. The 23 cases where sources disagree are [written down](https://github.com/AHILAN123/Market-Trend/blob/main/evaluations/contradictory_evidence_register.csv).
 

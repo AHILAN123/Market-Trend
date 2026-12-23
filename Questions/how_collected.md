@@ -3,7 +3,7 @@
 Collected on 19 and 22 December 2026.
 
 <!-- counts:start -->
-189 questions, 334 links. 13 keep their original title and the rest are reworded.
+191 questions, 336 links. 13 keep their original title and the rest are reworded.
 <!-- counts:end -->
 
 ## Where they came from
@@ -14,8 +14,8 @@ A question can appear on more than one site, so these add up to more than the to
 | Place | Questions |
 |---|---|
 | Quora | 156 |
-| Hacker News | 24 |
-| Blind | 11 |
+| Hacker News | 25 |
+| Blind | 12 |
 | Grapevine | 7 |
 | Stack Exchange | 7 |
 | Fishbowl | 6 |
@@ -29,7 +29,7 @@ A question can appear on more than one site, so these add up to more than the to
 | PaGaLGuY | 1 |
 | People Matters | 1 |
 
-126 of the 189 questions rest on Quora alone. This is a Quora-heavy set, not an even sample of the internet.
+126 of the 191 questions rest on Quora alone. This is a Quora-heavy set, not an even sample of the internet.
 <!-- places:end -->
 
 ## How we read them
